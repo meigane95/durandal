@@ -3968,7 +3968,7 @@ function get_xml_ajax_async(_0x245f32, _0xbde8e0, _0x199d94) {
   if (_0x199d94) {
     _0x12bada = xmlPathDurandal + _0x245f32 + "." + _0x199d94;
   } else {
-    _0x12bada = xmlPathDurandal + _0x245f32 + ".xml?v=202612241204";
+    _0x12bada = xmlPathDurandal + _0x245f32 + ".xml?v=202612241217";
   }
   $.ajax({
     type: "GET",
