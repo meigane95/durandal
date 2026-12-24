@@ -77,7 +77,7 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/background/bg.jpg?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/background/bg.jpg?v=202612241314) center /auto 100%  no-repeat ;
     z-index: 520; 
     display: none;
 }
@@ -88,7 +88,7 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/background/CG1.jpg?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/background/CG1.jpg?v=202612241314) center /auto 100%  no-repeat ;
     z-index: 520; 
     display: none;
 }
@@ -99,26 +99,26 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/catalog/dark.png?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/catalog/dark.png?v=202612241314) center /auto 100%  no-repeat ;
 }
 
 .catalog-content-1A{
-    background-image: url(../baseDurandal/resources/catalog/A.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/A.png?v=202612241314);
 }  
 .catalog-content-2Ab{
-    background-image: url(../baseDurandal/resources/catalog/Ab.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/Ab.png?v=202612241314);
 }
 .catalog-content-3Abc{
-    background-image: url(../baseDurandal/resources/catalog/Abc.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/Abc.png?v=202612241314);
 }
 .catalog-content-2Ba{
-    background-image: url(../baseDurandal/resources/catalog/Ba.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/Ba.png?v=202612241314);
 }
 .catalog-content-3Bac{
-    background-image: url(../baseDurandal/resources/catalog/Bac.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/Bac.png?v=202612241314);
 }    
 .catalog-content-3Cab{
-    background-image: url(../baseDurandal/resources/catalog/Cab.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/Cab.png?v=202612241314);
 }
 
 #catalog-content-0{
@@ -150,7 +150,7 @@ p{font-size: 1rem;}
     top: 6rem;
     height: 2rem;
     right: 3rem;
-    background-image: url(../baseDurandal/resources/catalog/go.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/go.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -186,7 +186,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 7.75rem;
-    background-image: url(../baseDurandal/resources/catalog/label_1_on.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_1_on.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -198,7 +198,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 7.75rem;
-    background-image: url(../baseDurandal/resources/catalog/label_1_off.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_1_off.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -211,7 +211,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 14.3rem;
-    background-image: url(../baseDurandal/resources/catalog/label_2_on.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_2_on.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -223,7 +223,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 14.3rem;
-    background-image: url(../baseDurandal/resources/catalog/label_2_off.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_2_off.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -236,7 +236,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 20.85rem;
-    background-image: url(../baseDurandal/resources/catalog/label_3_on.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_3_on.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -248,7 +248,7 @@ p{font-size: 1rem;}
     top: 1.35rem;
     height: 1.5rem;
     left: 20.85rem;
-    background-image: url(../baseDurandal/resources/catalog/label_3_off.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/catalog/label_3_off.png?v=202612241314);
     background-repeat: no-repeat;
     background-position: center;
     background-size: 100%;
@@ -261,7 +261,7 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/achievement/portraitBg.jpg?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/achievement/portraitBg.jpg?v=202612241314) center /auto 100%  no-repeat ;
     z-index: 520; 
     display: none;
 }
@@ -272,7 +272,7 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/achievement/listBG.jpg?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/achievement/listBG.jpg?v=202612241314) center /auto 100%  no-repeat ;
     z-index: 1200; 
     display: none;	
 	}
@@ -283,7 +283,7 @@ p{font-size: 1rem;}
     height: 100%;
     top: 0px;
     left: 0px;
-    background: url(../baseDurandal/resources/background/bg.jpg?v=202612241217) center /auto 100%  no-repeat ;
+    background: url(../baseDurandal/resources/background/bg.jpg?v=202612241314) center /auto 100%  no-repeat ;
     z-index: 1300; 
     display: none;	
 	}
@@ -313,7 +313,7 @@ p{font-size: 1rem;}
 	width: 28.55rem;
 	left:0;
 	bottom:0;
-	background: url(../baseDurandal/resources/achievement/barBottom.png?v=202612241217);
+	background: url(../baseDurandal/resources/achievement/barBottom.png?v=202612241314);
 	background-size:28.55rem 2.1rem;
 	background-position: left;
 	background-repeat: no-repeat;	
@@ -337,7 +337,7 @@ p{font-size: 1rem;}
 	height: 2.1rem;
 	left:0;
 	bottom:0;
-	background: url(../baseDurandal/resources/achievement/barTop.png?v=202612241217);
+	background: url(../baseDurandal/resources/achievement/barTop.png?v=202612241314);
 	background-size:28.55rem 2.1rem;
 	background-position: left;
 	background-repeat: no-repeat;	
@@ -350,7 +350,7 @@ p{font-size: 1rem;}
 	bottom:-1.75rem;
 	height: 4.5rem;
 	width: 39.1rem;	
-	background: url(../baseDurandal/resources/achievement/barFrame.png?v=202612241217);
+	background: url(../baseDurandal/resources/achievement/barFrame.png?v=202612241314);
 	background-size:39.1rem 4.5rem;
 	background-position: left;
 	background-repeat: no-repeat;	
@@ -363,7 +363,7 @@ p{font-size: 1rem;}
 	width: 2.6rem;
 	left:0;
 	bottom:-0.375rem;
-	background: url(../baseDurandal/resources/achievement/barIcon.png?v=202612241217);
+	background: url(../baseDurandal/resources/achievement/barIcon.png?v=202612241314);
 	background-size:2.6rem 2.85rem;
 	background-position: left;
 	background-repeat: no-repeat;	
@@ -377,7 +377,7 @@ p{font-size: 1rem;}
 		width: 5.9rem;
 		right: 0.75rem;
 		bottom:0.65rem;
-		background: url(../baseDurandal/resources/achievement/details.png?v=202612241217) center /auto 100%  no-repeat ;
+		background: url(../baseDurandal/resources/achievement/details.png?v=202612241314) center /auto 100%  no-repeat ;
 		cursor: pointer;	
 	}
 
@@ -531,7 +531,7 @@ p{font-size: 1rem;}
     height: 50%;
     top: 10%;
     left: 25%;
-    background: url('../baseDurandal/resources/common/horizon_hint.png?v=202612241217') 100% 100% /100% auto no-repeat;
+    background: url('../baseDurandal/resources/common/horizon_hint.png?v=202612241314') 100% 100% /100% auto no-repeat;
 }
 #confirm{
     position: absolute;
@@ -561,7 +561,7 @@ p{font-size: 1rem;}
     top: 74%;
     left: 23%;
     z-index: 903; 
-    background: url(../baseDurandal/resources/ui/cancel.png?v=202612241217) right /auto 100%  no-repeat;
+    background: url(../baseDurandal/resources/ui/cancel.png?v=202612241314) right /auto 100%  no-repeat;
 }
 .submit{
     position: absolute;
@@ -570,7 +570,7 @@ p{font-size: 1rem;}
     top: 74%;
     right: 23%;
     z-index: 903;
-    background: url(../baseDurandal/resources/ui/submit.png?v=202612241217) left /auto 100%  no-repeat;
+    background: url(../baseDurandal/resources/ui/submit.png?v=202612241314) left /auto 100%  no-repeat;
 
 }
 .submit-center{
@@ -580,7 +580,7 @@ p{font-size: 1rem;}
     top: 74%;
     right: 37.5%;
     z-index: 903;
-    background: url(../baseDurandal/resources/ui/submit.png?v=202612241217) left /auto 100%  no-repeat;
+    background: url(../baseDurandal/resources/ui/submit.png?v=202612241314) left /auto 100%  no-repeat;
 
 }
 .goto{
@@ -636,7 +636,7 @@ p{font-size: 1rem;}
     top: 0;
     right: 0;
     z-index: 810;
-    background: url("../baseDurandal/resources/ui/close.png?v=202612241217");
+    background: url("../baseDurandal/resources/ui/close.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     cursor: pointer;
@@ -664,7 +664,7 @@ p{font-size: 1rem;}
     bottom: 6rem;
     right: 0;
     z-index: 810;
-    background: url("../baseDurandal/resources/ui/remark.png?v=202612241217");
+    background: url("../baseDurandal/resources/ui/remark.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
 }
@@ -677,7 +677,7 @@ p{font-size: 1rem;}
     top: 0;
     right: 0;
     z-index: 810;
-    background: url("../baseDurandal/resources/ui/close.png?v=202612241217");
+    background: url("../baseDurandal/resources/ui/close.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     cursor: pointer;
@@ -691,7 +691,7 @@ p{font-size: 1rem;}
     top: 0;
     right: 0;
     z-index: 810;
-    background: url("../baseDurandal/resources/achievement/exit.png?v=202612241217");
+    background: url("../baseDurandal/resources/achievement/exit.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     cursor: pointer;
@@ -714,7 +714,7 @@ p{font-size: 1rem;}
     top: 0;
     left: 0;
     z-index: 810;
-    background-image: url("../baseDurandal/resources/ui/save.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/ui/save.png?v=202612241314");
     background-size:100% 100% ;
     background-position: center;
     background-repeat: no-repeat;
@@ -729,7 +729,7 @@ p{font-size: 1rem;}
     top: 0;
     left: 6.4rem;
     z-index: 810;
-    background-image: url("../baseDurandal/resources/ui/load.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/ui/load.png?v=202612241314");
     background-size:100% 100% ;
     background-position: center;
     background-repeat: no-repeat;
@@ -751,7 +751,7 @@ p{font-size: 1rem;}
 		height: 100%;
     bottom: 0;
     left: 6.4rem;
-	  background-image: url("../baseDurandal/resources/ui/auto.png?v=202612241217");
+	  background-image: url("../baseDurandal/resources/ui/auto.png?v=202612241314");
     background-size:100% 100%;
     background-position: center;
     background-repeat:  no-repeat;    
@@ -759,7 +759,7 @@ p{font-size: 1rem;}
 	}
 	
 .dialog-btn-autoplay-on{
-	  background-image: url("../baseDurandal/resources/ui/auto_1.png?v=202612241217"); 
+	  background-image: url("../baseDurandal/resources/ui/auto_1.png?v=202612241314"); 
 	}
 	
 .dialog-btn-history{
@@ -768,7 +768,7 @@ p{font-size: 1rem;}
 		height: 100%;
     top: 0;
     right: 0;
-	  background-image: url("../baseDurandal/resources/ui/log.png?v=202612241217");
+	  background-image: url("../baseDurandal/resources/ui/log.png?v=202612241314");
     background-size:100% 100%;
     background-position: center;
     background-repeat:  no-repeat;
@@ -781,7 +781,7 @@ p{font-size: 1rem;}
 		height: 100%;
     top: 0;
     left: 0;
-	  background-image: url("../baseDurandal/resources/ui/skip.png?v=202612241217");
+	  background-image: url("../baseDurandal/resources/ui/skip.png?v=202612241314");
     background-size:100% 100%;
     background-position: center;
     background-repeat:  no-repeat;    
@@ -789,7 +789,7 @@ p{font-size: 1rem;}
 	}
 	
 .dialog-btn-skip-on{
-	  background-image: url("../baseDurandal/resources/ui/skip_1.png?v=202612241217"); 
+	  background-image: url("../baseDurandal/resources/ui/skip_1.png?v=202612241314"); 
 	}
 
 .menuscene{
@@ -799,7 +799,7 @@ p{font-size: 1rem;}
     top: 0px;
     left: 0px;
     z-index: 400;
-    background: url("../baseDurandal/resources/menu/backTitle.jpg?v=202612241217") black no-repeat;
+    background: url("../baseDurandal/resources/menu/backTitle.jpg?v=202612241314") black no-repeat;
     background-size:  100% auto;
     background-position: center;
 }
@@ -808,7 +808,7 @@ p{font-size: 1rem;}
     width:100%;
     height:100%;
     z-index:0;
-    background:url("../baseDurandal/resources/menu/fg.png?v=202612241217");
+    background:url("../baseDurandal/resources/menu/fg.png?v=202612241314");
     background-size:auto 100%;
 }
 
@@ -839,16 +839,16 @@ p{font-size: 1rem;}
     background-repeat:  no-repeat;
 }
 .menu_btn_1{
-    background-image: url("../baseDurandal/resources/menu/startGame.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/menu/startGame.png?v=202612241314");
 }
 .menu_btn_2{
-    background-image: url("../baseDurandal/resources/menu/gallery.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/menu/gallery.png?v=202612241314");
 }
 .menu_btn_3{
-    background-image: url("../baseDurandal/resources/menu/history.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/menu/history.png?v=202612241314");
 }
 .menu_btn_4{
-    background-image: url("../baseDurandal/resources/menu/achievement.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/menu/achievement.png?v=202612241314");
 }
 
 #loading{
@@ -1303,7 +1303,7 @@ to {background-position:10% 100%;}
     width: /*90%*/ 42rem;
 		height: /*25%*/ 7rem;
     z-index: 210;
-    background-image: url("../baseDurandal/resources/ui/dialog.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/ui/dialog.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     background-repeat:  no-repeat;
@@ -1314,7 +1314,7 @@ to {background-position:10% 100%;}
 
 .dialog_article{
 		height: 21rem;
-		background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241217");
+		background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241314");
 }
 
 .history{
@@ -1324,7 +1324,7 @@ to {background-position:10% 100%;}
     width: 42rem;
 		height: 21rem;
     z-index: 250;
-    background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     background-repeat:  no-repeat;
@@ -1339,7 +1339,7 @@ to {background-position:10% 100%;}
     width: 42rem;
 		height: 21rem;
     z-index: 250;
-    background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241217");
+    background-image: url("../baseDurandal/resources/ui/dialogBig.png?v=202612241314");
     background-size: 100% 100%;
     background-position: center;
     background-repeat:  no-repeat;
@@ -1481,15 +1481,15 @@ to {background-position:10% 100%;}
 
 .dialog-chara-line.dialog-chara-left {
 	width: 1.14rem;
-	background-image: url("../baseDurandal/resources/ui/Label-L.png?v=202612241217");
+	background-image: url("../baseDurandal/resources/ui/Label-L.png?v=202612241314");
 }
 .dialog-chara-line.dialog-chara-center {
 	background-repeat: repeat;
-	background-image: url("../baseDurandal/resources/ui/Label-M.png?v=202612241217");
+	background-image: url("../baseDurandal/resources/ui/Label-M.png?v=202612241314");
 }
 .dialog-chara-line.dialog-chara-right {
 	width: 2.4rem;
-	background-image: url("../baseDurandal/resources/ui/Label-R.png?v=202612241217");
+	background-image: url("../baseDurandal/resources/ui/Label-R.png?v=202612241314");
 }
 
 .dialog-chara-padding{
@@ -1721,23 +1721,23 @@ ul li{
 	}
 	
 #pagenum-1{
-    background-image: url(../baseDurandal/resources/ui/left.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/ui/left.png?v=202612241314);
 }
 #pagenum-2{
-    background-image: url(../baseDurandal/resources/ui/right.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/ui/right.png?v=202612241314);
 }
 
 #pagenum-5{
-    background-image: url(../baseDurandal/resources/achievement/leftPage.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/achievement/leftPage.png?v=202612241314);
 }
 #pagenum-6{
-    background-image: url(../baseDurandal/resources/achievement/rightPage.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/achievement/rightPage.png?v=202612241314);
 }
 #pagenum-7{
-    background-image: url(../baseDurandal/resources/ui/left.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/ui/left.png?v=202612241314);
 }
 #pagenum-8{
-    background-image: url(../baseDurandal/resources/ui/right.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/ui/right.png?v=202612241314);
 }
 
 .cg-frame{
@@ -1758,7 +1758,7 @@ ul li{
     background-size: auto 88%;
     background-position: center;
     display: inline-block;
-    background-image: url(../baseDurandal/resources/common/cgclose.png?v=202612241217);
+    background-image: url(../baseDurandal/resources/common/cgclose.png?v=202612241314);
 }
 
 .showCgOrigin{
@@ -2125,3 +2125,4 @@ ul li{
 .dialog-chara-text{font-weight:500;white-space:nowrap}
 .article-frame p{line-height:1.45rem}
 .achievement-chapter-text{font-style:normal;font-weight:700;font-size:2.2rem}
+.menu-credit{position:absolute;left:.8rem;bottom:.5rem;z-index:5;font-size:.6rem;line-height:.95rem;color:#fff;font-weight:500;text-align:left;-webkit-text-stroke:.16rem #000;paint-order:stroke fill;text-shadow:0 0 .3rem rgba(0,0,0,.8);pointer-events:none}

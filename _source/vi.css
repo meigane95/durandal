@@ -10,3 +10,4 @@
 .dialog-chara-text{font-weight:500;white-space:nowrap}
 .article-frame p{line-height:1.45rem}
 .achievement-chapter-text{font-style:normal;font-weight:700;font-size:2.2rem}
+.menu-credit{position:absolute;left:.8rem;bottom:.5rem;z-index:5;font-size:.6rem;line-height:.95rem;color:#fff;font-weight:500;text-align:left;-webkit-text-stroke:.16rem #000;paint-order:stroke fill;text-shadow:0 0 .3rem rgba(0,0,0,.8);pointer-events:none}

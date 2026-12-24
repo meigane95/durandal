@@ -34,4 +34,5 @@ let h=rd('raw/index.html'); h=h.replace(/<script type="text\/javascript">var cnz
  .replace(/<script>\s*var cssPath[\s\S]*?<\/script>/,"<script>var cssPath='.',jsPath='.',resPath='.',xmlPath='./',lang='CN';</script>")
  .replace(/<script type="text\/javascript" src="[^"]*(?:game_tips|jquery|xmlhttp|gameDurandal)[^"]*"><\/script>\s*/g,'').replace('</body>',['jquery.min','xmlhttp','tips','achievements','game'].map(f=>`<script src="js/${f}.js?v=${V}"></script>`).join('\n')+'\n</body>')
  .replace(/\?v=20190203/g,'?v='+V).replace(/(<iframe src="[^"]*")/,'$1 title=""');
+{const n=h.length;h=h.replace('<div class="menuscene">','<div class="menuscene">\n            <div class="menu-credit">Chuyển ngữ sang tiếng Việt bởi Meigane<br>Toàn bộ nội dung thuộc về miHoYo</div>');if(h.length===n)throw Error('không chèn được dòng ghi công')}
 if(/act-webstatic|cnzz/.test(h))throw Error('còn liên kết ngoài'); wr('index.html',h); fs.writeFileSync(path.join(SITE,'.nojekyll'),''); console.log('xong',V,'trích dẫn',qc);
