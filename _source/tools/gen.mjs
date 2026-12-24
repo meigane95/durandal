@@ -74,7 +74,7 @@ const out={};for(const j of J){const i=await load(j.src),w=i.width,h=i.height,c=
   g.lineJoin='round';g.miterLimit=3;g.strokeStyle='#fff';g.lineWidth=12;P.forEach(p=>g.stroke(p));
   const gr=g.createLinearGradient(0,105,0,300);gr.addColorStop(0,'#b07352');gr.addColorStop(.35,'#7d4a36');gr.addColorStop(.68,'#43201a');gr.addColorStop(.85,'#2d140d');gr.addColorStop(1,'#28130b');
   g.strokeStyle='#3b1a12';g.lineWidth=2.4;P.forEach(p=>g.stroke(p));g.fillStyle=gr;P.forEach(p=>g.fill(p,'evenodd'));
-  g.font='800 33px TX';g.textAlign='center';g.textBaseline='alphabetic';g.strokeStyle='#fff';g.lineWidth=8;g.strokeText('Bản tiếng Việt',500,349);g.fillStyle='#2d140d';g.fillText('Bản tiếng Việt',500,349);g.restore()}
+  g.restore()}
  out[j.f]=c.toDataURL(j.f.endsWith('jpg')?'image/jpeg':'image/png',.93).split(',')[1]}
 document.body.innerHTML='<pre id=o></pre>';o.textContent='@@'+JSON.stringify(out)+'@@'})().catch(e=>{document.body.textContent='ERR '+e.stack});
 </script>`;
