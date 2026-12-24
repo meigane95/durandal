@@ -1,0 +1,495 @@
+30:0000|Sâu trong lòng đất, thiếu nữ đang mơ những giấc mơ vụn vặt.
+30:0001|Trong khe hở giữa giấc mơ này và giấc mơ khác, những vần thơ vô thường rải rác giữa thung lũng u tịch.
+30:0002|<p class="article-text">The flower that smiles today</p> <p class="article-text">(Đóa hoa hôm nay còn cười)</p> <br /> <p class="article-text">Tomorrow dies;</p> <p class="article-text">(Ngày mai đã tàn phai;)</p>
+30:0003|<p class="article-text">All that we wish to stay,</p> <p class="article-text">(Bao điều ta muốn giữ hoài,)</p> <br /> <p class="article-text">Tempts and then flies.</p> <p class="article-text">(Mời gọi ta, rồi vụt bay.)</p>
+30:0004|<p class="article-text">What is this world's delight? Lightning that mocks the night,</p> <p class="article-text">(Niềm vui trần thế là chi? Là tia chớp trêu ngươi đêm tối,)</p> <br /> <p class="article-text">Brief even as bright.</p> <p class="article-text">(Rạng ngời, mà cũng ngắn ngủi thay.)</p>
+30:0005|<p class="article-text">Virtue, how frail it is!</p> <p class="article-text">(Đức hạnh, ôi mong manh biết mấy!)</p> <br /> <p class="article-text">Friendship how rare!</p> <p class="article-text">(Tình bạn, hiếm hoi dường nào!)</p>
+30:0006|<p class="article-text">Love, how it sells poor bliss</p> <p class="article-text">(Tình yêu, nỡ bán chút hạnh phúc nghèo)</p> <br /> <p class="article-text">For proud despair!</p> <p class="article-text">(Đổi lấy nỗi tuyệt vọng kiêu sa!)</p>
+30:0007|<p class="article-text">But we, though soon they fall, Survive their joy and all</p> <p class="article-text">(Nhưng ta vẫn sống, dẫu niềm vui chóng qua)</p> <br /> <p class="article-text">Which ours we call.</p> <p class="article-text">(Cùng tất thảy những gì từng gọi là “của ta”.)</p>
+30:0008|<p class="article-text">Whilst skies are blue and bright,</p> <p class="article-text">(Khi bầu trời còn xanh trong,)</p> <br /> <p class="article-text">Whilst flowers are gay,</p> <p class="article-text">(Khi ngàn hoa còn tươi thắm,)</p>
+30:0009|<p class="article-text">Whilst eyes that change ere night</p> <p class="article-text">(Khi đêm chưa về, ánh mắt chưa đổi thay)</p> <br /> <p class="article-text">Make glad the day,</p> <p class="article-text">(Còn lưu lại giữa niềm vui của ban ngày)</p>
+30:0010|<p class="article-text">Whilst yet the calm hours creep, Dream thou – and from thy sleep</p> <p class="article-text">(Khi giờ khắc êm đềm còn lững lờ trôi, hãy mơ đi—— hãy ngủ cho say)</p> <br /> <p class="article-text">Then wake to weep.</p> <p class="article-text">(Để rồi tỉnh giấc hẵng khóc than.)</p>
+30:0011|Giấc mơ dần tan biến như bọt nước lúc bình minh.
+30:0012|Thiếu nữ cảm thấy một luồng khí mát lành nào đó đang tràn vào phổi mình.
+30:0013|Mí mắt nặng trĩu lạ thường. Ngón tay và ngón chân dường như cũng chưa tỉnh.
+30:0014|Cô cố xua cơn buồn ngủ trong đầu, cứ thế vật lộn với cơ thể không chịu nghe lời suốt ba phút—— hoặc nửa tiếng.
+30:0015|A……
+30:0016|Xin ngài khoan cử động đã, Bianka đại nhân.
+30:0017|Ngài đã hôn mê khoảng 3 giờ 45 phút—— và đây là mũi tiêm cuối cùng của đợt điều trị.
+30:0018|Vì vậy, trước khi tiêm xong, xin ngài cứ tiếp tục nằm yên.
+30:0019|Ưm…… Là loại thuốc mà Giáo chủ bảo chị mang theo trước khi lên đường, đúng không……
+30:0020|Tôi nhớ nguyên lý của nó là…… dùng thánh huyết pha loãng tới nồng độ cực thấp——
+30:0021|……Suỵt. Bây giờ tôi sẽ tiêm tĩnh mạch cho ngài, ngài cần giữ yên lặng và thả lỏng hết mức có thể.
+30:0022|A…… Xin lỗi.
+30:0023|Vậy…… tôi chỉ hỏi đúng một câu thôi……
+30:0024|Hành động cắt rời bong bóng thế giới…… có thành công không?
+30:0025|……Việc cắt rời bong bóng thế giới có thể nói là vô cùng thành công. Chỉ có điều——
+30:0026|——có lẽ vẫn còn vài vấn đề sót lại cần chúng ta giải quyết. Vì vậy, trước mắt xin ngài hãy phối hợp điều trị.
+30:0027|Không sao đâu. Sắp xong rồi.
+30:0028|……Thuốc này lợi hại thật đấy. Tôi thấy mình còn khỏe hơn cả trước lúc gục xuống.
+30:0029|Vậy sao rồi? Tình hình bây giờ thế nào? Còn nữa…… chúng ta đang ở đâu đây?
+30:0030|Đây là phòng y tế trực thuộc “Trung tâm chỉ huy pháo đài”, sâu dưới lòng đất. Hiện chúng ta đang ở nơi gần “Mỏ Neo” nhất.
+30:0031|“Chiến dịch Pachacuti” cắt rời bong bóng thế giới mà ngài tham gia đã kết thúc. Theo thống kê sơ bộ từ phía nghị trưởng, có 378 người tử trận hoặc mất tích……
+30:0032|……Trong đó có đại phó tàu “Caledonia”, cô “Jeanne-François Champollion”.
+30:0033|——Cái gì?
+30:0034|Cô ấy…… Sao lại……
+30:0035|“Champollion” là tên giả của cô ấy. Theo lời tiến sĩ Schrödinger, “nhà khảo cổ học” này thật ra là một “Tinh Ngữ Giả” được hình thành thêm từ những mảnh thông tin của “Napoleon” ở trạng thái tụ hợp.
+30:0036|……Hả?
+30:0037|Nói nôm na, cô ấy là một Napoleon khác tồn tại thêm trên thế giới này—— mà thật ra, xét về tính cách, cô ấy còn giống với vị Napoleon chúng ta học trong sách lịch sử hơn.
+30:0038|Sau khi bong bóng thế giới bị cắt rời, đám quái thú Honkai còn sót trên các mảnh vỡ châu Âu đã dựa vào ý chí của Napoleon mà tạo thành một thể tụ hợp, đánh chiếm đường thông Mỏ Neo quan trọng nhất trên hòn đảo đó, cắt đứt đường đi lại của chúng ta.
+30:0039|Để hơn ba nghìn người trên đảo không bị tiêu diệt toàn bộ, “Champollion” đã chọn chết chung với “Napoleon”—— cô ấy dùng Mỏ Neo biến chính mình thành vũ khí đặc công, triệt tiêu thành phần “Napoleon” trong thể tụ hợp quái thú Honkai.
+30:0040|Cô ấy lấy sự hy sinh của mình để cứu hơn hai nghìn người còn lại, cứu tướng quân Dracula, tướng quân Sanada Yukimura và cô Caravaggio đang bị trọng thương……
+30:0041|……Và cũng nhờ vậy, tôi không phải khởi động Genius để cưỡng ép đưa ngài về thế giới ban đầu.
+30:0043|Có điều, tuy thể tụ hợp quái thú Honkai không còn nữa, năng lượng Honkai mà nó tích tụ vẫn chưa biến mất hoàn toàn.
+30:0044|Cách nơi nó bị triệt tiêu không xa, tiến sĩ Schrödinger đã phát hiện một số tinh thể khổng lồ mới xuất hiện.
+30:0045|Vì thế, đích thân tiến sĩ, tiền bối Shigure Kira và cô Roland hiện vẫn đang ở lại hòn đảo đó để giám sát.
+30:0046|……Đó cũng chính là “vấn đề sót lại” mà tôi vừa nhắc, thứ có lẽ phải nhờ đến chúng ta mới giải quyết được.
+30:0047|……Chị định làm thế nào?
+30:0048|Dùng đòn tấn công bằng năng lượng Honkai để kiểm tra độ ổn định của loại tinh thể này.
+30:0049|Nếu chúng đủ ổn định thì dù chôn sâu dưới lòng đất hay phóng lên vũ trụ đều là lựa chọn không tồi.
+30:0050|……Nhưng lỡ như loại tinh thể này khá mong manh, dễ rò rỉ thì sao?
+30:0051|Vậy thì chúng ta cho nổ hết.
+30:0052|Cái…… cái đó phải làm thế nào?
+30:0053|Hì hì…… Đương nhiên là nhờ tôi rồi.
+30:0054|Cậu là…… Dudu à?
+30:0055|Đúng thế, đương nhiên là tôi rồi!
+30:0056|Chủng tộc máy móc duy nhất trên tàu “Caledonia”, Matteo Maria Boiardo Ludovico Ariosto Đệ Thập Nhị!
+30:0057|À, tên đó tôi bịa bừa ra đấy, đừng để ý.
+30:0058|Tóm lại, đây là hình dạng búp bê mà tôi dùng được sau khi khôi phục đầy đủ chức năng. Trông oai hơn hồi trước nhiều đúng không?
+30:0059|……Chắc, chắc vậy.
+30:0060|Tôi tỉnh lại sớm hơn chủ nhân 35 phút 28 giây, nên đã cài sẵn giúp mọi người chương trình thanh tẩy đám tinh thể đó rồi.
+30:0061|Việc gấp không nên chậm trễ, ta lên đường luôn nhé?
+30:0062|Ồ. Cô khỏe lại rồi à?
+30:0063|Thuyền trưởng! Ông! Mọi người đều không sao chứ?
+30:0064|Ừ, chúng ta đều được bảo vệ rất tốt…… Nhờ ơn những anh hùng đã đổ máu hy sinh.
+30:0065|……Vậy giờ các cô định mang “thánh kiếm” quay lại chiến trường sao?
+30:0066|Ừ. Dudu bảo nó có thể xử lý phần năng lượng Honkai còn sót lại.
+30:0067|Cố lên. Đúng là việc đó chỉ có các cô mới làm tốt nhất được.
+30:0069|Ta nghe nói trong triết học phương Đông có quan niệm rằng mỗi người đều mang theo “số mệnh” khi sinh ra trên đời.
+30:0070|Có điều, khác với thứ “số mệnh” trên miệng các nhà tiên tri, thứ “số mệnh” ai cũng có này phần lớn đều bị vùi lấp giữa cuộc đời vụn vặt.
+30:0071|Chỉ người có trí tuệ và lòng dũng cảm thật sự mới nhận ra được “số mệnh” của mình trong cuộc đời chỉ có một lần——
+30:0072|——và dùng nó để tạo nên những thứ mà người ngoài cuộc gọi là “kỳ tích”, là “bất khả thi”.
+30:0073|Có lẽ đôi khi “kỳ tích” khiến người ta phải trả giá đắt;
+30:0074|có lẽ đôi khi cách “số mệnh” thành hiện thực khiến ta phải xót xa tiếc nuối——
+30:0075|nhưng chúng đều là lịch sử được thế giới này lựa chọn, là “vận mệnh” mà giữa vô vàn khả năng, nhờ bao cơ duyên trùng hợp, cuối cùng đã đến bên chúng ta.
+30:0076|Các cháu à, điều ta thật sự muốn nói là……
+30:0077|Dù trong nền triết học nào, “thay đổi vận mệnh” vẫn luôn quan trọng hơn, có ý nghĩa hơn nhiều so với “cầu xin vận mệnh” hay “nguyền rủa vận mệnh”.
+30:0078|Thời gian không thể quay ngược. Thế giới không thể khởi động lại. Thay vì kể lể lý do để đau buồn, chi bằng đếm xem mình còn làm được những gì.
+30:0079|Các cháu, hành trình của các cháu chỉ mới bắt đầu…… Có lẽ còn vô số thế giới, vô số hiểm trở đang chờ các cháu ở phía trước.
+30:0080|Vì vậy, cố lên nhé. Cách tưởng nhớ người đã khuất tốt nhất chính là tiếp tục tiến bước trên con đường họ đã mở ra.
+30:0081|……Vâng!
+30:0082|Vô cùng cảm ơn ngài, ngài Cervantes.
+30:0083|Tuy trước đây đã đến một lần rồi…… nhưng cái pháo đài trung tâm bảo vệ “Mỏ Neo” này đúng là to thật đấy.
+30:0084|A, tốt quá, kịp rồi!
+30:0085|……Roland? Cô từ chỗ tinh thể Honkai về đấy à?
+30:0086|Ngài Roland, lẽ nào—— đã xảy ra chuyện gì ngoài ý muốn sao?
+30:0087|À, không…… Cũng chưa đến mức gọi là “ngoài ý muốn” đâu.
+30:0088|Là do tiến sĩ Schrödinger đo được năng lượng Honkai trong tinh thể dao động bất thường, nên cử tôi về tìm nghị trưởng bàn cách đối phó.
+30:0089|Sau chiến dịch cắt rời, bản thân thế giới vẫn chưa ổn định, liên lạc trên đảo cũng chưa khôi phục—— nên tôi đành phải chạy bộ truyền tin thế này thôi.
+30:0090|……A. Giờ hai cô định sang chi viện bên Biển Bắc sao?
+30:0091|Đương nhiên. Chúng tôi vốn định thế mà.
+30:0092|Vậy thì tốt quá. Nếu có cô Bianka ở đó thì cô Shigure Kira cũng……
+30:0093|À, không, không có gì. Chắc là tôi lo xa thôi.
+30:0095|Lúc điều tra tinh thể, cô ấy vô ý bị “bỏng”. Cánh tay và mắt hình như đều có dấu hiệu bị năng lượng Honkai xâm thực.
+30:0096|Tuy bản thân cô ấy bảo là không sao……
+30:0098|Chậc. Mong là đừng có rắc rối gì đấy.
+30:0099|Roland, phiền cô báo lại tình hình cụ thể cho nghị trưởng và mọi người nhé. Tôi với Rita sẽ sang thẳng chỗ Shigure Kira ngay!
+30:0100|Tình hình có thể sẽ rất nghiêm trọng sao?
+30:0101|……Vậy sau khi báo cáo với nghị trưởng, tôi sẽ cố gọi hết những người giúp được việc sang bên đó. Như thế được không?
+30:0102|Được, nhờ cô cả đấy!
+30:0103|Phương Đông có một cụm từ để tả hạn hán, gọi là “đất đỏ ngàn dặm”.
+30:0104|Còn giờ đây, vì chiến dịch cắt rời bong bóng thế giới và trận hỗn chiến sau đó, hòn đảo nhỏ giữa Biển Bắc này đã hóa thành luyện ngục——
+30:0105|——Dung nham chưa kịp đông lại trông hệt như cái nghĩa đen mà người ta vẫn hay hiểu lầm từ thành ngữ ấy.
+30:0107|Kia, kia là——
+30:0108|Cố lên! Shigure Kira! Đừng để Honkai xâm thực ý chí của chị!
+30:0109|Bình tĩnh! Bianka!
+30:0110|Cô nhầm mục tiêu rồi! Tôi đâu có bị Honkai xâm thực!
+30:0111|Tiền bối Kira!
+30:0112|Cơ thể chị bị xâm thực nặng lắm rồi! Chẳng lẽ chị không tự thấy sao?!
+30:0113|Tôi bị xâm thực chỗ nào? Trên người tôi làm gì có——
+30:0114|(……Chậc. Ra là vậy à.)
+30:0115|(Tuy chỉ tổ mất thêm thời gian…… nhưng đành chịu, cái gì cần giải thích thì vẫn phải giải thích thôi.)
+30:0116|Nghe cho kỹ đây, cô hậu bối cứ tự cho là mình đúng!
+30:0117|Những dấu ấn khắp người tôi không phải do Honkai mà ra!
+30:0118|Đó là một sinh vật ngoài hành tinh đang sống sờ sờ, tôi lấy một nửa tên của chiến hữu mình để gọi nó——
+30:0119|——“Niggurath”!
+30:0121|“Niggurath”…… Cái tên này lấy từ “Shub-Niggurath”, người cùng thuộc tiểu đội Snowwolf với ngài sao?
+30:0122|——Nữ Valkyrie trong truyền thuyết từng nhiều lần “sống lại” ấy?
+30:0123|……Đúng vậy.
+30:0124|Đứa nhỏ này có thể dùng tế bào của mình để sửa chữa, thay thế các cơ quan và mô bị tổn thương của vật chủ—— đó chính là bí mật giúp “Shub-Niggurath” nhiều lần sống lại.
+30:0125|Chị nói gì cơ?
+30:0126|Khoan hãy ngạc nhiên…… Nghe tôi nói hết đã.
+30:0127|Tuy Niggurath có thể tăng cường sinh lực cho những người tương thích nhất định, nhưng muốn sống thì chính nó cũng phải dựa vào vật chủ.
+30:0128|Trên chiến trường của đợt Honkai thứ hai, sau khi cơ thể “Shub-Niggurath” hoàn toàn sụp đổ…… nó đã chọn tôi.
+30:0129|Lúc đó tôi đã bất tỉnh, nên chính tôi cũng không rõ rốt cuộc đã xảy ra chuyện gì.
+30:0130|Chỉ biết khi tỉnh lại, tôi đã ở một thế giới khác.
+30:0131|Còn “ý thức”…… hay đúng hơn là “cảm xúc” của Niggurath…… thì bắt đầu cộng hưởng trong đầu tôi.
+30:0132|Cảm giác đó rất khó tả, vì Niggurath không phải sinh vật có tư duy phức tạp. Nó chỉ phóng chiếu đủ loại bản năng của mình vào ý thức con người mà thôi.
+30:0133|Tôi chỉ có thể nói…… tôi biết nó đưa tôi đến thế giới này là để tránh nguy hiểm, tôi biết mức độ kết hợp giữa nó và cơ thể tôi tốt đến bất ngờ.
+30:0134|Người ở thế giới này tưởng tôi là “Tinh Ngữ Giả” được “Mỏ Neo” sao chép ra, thế là tôi cũng thuận nước đẩy thuyền, nhận luôn thân phận mới đó.
+30:0135|Dù sao thì…… sau khi trải qua một cuộc chiến tàn khốc đến thế……
+30:0136|……nói thật, chính tôi cũng không còn muốn quay về thế giới cũ cho lắm.
+30:0137|Vậy là…… từ lúc đó, chị vẫn luôn……
+30:0138|……Hỏng rồi, giờ không phải lúc ôn lại mấy chuyện này.
+30:0139|Nãy giờ tôi giải thích nhiều như vậy chỉ để nói rõ là tôi không hề bị năng lượng Honkai xâm thực——
+30:0140|Chẳng qua có một luồng sóng xung kích bất ngờ khiến tôi ngất đi, làm Niggurath trong người tôi sinh ra phản ứng căng thẳng thôi.
+30:0141|……Sóng xung kích bất ngờ?
+30:0142|Ừ. Nói ra thì mất mặt, tôi còn chưa hề lại gần đám tinh thể đó, thậm chí chưa biết có chuyện gì thì đã ngất lịm đi……
+30:0143|……Đến lúc tỉnh lại thì thấy mình đang trôi nổi giữa dung nham, được Niggurath bảo vệ.
+30:0144|Cô Roland và tiến sĩ Schrödinger cũng chẳng thấy đâu. Tôi còn lo không biết có phải họ đã——
+30:0145|——Không ổn!
+30:0146|Sao thế, Rita?
+30:0147|Bianka đại nhân, ngài quên rồi sao, chúng ta vừa mới gặp ngài Roland mà……
+30:0148|A!
+30:0149|Sao lại thế được? Roland nói là——
+30:0150|Lúc điều tra tinh thể, cô ấy vô ý bị bỏng. Cánh tay và mắt hình như đều có dấu hiệu bị năng lượng Honkai xâm thực.
+30:0151|Tuy bản thân cô ấy bảo là không sao……
+30:0152|……E rằng người không may bị Honkai xâm thực ý chí lại chính là Roland.
+30:0153|Tiến sĩ! Cô không sao chứ?
+30:0154|Tôi không sao.
+30:0155|Cơ thể này tuy dễ mất tính unita khi bị năng lượng va đập, nhưng cũng không dễ gì bị tổn thương đến mức không thể đảo ngược.
+30:0156|……Chỉ là cần chút thời gian để ngưng tụ lại thành hình người thôi.
+30:0157|Tôi đã nghe hết cuộc nói chuyện vừa rồi. Để tôi bổ sung một lời chứng nhé——
+30:0158|Luồng sóng xung kích tấn công tôi và Shigure Kira chính là do Roland phóng ra.
+30:0159|Cô ta áp sát ngay người tôi, nổ tôi tan thành từng mảnh.
+30:0160|Không, không thể nào……
+30:0162|Roland chẳng có lý do gì để làm những chuyện đó…… trừ khi——
+30:0163|——Trừ khi cô ấy đã bị Honkai xâm thực.
+30:0164|Trong lúc ngưng tụ cơ thể, tôi đã lục soát cả hòn đảo. Không đâu còn những tinh thể Honkai mà chúng tôi giám sát trước đó.
+30:0165|Vậy…… chẳng lẽ……
+30:0166|Roland…… cô ấy……
+30:0167|……Trời đất ơi.
+30:0168|Thế mà tụi mình cứ vô tư để cô ta vào pháo đài!
+30:0169|Vài phút trước.
+30:0170|“Cô gái” thong thả bước đi trong dãy hành lang vắng lặng của pháo đài.
+30:0171|Mục tiêu của cô rất rõ ràng, trong lòng không một chút hoang mang.
+30:0172|Cô biết, giữa bong bóng thế giới lỗ chỗ vết thương này, mình là một tồn tại cao quý có một không hai.
+30:0173|Phải, cô khởi nguồn từ loài người——
+30:0174|nhưng cũng như con người không coi khỉ là đồng loại, cô chẳng thấy “vượn trần trụi” với “sâu kiến” khác nhau được bao nhiêu.
+30:0175|Với cô, ngay cả vị Napoleon kia cũng chỉ là một ông bố già cổ hủ và cố chấp.
+30:0176|……Thân này là kết tinh do hàng vạn ý chí cùng nhau tiến hóa mà thành.
+30:0177|Thoát khỏi “bộ não chủ” trói buộc tự do, thoát khỏi hình hài quái thú xấu xí——
+30:0178|——Con của Thần, thông qua một “Tinh Ngữ Giả” khiếm khuyết bẩm sinh, cuối cùng đã giáng xuống nhân gian.
+30:0179|……Phải, hiện giờ cô vẫn cho rằng mình chỉ là “Con của Thần”.
+30:0180|Cô chưa đủ mạnh, nên buộc phải dùng một chút mánh khóe.
+30:0181|Đến khi chắc chắn mình sẽ thành công, những lớp ngụy trang này cũng chẳng còn cần thiết nữa.
+30:0182|……Ý chí của “Roland” vẫn còn sống trong cơ thể cô. Nhưng đó chỉ là một tế bào thần kinh nhỏ nhoi trong toàn bộ ý thức của cô, một tấm da vẽ không đại diện cho linh hồn.
+30:0183|Người thức khuya chẳng bận tâm mắt mình khô rát, người chạy đường dài chẳng bận tâm cơ bắp nhức mỏi——
+30:0184|Bọ ngựa có vung đôi càng thế nào thì hướng lăn của bánh xe cũng chẳng thay đổi mảy may.
+30:0185|……Con của Thần tận hưởng sự giãy giụa nhỏ nhoi ấy trong cơ thể mình, thong thả bước đi trong dãy hành lang vắng lặng của pháo đài.
+30:0186|Ủa? Roland?
+30:0187|Có chuyện gì rồi sao?
+30:0188|Không, mọi thứ vẫn bình thường, thưa nghị trưởng.
+30:0189|Chỉ là bên đó đã có hai Valkyrie đến tăng viện, nên tiến sĩ Schrödinger cho tôi về nghỉ thay ca thôi.
+30:0190|Ừm, vậy cũng tốt. Dù sao cô cũng là một “Tinh Ngữ Giả” không hoàn chỉnh, sức kháng Honkai đúng là không bằng mấy người họ.
+30:0191|Haiz…… Chúng ta tự làm mọi thứ rối tung lên, rốt cuộc lại cần người khác đến dọn dẹp hậu quả.
+30:0192|Chuyện này…… dù sao cũng có nhiều việc xảy ra mà không ai lường trước được……
+30:0193|Nhưng tôi thấy hai vị hoàn toàn có thể vui lên một chút mà, nghị trưởng, tư lệnh.
+30:0195|Chúng ta đâu có cho rằng đó là một kết quả tồi tệ.
+30:0196|Bởi vì—— sinh mệnh tuyệt diệu nhất trên thế giới này, thật ra đã ra đời ngay trước mặt hai người rồi đấy?
+30:0197|Khục…… ư……
+30:0198|A. Cảm giác bị người ta bóp cổ chắc là đau đớn lắm nhỉ.
+30:0199|Nhưng xin lỗi nhé? Vì có lẽ cô là người hiểu được chúng ta nhất trên thế giới này……
+30:0200|……nên chúng ta không muốn để cô chết một cách mù mờ như nghị trưởng đâu.
+30:0201|Khặc……
+30:0202|Hơ hơ hơ hơ. Đúng rồi, cho chúng ta xem thêm nhiều vẻ mặt đau đớn, bất lực, tuyệt vọng, sững sờ mà lại phẫn nộ nữa đi.
+30:0203|Không thì chúng ta cũng chẳng biết nên bắt đầu kể từ đâu đấy?
+30:0204|Tự giới thiệu chăng?
+30:0205|Đúng đúng đúng, phép lịch sự khi gặp nhau lần đầu, đương nhiên phải bắt đầu bằng màn tự giới thiệu.
+30:0206|Ừm…… Nhưng thế thì chúng ta phải tự đặt cho mình một cái tên mới được nhỉ?
+30:0207|Vậy…… chị tư lệnh thấy…… có cái tên nào hợp với “Con của Thần” để đặt cho chúng ta không?
+30:0208|Đừng ngẩn ra đó nữa, Valkyrie!
+30:0209|Mau về tổng bộ! Tôi sợ là sắp không kịp nữa rồi!
+30:0211|Shigure Kira! Cẩn thận dưới chân!
+30:0213|Đây…… đây là……
+30:0214|……Động đất? Hay núi lửa phun trào?
+30:0215|……Hỏng rồi, mọi chuyện hình như càng lúc càng mất kiểm soát.
+30:0216|Cô có biết rốt cuộc đã xảy ra chuyện gì không, tiến sĩ Schrödinger?
+30:0217|Không biết. Nhưng dù bắt nguồn từ đâu……
+30:0218|……thì ngay lúc này, dường như có một thứ sức mạnh đang xâm thực chính “Mỏ Neo”.
+30:0219|Với bong bóng thế giới này—— có lẽ đây chính là “ngày tận thế”.
+30:0220|Ý cô là…… bong bóng thế giới này sắp biến thành biển lửa? Giống như nơi đây sao?
+30:0221|Chưa chắc. Hay nói đúng hơn, phần lớn các khu vực sẽ không thảm đến thế.
+30:0222|Nhưng dù thế nào, nếu hệ thống “Mỏ Neo” đặc biệt này sụp đổ…… bong bóng thế giới sẽ rất dễ cuộn vào trong thành các mảnh vỡ không-thời gian, rồi cuối cùng phân rã, biến mất.
+30:0223|Dưới đáy Biển Lượng Tử có rất nhiều tàn tích thế giới như vậy.
+30:0224|Ví dụ như…… có những người phải sống như tù nhân trong một mảnh vỡ của tòa cao ốc, lặp đi lặp lại mãi không thôi quãng thời gian của cùng một ngày.
+30:0225|Chuyện này……
+30:0226|Này! Tôi bảo hai người, giờ đâu phải lúc chia sẻ mấy kiến thức đó? Vừa nãy còn bảo tôi đừng ngẩn ra cơ mà!
+30:0227|Tiến sĩ, cô đã nói thứ xâm thực “Mỏ Neo” là một luồng “sức mạnh”, vậy chúng ta chặn nó lại là được chứ gì?
+30:0228|……Trên lý thuyết là vậy. Nhưng đường thông “Mỏ Neo” giờ đã chao đảo bất định, chúng ta thậm chí khó mà về đúng chỗ để giải quyết vấn đề.
+30:0229|Chẳng phải lúc trước tôi cứ thế nhảy thẳng từ đây xuống sao?
+30:0230|Đó là khi Mỏ Neo còn rất ổn định!
+30:0231|Giờ năng lượng dao động dữ dội thế này, cô định điều chỉnh linh hoạt giữa không trung kiểu gì để khỏi bị các khe nứt không-thời gian xé cho tan xác?
+30:0232|Cho dù——
+30:0233|Mọi người! Nhìn kìa! Hình như có thứ gì đang bay tới!
+30:0234|Gràoooooooo——
+30:0235|Các Valkyrie, các lữ khách! Mọi người gặp nguy hiểm gì sao? Có cần cứu viện đặc biệt không?
+30:0236|Chuẩn tướng Bertrand hóa thân thành rồng, xin có mặt trình diện! Ta thấy mỗi ngày mình lại trẻ ra hai mươi tuổi!
+30:0237|Tướng quân Rồng? Tốt quá, ông đến đúng lúc lắm!
+30:0238|Nhưng mà…… sao, sao ông lại vừa khéo xuất hiện ở đây?
+30:0239|Ở Yucatán, ta cảm nhận được năng lượng Honkai dao động bất thường, lo rằng các cô đã khai chiến với Hoàng đế——
+30:0240|——Không ngờ đang bay giữa đường thì ta lạc vào khe nứt của thế giới! Đến lúc lao ra được thì trước mắt đã là cảnh luyện ngục này!
+30:0241|——Quả nhiên các cô đang gặp chuyện nan giải phải không?
+30:0242|……Nói ngắn gọn thôi, Tướng quân Rồng! Giờ chúng tôi phải xông vào một pháo đài để cứu thế giới, nhưng đường hầm không gian rất bất ổn, chúng tôi không thể cứ thế nhảy vào được!
+30:0243|Ừm…… Tuy ta không rõ cụ thể phải làm thế nào……
+30:0244|……nhưng để đền đáp ơn nghĩa của các cô, chở vài người băng qua một hai cái “đường hầm không gian”, ta nghĩ chắc không thành vấn đề!
+30:0245|Tuyệt quá! Chúng tôi lên ngay đây!
+30:0246|À, khoan đã——
+30:0247|——Hửm?
+30:0248|——Hình như các cô còn có những người giúp sức khác, cũng đang trên đường tới đây.
+30:0249|……Nhìn kìa.
+30:0250|Bianka, lâu rồi không gặp!
+30:0251|Jimmy? Cả anh phi công nữa?
+30:0252|Ha ha, chút dao động không gian cỏn con làm sao cản nổi đôi cánh của “Nam tước Đỏ” chứ?
+30:0253|Có điều máy móc dù sao cũng không linh hoạt bằng rồng thật…… Vốn chúng tôi bay trước ông ấy cơ, nhưng vì phải tìm chỗ hạ cánh nên lại tốn nhiều thời gian hơn.
+30:0254|Có sao đâu! Chúng tôi hoàn toàn không ngờ hai người lại xuất hiện ở đây đấy?!
+30:0255|Bianka, tiến sĩ—— giờ sắp xếp thế nào đây?
+30:0256|Chúng ta phải xuyên qua “Mỏ Neo”, trở về khu vực lõi của “Đường hầm Huaca”! Đúng không, Schrödinger?
+30:0257|……Ừ. Nhân lúc còn kịp.
+30:0258|Cô và Rita nhờ tướng quân Bertrand đưa về, còn Shigure Kira và tôi sẽ đi chiếc máy bay cải tiến của “Nam tước Đỏ”——
+30:0259|——Bất kể ai đến trước, ưu tiên phát cảnh báo và truy tìm tung tích của Roland!
+30:0260|Thời gian là tất cả.
+30:0261|Đây có thể là cơ hội cuối cùng để cứu cả thế giới! Ai có thắc mắc gì, để sau hẵng giải thích!
+30:0262|……Thế sự vô thường thật. Chưa đầy nửa ngày mà đã đủ cho bao nhiêu chuyện xảy ra.
+30:0263|Tuy đã quá muộn, nhưng ta vẫn muốn nói với Hoàng đế bệ hạ một câu——
+30:0264|——Quả nhiên, chàng “Bonaparte” của thời thanh xuân ấy, thật ra vẫn luôn sống tận sâu trong lòng ngài.
+30:0266|À, các cô còn trẻ, không cần phải buồn cùng một ông già lụ khụ như ta đâu.
+30:0267|Dù chúng ta ai cũng mất đi vài cố nhân, nhưng chuyện của ta hẳn đã chẳng còn sóng gió gì nữa; còn chuyện của các cô thì thật ra chỉ mới bắt đầu.
+30:0269|Khi Hoàng đế còn là Hoàng đế, chỉ cần ngài đang làm việc thì chúng ta không thể thấy ở ngài thứ cảm xúc gọi là “đau buồn”.
+30:0270|Ngài nói, kiểu người vĩ đại nhất trên đời này gọi là “người bi quan tích cực hành động”.
+30:0271|Trước hết, người đó là một người bi quan: họ biết loài người phải không ngừng phấn đấu mới sinh tồn được, xưa nay chẳng hề có sức mạnh từ bi nào âm thầm che chở chúng ta.
+30:0272|Nhưng trên nền tảng ấy, họ lại tuyệt đối không tiêu cực, tuyệt đối không chùn bước: dù biết rõ sức mình nhỏ bé, họ vẫn kiên quyết tiến về phía mục tiêu.
+30:0273|Bởi họ hiểu sâu sắc rằng: trên thế giới này, chỉ hành động mới đem lại ý nghĩa, chỉ hành động mới thay đổi được vận mệnh.
+30:0274|Còn mọi tư tưởng không bao gồm hành động thì chẳng qua chỉ là một kiểu ngạo mạn tự cho mình là đúng mà thôi.
+30:0275|“Biết thì dễ, làm mới khó”. Tôi nhớ phương Đông có câu như vậy.
+30:0276|Đúng thế. Ngày trước Hoàng đế thường răn chúng ta: tư tưởng không có hành động, và hành động không có tư tưởng—— cả hai đều nguy hiểm như nhau.
+30:0277|Kẻ trước chỉ biết ngồi bàn suông, bụng đầy oán thán; kẻ sau chỉ biết làm theo cảm tính, đã rối lại càng thêm rối.
+30:0278|Hoàng đế bảo sự cân bằng ấy thật ra rất khó nắm bắt—— chính ngài cũng chỉ làm khá tốt vào dịp tổ chức biên soạn “Bộ luật Dân sự”.
+30:0279|Ngài nói “Bộ luật Dân sự” của mình là sự kết hợp hoàn hảo giữa tư duy và năng lực hành động, tuyệt đối sẽ không bị lịch sử bỏ rơi.
+30:0280|……Việc của Valkyrie là cứu thế giới. Họ cũng tuyệt đối sẽ không bị lịch sử bỏ rơi.
+30:0281|Ha ha ha ha, cô nói rất đúng. Sự nghiệp của các cô là nền tảng của tất cả. Chỉ cần các cô không phản bội nó, các cô tuyệt đối xứng đáng được nhiều người ngợi ca nhất.
+30:0282|Các cô biết đấy, vì lợi ích của bản thân, của nước Pháp, Hoàng đế đã hy sinh cả châu Âu…… Rốt cuộc, đó cũng trở thành vết nhơ chí mạng của ngài.
+30:0283|Beethoven thậm chí đã giận dữ xé phăng trang tựa của bản giao hưởng viết tặng ngài, gạch chữ “Bonaparte” trên đó và đổi thành “một vị anh hùng”.
+30:0284|Dù sao thì, so với cả thế giới…… chỉ một vị Hoàng đế, chỉ mấy chục triệu người Pháp, cũng chẳng qua là thiểu số trong thiểu số mà thôi.
+30:0285|Nhưng mà……
+30:0286|……Thật ra có ai trong chúng ta dám chắc việc mình làm nhất định sẽ phù hợp với lợi ích của nhân loại, với sự tiến bộ của văn minh đâu?
+30:0287|Cô nghĩ được đến tầng ấy, thật sự rất tốt.
+30:0288|Theo những gì các cô kể lại, có lẽ chính vì muốn triệt để tránh điều đó mà Hoàng đế đã chọn cùng thần dân của mình hòa vào một dạng sống mới.
+30:0289|Nhưng cái giá là gì? Những thần dân ấy chính là đám tôi tớ trung thành nhất, cực đoan nhất của ngài khi xưa. Ngài kết hợp với họ, chẳng qua chỉ khiến cả một đám người càng cắm đầu cắm cổ lao đi trên con đường cố chấp.
+30:0290|Có lẽ nhặt nhạnh mảnh vỡ của toàn nhân loại rồi hòa tất cả làm một cũng là một con đường để vượt qua Honkai——
+30:0291|——nhưng ví dụ thô bạo ngay trước mắt chúng ta đây tuyệt đối là điều tệ hại nhất trong những điều tệ hại, là nghiệt thai sinh ra từ dục vọng méo mó của một cá nhân.
+30:0292|……Chỉ tiếc là một nửa thật sự của Hoàng đế bệ hạ đã chết chung với nó, còn đám tàn dư cặn bã sót lại thì dường như vẫn muốn gây sóng gió, thậm chí còn quá quắt hơn xưa.
+30:0294|Chủ nhân, giờ chưa phải lúc đau lòng hay tức giận đâu.
+30:0295|Tôi hiểu. Trước khi thật sự cứu được thế giới này, mỗi người chúng ta…… đều không được đánh mất sự bình tĩnh.
+30:0296|Bianka đại nhân, tướng quân Bertrand—— xem ra chúng ta đã ở rất gần lối vào khe nứt không gian rồi.
+30:0297|Rõ. Cứ thế lao thẳng vào.
+30:0298|Dudu, để ý dò dao động của “Mỏ Neo”, hiệu chỉnh vị trí mục tiêu theo thời gian thực nhé.
+30:0299|……Cứ để tôi lo!
+30:0300|Di hài của các Tinh Ngữ Giả dần tan biến. Phòng giám sát trung tâm, nơi có thể điều khiển toàn bộ Mỏ Neo, giờ đây lặng ngắt như tờ.
+30:0301|Ma vương mới sinh ra từ di hài của vị vua cũ, như con nhện ung dung ngự giữa trung tâm bong bóng thế giới, chậm rãi thưởng thức hương vị của con mồi.
+30:0302|……Trước khi chúng ta hoàn toàn từ biệt thế giới cũ, rốt cuộc các ngươi vẫn tìm được đến đây nhỉ.
+30:0303|Mà để chúng ta trở thành vị thần siêu việt thế giới này…… thì còn năm phút nữa.
+30:0304|Hơ hơ, chúng ta cũng khá hứng thú muốn xem mấy người các ngươi rốt cuộc còn làm được gì.
+30:0305|Lạ thật…… Sao ở đây lại chẳng có lấy một bóng người……
+30:0306|Bianka đại nhân—— ngài nhìn phía đối diện kìa!
+30:0308|Bianka, Rita? Sao hai cô lại từ phía đối diện——
+30:0309|——Câu đó phải để tôi hỏi mới đúng!
+30:0310|Chẳng phải từ điểm hạ cánh, chúng ta đã chia hai ngả đi tìm tung tích Roland sao? Sao lại đụng mặt nhau thế này! Lối đi này đâu phải hình vòng tròn chứ!?
+30:0311|Chẳng phải ta còn bảo rồng với Watt và mọi người chờ ở chỗ xuất phát để tiếp ứng sao?!
+30:0313|Các cô…… có phải dọc đường cũng không gặp bất cứ ai không?
+30:0314|Đúng vậy, đến một người canh gác cũng không có! Nhưng nếu bảo Honkai đã đánh chiếm pháo đài thì sao ngay cả chiến trường cũng được dọn dẹp thế này——
+30:0315|Honkai đương nhiên sẽ không cất công dọn dẹp chiến trường.
+30:0316|Vì chúng ta đã dùng chính đôi chân mình chứng minh lối đi này là hình vòng tròn, nên trong phạm vi suy nghĩ của tôi, chỉ còn một khả năng thôi——
+30:0317|Phần pháo đài dưới chân chúng ta rất có thể đã tách khỏi trật tự bình thường do “Mỏ Neo” tổ chức.
+30:0318|……Nghĩa là sao?
+30:0319|Bianka, cô hãy nghĩ thế này.
+30:0320|Pháo đài trong lòng đất này vốn được xây ở nơi gần “Mỏ Neo” nhất. Mà bản thân “Mỏ Neo” là gì?
+30:0321|Là phần lõi tổ chức nên cả bong bóng thế giới cỡ lớn này, là cái “gáy sách” sắp xếp vô vàn không gian nhỏ khác nhau, như những trang sách, thành một thể có trật tự.
+30:0322|……Không, trong tình huống này, có lẽ ví với mớ dây dữ liệu rối như tơ vò trong máy tính điện tử thì hợp hơn.
+30:0323|Tóm lại, vì pháo đài ở quá gần Mỏ Neo nên thật ra nó rất dễ bị tách thành từng không gian nhỏ độc lập, mỗi cái gần như một mảnh thế giới riêng.
+30:0324|Nói cách khác, chúng ta gặp nhau, thật ra là do mỗi bên đã đi nửa vòng quanh “một thế giới” từ hai hướng ngược nhau.
+30:0325|Vậy…… chẳng lẽ bản thân pháo đài đã tan rã, mà chúng ta còn tìm nhầm mảnh vỡ cần đến sao?
+30:0326|……Không. Nửa câu đầu thì đúng, nửa câu sau có vẻ không đúng.
+30:0327|Shigure Kira, cái…… “Niggurath”…… trên người cô, có phải cũng có cơ quan cảm nhận được năng lượng Honkai không?
+30:0328|Cơ quan? Lời cô lúc nào cũng khó hiểu…… Nhưng đúng vậy, “Niggurath” có cách cho tôi biết đại khái năng lượng Honkai xung quanh phân bố ra sao.
+30:0329|……Vậy cô có cảm nhận được những tinh thể mà chúng ta điều tra trước đó không?
+30:0331|Có một chút…… cảm giác lờ mờ.
+30:0332|Tôi thậm chí còn thấy…… có khi nó đang giấu ngay trong bức tường đối diện chúng ta. Chắc không thể nào đâu nhỉ.
+30:0333|Không. Thật ra “khứu giác” của tôi cũng bảo tôi như thế.
+30:0334|Ừ. Vậy thì chuyện đơn giản rồi. Bianka——
+30:0335|Cần tôi làm gì?
+30:0336|——Giơ thánh kiếm của cô lên, chém mở không gian chỗ đó ra.
+30:0337|Kẻ đầu sỏ mà chúng ta đang tìm, chắc hẳn đang trốn ngay phía bên kia bức tường này.
+30:0338|Đơn giản vậy thôi sao?
+30:0339|Đơn giản vậy thôi.
+30:0340|……Tốt lắm.
+30:0341|Vậy thì tới đi!
+30:0342|Ái chà, ái chà.
+30:0343|Quả không hổ là các vị. “La Niña” đã cung kính chờ ở đây từ lâu.
+30:0344|Ngươi, ngươi là——
+30:0345|——Ro, Roland?
+30:0346|À…… Các ngươi nói chủ nhân ban đầu của thân xác này đấy à.
+30:0347|Tinh Ngữ Giả, hiệp sĩ Roland, giờ cô ta chỉ là một trong hàng vạn tế bào cấu thành chúng ta.
+30:0348|Không có gì đặc biệt, cũng chẳng mang ý nghĩa gì thêm. Thậm chí còn không được tham gia suy nghĩ.
+30:0349|……Nói cách khác, ngươi chỉ là một con ký sinh trùng chết tiệt chứ gì!
+30:0350|Chậc. Sinh vật thấp hèn, thô lỗ làm sao.
+30:0351|Muôn hình vạn trạng sinh vật trên thế giới này, ban đầu đều tiến hóa từ những đơn bào như vi khuẩn—— đó là phát hiện của Darwin ở một thế giới nào đó, chúng ta nghĩ chắc các ngươi đều biết.
+30:0352|Vậy nếu lấy đạo lý ấy ra để so sánh——
+30:0353|——thì chúng ta, “La Niña”, chính là do toàn thể thần dân của “Đế chế Napoleon” và hiệp sĩ Roland của các ngươi cùng “tiến hóa” mà thành, dưới tác dụng tuyệt diệu của Honkai.
+30:0354|Cô ta làm nên xương cốt của chúng ta, chúng ta mở rộng trí tuệ của cô ta. Ngươi có thấy xương trong người ngươi ghen tị với bộ não của ngươi không?
+30:0355|……Toàn thứ lý lẽ quái gở gì thế này?
+30:0356|Thấy hoang đường sao, cô Shigure Kira? Cô sống sót được sau đòn tấn công của chúng ta, chẳng phải cũng nhờ cái lợi của việc hòa làm một với sinh vật khác sao?
+30:0357|Vì sao chúng ta ưu việt hơn người thường vô số lần, chuyện đó thật sự khó hiểu với cô đến thế à?
+30:0358|……Ngươi chỉ khiến ta thấy buồn nôn thôi.
+30:0359|À. Có lẽ vậy. Vì sự ra đời của chúng ta dường như hơi quá tuyệt diệu.
+30:0360|Nghĩ mà xem, đó là kết quả của biết bao chuyện nối tiếp nhau xảy ra nhờ cơ duyên trùng hợp——
+30:0361|Đầu tiên là Hoàng đế của chúng ta, ngài Napoleon. Để nền thống trị của mình kéo dài muôn đời, ông ta đã lắp ráp chúng ta lại với nhau làm linh kiện cho cơ thể ông ta;
+30:0362|tiếp đó là nước Cộng hòa các ngươi, vì muốn thoát khỏi mối đe dọa từ ông ta mà tự tiện cắt đi một phần bong bóng thế giới, khiến chúng ta, kể cả tinh thần, bị năng lượng Honkai trộn lẫn hoàn toàn vào nhau;
+30:0363|sau đó nữa, tồn tại đối lập của Hoàng đế chết chung với ông ta, còn chúng ta biến thành “bộ não trong chậu”, bị giam giữa tinh thể Honkai;
+30:0364|nhưng cuối cùng, vị Tinh Ngữ Giả không hoàn chỉnh kia lại vừa khéo xuất hiện trước mặt, cho phép chúng ta nhập vào cơ thể cô ta mà niết bàn tái sinh.
+30:0365|Nhưng giờ ngươi còn muốn làm gì nữa! Định lợi dụng lòng thương của bọn ta với Roland à?
+30:0366|Hơ hơ, đúng là một cô bé nóng vội.
+30:0367|Ngươi…… Ta không ngại xử lý ngươi như một chiến hữu bị Honkai xâm thực trên chiến trường đâu!
+30:0368|Mau cút khỏi cơ thể Roland, thánh kiếm “Durandal” còn có thể tha chết cho ngươi!
+30:0369|Ái chà ái chà. Vừa thô lỗ vừa nóng vội, y hệt một tên cướp nhí. Đồng đội của ngươi thì lại biết kiềm chế khá đấy——
+30:0370|——Nhưng tiếc thay. Lần này thật ra ngươi đúng, còn họ sai.
+30:0371|……Ngươi đang ám chỉ cái gì?
+30:0372|Đâu có, giờ chúng ta còn cần “ám chỉ” gì nữa?
+30:0373|Ngay lúc ngươi vừa đe dọa chúng ta, quá trình đồng bộ giữa chúng ta và “Mỏ Neo” đã lặng lẽ hoàn tất. Từ nay về sau, chúng ta là “Mỏ Neo”, “Mỏ Neo” là chúng ta.
+30:0374|Còn các ngươi—— vì mải nghe chúng ta kể chuyện đời mình, đã phí hoài NĂM PHÚT CUỐI CÙNG có thể ngăn “La Niña” lại.
+30:0375|……Đáng tiếc thật đấy.
+30:0376|Đồng bộ…… với “Mỏ Neo”?
+30:0377|A, tiến sĩ thân mến của chúng ta. Trong số họ, hẳn cô là người hiểu rõ nhất sức nặng của câu này.
+30:0378|“Mỏ Neo” điều khiển thế giới này—— nếu thật sự có ai đồng bộ được với nó, người ấy không chỉ siêu thoát khỏi thế giới, mà thậm chí còn có thể quay lại lợi dụng mọi quy luật của thế giới.
+30:0379|Nói cách khác…… chúng ta, Con của Thần, “La Niña”——
+30:0380|giờ đây đã trở thành—— vị thần của thế giới mà các ngươi vô cùng lo lắng này.
+30:0381|Sao…… sao có thể chứ! Từ xưa đến nay chưa từng có ai điều khiển cùng lúc được dù chỉ một phần nghìn lượng thông tin của “Mỏ Neo”——
+30:0382|——Ngươi là cái thá gì mà ở đây phô trương thanh thế?!
+30:0383|Phô trương thanh thế? Không, cô sai rồi, cô thần tượng ạ.
+30:0384|“La Niña” là một người, mà cũng là một vạn người, mười vạn người. Những việc chúng ta làm được, cô căn bản không thể tưởng tượng nổi.
+30:0385|Yên tâm đi, thật ra đây là chuyện tốt.
+30:0386|Việc Hoàng đế làm chẳng qua là giết gà lấy trứng, còn kế hoạch cắt rời của nước Cộng hòa cũng chỉ là đã hỏng thì cho hỏng luôn.
+30:0387|Chỉ có chúng ta, đứa con thánh được vận mệnh lựa chọn—— mới có thể khiến thế giới này rốt cuộc được tồn tại lâu dài, khiến nó có “ngày mai” và “ngày kia”.
+30:0388|Để chứng minh……
+30:0389|Phải rồi, hay là để chúng ta sao chép vài người vừa mới chết, đưa họ trở lại thế giới này cho các ngươi, thấy sao?
+30:0390|Ngươi nói gì——
+30:0391|Năng lượng Honkai từ trong cơ thể “La Niña” tuôn trào ra.
+30:0392|Nhưng điều thật sự đáng sợ là—— phần lớn năng lượng ấy không hề tản đi bốn phía, mà ngưng tụ thành từng hình dáng vừa quen thuộc vừa xa lạ.
+30:0396|Ái chà, hình như có chút trục trặc rồi.
+30:0397|Đúng rồi, sao chúng ta lại quên nhỉ—— tâm trí của những người này thật sự quá ngon, nên đã bị chúng ta tiêu hóa sạch sẽ, chẳng nhả ra được nữa.
+30:0398|Không sao…… Tuy màn “tái ngộ cảm động” đã không diễn ra ở đây——
+30:0399|——nhưng nếu các ngươi đều bị chúng ta ăn hết, thì tất cả lại thật sự có thể đoàn tụ trong cùng một cơ thể đấy?
+30:0400|Đồ điên này!
+30:0401|Hừ! Định dựa vào “Durandal” để ra tay trước à?
+30:0402|——Trước cơ thể mang tên “Roland” này, ngươi định dạy cá cách bơi sao?!
+30:0403|……Kiếm…… gãy rồi?
+30:0404|Sao nào, chẳng lẽ đến hôm nay ngươi mới nhận ra, điểm yếu của thanh kiếm này chính là bản thân “hình thái hoàn chỉnh” của nó?
+30:0405|Được rồi, nhân lúc đồng đội của ngươi không rảnh tay, chúng ta ưu tiên giải quyết ngươi trước vậy……
+30:0406|Đừng hòng!
+30:0407|Hửm? Đòn đóng băng à?
+30:0408|Nực cười——
+30:0411|——Thứ sức mạnh này thì làm gì được ta?!
+30:0412|——Không. Cũng như ngươi vừa rồi, cô ấy đã giành được một khoảng thời gian quý giá.
+30:0413|Bianka! Hãy dùng ý chí của chính cô để điều khiển đá quý của “Durandal”!
+30:0414|Cô là chủ nhân hiện tại của nó, nó nhất định sẽ đáp lại ý chí của cô!
+30:0415|……Rõ!
+30:0416|(Hỡi thánh kiếm của Roland……)
+30:0417|(Nếu ngươi đồng ý để ta cứu lấy danh dự kiếp này của cô ấy……)
+30:0418|(Nếu ngươi bằng lòng mượn cơ thể ta để tiêu diệt kẻ địch……)
+30:0419|(……Thì hãy đáp lại tiếng gọi từ sâu thẳm lòng ta! Lưỡi Kiếm Bất Diệt!)
+30:0420|Không thể nào——
+30:0421|Đây là—— cái gì?
+30:0422|Thì ra…… là như vậy.
+30:0423|Với tư cách vũ khí, Soulium có thể thay thân xác Valkyrie hấp thụ, kiểm soát và giải phóng năng lượng Honkai……
+30:0424|Nhưng ngược lại, Valkyrie cũng có thể dùng chính thân xác mình để tạm thời làm được những việc của Soulium!
+30:0425|Vì vậy, “La Niña” gì đó kia, đồ cặn bã của thế giới này……
+30:0426|Đây chính là chương trình thanh tẩy mà thánh kiếm đã chuẩn bị sẵn cho ngươi từ trước khi bọn ta lên đường——
+30:0427|——Chết đi!
+30:0428|——Roland!
+30:0429|Đừng hoảng, Bianka. Năng lượng Honkai trong người cô ấy đã bị cô rút cạn, giờ cô ấy chỉ ngất đi bình thường thôi.
+30:0430|So với chuyện đó thì……
+30:0431|Ừ…… Vấn đề căn bản nhất thật ra vẫn còn nguyên đó.
+30:0433|Tiến sĩ Schrödinger…… rốt cuộc cô đang nói đến……?
+30:0434|……À. Các cô—— có lẽ thánh kiếm cũng không ngoại lệ—— đúng là không cảm nhận năng lượng Honkai nhạy bằng tôi và Shigure Kira.
+30:0435|Chương trình thanh tẩy vừa rồi quả thật đã “xóa” đi phần ý thức lẫn trong luồng năng lượng Honkai đó.
+30:0436|Nhưng vấn đề là, năng lượng Honkai ấy đã kích hoạt quan hệ ràng buộc với “Mỏ Neo”—— ngay cả thánh kiếm cũng chỉ có thể xua nó vào sâu hơn trong “Mỏ Neo”, chứ không đẩy được ra ngoài bong bóng thế giới.
+30:0437|……Cũng giống như cô khó mà trông mong bột giặt giặt sạch được chính chậu nước bẩn vậy.
+30:0438|Vậy…… tiếp theo sẽ xảy ra chuyện gì?
+30:0439|Bong bóng thế giới này sẽ tạm thời yên ổn trở lại. Nhưng vì năng lượng Honkai tự do có tác dụng xâm thực “Mỏ Neo”, rất có thể nó vẫn sẽ tan rã hoàn toàn trong vòng ba đến năm năm.
+30:0440|……Vẫn sẽ tan rã sao?
+30:0441|Phải. Bong bóng thế giới này vẫn sẽ vỡ thành vô số mảnh, đi đến hồi kết của mình.
+30:0442|Quá trình đó đã bắt đầu ngay từ giây đầu tiên sau khi “La Niña” chết.
+30:0443|Nghĩa là ngay cả khi chúng ta đang nói chuyện đây, bong bóng thế giới này cũng đang chậm rãi mà chắc chắn sụp đổ dần.
+30:0444|——Sao, sao có thể như thế được!
+30:0445|Đúng vậy. Chẳng ai muốn chấp nhận số phận đó cả.
+30:0446|May là trong tình hình trước mắt, tôi quả thật có nghĩ ra một cách……
+30:0447|……nhưng với cá nhân cô, cái lợi và cái hại của nó gần như ngang nhau, nên tôi phải được cô đồng ý trước đã.
+30:0448|Không sao! Dù cô nói gì đi nữa—— chỉ cần cứu được hẳn thế giới này, tôi đều đồng ý!
+30:0449|Cô khoan kích động đã.
+30:0450|Cách tôi vừa nghĩ ra lúc này thật ra không thể giải quyết tận gốc vấn đề: nó chỉ là phương án thay thế cho mưu đồ tà ác của “La Niña”, chỉ có thể trì hoãn đáng kể “cái chết” của thế giới này mà thôi.
+30:0452|Còn nữa.
+30:0453|Một khi thực hiện, ngoài bốn người chúng ta, tất cả sẽ mắc kẹt trong bong bóng thế giới hấp hối này—— bất kể họ có muốn hay không.
+30:0454|Các khe nứt không-thời gian của bong bóng thế giới này sẽ bị khóa chặt từ bên ngoài. Chúng ta không có cơ hội từ biệt họ, không có cơ hội cho họ biết rốt cuộc chuyện gì đã xảy ra ở đây.
+30:0455|Thậm chí, chúng ta cũng chắc chắn sẽ mất đi cơ hội sửa chữa thanh “Durandal”.
+30:0456|——Nhưng đồng thời, tôi cam đoan với cô: nhờ đó, thế giới này quả thật sẽ giành được một quãng thời gian quý giá để thở.
+30:0457|Dù là tôi, là Shigure Kira, là giáo chủ Otto của các cô, hay ai đó bên “Anti-Entropy”, trong quãng thời gian ấy đều có khả năng tìm ra cách giúp thế giới này.
+30:0458|Có điều…… vì đây là cách duy nhất tôi nghĩ ra được lúc này, nên xét về việc đưa ra quyết định, tất cả những điều trên thật ra vẫn chưa phải yếu tố then chốt.
+30:0459|Yếu tố then chốt nằm ở chỗ—— từ nay, vận mệnh của thế giới này sẽ gắn cả vào một mình cô.
+30:0460|Lẽ nào…… cô muốn tôi……
+30:0461|Ừ, chính là cái “lẽ nào” đó đấy.
+30:0462|Cô sẽ trực tiếp thay “La Niña” chiếm lấy vị trí có thể tự xưng là “thần” kia, khóa sự tồn vong của bong bóng thế giới với chính mình——
+30:0463|——Chỉ cần cô còn sống, thế giới này sẽ còn tồn tại; ngược lại, nếu cô chết, nó cũng sẽ khởi động lại quá trình sụp đổ của mình.
+30:0464|Trước đây tôi cũng chưa từng nghĩ tới…… Khi làm vật chứa cho những viên đá quý của “Durandal”, cô thậm chí còn thể hiện tốt hơn cả thân kiếm Soulium vốn có của nó.
+30:0465|Như vậy, tuy chúng ta vẫn không thể tách hẳn năng lượng Honkai mà “La Niña” để lại khỏi “Mỏ Neo”——
+30:0466|——nhưng chúng ta có thể dùng đá quý của “Durandal” để phong ấn toàn bộ “Mỏ Neo”, cùng với chính bong bóng thế giới và năng lượng Honkai, vào trong cơ thể cô.
+30:0467|……Hả? Trong cơ thể? Theo nghĩa đen á?
+30:0468|Theo nghĩa đen. Cũng giống như vừa rồi cô để thân xác mình vận hành thay cho thân kiếm của “Durandal” vậy.
+30:0469|Giống như phép “nghịch đảo” trong hình học có thể chuyển một đối tượng từ bên ngoài đường tròn vào bên trong đường tròn——
+30:0470|——Với kỹ thuật thao túng năng lượng của “Durandal”, chúng ta cũng có thể coi cô là đường tròn đó, rồi “nghịch đảo” bong bóng thế giới này từ bên ngoài cô vào bên trong cô.
+30:0471|Sau khi phép “nghịch đảo” có hiệu lực, cô hoàn toàn có thể dùng “Genius” bình thường để trở về tổng bộ Schicksal.
+30:0472|Còn bong bóng thế giới hiện tại này……
+30:0473|Phải rồi, nói theo một cách trong triết học thì——
+30:0474|——nó sẽ trở thành “tiểu vũ trụ” của riêng cô.
+30:0476|Đương nhiên, với riêng cô, đây không chỉ là một gánh nặng tinh thần: cô là Valkyrie, nên chuyện này thậm chí có thể khiến một số người ở Schicksal nảy ra ý định đem cô làm thí nghiệm trên người.
+30:0477|……Nhưng như tôi vừa nói, đây là cách duy nhất tôi nghĩ ra được.
+30:0478|Tôi không chắc nếu ta khoanh tay đứng nhìn, nghiên cứu thêm một thời gian thì có tìm được cách nào tốt hơn không……
+30:0479|Mà đến lúc đó, “Mỏ Neo” đã bị xâm thực và phá hoại nhiều hơn, rất có thể chúng ta sẽ mất cơ hội dùng đá quý của “Durandal” để “nghịch đảo” nó như bây giờ.
+30:0480|Nếu để tôi suy đoán bằng “khứu giác” của mình với năng lượng Honkai…… thì chúng ta có khoảng một tuần an toàn để quyết định có tiến hành “nghịch đảo” hay không.
+30:0481|……Tiến sĩ, tôi nghĩ mình nghe đủ rồi.
+30:0482|Cô chỉ cần cho tôi biết, rốt cuộc tôi phải làm thế nào mới nắm được “cọng rơm cứu mạng” này để cứu thế giới.
+30:0483|Tôi thích rất nhiều người trong thế giới này. Có những người trong số họ thậm chí đã hy sinh cả mạng sống vì tương lai của nó.
+30:0484|Vì vậy, dù thế nào tôi cũng không muốn thế giới này phải đi đến tận thế. Chuyến đi của chúng ta đã tới được đây rồi, thì chúng ta cũng phải giúp họ bảo vệ nó đến cùng.
+30:0485|……Bianka, cô thật sự là người dũng cảm nhất mà tôi từng gặp.
+30:0486|Nhưng mà…… cô cứ nhẹ nhàng như thế…… mà quyết định luôn cả cuộc đời sau này của mình sao? Đó là trách nhiệm với cả một thế giới đấy?!
+30:0487|……Tiền bối, chẳng phải cuộc đời của Valkyrie xưa nay vẫn luôn như thế sao?
+30:0488|Chúng ta là chiến sĩ, là những người có thể bất ngờ bỏ mạng bất cứ lúc nào, cũng là những người mãi mãi gánh vận mệnh của mọi người trên vai mình.
+30:0489|Nếu ngay từ đầu, chúng ta đã không thể ngồi yên nhìn sự hủy diệt trước mắt——
+30:0490|thì thật ra, từ khi ấy, chúng ta đã quyết định đời mình sẽ sống ra sao rồi.
+30:0491|Nếu có ai vẫn còn do dự về điều đó……
+30:0492|thì tôi nghĩ, chắc họ chưa từng suy nghĩ thật kỹ——
+30:0493|——rằng trở thành “Valkyrie”, chiến đấu vì mọi điều tốt đẹp trên thế giới, rốt cuộc có nghĩa là gì.
+30:0495|Vì những người mà tôi yêu quý,
+30:0496|vì nhiều người hơn nữa mà những người ấy yêu quý,
+30:0497|vì tất cả những con người đã khiến “con người” xứng đáng được gọi là “con người”——
+30:0498|——Họ từng khiến tôi xúc động, và tôi cũng sẵn lòng dâng hiến tất cả của mình để bảo vệ họ.
+30:0499|Hỡi thánh kiếm! Nếu ngươi vẫn còn ý thức, nếu ngươi vẫn thấy ta là một chủ nhân đáng để gửi gắm——
+30:0500|——thì ngay bây giờ, hãy cùng ta vượt qua giới hạn của chính mình!
+30:0501|Bộ chiến giáp rực sáng bỗng phủ khắp toàn thân…… Bianka đại nhân và thánh kiếm đã dung hợp ở tầng sâu hơn sao?
+30:0502|Đến cả không gian cũng bắt đầu méo đi rồi! Cái thứ sau lưng cô ấy…… là lỗ đen à?!
+30:0503|Không, thứ đó phải gọi là “chân trời sự kiện”—— lỗ đen chỉ là một trong những cách tạo ra nó thôi.
+30:0504|Xem ra bản thân “Lưỡi Kiếm Bất Diệt” cũng hiểu rất rõ phép “nghịch đảo” mà tôi nói rốt cuộc là thế nào.
+30:0505|Lật ngược cả thế giới…… rồi thu nó vào “một điểm” không có thể tích trong một thế giới khác sao?
+30:0506|Bản thân bong bóng thế giới có khối lượng rất nhỏ, nên Bianka và “Durandal” mới làm được điều này.
+30:0507|Cô Rita, chuẩn bị sẵn “Genius” của các cô đi. Shigure Kira, cô cũng cho “Niggurath” của mình vào trạng thái hưng phấn đi.
+30:0508|Roland vốn là Tinh Ngữ Giả do “Mỏ Neo” sinh ra, nên dù thế nào, cô ấy cũng sẽ bị cưỡng ép kéo vào bên trong bong bóng thế giới.
+30:0509|Mọi người…… sắp đến lúc chúng ta phải nói lời tạm biệt rồi.
+30:0510|Tiến…… sĩ……
+30:0511|Bianka đại nhân? Ngài không cần gắng nói đâu——
+30:0512|Không sao……
+30:0513|Tôi đang…… ngày càng quen hơn rồi……
+30:0514|Tôi cảm nhận được…… cả đất trời trong cơ thể mình……
+30:0515|Có người đang đón chào bầu trời xanh mới tinh…… có người đang ôm chặt lấy bạn bè……
+30:0516|……Tôi sẽ trân trọng tất cả bọn họ.
+30:0517|——Rita, ngay bây giờ! Khởi động “Genius”!
+30:0518|Phép “nghịch đảo” sắp kết thúc rồi, chúng ta sẽ bị bắn ra khoảng hư không của Biển Lượng Tử đấy!
+30:0519|Rõ! Bianka đại nhân!

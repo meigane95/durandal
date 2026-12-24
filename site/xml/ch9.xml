@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="alexandriaCityLandscape.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+	  <show chara="memoryLoading" position="back"/>
+    <text>Mười tám năm trước ——</text>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">A, bầu trời quang đãng muôn dặm mới tuyệt diệu làm sao!</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Vậy mà “Zarathustra” này lại phải một lần nữa trở về với nỗi cô độc của mình.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— Shelley, cô sẽ là người cuối cùng còn nhớ đến 【kẻ lang thang này】 chứ?</speak>
+    <show chara="faustSmileClose" position="right" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">……Làm sao tôi biết được.</speak>
+    <speak chara="_Shelley">Dù sao đi nữa, anh đã không chịu nhượng bộ về thứ tư tưởng mình rao giảng thì phải chấp nhận lựa chọn của người dân thành phố này.</speak>
+    <show chara="shelleyBoredClose" position="left"/>
+    <speak chara="_Shelley">“Trục xuất” cộng thêm “xóa sổ khỏi hồ sơ”. Ký ức duy nhất của thành phố này về anh sẽ chỉ là một tên tội phạm truy nã, gặp là giết không tha.</speak>
+    <show chara="shelleySmileClose" position="left"/>
+    <speak chara="_Shelley">Nhưng nếu bây giờ anh ký vào bản cam kết hủy bỏ thí nghiệm, thì mọi chuyện vẫn còn ——</speak>
+    <show chara="shelleySmileClose" position="left" opacity="0.8"/>
+    <show chara="faustDisdainClose" position="right"/>
+    <speak chara="_FaustNoName">Không, cô không cần khuyên tôi.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Người dân thành phố này không phải đang chọn lãng quên con người tôi, mà là đang chọn lãng quên một khả năng tiến bộ của nhân loại.</speak>
+    <speak chara="_FaustNoName">……Và đó là điều tôi không cách nào chịu đựng nổi.</speak>
+    <show chara="faustSadClose" position="right" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="left"/>
+    <speak chara="_Shelley">……Chẳng lẽ anh chưa từng nghĩ nghiêm túc xem thí nghiệm của anh có ý nghĩa gì với người bình thường sao?</speak>
+    <show chara="shelleyShockedClose" position="left" opacity="0.8"/>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Dĩ nhiên là tôi từng nghĩ.</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">Đúng, biến não của người sống thành linh kiện máy móc, chuyện đó tất nhiên đi ngược lại 【hoàn toàn triệt để】 với luân lý đạo đức của thế giới hôm nay.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Dù tôi có thể chứng minh rằng mọi bản thỏa thuận của người tình nguyện đều hợp pháp.</speak>
+    <show chara="faustDisdainClose" position="right"/>
+    <speak chara="_FaustNoName">Thế nhưng tôi cũng có thể hỏi ngược lại cô, Shelley…… Chẳng lẽ cô chưa từng nghĩ nghiêm túc xem cái gọi là “luân lý đạo đức” rốt cuộc là thứ gì sao?</speak>
+    <show chara="faustDisdainClose" position="right" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">Là nhân tính. Là tôn nghiêm. Là những giá trị giúp con người nương tựa vào nhau trước khó khăn.</speak>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">Chính vì anh coi thường chúng nên anh đã sai ngay từ đầu.</speak>
+    <show chara="shelleyColdClose" position="left" opacity="0.8"/>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">……Ha ha ha ha!</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">Vậy thì tôi thấy lạ thật đấy: trên đời này lẽ nào vốn dĩ đã có cái gọi là “nhân tính”? Vốn dĩ đã có cái gọi là “tôn nghiêm”? Giá trị quan của số đông lẽ nào là một thứ chân lý?</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">—— Tất cả những thứ ấy, chẳng phải đều không ngừng thay đổi nội hàm theo từng thời đại sao?</speak>
+    <show chara="faustTalkClose" position="right" opacity="0.8"/>
+    <show chara="shelleyAngryClose" position="left"/>
+    <speak chara="_Shelley">……Tôi đến đây không phải để nghe anh nói nhăng nói cuội!</speak>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">Có thể anh đang giận dữ vì hàng loạt chuyện đã xảy ra…… Nhưng cứ khăng khăng làm theo ý mình thế này thì sao còn đường cứu vãn?</speak>
+    <show chara="shelleyBoredClose" position="left"/>
+    <speak chara="_Shelley">Giữ khư khư ý kiến của mình vào đúng lúc này…… với anh, còn quan trọng hơn cả tiền đồ và ước mơ sao?</speak>
+    <show chara="shelleyBoredClose" position="left" opacity="0.8"/>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Không. Dĩ nhiên là không.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Thế nhưng…… tôi cũng mong cô hiểu cho: tiền đồ và ước mơ không chỉ có một con đường.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Trước đây tôi đứng cùng phía với cô, vì cả hai ta đều cần kỹ thuật tính toán phát triển. Chúng ta không chỉ có thể yên ổn bên nhau, mà còn thúc đẩy lẫn nhau……</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— Dĩ nhiên, những người bình thường đã bỏ phiếu kết tội tôi xem ra không nghĩ như vậy.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Cô mải miết muốn xác nhận sự “chân thực” của thế giới này, nên muốn nhìn lại mảnh đất dưới chân từ một góc nhìn cao hơn.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Vì thế cô mới cần động cơ, cần tên lửa, cần tàu vũ trụ, cần trí tuệ nhân tạo.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Vì thế cô mới cần thành phố công nghiệp này để sản xuất đủ loại máy móc cho mình.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Vì thế cô mới cần viên đá quý kia, dựa vào nó để công nghệ phát triển nhảy vọt.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Tất cả đều rất tuyệt…… chỉ trừ việc chúng ta không biết “viên đá quý” đến từ chợ đen ấy rốt cuộc là thần thánh phương nào.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Dĩ nhiên, với kế hoạch của cô thì mối nguy ấy không đáng kể…… Xét cho cùng, “viên đá quý” đó đối với cô chỉ là một chiếc máy tính mà thôi.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">……Thế nhưng tôi thì hoàn toàn trái ngược với cô.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Thế giới này là giấc mộng? Là bọt bóng hư ảo? Là khe hở giữa thiên đường và địa ngục?</speak>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">—— Những câu hỏi ấy can hệ gì nhiều đến “tôi”?</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Chỉ cần “tôi” biết tư duy, “tôi” tất yếu tồn tại; và chỉ cần “tôi” tồn tại, thế giới này là “chân thực”.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Đây là một lời giải thuần túy triết học…… nhưng với tôi, thế đã đủ.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">So với khái niệm “tôi” mà ai cũng ý thức được, cái “chân thực” bên ngoài chưa bao giờ là thứ gì tuyệt đối, có thể chứng minh một cách xác đáng.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">……Ngay cả “cái tôi” của người khác, đối với “cái tôi” của tôi, cũng không thể xác chứng là có tồn tại.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Ví như bây giờ cô đang đứng trước mặt tôi. Vì sao tôi biết điều đó? Vì giác quan của tôi đã trình ra cho tôi thông tin “Shelley đang ở đây”.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Thế nhưng chỉ dựa vào thông tin giác quan như vậy, tôi vĩnh viễn không thể phán định bằng logic rằng “rốt cuộc Shelley có biết tư duy hay không”.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Phải, tôi có thể dùng tiêu chuẩn của phép thử Turing để “cho rằng” “Shelley biết tư duy”……</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Nhưng “cho rằng” thì mãi mãi chỉ là một 【suy luận】: tôi sẽ không bao giờ phân biệt được cô là chính Shelley nguyên bản, hay là một bản sao Shelley tinh xảo tuyệt vời nào đó.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Đây là một nghịch lý: xét từ nhận thức về “tôi”, “nhận thức khách quan” về bản chất lại chính là thứ “chủ quan ích kỷ” nhất.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Trong hệ thống của thuyết khách quan, mọi người quan sát chỉ bàn về “nhân quả” và “kết luận”…… hoàn toàn không đếm xỉa đến việc 【tính chất tồn tại】 của “cái tôi của mình” và “cái tôi của người khác” vốn hoàn toàn bất đối xứng.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">……Nhưng liệu chúng ta có thể vì thế mà ngả sang thuyết chủ quan không?</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Không, điều đó lại càng không được. Khuynh hướng đáng buồn ấy chỉ có thể ví với việc “sợ nghẹn mà bỏ ăn”.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Loài người chúng ta nhờ công nghệ không ngừng đổi mới mới từ loài khỉ hoang dã trở thành những con người văn minh áo mũ chỉnh tề.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Công nghệ là thứ duy nhất thật sự giúp nhân loại tiến bộ…… và nó được xây hoàn toàn trên nền tảng của thuyết khách quan.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Công nghệ không quan tâm đến triết học, thậm chí còn có xu hướng ngang ngược quẳng triết học sang một bên……</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— Nhưng chỉ có vậy, công nghệ sinh ra từ tư tưởng mới có thể thoát khỏi gông cùm do chính tư tưởng tạo nên, mới có thể để tư tưởng tự do rong ruổi trên một nền tảng hoàn toàn mới.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Cho nên, chúng ta cũng chỉ có thể lấy thuyết khách quan làm nền, tìm điểm đột phá về “cái tôi” trong khe hở giữa “quan sát” và “nhận thức”.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">……Suy cho cùng, sự bất đối xứng của ý thức nằm ở chỗ chúng ta chỉ có phương tiện cảm nhận “cái tôi của mình”, chứ không có phương tiện cảm nhận “cái tôi của người khác”.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Bề ngoài mà xét, do thực tế vật lý là mọi ý thức đều cách ly với nhau, 【nhận thức trực tiếp】 kiểu “tôi tồn tại” không thể vượt ra khỏi phạm trù “cái tôi của mình”.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Thế nhưng……</speak>
+    <speak chara="_FaustNoName">—— nếu mọi người đồng lòng hợp sức, biến tất cả “cái tôi của người khác” thành “cái tôi của mình” thì sao?</speak>
+    <speak chara="_FaustNoName">Nếu chúng ta có thể xóa bỏ chính vấn đề này ngay từ gốc rễ thì sao?</speak>
+    <show chara="faustSmileClose" position="right" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="left"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyAngryClose" position="left"/>
+    <speak chara="_Shelley">Anh…… anh có biết mình đang nói gì không? Anh thiết kế “máy não” là vì mục đích như thế ư?</speak>
+    <show chara="shelleyAngryClose" position="left" opacity="0.8"/>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">Ha ha ha ha, dĩ nhiên tôi biết mình đang nói gì…… Dù sao thì cô cũng nghe hiểu cả rồi, không phải sao?</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Ta biết rằng máy não, với tư cách một chỉnh thể, có thể vượt qua phép thử Turing…… cũng như “viên đá quý” kia vậy.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Mà dựa trên kinh nghiệm sống, chúng ta tin rằng “cỗ máy” 【vượt qua được phép thử Turing】 thì có ý thức về bản thân…… cũng như chính mỗi người chúng ta.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Vậy thì vấn đề đây…… Theo cô, “ý thức mới” của máy não xuất hiện từ hư không sao?</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Nếu từ hư không mà có, vậy ý thức vốn có trong từng bộ não đã đi đâu?</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Còn nếu không phải từ hư không mà có, vậy trong một hệ thống phân tán, rốt cuộc bộ não nào mới là kẻ chủ đạo tất cả?</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Khi nhận ra mọi giả thiết ấy đều không thông…… thì kết luận hợp lý duy nhất cũng tự khắc bật ra.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">……Đó là:</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Ý thức của những bộ não ấy đã 【dung hợp】 với nhau.</speak>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">Cô thấy hoang đường sao? Nhưng mỗi bộ não cũng được cấu thành từ vô số tế bào não đấy thôi?</speak>
+    <show chara="faustLaughClose" position="right"/>
+    <speak chara="_FaustNoName">Nói vậy thì sự tồn tại của chính chúng ta chẳng phải cũng rất hoang đường ư? Lẽ nào chính chúng ta cũng là những cỗ máy không có ý chí chủ quan?</speak>
+    <speak chara="_FaustNoName">“Tôi tư duy, nên tôi tồn tại”, chẳng ai lại tin rằng ý chí chủ quan của mình không tồn tại cả, đúng chứ?</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Cho nên, chính vì hiểu được cấu trúc vi mô ấy, chúng ta mới có thể tin chắc rằng……</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— cái gọi là “linh hồn” tuyệt đối không phải một “vật gì đó” cô lập, tuyệt đối, mà là một “khái niệm tổ ong”, dựa trên một mức độ trao đổi thông tin nhất định mà dung hợp mọi thành phần trong hệ thống.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Vỏ não tuyệt không vì ta cắt bỏ một phần của nó mà lập tức sụp đổ. Trái lại, các phần của nó có khả năng thay thế cho nhau ở một mức độ nhất định, thậm chí……</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— khi bị cắt làm đôi, nó có thể sinh ra hai nhân cách độc lập.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Khi ta chữa khỏi cho những bệnh nhân này, nối lại bán cầu não trái và phải của họ…… liệu ta có thể nói mình đã “giết chết” hai nhân cách độc lập ấy và “hồi sinh” nhân cách cũ không?</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">—— Chỉ khi giả định rằng “ý thức chủ quan” có thể phân tách và dung hợp, những nan đề triết học này mới trở nên tự nhiên và dễ lý giải.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Và rồi: một khi thừa nhận giả định ấy là hợp lý, ta cũng tìm ra một phương án giải quyết “mối quan tâm tối hậu” của nhân loại.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Nhân loại có tiềm năng dung hợp thành một ý chí và trí tuệ duy nhất. Điều đó sẽ chấm dứt mọi tranh chấp trên đời, và ban cho tất cả mọi người sự sống vĩnh hằng.</speak>
+    <show chara="faustSmileClose" position="right" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="left"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyAngryClose" position="left"/>
+    <speak chara="_Shelley">……Thật quá hoang đường! “Mối quan tâm tối hậu” phải là lời giải đáp cuối cùng cho “bản ngã” của từng cá thể, anh đang đánh tráo khái niệm thì có!</speak>
+    <show chara="shelleyAngryClose" position="left" opacity="0.8"/>
+    <show chara="faustDisdainClose" position="right"/>
+    <speak chara="_FaustNoName">Không. Không. Không.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Đây là chỗ cô nghĩ chưa thấu rồi, Shelley.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Gạt sức ép của ngoại cảnh sang một bên, nỗi sợ “tự thân” của con người thật ra chỉ có một……</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">—— cái chết.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Với sinh mệnh trí tuệ có ý thức về bản thân, nỗi sợ cái chết về bản chất đến từ sự biến mất của 【khái niệm nguyên thủy】 mang tên “tôi”.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Đúng vậy, như trong toán học có “tập hợp” là khái niệm nguyên thủy không thể định nghĩa chính xác, tư duy chủ quan của con người cũng có một viên đá tảng mang tính chất tương tự…… chính là cái gọi là “tôi”.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Ban nãy tôi cũng nói rồi, vì ta không thể tùy tiện nhảy vào đầu người khác mà quan sát, không thể có được suy luận trực tiếp kiểu “tôi tư duy, nên tôi tồn tại”……</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">—— nên “cái tôi” của người khác, đối với “cái tôi” của tôi, là thứ không thể xác chứng.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Với bất cứ ai trên đời cũng đều như vậy: chúng ta chỉ dựa vào những nguyên lý kiểu “phép thử Turing” để 【tin rằng】 người khác cũng có ý thức về bản thân của riêng họ.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Đối với tương tác khách quan, nhận thức ấy đã đủ. Đúng hơn, bản thân giả định này chính là một “tiên đề” ta dùng để nhận thức thế giới khách quan.</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">Nhưng từ góc độ của thuyết hoài nghi, chính đặc tính không thể tự chứng minh của tiên đề lại khiến bản thân nó trở nên đáng ngờ vô cùng.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Người lạc quan táo bạo nhất có lẽ sẽ phỏng đoán rằng mọi “ý thức về bản thân” trên đời đều là hình chiếu của một hiện tượng cao chiều nào đó, vì thế mỗi người đều là “linh hồn chuyển thế” của một người khác.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Còn người bi quan nhút nhát nhất cũng sẽ than thở rằng không chỉ thế giới này có thể là hư cấu, mà ngay cả “cái tôi” của chính mình có thật hay không cũng rất đáng ngờ.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Và điều đáng buồn nhất là…… dù những người ấy có suy nghĩ thế nào, tư duy của họ cũng sẽ trở về với 【hư vô】 vào khoảnh khắc lìa đời.</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">Với nút thắt này, các triết gia xưa nay chẳng có cách giải quyết nào ra hồn. Đủ mọi bàn luận của họ xoay quanh cái chết chỉ khiến tôi ngửi thấy mùi “chăm sóc cuối đời” nồng nặc.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">……Nhưng giờ đây, nhờ công nghệ “máy não”, chúng ta có thể trực diện thách thức 【cái chết】.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Một ngày nào đó, khi mọi ý thức dung hợp thành một cỗ máy trí tuệ, cùng chia sẻ một “cái tôi” duy nhất…… chúng ta sẽ không chỉ đạt được 【trường sinh bất tử】, mà tiện thể còn thực hiện được 【thế giới đại đồng】.</speak>
+    <show chara="faustTalkClose" position="right" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="left"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyArrogantClose" position="left"/>
+    <speak chara="_Shelley">……Anh điên thật rồi. Nếu thế mà cũng gọi là “trường sinh bất tử”, “thế giới đại đồng”…… thì liệu người dân có mỗi người một phiếu “bầu” anh ra khỏi thành phố này không?</speak>
+    <show chara="shelleyArrogantClose" position="left" opacity="0.8"/>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">À, trong mắt họ thì quả thực không phải vậy nhỉ.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Nhưng Shelley này, trên đời này có được mấy người thật sự hiểu lời răn dạy của nhà tiên tri?</speak>
+    <show chara="faustDisdainClose" position="right"/>
+    <speak chara="_FaustNoName">Có bao nhiêu người ngỡ rằng thế giới chỉ là những gì họ nhìn thấy, mà quên rằng đôi mắt cũng chẳng qua là một giác quan tầm thường, chỉ bắt được sóng điện từ ở những tần số nhất định?</speak>
+    <show chara="faustQuestionClose" position="right"/>
+    <speak chara="_FaustNoName">Chân lý mãi mãi nằm trong tay thiểu số.</speak>
+    <speak chara="_FaustNoName">Những kẻ còn lại chỉ biết đợi đến khi chân lý phô bày sức mạnh và sức hút của nó, rồi hoặc chủ động hùa theo, hoặc cam chịu đón nhận mà thôi.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Sáng tạo thật sự mang tính thời đại sẽ bỏ lại toàn bộ thế giới cũ sau lưng…… đập nát mọi chuẩn mực và giá trị mà thế giới ấy thừa nhận, rồi nhào nặn lại một hệ thống xã hội phù hợp với chính nó.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">Cho nên, việc những người này trục xuất tôi bằng một cuộc bỏ phiếu toàn dân…… cũng chỉ là trao cho tôi danh hiệu “kẻ tử đạo” mà thôi.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Mất đi nhiều nguồn lực sẵn có dĩ nhiên khiến tôi không vui…… Nhưng dù khắp nơi đầy gai góc, tôi cũng sẽ đi trên con đường mình thừa nhận, theo thứ triết học mình thừa nhận.</speak>
+    <show chara="faustSadClose" position="right"/>
+    <speak chara="_FaustNoName">……Ban nãy cô nói đúng, tôi chính là một kẻ điên không hơn không kém.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Có điều, xin cô cũng nhớ cho một câu……</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Đằng sau mỗi sự điên rồ đều tồn tại một thứ triết học.</speak>
+    <show chara="faustTalkClose" position="right"/>
+    <speak chara="_FaustNoName">Sự điên rồ có thể khuất phục vì đủ mọi nguyên do…… nhưng triết học thì không bao giờ.</speak>
+    <show chara="faustSmileClose" position="right"/>
+    <speak chara="_FaustNoName">Vĩnh biệt, hội trưởng Shelley…… Dẫu có ngày gặp lại, hẳn khi ấy tôi cũng đã vứt bỏ cái tên “Faust” này từ lâu rồi.</speak>
+	  	<goto goto="20" clockwise="1"/>	
+	  </scene>
+	  <scene id="20" background="02_22_computerRoom.jpg">
+ 			<bgm src="legion.mp3" status="start"></bgm>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Hội trưởng Shelley?</speak>
+    <show chara="schroSeriousClose" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyShockedClose" position="right" opacity="0.8"/>
+    <show chara="micheFocusClose" position="left"/>
+    <speak chara="_Michel">Shelley!</speak>
+    <show chara="micheFocusClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">A, xin lỗi. Tôi vừa nhớ lại vài chuyện.</speak>
+    <show chara="shelleySmileClose" position="right"/>
+    <speak chara="_Shelley">Sao rồi, đã giành lại được quyền điều khiển robot chưa?</speak>
+    <show chara="shelleySmileClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">……Cuối cùng cũng tạm đưa được chúng vào trạng thái ngủ.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Xin hãy lập tức điều thêm quân dự bị thay robot giữ gìn trật tự…… Nếu không, đường phố rất dễ bùng phát các vụ án nghiêm trọng.</speak>
+    <show chara="schroSeriousClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Phải, chuyện đó dĩ nhiên phải sắp xếp. Nhưng rõ ràng cô vẫn còn bận tâm chuyện khác, đúng chứ?</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Ừm. Muốn thắng trọn vẹn cuộc chiến thông tin này, chúng ta phải phá hủy chính nguồn gây nhiễu của địch.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="micheSeriousClose" position="right"/>
+    <speak chara="_Michel">……Nghĩa là phải tìm ra đại bản doanh của địch, rồi tấn công trên bộ để giành quyền kiểm soát.</speak>
+    <show chara="micheSeriousClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Tất nhiên, làm thế sẽ giải quyết được vấn đề tận gốc.</speak>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Có điều, trước khi xác định được tọa độ của địch, chúng ta cũng có thể dùng chính “tinh thể” để phản công.</speak>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">……Nhờ vào một chút “tiểu xảo”.</speak>
+    <show chara="schroCalmClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">……Nhưng để dùng được những “tiểu xảo” ấy, chúng tôi phải hỗ trợ cô thêm một bước nữa?</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Đúng vậy. Ở phòng máy trung tâm này dĩ nhiên có thể điều khiển robot theo nhiều cách…… Nhưng nếu muốn xâm nhập ngược vào hệ thống của đối phương, tôi vẫn cần thao tác trực tiếp trên chính “Tinh thể Lý Trí”.</speak>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Dù sao, máy móc ở đây mới chỉ kết nối với một phần cổng giao tiếp trên “tinh thể” thôi, phải không?</speak>
+    <show chara="schroSmileClose" position="left" opacity="0.8"/>
+    <show chara="shelleyBoredClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleySmileClose" position="right"/>
+    <speak chara="_Shelley">Được rồi.</speak>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Có điều, chúng ta phải rời khỏi đây, tới trung tâm nghiên cứu phát triển thật sự của thành phố này.</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ha ha! Quả nhiên bản thân “tinh thể” không được cất trong dinh thự này mà?</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="shelleyBoredClose" position="right"/>
+    <speak chara="_Shelley">Dĩ nhiên. Tuy giờ nói ra có phần nực cười…… nhưng ít nhiều chúng tôi cũng hiểu cái lẽ “đừng bỏ hết trứng vào một giỏ”.</speak>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Lên đường thôi…… Tôi sẽ đưa mọi người qua đó bằng xe riêng của “hội trưởng” này.</speak>
+	  	<goto goto="30" clockwise="1"/>
+	  </scene>
+	  <scene id="30" background="rocketLaunchSite.jpg">
+ 			<bgm src="peerGynt.mp3" status="start"></bgm>
+    <show chara="shakesConfidentClose" position="center"/>
+    <speak chara="_Shakespeare">……Ồ hố.</speak>
+    <hide position="center"></hide>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Bãi phóng tên lửa……</speak>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">……Hóa ra cô muốn dùng sức mạnh của “tinh thể” để khám phá vũ trụ.</speak>
+    <show chara="schroCalmClose" position="left" opacity="0.8"/>
+    <show chara="shelleyArrogantClose" position="right"/>
+    <speak chara="_Shelley">……Có vấn đề gì sao?</speak>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Chỉ khi biết nhiều hơn về vũ trụ mà mình đang sống, mỗi người mới hiểu rõ hơn ý nghĩa cuộc đời mình.</speak>
+    <show chara="shelleyArrogantClose" position="right"/>
+    <speak chara="_Shelley">……Rất nhiều người bi quan, người hoài nghi cứ gào lên rằng “đời người chẳng có ý nghĩa gì”.</speak>
+    <show chara="shelleySmileClose" position="right"/>
+    <speak chara="_Shelley">Phải, đời người 【vốn dĩ】 đúng là chẳng có ý nghĩa gì.</speak>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Nhưng cũng như con đường dưới chân ta vậy…… người đi nhiều rồi, tự nhiên nó sẽ có sự sống.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="shelleySmileClose" position="center"/>
+    <speak chara="_Shelley">……Đi thôi. Chúng ta còn phải tranh thủ tới căn cứ nghiên cứu. “Tinh thể” mà các vị nói đang ở đó.</speak>
+	  	<goto goto="40" clockwise="1"/>
+	  </scene>
+	  <scene id="40" background="alexandriaOasisNightSmoke.jpg">
+ 			<bgm src="bigTask.mp3" status="start"></bgm>
+    <text>Cùng lúc đó ——</text>
+    <show chara="cowboy1Close" position="left"/>
+    <speak chara="_militiaA">Có thật là không sao không…… Cái ở đằng xa kia…… là hỏa hoạn phải không?</speak>
+    <show chara="cowboy1Close" position="left" opacity="0.8"/>
+    <show chara="cowgirl1Close" position="right"/>
+    <speak chara="_militiaB">Hỏa hoạn mà khói đen kịt đến thế à…… Tôi cứ thấy…… không khéo là nổ đấy……</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="champoColdClose" position="center"/>
+    <speak chara="_Champollion">E hèm.</speak>
+    <show chara="champoNormalClose" position="center"/>
+    <speak chara="_Champollion">Các binh sĩ dự bị!</speak>
+    <show chara="champoSmileClose" position="center"/>
+    <speak chara="_Champollion">Mọi người được chọn tham gia nhiệm vụ lần này, vì tư lệnh của các bạn vô cùng tin tưởng các bạn, biết rằng các bạn nhất định sẽ hoàn thành nhiệm vụ một cách hoàn hảo.</speak>
+    <show chara="champoQuestionClose" position="center"/>
+    <speak chara="_Champollion">Giờ đây, như các bạn đã thấy, thành phố của chúng ta đang bốc khói cuồn cuộn……</speak>
+    <show chara="champoColdClose" position="center"/>
+    <speak chara="_Champollion">—— mà kẻ đầu sỏ gây ra tất cả đang ẩn nấp ngay sau vùng khí độc trước mặt các bạn!</speak>
+    <show chara="champoColdClose" position="center"/>
+    <speak chara="_Champollion">Chúng bắt cóc học giả của ta, tấn công thành phố của ta: giờ đây, chúng đang trốn trong cái căn cứ tự cho là an toàn tuyệt đối kia mà cười thầm chúng ta!</speak>
+    <hide position="center"></hide>
+    <show chara="biankaSurpriseClose" position="left"/>
+    <speak chara="_Bianka">(……Cô, cô ta suy luận ra mấy chuyện đó kiểu gì vậy?)</speak>
+    <show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="right"/>
+    <speak chara="_Rita">（……）</speak>
+    <show chara="rita17AngryEmClose" position="right"/>
+    <speak chara="_Rita">(Không, đó hoàn toàn không phải suy luận gì cả.)</speak>
+    <show chara="rita17HesitateClose" position="right"/>
+    <speak chara="_Rita">(Vào lúc này, logic chỉ là thứ yếu, ổn định lòng người mới là việc hàng đầu.)</speak>
+    <show chara="rita17AngryEmClose" position="right"/>
+    <speak chara="_Rita">(Người này tuyệt đối không chỉ là thám tử hay nhà khảo cổ học.)</speak>
+    <show chara="rita17AngryEmClose" position="right"/>
+    <speak chara="_Rita">(Nói chuyện chưa chắc chắn mà như đinh đóng cột…… đó là tài năng chỉ chính khách hoặc kẻ lừa đảo mới có.)</speak>
+    <show chara="rita17SquintClose" position="right"/>
+    <speak chara="_Rita">(……Cũng may là hiện giờ cô ấy đứng về phía chúng ta.)</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="champoColdClose" position="center"/>
+    <speak chara="_Champollion">……Chúng ta đang đối mặt với một băng nhóm tội phạm đáng sợ.</speak>
+    <show chara="champoColdClose" position="center"/>
+    <speak chara="_Champollion">Chúng âm mưu lật đổ cuộc sống của chúng ta, hủy diệt thành phố của chúng ta.</speak>
+    <show chara="champoSmileClose" position="center"/>
+    <speak chara="_Champollion">May mắn thay, nhờ trinh sát kỹ lưỡng, chúng ta đã xác định được vị trí căn cứ của chúng.</speak>
+    <show chara="champoNormalClose" position="center"/>
+    <speak chara="_Champollion">Giờ phút này, cứ để lũ cặn bã ấy nâng cốc chúc mừng nhau đi……</speak>
+    <show chara="champoSmileClose" position="center"/>
+    <speak chara="_Champollion">—— vì ngay giây phút tiếp theo, chúng sẽ phải trả giá cho tội ác của mình.</speak>
+    <show chara="champoSmileClose" position="center"/>
+    <shake position="center" time="250"></shake>
+    <speak chara="_Champollion">Chỉnh đốn trang bị, tất cả xuất phát!</speak>
+    <show chara="champoSmileClose" position="center"/>
+    <speak chara="_Champollion">Alexandria muôn năm!</speak>
+    <hide position="center"></hide>
+    <show chara="cowboy1Close" position="left"/>
+    <speak chara="_militiaA">Ồ ồ ồ!</speak>
+    <show chara="cowboy1Close" position="left" opacity="0.8"/>
+    <show chara="cowboy2Close" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_militiaC">Alexandria muôn năm!</speak>
+	  	<goto goto="50" clockwise="1"/>
+	  </scene>
+	  <scene id="50" background="tunnelSearchLight.jpg">
+ 			<bgm src="01_18_horror.mp3" status="start"></bgm>
+ 			<text>Khoảng nửa giờ sau, bên trong căn cứ bí ẩn ——</text>
+    <speak chara="_Bianka">(Ra dấu: Không phát hiện địch.)</speak>
+    <speak chara="_Rita" remark="next">(Ra dấu: Nồng độ hydro sulfua trên mức gây chết người. Còn cách xa giới hạn nổ. Tiếp tục đeo mặt nạ oxy.)</speak>
+			<remark post="U2FsdGVkX1+w2sx7eFkBkKtYdeIw">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Giới hạn nổ dưới của hydro sulfua trong không khí là khoảng 4%, còn nồng độ gây chết người tuyệt đối là từ 0,1% trở lên.</p>
+			</remark>    
+    <speak chara="_Champollion">(Ra dấu: Mọi người theo tôi ——)</speak>
+    <speak chara="_Manfred">(Ra dấu: —— Chờ đã.)</speak>
+    <speak chara="_Manfred">(Ra dấu: Phía trước, rẽ trái.)</speak>
+    <speak chara="_Manfred">(Ra dấu: ……Có thi thể.)</speak>
+ 			<goto goto="60" change="#000000"/>	
+	  </scene>
+	  <scene id="60" background="CG9-1.jpg">
+ 			<bgm src="01_18_horror.mp3" status="continue"></bgm>
+		<cg src="CG9-1.jpg" bg="CG9-1.jpg" fadeIn="0" fadeOut="1"></cg>
+    <speak chara="_Rita">(Môi và đầu ngón tay tím tái…… khóe miệng có bọt dạng nấm…… dưới mí mắt có đốm xuất huyết……)</speak>
+    <speak chara="_Rita">(Không có ngoại thương cơ học…… Là ngạt thở do trúng độc.)</speak>
+    <speak chara="_Rita">(Căn cứ này từng xảy ra sự cố.)</speak>
+    <speak chara="_Rita">(Có thể trong lúc con tin bỏ trốn đã xảy ra tai nạn rò rỉ khí độc.)</speak>
+    <speak chara="_Rita">(Tổng cộng 5 người chết. Phỏng đoán là 3 kẻ bắt cóc và 2 con tin.)</speak>
+    <speak chara="_Rita">(Xét nồng độ khí độc trong nhà và vị trí của người chết……)</speak>
+    <speak chara="_Rita">(—— hẳn là những người chạy trốn không biết bên ngoài có khí độc, cố mở cửa kín nên mới gây ra thảm kịch.)</speak>
+    <speak chara="_Rita">(May mắn là mục tiêu giải cứu của chúng ta không nằm trong số đó.)</speak>
+    <speak chara="_Rita">(Căn cứ này còn nhiều khu vực chúng ta chưa thăm dò.)</speak>
+    <speak chara="_Rita">(Đề nghị mở rộng lùng sục toàn diện.)</speak>
+    <speak chara="_Rita">(Mục tiêu giải cứu của chúng ta vẫn có khả năng còn sống.)</speak>
+    <speak chara="_Rita">(Dĩ nhiên, hung thủ thật sự…… cũng có thể vẫn đang ẩn nấp trong bóng tối.)</speak>
+		<goto goto="70" clockwise="1"/>
+	  </scene>
+	  <scene id="70" background="CG8-2.jpg">
+ 			<bgm src="theme.mp3" status="start"></bgm>
+    <speak chara="_AliceGreen">……Tôi từng kể rồi nhỉ. Không lâu sau khi tiến sĩ qua đời, các trợ lý đã bắt cóc anh và hai người bị bắt cóc còn lại xảy ra xung đột. Sau đó chỉ còn lại anh và tôi.</speak>
+    <speak chara="_AliceGreen">Tôi……</speak>
+    <speak chara="_AliceGreen">Tôi đã cố ý để mọi chuyện thành ra như vậy.</speak>
+    <speak chara="_AliceGreen">Hai vị học giả nhất quyết không hợp tác kia định xông ra khỏi căn cứ, trốn lên mặt đất.</speak>
+    <speak chara="_AliceGreen">Họ tưởng câu “bên ngoài căn cứ toàn khí độc” của các trợ lý chỉ là để dọa họ.</speak>
+    <speak chara="_AliceGreen">……Nhưng thật không may, đó là sự thật.</speak>
+    <speak chara="_AliceGreen">Để che giấu bản thân ở mức tối đa, và dĩ nhiên cũng để tận dụng tại chỗ khí thiên nhiên cùng các loại khoáng sản, tiến sĩ đã xây căn cứ thí nghiệm này trong một hang dung nham dưới đáy hồ lưu huỳnh.</speak>
+    <speak chara="_AliceGreen">Nồng độ hydro sulfua bên ngoài căn cứ đủ khiến người ta mất ý thức chỉ trong một phút.</speak>
+    <speak chara="_AliceGreen">Hai học giả bỏ trốn ấy không mang bất cứ đồ bảo hộ nào mà mở thẳng cánh cửa ở tầng trên cùng của căn cứ.</speak>
+    <speak chara="_AliceGreen">Còn các trợ lý thì lầm tưởng khí độc có mùi nồng nặc, sẽ ngăn được hai người kia chạy trốn, nên trên đường đuổi theo cũng trúng độc gục xuống lúc nào không hay.</speak>
+    <speak chara="_AliceGreen">Khác với tiến sĩ, họ không hiểu rõ tính chất của hydro sulfua, cứ ngỡ mùi trứng thối của nó sẽ chỉ càng lúc càng buồn nôn khi nồng độ tăng lên……</speak>
+    <speak chara="_AliceGreen">Nhưng một khi đã đạt tới nồng độ gây độc, người ta lại không ngửi thấy hydro sulfua nữa: chỉ cần vài giây, nó có thể trực tiếp làm tê liệt trung khu khứu giác.</speak>
+    <speak chara="_AliceGreen">……Tôi biết tất cả những điều đó. Nhưng tôi không ngăn bất kỳ ai trong số họ.</speak>
+    <speak chara="_AliceGreen">Việc tôi làm chỉ là lập tức phong tỏa hoàn toàn lối thông giữa tầng trên cùng với các tầng khác…… Chỉ vậy mà thôi.</speak>
+    <speak chara="_AliceGreen">Tôi, bằng ý chí của chính mình, đã thấy chết mà không cứu họ.</speak>
+    <speak chara="_AliceGreen">……Chỉ vì tôi cảm thấy họ sẽ là mối đe dọa cho sự sống còn của tôi.</speak>
+    <speak chara="_AliceGreen">Họ hoàn toàn không coi tôi là một con người. Thậm chí còn công khai bàn bạc trước mặt tôi xem nên 【tiêu hủy】 tôi thế nào.</speak>
+    <speak chara="_AliceGreen">Khác nhau chỉ ở chỗ tiêu hủy ngay, hay lợi dụng xong rồi mới tiêu hủy.</speak>
+    <speak chara="_AliceGreen">Tôi không còn lựa chọn nào khác, chỉ có thể……</speak>
+    	<bgm src="01_18_horror.mp3" status="start"></bgm>
+    <speak chara="_SchrodingerNoName">—— chỉ có thể giết người sao?</speak>
+    <speak chara="_AliceGreen">……？！</speak>
+    <speak chara="_AliceGreen">Cô cô cô cô cô cô là ai?</speak>
+    <speak chara="_AliceGreen">Sao sao sao sao sao sao lại nói thẳng được trong hệ thống của tôi!</speak>
+    <speak chara="_SchrodingerNoName">Vì hệ thống vô tuyến của cô không chỉ biết phát, mà còn biết thu.</speak>
+    <speak chara="_SchrodingerNoName">Chắc là để điều khiển những robot bị chiếm quyền cho tốt hơn…… Nhưng cũng vừa khéo cho tôi cơ hội đăng nhập từ xa và giành lấy 【mọi】 quyền hạn.</speak>
+    <speak chara="_AliceGreen">Cái cái cái cái cái cái đó là chương trình chạy ngầm do tiến sĩ cài đặt!</speak>
+    <speak chara="_AliceGreen">Không không không không không không liên quan gì đến tôi!</speak>
+    <speak chara="_AliceGreen">Xin xin xin xin xin xin đừng xóa tôi luôn!</speak>
+    <speak chara="_Watt">Đúng đấy! Nói gì thì nói, Alice vô tội!</speak>
+    <speak chara="_SchrodingerNoName">……</speak>
+    <speak chara="_SchrodingerNoName">Cậu Jimmy. Bây giờ cậu đừng xen vào.</speak>
+    <speak chara="_SchrodingerNoName">Đọc lịch sử trò chuyện rồi, tôi đại khái cũng đoán được quan hệ hiện giờ giữa cậu và Alice.</speak>
+    <speak chara="_SchrodingerNoName">Nhưng chuyện chúng ta đang đối mặt không phải vấn đề riêng tư giữa một hai người.</speak>
+    <speak chara="_SchrodingerNoName">Tôi đã gỡ bỏ chương trình chạy ngầm ngốn điện điên cuồng kia.</speak>
+    <speak chara="_SchrodingerNoName">Chưa đầy mười phút nữa, căn cứ của hai người sẽ tự động khôi phục trạng thái y hệt trước đó.</speak>
+    <speak chara="_SchrodingerNoName">Và khi ấy, cậu Jimmy ạ, có lẽ những người bạn quen thuộc của cậu cũng sẽ vừa vặn lục soát đến căn phòng cậu đang ở.</speak>
+    <speak chara="_SchrodingerNoName">Chỉ là…… cậu đã thật sự chuẩn bị tâm lý để đối mặt với họ chưa?</speak>
+    <end post="U2FsdGVkX18e2nyWZzO1f75e80v9"/>
+	  </scene>  	  	      	  
+	</story>
+</data>

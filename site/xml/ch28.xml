@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="satelliteControlCenter.jpg">
+	    <bgm src="bigTask.mp3" status="start"></bgm>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">“Thánh kiếm” đã hợp thể. Nhóm của thuyền trưởng đã dùng Mỏ Neo di chuyển đến vị trí chỉ định ở Bắc Đại Tây Dương.</speak>
+	    <show chara="micheSeriousClose" position="left"/>
+	    <speak chara="_Michel">Ngài Richthofen ——</speak>
+	    <show chara="micheSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="manfredColdClose" position="right"/>
+	    <speak chara="_Manfred">Có tôi.</speak>
+	    <show chara="manfredColdClose" position="right" opacity="0.8"/>
+	    <show chara="micheDrySmileClose" position="left"/>
+	    <speak chara="_Michel">Anh và cậu Watt có thể đi làm nóng máy cho phi hành khí được rồi. Bảo đảm cái gã khổng lồ đó lúc nào cũng cất cánh được, sẵn sàng ứng phó tình huống bất ngờ.</speak>
+	    <show chara="micheDrySmileClose" position="left" opacity="0.8"/>
+	    <show chara="manfredAngryClose" position="right"/>
+	    <speak chara="_Manfred">Rõ!</speak>
+	    <show chara="wattSchemingClose" position="right"/>
+	    <speak chara="_Watt">Đã rõ!</speak>
+	    <show chara="wattSchemingClose" position="right" opacity="0.8"/>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">Alice ——</speak>
+	    <show chara="micheArrogantClose" position="left" opacity="0.8"/>
+	    <show chara="AliceCalmClose" position="right"/>
+	    <speak chara="_Alice">Xin chờ chỉ thị.</speak>
+	    <show chara="AliceCalmClose" position="right" opacity="0.8"/>
+	    <show chara="micheColdClose" position="left"/>
+	    <speak chara="_Michel">Trích một phần mười tài nguyên tính toán của cô, âm thầm phân phát nhu yếu phẩm cho dân thường.</speak>
+	    <show chara="micheSeriousClose" position="left"/>
+	    <speak chara="_Michel">Nhớ nhé, trên danh nghĩa giờ cô là con tin của tôi: cô phải lén tránh phần chức năng “bị tôi khống chế” mà làm việc này.</speak>
+	    <show chara="micheSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="AliceSurprisedClose" position="right"/>
+	    <speak chara="_Alice">……Đã rõ.</speak>
+	    <show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+	    <show chara="micheDrySmileClose" position="left"/>
+	    <speak chara="_Michel">Neith, cô đi giúp cô ấy. Nhất định phải để người dân bình thường nhận ra Alice đứng về phía họ.</speak>
+	    <show chara="micheDrySmileClose" position="left" opacity="0.8"/>
+	    <show chara="neithSmileClose" position="right"/>
+	    <speak chara="_Neith">Không thành vấn đề!</speak>
+	    <show chara="neithSmileClose" position="right" opacity="0.8"/>
+	    <show chara="micheRelaxClose" position="left"/>
+	    <speak chara="_Michel">Còn nữa —— ngài hội trưởng Shelley.</speak>
+	    <show chara="micheRelaxClose" position="left" opacity="0.8"/>
+	    <show chara="shelleyArrogantClose" position="right"/>
+	    <speak chara="_Shelley">……Hơ hơ, cũng đến lượt tôi ra sân khấu rồi à?</speak>
+	    <show chara="shelleyArrogantClose" position="right" opacity="0.8"/>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">Đúng vậy. Ngài sẽ “được” robot của Alice lén thả đi, rồi khi thời cơ chín muồi, ngài hãy kêu gọi mọi người đoàn kết đứng lên chống lại tôi.</speak>
+	    <show chara="micheArrogantClose" position="left" opacity="0.8"/>
+	    <show chara="shelleySmileClose" position="right"/>
+	    <speak chara="_Shelley">Chuyện nhỏ như con thỏ. Tôi cũng đâu phải lần đầu làm mấy việc này.</speak>
+	    <show chara="shelleyColdClose" position="right"/>
+	    <speak chara="_Shelley">Ngược lại là cô đấy, đến lúc đó mà chạy không kịp thì đừng có trách tôi nhé?</speak>
+	    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+	    <show chara="micheRelaxClose" position="left"/>
+	    <speak chara="_Michel">Cảm ơn. Lời nhắc này, tôi xin ghi nhận.</speak>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">Vậy còn Thales —— cô thật sự định cuối cùng sẽ bỏ trốn cùng tôi sao?</speak>
+	    <show chara="micheDrySmileClose" position="left"/>
+	    <speak chara="_Michel">Chúng ta phải băng qua sa mạc thì mới tìm được lối ra “Mỏ Neo” dùng được đấy?</speak>
+	    <show chara="micheDrySmileClose" position="left" opacity="0.8"/>
+	    <show chara="thalesAngryClose" position="right"/>
+	    <speak chara="_Thales">Hả? Quản đốc, đến nước này rồi cô còn hỏi mấy chuyện đó làm gì?</speak>
+	    <show chara="thalesSeriousClose" position="right"/>
+	    <speak chara="_Thales">Cô định làm một vụ lớn cỡ này, không có “một hai đồng đảng” thì sao mà được?</speak>
+	    <show chara="thalesStoneClose" position="right"/>
+	    <speak chara="_Thales">Giờ cô đang lạm dụng chức quyền “hội trưởng lâm thời” của mình một cách đàng hoàng đĩnh đạc luôn đấy nhỉ?</speak>
+	    <show chara="thalesProudClose" position="right"/>
+	    <speak chara="_Thales">Ra lệnh cho thành phố vào tình trạng khẩn cấp, kiểm soát toàn bộ băng tần vệ tinh, bắt giữ đám “cựu thần triều trước” và “người công cụ” trước mặt cô đây, phái robot “bằng mặt không bằng lòng” đi giữ trật tự ——</speak>
+	    <show chara="thalesSmileClose" position="right"/>
+	    <speak chara="_Thales">Chuyện kích thích thế này, cô nỡ lòng nào không cho tôi tham gia đến cùng à?</speak>
+	    <show chara="thalesStoneClose" position="right"/>
+	    <speak chara="_Thales">……Vả lại, nói theo thuyết âm mưu thì —— chức quyền cô đang có, chẳng phải chính là nhờ vụ án tôi báo lên mà ra sao?</speak>
+	    <show chara="thalesStoneClose" position="right" opacity="0.8"/>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">Nghĩ cho kỹ nhé? Làm vậy là cô cũng vĩnh viễn không thể trở về thành phố này nữa đâu.</speak>
+	    <show chara="micheRelaxClose" position="left"/>
+	    <speak chara="_Michel">Tôi là một “trùm đặc vụ”, đến từ một quốc gia ở bờ bên kia những con sóng lớn vô tận.</speak>
+	    <show chara="micheRelaxClose" position="left"/>
+	    <speak chara="_Michel">Chính vì muốn chiếm dụng hệ thống vệ tinh độc nhất vô nhị của các vị như thế này mà tôi mới nhọc công vào Đại Thư viện, rồi leo từng bước lên vị trí hiện tại.</speak>
+	    <show chara="micheSeriousClose" position="left"/>
+	    <speak chara="_Michel">Tôi biết rất rõ đây là hành vi đặc biệt trong một thời kỳ đặc biệt: chính vì thế, đến cuối cùng tôi mới phải diễn cùng các vị một vở như vậy.</speak>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">……Thời đại của trò hề thì nên kết thúc bằng một trò hề.</speak>
+	    <show chara="micheArrogantClose" position="left" opacity="0.8"/>
+	    <show chara="thalesSeriousClose" position="right"/>
+	    <speak chara="_Thales">……</speak>
+	    <show chara="thalesStoneClose" position="right"/>
+	    <speak chara="_Thales">Quản đốc, cho tôi nói thẳng ——</speak>
+	    <show chara="thalesEmbarrassedClose" position="right"/>
+	    <speak chara="_Thales">Chính vì trong xương tủy cô là một người phiền phức như thế, tôi mới muốn theo cô diễn trò hề này đến tận cùng đấy.</speak>
+	    <show chara="thalesLaughClose" position="right"/>
+	    <speak chara="_Thales">Dùng vệ tinh giám sát cấu trúc Mỏ Neo, dựa vào đó chỉ huy thánh kiếm cắt lục địa châu Âu bị ô nhiễm ra khỏi bong bóng thế giới ——</speak>
+	    <show chara="thalesProudClose" position="right"/>
+	    <speak chara="_Thales">Một kế hoạch ngầu đến thế, cộng thêm cuộc giằng xé giá trị đầy mâu thuẫn trong lòng cô ——</speak>
+	    <show chara="thalesStoneClose" position="right"/>
+	    <speak chara="_Thales">—— Cô nỡ để tôi chỉ đứng một bên làm khán giả sao?</speak>
+	    <show chara="thalesAngryClose" position="right"/>
+	    <speak chara="_Thales">Đã là triết gia thì tôi thấy mình không thể nào khoanh tay đứng nhìn được đâu nhé?</speak>
+	    <goto goto="20" clockwise="1"/>
+    </scene>
+    <scene id="20" background="northSeaIsland.jpg">
+	    <bgm src="01_04_Darken-4.mp3" status="start"></bgm>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">Ưm…… Ai cũng bảo đây là kế hoạch “long trời lở đất” ——</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Ai dè, từ Chile xuyên qua Mỏ Neo đến tận Biển Bắc rồi mà chúng ta vẫn cứ khoanh tay đứng nhìn.</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Nói sao nhỉ…… Tôi cứ có cảm giác mình bị coi như bom phân hạch năng lượng Honkai hay thứ gì đại loại thế.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, cái đó gọi là “phân công khác nhau” đấy!</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Đã là “tiết mục đinh” thì tất nhiên phải để dành đến ngay trước màn “encore” cuối cùng chứ.</speak>
+	    <show chara="shakesCasualNormalClose" position="right"/>
+	    <speak chara="_Shakespeare">Hiệu chỉnh vệ tinh viễn thám, định vị không gian gấp nếp theo thời gian thực; dàn trận pháo khổng lồ, bắn nát những mảnh thế giới sắp bị cắt rời; bố trí bộ binh, ứng phó đủ loại thảm họa thứ cấp có thể xảy ra ——</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Tất cả những việc đó triển khai được chỉ trong vòng nửa ngày, đều là nhờ cô có thể giúp họ hoàn thành cú “home run” không ai thay thế được ấy đấy nhé?</speak>
+	    <show chara="shakesCasualDislikeClose" position="right"/>
+	    <speak chara="_Shakespeare">……Không như tôi hồi trước, lỗ mãng hấp tấp, xét theo kết quả thì chỉ là không biết tự lượng sức mình.</speak>
+	    <show chara="shakesCasualDislikeClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Chẳng phải trước đây cô từng nghi ngờ tôi, bảo tôi hễ kể đến quá khứ của mình là ba hoa chích chòe sao.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Tuy chuyện tôi nhặt được “thánh kiếm” và tàu ngầm đều là thật —— nhưng cái chuyện dở hơi nằm giữa hai lần may mắn đó, đúng là tôi mới chỉ nhắc qua loa với các cô có một lần.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Sao tôi lại thấy quá khứ của cô vốn dĩ đã là một bộ sưu tập đủ loại chuyện dở hơi rồi nhỉ.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, cười nhạo người sáng lập “đoàn kịch King's Men” như thế thì hơi cay nghiệt rồi đấy!</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Khụ khụ, đùa vậy thôi. Tôi ấy mà…… các cô cũng biết đấy, chính là “đầu sỏ” khiến tất cả mọi người trên con tàu này phải bôn ba hơn nửa vòng Trái Đất.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Hửm? Ý cô là chuyện cô làm hỏng thánh kiếm ấy à? Thử một việc chưa ai biết trước thì kết quả đâu chắc đã được như ý, đúng không?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualDislikeClose" position="right"/>
+	    <speak chara="_Shakespeare">Câu đó tự nó thì đại khái không sai…… Có điều, nếu một người biết rõ là không thể mà vẫn cố đấm ăn xôi, và cái giá phải trả là rất nhiều người phải làm việc suốt nhiều năm mới cứu vãn nổi —— thì người đó hơi bị ngu ngốc.</speak>
+	    <show chara="shakesCasualDislikeClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Thuyền trưởng đang nói…… chính cô sao?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, trong số người quen của cô, còn ai khác hợp với lời mô tả này nữa à?</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Cô biết không, lúc tôi nhặt được thanh kiếm đó, nó liền cho tôi một lời đánh giá thế này ——</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">“Cô là kẻ không biết lượng sức nhất mà tôi gặp trong mấy vạn năm qua. Đùa thôi.”</speak>
+	    <show chara="shakesCasualMercyClose" position="right"/>
+	    <speak chara="_Shakespeare">……Sau này nghĩ lại, chắc ý nó là tuy tôi muốn làm chủ nhân của nó, nhưng lại không có cách nào cung cấp thêm năng lượng để bù trừ những yếu tố bất ổn trong quá trình sử dụng.</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Nhưng cô cũng biết đấy, tính cách của chính thanh kiếm ấy hoàn toàn có thể gói gọn trong mấy chữ như “thích tìm đường chết” ——</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Thế nên, rốt cuộc chúng tôi vẫn thử một lần…… một lần mà nói cho nghiêm túc thì căn bản không thể thành công.</speak>
+	    <show chara="shakesCasualQuestionClose" position="right"/>
+	    <speak chara="_Shakespeare">Kết quả thì như cô thấy đấy: thánh kiếm vỡ tan tành, thậm chí mất cả ký ức về chính sự việc đó; còn tôi thì mất thêm hơn hai mươi năm trời để tìm kiếm và phục hồi các mảnh vỡ của nó.</speak>
+	    <show chara="shakesCasualSeriousClose" position="right"/>
+	    <speak chara="_Shakespeare">Với tôi thì tất nhiên đó là tự làm tự chịu —— nhưng với thế giới này, nó cũng đã mất đi hai mươi năm mà lẽ ra có thể phá hủy “bức tường” ấy sớm hơn.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Thực ra, nếu cuối cùng không gặp được tiến sĩ Schrödinger, thậm chí tôi còn chẳng biết cái sự thật rằng “tìm được đá quý Dũng Khí là coi như đã thành công 99%”.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Nếu không có cô ấy…… nếu rốt cuộc tôi chỉ biết cà lơ phất phơ tìm mãi như một con ruồi mất đầu say khướt…… thì hôm nay chúng ta đã chẳng thể sát cánh đứng ở đây.</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Tất nhiên, hiện thực luôn đầy rẫy những điều trùng hợp —— đúng lúc chúng tôi tìm được “đá quý Dũng Khí”, đúng lúc hành trình tìm kiếm đằng đẵng này rốt cuộc bước sang giai đoạn tiếp theo —— thì chúng tôi vừa khéo gặp được cô.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">……Hay nói đúng hơn, có người đã dùng sóng vô tuyến để tiên đoán cho chúng tôi về sự xuất hiện của các cô.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Khi đó, chúng tôi cũng chẳng biết đối phương là ai. Nhưng kỳ diệu ở chỗ…… đó là một lời tiên đoán chuẩn xác vô cùng.</speak>
+	    <show chara="shakesCasualSeriousClose" position="right"/>
+	    <speak chara="_Shakespeare">Đối phương tính ra chính xác địa điểm và thời gian các cô đáp xuống. Cả “khả năng thích ứng năng lượng Honkai” của các cô nữa.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Sau này nghĩ lại, có lẽ ban đầu họ muốn trực tiếp tiếp xúc với các cô hơn —— nhưng vì khoảng cách bất tiện, rốt cuộc họ chuyển sang nấp sau hậu trường, dẫn dắt vị thuyền trưởng…… tương đối là đi đâu cũng được như tôi.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Ôi chao. Cuối cùng cũng bị nhìn thấu rồi sao.</speak>
+	    <show chara="thorSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Nghị trưởng?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Chắc các cô còn nhớ, suốt nửa thế kỷ nay, nước Cộng hòa luôn nắm chắc trong tay cái “Mỏ Neo” tuy đã suy yếu nhưng vẫn còn hữu dụng ấy.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Qua sự việc của Sanada Yukimura, các cô cũng biết rồi đấy, về lý thuyết, “Mỏ Neo” có khả năng giám sát mọi dao động năng lượng dữ dội ở bất cứ nơi nào trên thế giới này, trừ bên trong “bức tường”.</speak>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Vì thế, hẳn các cô cũng có thể hình dung được sự thật sau đây……</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">Từ nhiều năm trước, dựa vào số liệu, lời chứng và truyền thuyết, chúng tôi đã suy đoán ra chuyện gì từng xảy ra với thuyền trưởng Shakespeare —— và lấy việc cô ấy có thể phục hồi thánh kiếm làm tiền đề để vạch ra phương án tác chiến mà hôm nay chúng ta đang thực hiện.</speak>
+	    <show chara="thorConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="right"/>
+	    <speak chara="_Bianka">Cái ——</speak>
+	    <show chara="biankaDressScreamClose" position="right" opacity="0.8"/>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Phì, chẳng lẽ cô tưởng “Chiến dịch Pachacuti” chỉ là thứ do một chính khách với vài sĩ quan tham mưu tưởng tượng ra thôi sao?</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">—— Đúng là chúng tôi không chuẩn bị thứ vũ khí nào khiến ai nấy phải kinh ngạc. Thực ra, ngược lại, chính sự xuất hiện của các cô đã giúp chúng tôi giảm được rất nhiều hy sinh có thể xảy ra cho các “Tinh Ngữ Giả”.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Nhưng hẳn cô cũng hiểu, việc phái riêng một chuyên gia thâm nhập, dày công tính toán để đoạt quyền kiểm soát hệ thống vệ tinh của Alexandria vào đúng thời khắc này, nhằm hỗ trợ dẫn đường cho hành động cắt bong bóng thế giới ——</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">—— Đó tuyệt đối không phải là chuyện cứ nổi hứng lên là làm được.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Chúng tôi rất tôn trọng ý kiến chủ quan của các vị: chính vì thế, tôi chọn chỉ cung cấp cho các cô những thông tin cần thiết, và chúng tôi nắm chắc 100%.</speak>
+	    <show chara="thorNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">……Cô không thấy làm thế là quá vòng vo sao?</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Điểm này thì tôi thừa nhận.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Nhưng mà…… “điều mình không muốn, đừng làm cho người khác” cũng là phong cách xử sự trước nay của tôi.</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">Tôi luôn cho rằng: những người gọi là “người già” chẳng có lời khuyên nào quan trọng tới mức phải “rót tận tai” người trẻ cả.</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Tuyệt đại đa số “người già” chẳng qua chỉ ôm trong lòng đủ thứ kinh nghiệm vụn vặt chắp vá ——</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Cuộc đời họ thường đã thất bại thảm hại từ lâu, họ chỉ biết những việc mình làm trong quá khứ đầy rẫy sai lầm, chứ chẳng hề biết con đường thật sự đúng đắn phải đi thế nào.</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Mọi hành trình sống đều có thể coi là một cuộc thí nghiệm —— nhưng mỗi người chỉ có thể trải nghiệm một phần cực kỳ nhỏ trong đó ——</speak>
+	    <speak chara="_Thoreau">—— Đến nỗi cho dù chúng ta có trong tay một trăm kinh nghiệm về sai lầm, thì vẫn còn hàng nghìn cái bẫy chưa biết đang rình rập ở tương lai của lịch sử.</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Vì vậy, nếu các cô vốn đã hiểu rõ rằng cái gọi là “hiện tại” chẳng qua là giao điểm của quá khứ và tương lai, rằng mỗi người, vào từng giờ từng khắc, đều đang đứng ở một điểm xuất phát mới ——</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">Thì quỹ đạo giữa người với người sẽ tự nhiên nối vận mệnh của chúng ta lại với nhau. Đó chính là cái gọi là “nhìn bằng con mắt phát triển”.</speak>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">—— Còn cụ thể với việc “thay đổi thế giới” này, các cô hoàn toàn có thể chỉ xem chúng tôi như những nhân viên hậu cần cần thiết.</speak>
+	    <show chara="thorSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">……Ngay cả khi với tôi chuyện này chỉ là một thử thách, còn với các cô, nó có thể mang ý nghĩa quyết định vận mệnh thế giới sao?</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">Ừm.</speak>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Nếu phải nói thật…… thì tôi thấy những người bị dán nhãn “đấng cứu thế”, cứ sống tự do phóng khoáng một chút vẫn hơn.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Tôi nhớ Khổng Tử từng nói thế này thì phải?</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">“Ta mười lăm tuổi dốc chí vào việc học; ba mươi tuổi tự lập; bốn mươi tuổi không còn nghi hoặc; năm mươi tuổi hiểu mệnh trời; sáu mươi tuổi nghe gì cũng thuận tai; bảy mươi tuổi làm theo lòng mình muốn mà không vượt ra ngoài khuôn phép.”</speak>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">—— Theo cách hiểu của tôi, điều nhà giáo dục ấy thật sự muốn học trò mình ngộ ra là: một người không có tự do trong tâm hồn thì sẽ không thể có được khí độ quân tử đội trời đạp đất.</speak>
+	    <show chara="thorSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">……Cũng sắp đến giờ rồi. Bianka, hãy nhắc lại cho tôi lần cuối những việc cô sắp bắt tay vào làm.</speak>
+	    <show chara="thorConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Rõ!</speak>
+	    <goto goto="30" clockwise="1"/>
+    </scene>
+    <scene id="30" background="12_12_cloudSky.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <text>Bầu trời là vực thẳm của ánh sáng.</text>
+	    <text>Khi đại dương nuốt chửng tất cả, bầu trời cũng đang giải phóng tất cả.</text>
+	    <text>Vũ trụ giãn nở, lượng tử thăng giáng.</text>
+	    <text>Hai vị thần cô độc đối mặt nhau từ xa, khao khát một vầng triều dương mới rực rỡ huy hoàng.</text>
+	    <text>Tonatiuh. Mặt trời ban mai cũng khao khát máu của thần linh như thế.</text>
+	    <text>Thánh kiếm lặng thinh, nó đã tắt chức năng nhân cách hóa, đang bận chạy những lượt diễn tập mô phỏng cuối cùng cho phương án.</text>
+	    <goto goto="40" change="0"/>
+    </scene>
+    <scene id="40" background="northSeaIsland.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <show chara="ritaVestSmileClose" position="left"/>
+	    <speak chara="_Rita">Cẩn thận nhé, Bianka đại nhân.</speak>
+	    <show chara="ritaVestSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Ừm. Tôi đi một lát rồi về.</speak>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="swordTrail.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">Chúng ta lên thôi, Dudu.</speak>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="CG28-1.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <text>Valkyrie tung mình nhảy xuống từ ngay phía trên lối vào Mỏ Neo.</text>
+	    <text>Gió mạnh lồng lộng.</text>
+	    <text>Sức mạnh của thánh kiếm dần hòa quyện với cô, liền thành một khối.</text>
+	    <text>Chiếc giếng vĩnh hằng nơi vực sâu, với năng lượng dâng trào trồi sụt, trộn lẫn hoàng hôn của chính ngọ với bình minh của nửa đêm.</text>
+	    <goto goto="70" change="#000000"/>
+    </scene>
+    <scene id="70" background="CG28-2.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <text>Như một cú nhảy cầu, quán tính rơi tự do đẩy Valkyrie vào khe hẹp giữa ánh sáng và bóng tối ấy.</text>
+	    <text>Giữa màn đen kịt, thánh kiếm tỏa ra thứ ánh sáng khiến lòng người bình yên.</text>
+	    <text>Lần theo sóng điện dẫn đường từ không gian sâu thẳm xa xôi, Bianka Ataegina đã đến vị trí tấn công định sẵn.</text>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="underSpaceBlue.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">Vậy thì…… bắt đầu ngay thôi.</speak>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="fractalBigBang.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="start"></bgm>
+	    <text>Năng lượng giải phóng trong chớp mắt, Valkyrie và thánh kiếm hóa thành cơn cuồng phong ánh sáng.</text>
+	    <text>Rễ của không gian, tựa như bụi gai quanh nàng công chúa ngủ trong rừng, bị liệt hỏa chém đứt không chút nương tình.</text>
+	    <text>Ở lõi Mỏ Neo, không gian thuộc các chiều khác nhau vốn quấn vào nhau lộn xộn như đám cỏ dại chằng chịt ——</text>
+	    <text>Thế nhưng, nơi thánh kiếm cháy qua, muôn nghìn thế giới đều đứt lìa, phẳng phiu như mặt gương.</text>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="fractalBurn.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="continue"></bgm>
+	    <text>Không biết đã xuyên qua bao nhiêu không gian khiến người ta hoa mắt.</text>
+	    <text>Không biết đã phá tan bao nhiêu lớp rào chắn chiều không gian đến nghẹt thở.</text>
+	    <text>Năng lượng Honkai trong người như sôi lên trong huyết quản, điên cuồng lao về phía mũi của thứ vũ khí chết người trong tay.</text>
+	    <text>Cô biết mình có thể trụ vững.</text>
+	    <text>Cô biết mình phải trụ vững.</text>
+	    <text>Ngay vào khoảnh khắc thời gian tưởng như đã đông cứng ——</text>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="spaceHole.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <text>—— Một vùng trời sao kỳ lạ trải rộng ra nơi phương xa.</text>
+	    <text>Đó là chân trời của bong bóng thế giới.</text>
+	    <text>Là ranh giới của mọi chiều không gian méo mó, là tấm phông nền của vũ trụ thu nhỏ.</text>
+	    <text>Valkyrie dần kiệt sức nghiến chặt răng, nở một nụ cười mãn nguyện ——</text>
+	    <text>Công việc cắt đã hoàn thành.</text>
+	    <text>Đã đến lúc báo cho những người trên mặt đất, để họ tung ra đòn hủy diệt cuối cùng.</text>
+	    <goto goto="120" change="#000000"/>
+    </scene>
+    <scene id="120" background="railGun.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <show chara="rolandArmorQuestionClose" position="left"/>
+	    <speak chara="_Roland">……Các đơn vị chú ý! Sở chỉ huy đã nhận được “tín hiệu Valkyrie”!</speak>
+	    <show chara="rolandArmorSmileClose" position="left"/>
+	    <speak chara="_Roland">Nhắc lại —— Các đơn vị chú ý! Sở chỉ huy đã nhận được “tín hiệu Valkyrie”!</speak>
+	    <show chara="rolandArmorSmileClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinSeriousClose" position="right"/>
+	    <speak chara="_Darwin">Trận địa pháo đường sắt, vào trạng thái sẵn sàng cấp không!</speak>
+	    <show chara="DarwinSeriousClose" position="right"/>
+	    <speak chara="_Darwin">Phần tử bắn, hiệu chỉnh theo tín hiệu mới nhất! Sẵn sàng khai hỏa bất cứ lúc nào!</speak>
+	    <show chara="DarwinSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="thorAngryClose" position="left"/>
+	    <speak chara="_Thoreau">10……</speak>
+	    <speak chara="_Thoreau">9……</speak>
+	    <show chara="thorAngryClose" position="left" opacity="0.8"/>
+	    <show chara="DraculaSeriousClose" position="right"/>
+	    <speak chara="_Dracula">8……</speak>
+	    <speak chara="_Dracula">7……</speak>
+	    <show chara="DraculaSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="yukimuraSeriousClose" position="left"/>
+	    <speak chara="_Yukimura">6……</speak>
+	    <speak chara="_Yukimura">5……</speak>
+	    <show chara="yukimuraSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorSeriousClose" position="right"/>
+	    <speak chara="_Roland">4……</speak>
+	    <speak chara="_Roland">3……</speak>
+	    <show chara="rolandArmorSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">2……</speak>
+	    <speak chara="_ShigureKira">1……</speak>
+	    <goto goto="125" change="0"/>
+    </scene>
+    <scene id="125" background="railGunInside.jpg">
+    	<bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Darwin">Mục tiêu xuất hiện! Khai hỏa!</speak>
+	    <shake position="all" time="250"></shake>
+	    <goto goto="130" change="#ffffff"/>
+    </scene>
+    <scene id="130" background="benghuai4.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>“Con thú ngươi đã thấy, trước có, nay không còn nữa; nó sẽ từ vực sâu lên và đi đến chốn hư mất.”</text>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="benghuai1.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>“Những người sống trên đất mà tên không được ghi trong sách sự sống từ thuở sáng thế, sẽ lấy làm lạ khi thấy con thú trước có, nay không còn, mà sau lại sẽ có.”</text>
+	    <goto goto="150" change="0"/>
+    </scene>
+    <scene id="150" background="benghuai0.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>“Chúng giao chiến với Chiên Con, và Chiên Con sẽ thắng chúng, vì Chiên Con là Chúa của các chúa, Vua của các vua.”</text>
+	    <goto goto="160" change="0"/>
+    </scene>
+    <scene id="160" background="benghuai3.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>“Những kẻ ở cùng Chiên Con, là những kẻ được gọi, được chọn và trung tín, cũng sẽ thắng.”</text>
+	    <goto goto="170" change="0"/>
+    </scene>
+    <scene id="170" background="spaceHole.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <text>“Tôi nhìn xem, thấy trời mở ra. Có một con ngựa trắng, Đấng cưỡi ngựa ấy được gọi là Đấng Trung Tín và Chân Thật, Ngài phán xét và chiến đấu theo lẽ công bình.”</text>
+	    <goto goto="180" change="0"/>
+    </scene>
+    <scene id="180" background="spaceNight.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="continue"></bgm>
+	    <text remark="next">“Mắt Ngài như ngọn lửa, trên đầu Ngài đội nhiều mão miện; lại có ghi một danh mà ngoài chính Ngài ra không ai biết được.”</text>
+	    <text remark="next">“Ngài mặc áo vấy máu; danh Ngài được xưng là Lời Đức Chúa Trời.”</text>
+			<remark post="U2FsdGVkX1+rDZDnzSkp+xX6SRMM">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Các đoạn trích trên lấy từ “Sách Khải Huyền, Tân Ước”.</p>
+			</remark>	
+	    <goto goto="190" change="0"/>
+    </scene>
+    <scene id="190" background="voidSky.jpg">
+	    <bgm src="morning.mp3" status="start"></bgm>
+	    <text>……</text>
+	    <text>…………</text>
+	    <text>………………</text>
+	    <speak chara="_Dracula">Trời sao giữa ban ngày……</speak>
+	    <speak chara="_Dracula">……Vậy là kết thúc thành công rồi sao?</speak>
+	    <speak chara="_Thoreau">Không biết. Nhưng hiện giờ vẫn chưa có gì đi chệch khỏi kế hoạch.</speak>
+	    <speak chara="_Thoreau">(Tiếng bấm nút) Cô Rita, đây là sở chỉ huy. Cô đã đón được cô Bianka chưa? Tình hình thế nào?</speak>
+	    <speak chara="_Rita">(Tiếng sóng vô tuyến) Rita báo cáo sở chỉ huy. Bianka đại nhân đã đáp xuống thành công, bình an vô sự.</speak>
+	    <speak chara="_Thoreau">Tốt lắm. Giờ chắc cô ấy đang kiệt sức, nhờ cô chăm sóc sức khỏe cho cô ấy.</speak>
+	    <goto goto="200" change="0"/>
+    </scene>
+    <scene id="200" background="spaceHole.jpg">
+	    <bgm src="07_07_wind.mp3" status="start"></bgm>
+	    <text>Bốn phần năm còn nguyên vẹn của bong bóng thế giới này lúc ấy đang tái hợp ngay dưới chân mọi người.</text>
+	    <text>Một phần năm từng tồn tại với tư cách “châu Âu” thì bị thánh kiếm cắt vụn, rồi lại bị hỏa lực dữ dội tiếp tục làm cho tan rã, vỡ vụn.</text>
+	    <text>Mọi thứ đều suôn sẻ, mọi thứ dường như đều nằm trong tầm kiểm soát của tất cả mọi người ——</text>
+	    <goto goto="210" change="0"/>
+    </scene>
+    <scene id="210" background="CG28-3.jpg">
+	    <bgm src="01_18_horror.mp3" status="start"></bgm>
+	    <text>—— Cho đến khi con quái vật kỳ dị này giáng xuống mặt đất.</text>
+	    <end post="U2FsdGVkX1/Wk+VLMh83RsyJpkDD"/>
+    </scene>
+  </story>
+</data>

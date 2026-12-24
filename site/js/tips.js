@@ -1,0 +1,1 @@
+var gameTips={"save_tips":"Hãy tắt chế độ ẩn danh thì mới lưu được nhé!","empty_save_tips":"Chưa có tiến độ nào được lưu!","link_error_tips":"Không tải được dữ liệu……","check_error_tips":"Không đọc được thành tựu đã lưu trên trình duyệt này."};

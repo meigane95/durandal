@@ -1,0 +1,157 @@
+18:0000|Mặt trời lặn dần, sao dần mọc. Sân bóng vẫn tưng bừng náo nhiệt, đền đài cổ tích cũng khoác lên mình tấm áo đèn màu.
+18:0001|Chuyến hành trình như tàu lượn siêu tốc tạm khép lại một chặng; cuối cùng cũng được thả lỏng cả thân lẫn tâm, nữ Valkyrie lúc này mới nhận ra toàn thân mình nặng như đeo chì.
+18:0002|A…… cảm giác bao nhiêu mệt mỏi đều dồn cả lên rồi.
+18:0003|Có phải hai ngày một đêm rồi chúng ta chưa được nghỉ ngơi tử tế không?
+18:0004|Muốn nằm lăn ra đây ngủ luôn quá.
+18:0005|Ý hay đấy ạ. Không khí trong lành, mà thảm cỏ quanh đây cũng được chăm sóc rất tốt nữa.
+18:0006|Này…… nằm xuống thật là ngủ một mạch đến sáng mai luôn đấy?
+18:0007|Vậy…… ngài có cần tôi mang lều đến không? Như thế chắc là ổn rồi.
+18:0008|Ổn cái gì mà ổn! Sao có nhà không ở mà lại phải ngủ ngoài trời chứ?
+18:0010|…… Nhưng mà nghỉ tại chỗ một lát thì đúng là cũng không tệ.
+18:0011|Từ đây đi bộ về chỗ ở tối nay…… còn xa phết.
+18:0012|…… Ánh sao đẹp thật đấy.
+18:0013|Hai hôm nay trời sao rõ ràng đều rất tuyệt ——
+18:0014|—— vậy mà sao cứ phải xảy ra những chuyện khiến người ta chẳng vui nổi nhỉ.
+18:0015|Chuyện của Eikenal cũng vậy, chuyện của đại tư tế cũng vậy…… Xét về kết quả thì hình như đều tại chúng ta nên mới……
+18:0016|Bianka đại nhân……
+18:0017|Không sao, Rita…… Tôi biết mà.
+18:0018|Tôi biết nếu không có chúng ta, có thể Eikenal sẽ chết vì chiến tranh, còn Liên bang của đại tư tế có thể sẽ bị cô ta dẫn đến một nơi còn khó vãn hồi hơn……
+18:0019|Tôi chỉ là…… ghét cái cảm giác bất lực này thôi.
+18:0020|Ngài không cần tự trách mình như vậy, Bianka đại nhân. Thế này chẳng giống ngài thường ngày chút nào.
+18:0021|Tuy trên đời đúng là có câu “năng lực càng lớn, trách nhiệm càng cao”……
+18:0022|…… nhưng người mạnh đến đâu cũng không thể là thần. Ngay cả ngài Giáo chủ cũng không thể khiến từng bộ phận trong tổ chức đều vận hành vừa vặn được.
+18:0023|Chuyện đó…… tôi biết chứ.
+18:0024|Nói sao nhỉ…… chị cứ coi như tôi mắc chứng ám ảnh cưỡng chế nào đó đi.
+18:0025|Việc qua tay tôi mà không được làm tốt nhất có thể thì tôi sẽ rất khó chịu ——
+18:0026|—— A, tôi ghét phải giải thích về mình thế này.
+18:0027|Tôi cũng biết tính mình ít nhiều có vấn đề, tôi cũng hình dung được năm năm, mười năm nữa, có khi vì thế mà tôi sẽ thành một người khá tẻ nhạt……
+18:0028|…… Nhưng đó là cách duy nhất tôi biết để khiến mình mạnh lên.
+18:0030|Tôi cần phải mạnh lên. Mạnh thật mạnh.
+18:0031|Người thân của tôi, thầy cô của tôi, các Valkyrie cùng khóa với tôi…… rất nhiều người trong số họ đã không còn nữa.
+18:0032|Cuộc đời của ai trong họ cũng đứt đoạn giữa chừng, cứ như bị một ý chí tà ác nào đó ở bên trên thế giới này phá nát, nhẹ nhàng như xé một tờ giấy vụn.
+18:0033|Tôi ghét như thế. Nên những việc họ không làm được —— tôi đều muốn cố hết sức làm cho thật tốt.
+18:0034|…… Thật ra cũng gần giống tâm trạng của chị khi cứ nhất quyết phải làm hầu gái, đúng không?
+18:0035|Dạ?
+18:0036|…… Sao, chẳng lẽ không phải à?
+18:0037|Rita Rossweisse, Valkyrie cấp A —— sao cứ nhất quyết phải làm hầu gái?
+18:0038|Theo hồ sơ của chị thì đợt thực tập bên chỗ Giáo chủ đã kết thúc từ lâu rồi mà?
+18:0039|Phụt, hóa ra Bianka đại nhân nắm rõ chuyện của tôi đến thế. Vui quá.
+18:0040|Này! Đấy chỉ là một phần cần thiết để hiểu cấp dưới của mình thôi nhé? Sao, tôi động đến chuyện riêng tư ghê gớm gì à?
+18:0041|Hì hì. Cái đó thì không.
+18:0042|Chỉ là…… chuyện này có lẽ không thể nói rõ trong một hai câu……
+18:0043|…… Thế này đi. Bianka đại nhân có muốn nghe tôi kể một câu chuyện không?
+18:0045|—— Câu chuyện xảy ra giữa một nữ Valkyrie và một thiếu nữ.
+18:0046|Năm 2007 ——
+18:0047|—— Manchester, nước Anh.
+18:0048|Năm năm trước, quê của thiếu nữ xảy ra một vụ Honkai.
+18:0049|Dưới góc độ tin tức, đó chỉ là một vụ nhỏ không có người thiệt mạng; đến nay e là chẳng còn mấy ai nhớ đến nó nữa.
+18:0050|Thế nhưng, chính vụ việc ấy là cơ duyên —— để một cô gái bình thường sinh ra trong gia đình trồng hoa hạ quyết tâm rời khỏi cánh đồng hoa, chịu huấn luyện để trở thành Valkyrie.
+18:0051|Thiếu nữ vẫn nhớ, lúc vụ việc xảy ra, tiếng la hét hoảng loạn nổi lên khắp nơi, du khách hốt hoảng nháo nhào bên đường, quái thú từ tòa nhà cao tầng lao ra phố mặc sức phá phách ——
+18:0052|—— và khi cô hiểu ra nguyên nhân của cảnh hỗn loạn, con quái thú đã xông đến rất gần sạp hoa mà cô trông coi.
+18:0053|Thiếu nữ chỉ là một cô học sinh cấp hai năm nhất bình thường, chỉ biết tuyệt vọng ôm đầu nấp giữa những giá hoa, cầu nguyện cho mình đừng bị quái thú phát hiện.
+18:0054|Nhưng có lẽ chính lời cầu nguyện của thiếu nữ đã thật sự linh nghiệm chăng ——
+18:0055|Đúng vào lúc cô đã tuyệt vọng, vị cứu tinh tựa thiên thần…… giáng xuống.
+18:0056|Tiểu chủ nhân, ngài không bị thương chứ?
+18:0057|Thiên thần điểm đầy ren nhẹ nhàng nhảy lượn, né tránh ngay trước mắt thiếu nữ; trận chiến giữa cô ấy và quái thú Honkai cứ như một màn trình diễn nghệ thuật.
+18:0058|Khi vũ khí hạng nặng cuối cùng cũng đến được hiện trường và con quái thú Honkai bị tiêu diệt hoàn toàn, thiếu nữ mới hoàn hồn, phát hiện toàn thân mình đã nhũn ra từ lúc nào, đến sức để đứng dậy cũng chẳng còn.
+18:0059|Đúng lúc cô đang không biết phải làm sao ——
+18:0061|Đừng ngại mà!
+18:0062|Những lúc thế này thì cứ yên tâm dựa vào chị một chút nhé?
+18:0063|Từ hiện trường đến khu vực an toàn thật ra không xa, nên thời gian cô ấy bế tôi chắc chưa đến một phút.
+18:0064|Thế nhưng, trong ký ức của tôi, quãng đường ngắn ngủi ấy lại chan chứa ánh nắng vĩnh hằng, vương vấn mùi hương say đắm lòng người. Thời gian đã biến mất.
+18:0065|Thuần khiết, thanh nhã, ấm áp, mạnh mẽ. Ở cô ấy, tôi cảm nhận được mọi điều tốt đẹp mà con người hằng theo đuổi.
+18:0066|…… Dù khi ấy tôi còn rất vụng ăn nói, không cách nào kể trực tiếp những cảm nhận đó cho cô ấy nghe.
+18:0067|Ừm, đến đây chắc là an toàn rồi. Hiện trường có thể sập tiếp bất cứ lúc nào, đừng lại gần quá nhé?
+18:0068|A…… cái đó……
+18:0069|Hửm? Tiểu chủ nhân lo cho mấy bông hoa kia sao?
+18:0070|Tôi nghĩ công ty bảo hiểm sẽ đền cho ngài gấp mấy lần giá cơ đấy? Không cần lo đâu ạ.
+18:0071|Không, không phải chuyện đó……
+18:0072|Hửm?
+18:0073|Cái, cái đó…… là, là……
+18:0074|…… Cảm ơn chị ạ.
+18:0075|Không có gì. Nếu tiểu chủ nhân muốn cảm ơn thì hay là mai đến quán của tôi chơi nhé?
+18:0076|Đây, danh thiếp của tôi.
+18:0077|Thiên thần đặt thiếu nữ ngồi yên trên chiếc ghế dài ven đường, rồi quay người đi thật phóng khoáng.
+18:0078|…… Thiếu nữ đành chăm chú nghiên cứu tấm thiệp nhỏ thiên thần đưa cho mình.
+18:0079|Thiên thần nói đó là danh thiếp —— nhưng thật ra nó chỉ là tờ quảng cáo của một quán cà phê.
+18:0080|“ABYSS ANGEL (Thiên Thần Vực Thẳm), số 243 đường Liverpool”
+18:0081|A…… chị ấy bảo mình đến ủng hộ chỗ chị ấy làm thêm sao?
+18:0082|—— Thiếu nữ không khỏi nghĩ vậy.
+18:0083|Thế là hôm sau, cô chọn bó hoa mà mình cho là hợp với thiên thần nhất, rồi đến quán “ABYSS ANGEL” ấy ngay khi quán vừa mở cửa buổi chiều.
+18:0084|Dạ…… cho em hỏi……
+18:0085|Lời vừa buột ra khỏi miệng, thiếu nữ mới nhận ra mình hấp tấp đến mức nào —— cô chuẩn bị sẵn cả bó hoa, vậy mà đến tên của thiên thần cũng không biết!
+18:0086|Nhưng có lẽ vì quán không lớn, vị thiên thần mà thiếu nữ mong gặp rất nhanh đã nhận ra cô.
+18:0087|Chào buổi trưa, tiểu chủ nhân. Quả nhiên ngài đã đến quán của chúng tôi. Tôi vui quá!
+18:0088|Aslaug, tiểu chủ nhân này là người quen của cậu à?
+18:0089|Đúng thế, bọn mình vừa gặp nhau hôm qua xong.
+18:0090|Dạ…… cái đó……
+18:0091|Cảm ơn chị hôm qua đã cứu em! Đây là chút lòng thành của em, em nghĩ hoa hướng dương nhất định rất hợp với chị!
+18:0092|Ôi chao, đẹp quá! Cảm ơn ngài rất nhiều, tiểu chủ nhân.
+18:0093|Tôi gọi cho ngài một ly cappuccino được không? Tôi mời.
+18:0094|Oa! Cà phê chị pha ngon thật đấy!
+18:0095|Được ngài khen tôi vui lắm, tiểu chủ nhân.
+18:0096|Cái, cái đó…… chị không cần gọi em là “tiểu chủ nhân” đâu ạ……
+18:0097|Tuy em biết đấy là một phần của dịch vụ…… nhưng, nhưng…… ngại lắm ạ.
+18:0098|Tên em là “Rita Rossweisse”! Chị, chị cứ gọi em là “Rita” là được ạ!
+18:0099|“Rita” —— “Rita” viết là R·I·T·A phải không? Tên đẹp thật đấy.
+18:0100|Tôi là “Ragna” —— “Ragna Lothbrok”. Rất vui được làm quen nhé.
+18:0101|Ơ? Chẳng phải mọi người đều gọi chị là “Aslaug” sao?
+18:0102|À, đó là “nghệ danh” họ đặt cho tôi thôi. Họ bảo cái tên “Ragna” nghe dữ quá, chi bằng đổi sang “Aslaug” có cùng nguồn gốc cho đáng yêu.
+18:0103|“Ragna”…… “Aslaug”…… cùng nguồn gốc?
+18:0104|…… A! Là vị đại anh hùng của người Viking đúng không ạ! “Aslaug” là vợ của người đó!
+18:0105|Ha ha, đúng rồi, chính là “Ragna” ấy.
+18:0106|Từ nhỏ mẹ đã muốn nuôi dạy tôi thành chiến binh —— thế là đặt cho cái tên kỳ cục này. Ai bảo nhà tôi lại đúng họ “Lothbrok” cơ chứ?
+18:0107|…… Mẹ, mẹ của chị ạ? Em cứ tưởng mấy chuyện này nhất định phải là bố ——
+18:0108|Ha ha, ai bảo mẹ tôi lại đúng là một Valkyrie cơ chứ? Đành chịu thôi nhỉ?
+18:0109|Val, Valkyrie? Chẳng lẽ là những người trong tổ chức Schicksal, giống như thần tượng ấy ——
+18:0110|Không…… chúng tôi đâu phải “thần tượng” gì, mà là “quân nhân” hàng thật giá thật đấy.
+18:0111|Chống lại những thảm họa Honkai như hôm qua là thiên chức của chúng tôi.
+18:0112|A! Ra là vậy! Hèn gì chị đấu lại được con quái thú đó!
+18:0113|Ơ…… khoan khoan……
+18:0114|Nói vậy thì…… sao chị Valkyrie…… lại đi làm thêm ở quán cà phê ạ?
+18:0115|Mà lại còn là kiểu quán…… nói sao nhỉ……
+18:0116|Ha ha, để ngài chê cười rồi.
+18:0117|Đây là đợt thực tế xã hội tôi xin đi, kéo dài hai tuần. Nói thật thì ngày mai tôi phải rời Manchester rồi.
+18:0118|A…… vậy ạ……
+18:0119|“Thực tế xã hội”…… Vâng vâng, em hiểu rồi.
+18:0120|Nhắc mới nhớ……
+18:0121|Tiểu chủ nhân này, ngài có biết khi giao tiếp với người khác, người phục vụ có lợi thế gì không?
+18:0122|…… Lợi thế? Chẳng lẽ là đánh cắp tin tình báo gì đó ạ?
+18:0123|Ha ha, Valkyrie chúng tôi có phải đặc vụ đâu, ít có dịp làm việc đó lắm.
+18:0124|Nhưng thật ra hướng suy nghĩ của ngài không sai —— làm người phục vụ, chúng tôi dễ tiếp xúc với “con người thật” hơn.
+18:0125|…… Ý chị là khách sẽ không giả vờ giả vịt trước người phục vụ, phải không ạ?
+18:0126|Ngài hiểu nhanh thật đấy.
+18:0127|Trên đời này, rất nhiều người đã quen sống dưới hết lớp mặt nạ này đến lớp mặt nạ khác —— nhất là ở đất nước ẩm ướt này.
+18:0128|Họ hay nói quan hệ giữa người với người giống như loài nhím, chúng rúc vào nhau để sưởi ấm, nhưng lại gần quá thì lại đâm phải nhau.
+18:0129|Thế nhưng, khi ta tự đặt mình ở một vị thế rất thấp, và “rành rành” là không thể làm tổn thương ai ——
+18:0130|bản năng phòng bị đồng loại của người ta sẽ vô thức yếu đi. Ta sẽ dễ lắng nghe được tiếng lòng của người khác hơn. Biết được mọi người trong xã hội này thật sự nghĩ gì.
+18:0132|Nhưng, nhưng mà —— hỏi thế này thì hơi thất lễ, nhưng lúc mới bắt đầu làm thêm việc này, chị Ragna không thấy ngại ạ?
+18:0133|Ha ha, tất nhiên là có chứ?
+18:0134|Nhưng nghĩ theo hướng khác —— đây cũng là một lần rèn luyện hiếm có trong đời, phải không nào?
+18:0135|Hôm ấy, thiên thần trò chuyện với thiếu nữ rất lâu…… đủ thứ chuyện trên trời dưới biển, chẳng thiếu chuyện gì.
+18:0136|Có điều, còn việc về sau chính thiếu nữ cũng làm hầu gái thì hoàn toàn là một sự trùng hợp thú vị thôi ——
+18:0137|A.
+18:0138|Ngủ mất rồi…… Bianka đại nhân.
+18:0139|Vậy là quả nhiên ngài không nghe thấy tên của Ragna đại nhân rồi……
+18:0140|Rõ ràng…… tôi đã phải hạ một chút quyết tâm nho nhỏ rồi cơ đấy……
+18:0141|Rita, con đến đúng lúc lắm. Ta có một công việc mới, không ai ngoài con đảm đương nổi.
+18:0142|Xin tuân lệnh, thưa ngài Giáo chủ. Rita Rossweisse vô cùng vinh hạnh.
+18:0143|Xem tập tài liệu này trước đã. Công việc này đòi hỏi trong mọi tình huống, con đều phải lấy việc bảo vệ sự “trưởng thành” của người này làm tiền đề.
+18:0144|Bianka Ataegina…… Valkyrie cấp A…… 12 tuổi……
+18:0145|…… 12 tuổi?
+18:0146|Đúng vậy. 12 tuổi. Valkyrie cấp A trẻ nhất từ trước đến nay.
+18:0147|Nhắc mới nhớ…… Rita, con được Ragna tiến cử đến tổng bộ huấn luyện năm 13 tuổi phải không?
+18:0148|Vâng. Đội ơn ngài Giáo chủ đã bận tâm.
+18:0149|Con không cần giữ lễ. Tình hình của từng Valkyrie cấp A ta đều nắm rất rõ.
+18:0150|Chẳng hạn như người tiến cử con, cô Ragna, khi đó đã là một Valkyrie có thể một mình gánh vác một phương. Cũng như con bây giờ vậy.
+18:0151|…… Sự hy sinh của cô ấy là mất mát của tất cả chúng ta.
+18:0153|Rita Rossweisse ——
+18:0154|Con là người xuất sắc nhất trong số đông đảo học viên được liệt sĩ Ragna Lothbrok tiến cử ——
+18:0155|Ta mong con có thể chăm sóc tốt cho đứa trẻ vì sự hy sinh của cô Ragna mà quyết định trở thành Valkyrie này.
+18:0156|Xin tuân lệnh, thưa ngài Giáo chủ.
+18:0157|Có điều, xin thứ cho tôi mạo muội…… Đối với ngài Giáo chủ, cô Bianka này…… rốt cuộc là “mẫu vật”, hay là “con người” ạ?
+18:0158|Ha ha ha ha, quả không hổ là sát thủ được huấn luyện chuyên biệt.
+18:0159|Nói thế này đi, Rita: quả thật ta có đôi chút kỳ vọng đặc biệt ở đứa trẻ này.
+18:0160|Đó chẳng phải chuyện gì khuất tất —— nhưng hiện giờ chúng ta còn thiếu tiền đề cần thiết để bàn về nó.
+18:0161|Hà hà, có lẽ lúc này ta có thể mượn câu thoại tiểu thuyết nổi tiếng ấy chăng?
+18:0162|—— “Hãy chờ đợi và hy vọng.”

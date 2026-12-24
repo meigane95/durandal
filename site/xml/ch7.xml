@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="jailCell.jpg">
+			<bgm src="01_18_horror.mp3" status="start"></bgm>
+ 			<text>Bạn —— Jimmy Watt —— tuyệt vọng nhớ lại những gì đã trải qua trước khi hôn mê.</text>
+ 			<text>Chẳng rõ bao lâu trước, bạn đã mất đi ý thức trong phòng đọc của Đại Thư viện…… Đến khi tỉnh lại thì đã bị nhốt trong phòng giam này.</text>
+ 			<text>Cánh cửa lạnh băng khóa chặt, chẳng có ai đáp lại tiếng kêu gào đến khản giọng của bạn.</text>
+ 			<text>Bianka…… thuyền trưởng Shakespeare…… viện trưởng Thales……</text>
+ 			<text>Bạn bất lực mơ tưởng cảnh họ như thần binh từ trời giáng xuống, mơ tưởng có ai đó chỉ cười nói đôi câu là cứu được bạn ra ngoài.</text>
+			<sound src="02_03_highheels.mp3"/>
+ 			<text>……Tiếng bước chân?</text>
+ 			<goto goto="20" change="0"/>	
+	  </scene>
+	  <scene id="20" background="black">
+			<bgm src="01_18_horror.mp3" status="stop"></bgm>
+ 			<text>Bạn vội áp tai lên cửa. Tiếng bước chân dường như dừng lại ngay phía bên kia cánh cửa.</text>
+			<sound src="02_03_key.mp3"/>
+ 			<text>Bạn nghe thấy tiếng chìa khóa. Ổ khóa đang xoay.</text>
+ 			<goto goto="30" change="#ffffff"/>	
+	  </scene>
+	  <scene id="30" background="jailCell.jpg">
+			<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+			<sound src="02_03_door.mp3"/>
+ 			<show chara="AliceStandBlackClose" position="center"/>
+ 			<speak chara="_AliceNoName">Thưa ngài học giả. Đã để ngài phải chịu ấm ức rồi.</speak>
+ 			<speak chara="_Watt">Ơ…… Ừm. Xin hỏi cô là……?</speak>
+ 			<speak chara="_AliceNoName">……Phải rồi nhỉ. Chắc hẳn thầy cũng đang rất hoang mang.</speak>
+ 			<speak chara="_AliceNoName">Tên tôi là “Alice”. Hiện giờ…… tôi tạm thời quản lý tòa nhà này.</speak>
+ 			<speak chara="_Alice">Xin thầy hãy đi theo tôi trước đã, chúng ta vừa đi vừa nói.</speak>
+ 			<goto goto="40" clockwise="1"/>	
+	  </scene>
+	  <scene id="40" background="jailBridge.jpg">
+			<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……Nơi này từng là căn cứ thí nghiệm của một vị tiến sĩ.</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Tiến sĩ là một người khác biệt với số đông. Không chỉ ở chỗ sống khép kín, ít ra ngoài —— tư tưởng của ông ấy cũng rất khác với người trong thành phố.</speak>
+ 			<speak chara="_Alice">Người trong thành phố không tán thành cách phát triển xã hội mà tiến sĩ đề xướng. Họ cho rằng tiến sĩ là một nhân vật nguy hiểm, và vì thế đã trục xuất ông ấy.</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……Nhưng tiến sĩ không dễ dàng từ bỏ.</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">Ông ấy dùng tri thức của mình trao đổi với đủ hạng người bên ngoài thành phố, từ hai bàn tay trắng dựng nên căn cứ thí nghiệm này, rồi sống tự cung tự cấp ở trong đó.</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Để…… tạo ra một sự tồn tại như tôi.</speak>
+ 			<speak chara="_Watt">……“Tạo ra”? Cô á?</speak>
+ 			<show chara="AliceBitterFar" position="center"/>
+ 			<speak chara="_Alice">……Vâng.</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Tuy khó mà nói ra…… vả lại tự tôi nói thế này cũng rất kỳ quặc……</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">nhưng mà…… tôi quả thật không phải con người.</speak>
+ 			<speak chara="_Watt">……Đây, đây là một kiểu ẩn dụ gì đó à?</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Không…… Xin thầy đừng kinh ngạc.</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Tôi không hề có ý giả thần giả quỷ gì…… Chỉ là, tôi quả thật là một cỗ máy do chính tay tiến sĩ chế tạo. “Cỗ máy số 4”.</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">“Alice” mà thầy đang thấy lúc này chỉ là một giao diện đầu cuối của cỗ máy đó mà thôi.</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……Mặc dù, đúng là nó rất giống…… cơ thể của con người.</speak>
+ 			<speak chara="_Watt">……</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">……Tôi biết những lời mình vừa nói khó tin đến mức nào.</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Nhưng mà, tiếp theo đây…… thật ra còn có sự thật rợn người hơn nữa.</speak>
+ 			<show chara="AliceBitterFar" position="center"/>
+ 			<speak chara="_Alice">Dĩ nhiên tôi sẵn lòng giải thích ngay bây giờ lý do vì sao thầy bị bắt cóc……</speak>
+ 			<show chara="" position="center"/>
+ 			<speak chara="_Alice">Nhưng tôi mong hơn cả là, trước khi nhìn thấy “một thứ”…… thầy có thể chuẩn bị tâm lý thật kỹ.</speak>
+ 			<speak chara="_Watt">……Chuẩn, chuẩn bị tâm lý?</speak>
+ 			<speak chara="_Watt">……Cô, cô định đưa tôi đi đâu?</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Đến nơi mà một vị tiến sĩ nọ tự hào nhất trên thế giới này……</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">……cũng chính là, “phần não” của tôi.</speak>
+ 			<speak chara="_Watt">……Phần não…… của cô……</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……Trước đó các trợ lý của tiến sĩ cũng đã bắt cóc hai vị học giả. Nhưng vào khoảnh khắc nhìn thấy “thứ đó”, họ đã hoàn toàn từ chối hợp tác.</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Một người không chịu nghe giải thích, nói gì cũng chỉ muốn bỏ chạy;</speak>
+ 			<show chara="AliceBitterFar" position="center"/>
+ 			<speak chara="_Alice">người còn lại thì miệng không ngừng lẩm nhẩm những câu cầu nguyện mê sảng, hoàn toàn không có cách nào trò chuyện được.</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……</speak>
+ 			<speak chara="_Alice">Cuối cùng, tất cả mọi người đều “chết” cả rồi.</speak>
+ 			<speak chara="_Watt">Chết, chết rồi……?</speak>
+ 			<show chara="AliceDeterminedFar" position="center"/>
+ 			<speak chara="_Alice">Vâng…… Và thầy đã trở thành…… hy vọng cuối cùng của Alice.</speak>
+ 			<speak chara="_Watt">……Cô…… các người…… định làm gì…… tôi……</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Không, không phải vậy đâu……</speak>
+ 			<show chara="AliceBitterFar" position="center"/>
+ 			<speak chara="_Alice">……Ở đây đã không còn cái gọi là “chúng tôi” nữa rồi.</speak>
+ 			<speak chara="_Watt">……？</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Ở đây…… bây giờ chỉ có tôi và thầy……</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Tiến sĩ và…… các trợ lý, cả những nạn nhân khác nữa…… mọi người 【đều】 không còn nữa rồi.</speak>
+ 			<speak chara="_Watt">……！</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Đầu tiên là…… hôm kia, khoảng 50 tiếng trước……</speak>
+ 			<speak chara="_Alice">Tiến sĩ…… sau khi làm việc liên tục hơn 20 tiếng, đột nhiên ngã gục……</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Các trợ lý rối tung cả lên…… Họ luống cuống tay chân “chữa trị” cho tiến sĩ…… nhưng hoàn toàn chẳng ích gì.</speak>
+ 			<speak chara="_Alice">Đến khi tôi…… có thể lại gần tiến sĩ…… thì ông ấy đã……</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……qua đời rồi.</speak>
+ 			<show chara="AliceDeclineFar" position="center"/>
+ 			<speak chara="_Alice">Sau đó…… các trợ lý mất đi tiến sĩ, vì muốn tìm cách tiếp tục lợi dụng Alice…… nên đã làm liều, bắt cóc thầy…… cùng hai vị học giả khác……</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">Thế rồi, như tôi vừa nói…… giữa hai vị học giả ấy với các trợ lý đã bắt cóc họ lại xảy ra xung đột……</speak>
+ 			<show chara="AliceBitterFar" position="center"/>
+ 			<speak chara="_Alice">Rồi sau đó nữa…… nơi này chỉ còn lại…… Alice thôi……</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……Dĩ nhiên, còn có…… thầy, người khi ấy may mắn vẫn đang ngủ mê trong phòng giam.</speak>
+ 			<speak chara="_Watt">Cái, cái đó…… cứ gọi tôi là “Jimmy” được rồi.</speak>
+ 			<speak chara="_Alice">Thầy Jimmy…… đối với Alice, thầy là người duy nhất…… có thể cứu vãn tất cả chuyện này……</speak>
+ 			<speak chara="_Watt">……</speak>
+ 			<speak chara="_Watt">Cô định…… bảo, bảo tôi làm gì?</speak>
+ 			<show chara="AliceSilentFar" position="center"/>
+ 			<speak chara="_Alice">……</speak>
+ 			<show chara="AliceCalmFar" position="center"/>
+ 			<speak chara="_Alice">A. Tới cầu thang phía trước thì rẽ phải.</speak>
+ 			<show chara="AliceDeterminedFar" position="center"/>
+ 			<speak chara="_Alice">……Chúng ta sắp đến rồi.</speak>
+ 			<goto goto="50" change="#000000"/>	
+	  </scene>
+	  <scene id="50" background="CG7-1-1.jpg">
+			<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+			<text>Dưới chân cầu thang là một cánh cửa chẳng có gì đặc biệt.</text>
+ 			<text>Hai tay thiếu nữ áp chặt lên cánh cửa, cơ thể dường như hơi run rẩy.</text>
+ 			<speak chara="_Alice">Khi cánh cửa này mở ra……</speak>
+ 			<speak chara="_Alice">tôi mong thầy có thể giữ đủ bình tĩnh và kiềm chế……</speak>
+ 			<speak chara="_Alice">……Bởi vì, dù bản thân thí nghiệm này trông có trái với luân thường, có hoang đường tột độ đến đâu ——</speak>
+ 			<speak chara="_Alice">thì sinh mệnh ra đời từ nó, cô ấy……</speak>
+ 			<speak chara="_Alice">cô ấy……</speak>
+ 			<goto goto="60" change="0"/>	
+	  </scene>
+	  <scene id="60" background="CG7-1-2.jpg">
+			<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+			<cg src="CG7-1.jpg" bg="CG7-1-2.jpg" fadeIn="0" fadeOut="1"></cg>
+ 			<speak chara="_Alice">……Cô ấy muốn được sống!</speak>
+ 			<goto goto="70" change="#ffffff"/>	
+	  </scene>
+	  <scene id="70" background="jailComputerRoom.jpg">
+			<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Đây, đây là……</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeterminedClose" position="right"/>
+ 			<speak chara="_Alice">……Là trung khu tư duy của tôi.</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Tôi không có quyền đọc tài liệu bảo trì…… nên sau khi tiến sĩ qua đời, chỉ còn cách tìm người khác học quy trình bảo trì trước…… rồi sau đó dạy lại cho tôi.</speak>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Không…… nói cho chính xác thì, không dạy tôi cách bảo trì cũng không sao…… Nhưng mà……</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">……nhưng mà…… tôi thật sự mong được bảo trì định kỳ……</speak>
+ 			<speak chara="_Alice">……Nếu không, tôi…… sinh mệnh của tôi thậm chí không duy trì nổi quá 200 tiếng.</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Khoan, khoan đã…… để tôi hiểu cái đã……</speak>
+ 			<speak chara="_Watt">Tức là…… cô là một cỗ máy biết suy nghĩ…… còn chỗ này thì tương đương với bộ não của cô?</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">……Vâng. Nếu nói…… một cách đơn giản.</speak>
+ 			<show chara="AliceDeclineClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Và…… giống như bộ não con người cần ngủ nghỉ, “bộ não” của cô cũng cần bảo trì định kỳ thì mới hoạt động bình thường được?</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceCalmClose" position="right"/>
+ 			<speak chara="_Alice">……Vâng.</speak>
+ 			<show chara="AliceCalmClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Rồi…… vị “tiến sĩ” chế tạo ra cô lại có thể “kiểm soát tuyệt đối” hành vi của cô……</speak>
+ 			<speak chara="_Watt">Ông ta không cho cô quyền đọc tài liệu bảo trì, nên cô cũng không có cách nào tự mình học được kỹ thuật bảo trì……</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeterminedClose" position="right"/>
+ 			<speak chara="_Alice">Vâng.</speak>
+ 			<show chara="AliceDeterminedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">……Thế, thế thì lạ quá. Sao “tiến sĩ” lại làm vậy chứ?</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">……Tôi không biết.</speak>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">Nhưng tôi nghĩ…… có lẽ tiến sĩ muốn giữ lại vài…… phương tiện để khống chế tôi trong trường hợp bất trắc.</speak>
+ 			<show chara="AliceDeclineClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Trường hợp bất trắc? Khống, khống chế cô? ……Tại, tại sao?</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceBitterClose" position="right"/>
+ 			<speak chara="_Alice">……Bởi vì tôi quả thật không phải là một cỗ máy “sạch sẽ” gì.</speak>
+ 			<show chara="AliceBitterClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……？</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">……</speak>
+ 			<show chara="AliceBitterClose" position="right"/>
+ 			<speak chara="_Alice">Mấy cái tủ này trông không có gì đặc biệt —— có phải thầy nghĩ bên trong cũng chỉ là vài mạch điện phức tạp, chỉ thế thôi không?</speak>
+ 			<show chara="AliceBitterClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">……Vì, vì cô tự nhận là “máy móc”…… nên nghĩ vậy cũng là tự nhiên mà?</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Nhưng mà…… tôi tự nhận là “máy móc”…… thật ra chỉ vì không có “từ nào sát hơn” để dùng mà thôi.</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">……Thế…… nghĩa là sao?</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">……Nếu được phép tự đặt ra một từ, tôi nghĩ, có lẽ tôi là một ——</speak>
+ 			<show chara="AliceCalmClose" position="right"/>
+ 			<speak chara="_Alice">—— “máy não”.</speak>
+ 			<show chara="AliceCalmClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">……！</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Tôi là “Cỗ máy số 4”.</speak>
+ 			<show chara="AliceCalmClose" position="right"/>
+ 			<speak chara="_Alice">Cỗ máy số 1 ngày trước là máy tính điện tử thuần túy. Cỗ máy số 2 được thêm vào các tế bào thần kinh ghép nối nuôi cấy nhân tạo. Cỗ máy số 3 được thêm vào não bạch tuộc.</speak>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">—— Còn đề xuất chế tạo tôi, cỗ “siêu máy tính sinh học lai” này, chính là lý do ngày ấy tiến sĩ bị người dân trục xuất.</speak>
+ 			<show chara="AliceDeclineClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">……</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeterminedClose" position="right"/>
+ 			<speak chara="_Alice">Tôi buộc phải đối diện với thứ “tội tổ tông” không thể né tránh này…… nếu như tôi…… muốn có được sự giúp đỡ của thầy.</speak>
+ 			<hide position="right"></hide>
+ 			<hide position="left"></hide>
+ 			<text>Ngón tay thon mảnh của thiếu nữ chỉ về phía một cánh cửa tủ kim loại lạnh lẽo.</text>
+ 			<text>Từ bầu không khí lặng thinh ấy, bạn cảm nhận được một sức nặng đến nghẹt thở.</text>
+ 			<text>Dường như chỉ cần chạm vào chiếc chìa khóa trên cửa tủ kia, sẽ có thứ gì đó trong sâu thẳm lòng bạn…… rơi vỡ tan tành như một chiếc bình hoa.</text>
+ 			<text>Thế nhưng, đúng vào khoảnh khắc này, bạn bỗng nhận ra ——</text>
+ 			<text>chính bản thân bạn chẳng qua cũng chỉ là một khối “chất keo” sống trong cái vật chứa mang tên “hộp sọ” mà thôi.</text>
+ 			<text>“Tôi tư duy, nên tôi tồn tại”.</text>
+ 			<text>“Tôi”, với tư cách là tên gọi thay cho một chủ thể đang tồn tại và biết suy nghĩ, vì cội nguồn tinh thần của nó, ngay từ đầu đã chán ghét mọi thứ “vật không thuần khiết” thiếu giá trị thẩm mỹ.</text>
+ 			<text>Nhưng mâu thuẫn thay, cái gọi là “giá trị thẩm mỹ” của “tôi” lại cắm rễ sâu trong chính sự không thuần khiết mang tính vật chất của khách thể.</text>
+ 			<text>Một người muốn tách bạch hoàn toàn sự tồn tại chủ quan của mình với chỗ dựa khách quan của nó, là điều hoàn toàn không thể.</text>
+ 			<text>Suy cho cùng, chính linh hồn chúng ta cũng chỉ là khúc hợp xướng lúc trầm lúc bổng của chất dẫn truyền thần kinh và dòng điện sinh học.</text>
+ 			<text>“Vạn vật đều hư ảo, vạn sự đều được phép”.</text>
+ 			<text>Trên thực tế, điểm khác biệt giữa bạn và “Alice”…… chỉ là nguồn gốc của khối “chất keo” có “hợp pháp” hay không, chỉ vậy mà thôi.</text>
+ 			<text>……Ít nhất, cô ấy đã thắng “trò chơi bắt chước” của ngài Turing một cách hoàn hảo.</text>
+ 			<text>……</text>
+ 			<text>Bạn vô tình chạm phải đầu ngón tay lạnh giá của cô. Cô rụt tay lại như một phản xạ có điều kiện.</text>
+ 			<text>Chiếc “bình hoa” mong manh trong lòng bỗng chốc tan biến. Bạn không do dự nữa, xoay chìa khóa, mở cánh cửa tủ ra.</text>
+			<text article="1">&lt;p class="article-text">Ở giữa bể nuôi cấy nối đầy các loại linh kiện điện tử, bạn trông thấy một khối “chất keo” lớn —— không nghi ngờ gì, nó từng là một phần của một cơ thể nào đó. Có điều, thiếu kiến thức sinh học, bạn không biết đó rốt cuộc từng là loài động vật thế nào.&lt;/p> &lt;p class="article-text">&lt;/p></text>
+			<text article="1">&lt;p class="article-text">Trong bể nuôi cấy không sáng lắm; thứ lập lòe ở đó chỉ có ánh sáng ấm màu đỏ cam tỏa ra từ những bóng đèn chân không.&lt;/p> &lt;p class="article-text">Bạn khẽ áp lòng bàn tay lên lớp vỏ kính của bể. Khác với ngón tay lạnh băng vừa rồi…… nơi này thật ấm…… hơi ấm của cơ thể con người.&lt;/p></text>
+			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Nói thật lòng, tôi cũng từng nghĩ, hay là học theo các trợ lý của tiến sĩ, đi…… đi ép thầy bảo trì hệ thống cho tôi.</speak>
+ 			<show chara="AliceDeterminedClose" position="right"/>
+ 			<speak chara="_Alice">—— Nhưng việc không được làm thì vẫn là không được làm. Tôi…… không thể chồng thêm tội nghiệt lên mình nữa.</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Mặc dù…… tôi thật sự rất cần…… thầy.</speak>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">……Xin lỗi, hình như tôi vừa nói mấy lời đơn phương ngộ nhận rồi.</speak>
+ 			<text>Thiếu nữ lấy từ túi trong của váy ra một chùm chìa khóa, đặt vào tay bạn.</text>
+ 			<show chara="AliceThinkClose" position="right"/>
+ 			<speak chara="_Alice">……Chìa khóa để mở mọi căn phòng đều ở đây cả. Tôi hoàn toàn chấp nhận…… quyết định của thầy Jimmy.</speak>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">Tôi xin bảo đảm, dù thế nào đi nữa, thầy cũng sẽ được trở lên mặt đất, trở về thế giới mà thầy vốn thuộc về.</speak>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">……Cho dù thầy cho rằng tôi là một dị loại cần bị tiêu diệt, cho dù cuối cùng thầy quyết định ban cho tôi cái chết…… tôi cũng ——</speak>
+ 			<goto goto="80" change="0"/>
+	  </scene>
+	  <scene id="80" background="CG7-2.jpg">
+			<bgm src="peerGynt.mp3" status="start"></bgm>
+ 			<speak chara="_Watt">……Đừng, đừng nói những lời như thế nữa!</speak>
+ 			<speak chara="_Watt">Có lẽ tiến sĩ và các trợ lý đã làm sai rất nhiều chuyện…… Nhưng, nhưng Alice đâu có làm gì sai chứ?</speak>
+ 			<speak chara="_Alice">……！</speak>
+ 			<speak chara="_Alice">Thầy…… rõ ràng thầy…… về tôi…… rõ ràng là…… chẳng biết…… gì cả……</speak>
+ 			<speak chara="_Watt">……。</speak>
+ 			<speak chara="_Watt">……Có, có lẽ tôi bây giờ đúng là một thằng ngốc.</speak>
+ 			<speak chara="_Watt">Nhưng mà ——</speak>
+ 			<speak chara="_Watt">—— muốn được sống, bản thân điều đó tuyệt đối không có gì sai cả!</speak>
+ 			<speak chara="_Watt">Phải nói là…… chính vì Alice không phải người bình thường như tôi……</speak>
+ 			<speak chara="_Watt">nên tôi lại càng không thể tha thứ cho những kẻ trong tình cảnh này mà vẫn lợi dụng cô, còn bỏ mặc cô nữa!</speak>
+ 			<speak chara="_Alice">……！！</speak>
+ 			<speak chara="_Alice">Tôi, tôi, tôi……</speak>
+ 			<speak chara="_Watt">……Tuy là, tôi có xã hội mà mình thuộc về.</speak>
+ 			<speak chara="_Watt">……Tuy là, tôi đúng thật đã bị bắt cóc đến đây một cách chẳng hiểu ra làm sao.</speak>
+ 			<speak chara="_Watt">……Tuy là, tôi biết mình quả thật không hiểu gì về cô.</speak>
+ 			<speak chara="_Watt">Nhưng mà, với tư cách một thợ máy ——</speak>
+ 			<speak chara="_Watt">không, với tư cách một con người ——</speak>
+ 			<speak chara="_Watt">—— tôi có thế nào cũng không làm nổi cái chuyện nhìn thấy cô như thế này mà lại khoanh tay đứng nhìn cô chết!</speak>
+ 			<speak chara="_Alice">……Thầy…… Jimmy……</speak>
+ 			<speak chara="_Watt">……Alice, sinh mệnh của cô sẽ không chỉ có vỏn vẹn 200 tiếng đâu.</speak>
+ 			<speak chara="_Watt">Tôi thề!</speak>
+ 			<goto goto="90" clockwise="1"/>	
+	  </scene>
+	  <scene id="90" background="alexandriaCityHall.jpg">
+			<bgm src="bigTask.mp3" status="start"></bgm>
+ 			<text>(Cùng lúc đó……)</text>
+ 			<show chara="neithSmileFar" position="center"/>
+ 			<speak chara="_Neith">Tới ngã rẽ phía trước thì quẹo phải!</speak>
+ 			<goto goto="100" change="0"/>	
+	  </scene>
+	  <scene id="100" background="alexandriaFair.jpg">
+			<bgm src="bigTask.mp3" status="continue"></bgm>
+ 			<show chara="neithLaughFar" position="center"/>
+ 			<speak chara="_Neith">Đi thẳng, rồi quẹo trái!</speak>
+ 			<goto goto="110" change="0"/>	
+	  </scene>
+	  <scene id="110" background="alexandriaSlum.jpg">
+			<bgm src="bigTask.mp3" status="continue"></bgm>
+ 			<show chara="neithComplainFar" position="center"/>
+ 			<speak chara="_Neith">Băng qua khu ổ chuột dưới sườn đồi! Đừng có thở hồng hộc như thế, chúng ta còn xa lắm!</speak>
+ 			<goto goto="120" change="0"/>	
+	  </scene>
+	  <scene id="120" background="alexandriaWild.jpg">
+			<bgm src="bigTask.mp3" status="continue"></bgm>
+ 			<show chara="neithSmileFar" position="center"/>
+ 			<speak chara="_Neith">Rời khỏi đường chính ở chỗ này!</speak>
+ 			<goto goto="130" change="0"/>	
+	  </scene>
+	  <scene id="130" background="alexandriaOasis.jpg">
+			<bgm src="bigTask.mp3" status="continue"></bgm>
+ 			<show chara="neithLaughFar" position="center"/>
+ 			<speak chara="_Neith">Tiếp tục tiến lên!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">Khoan đã —— hình như chúng ta chạy ra tận ngoại ô rồi thì phải?</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Khứu giác của Neith không sai được đâu. Với lại……</speak>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">mấy cái hố nông trên bãi cát này, chẳng phải chính là dấu di chuyển đặc trưng của robot ba chân sao? Cô xem, chỉnh bánh xe thế này, rồi thế này, là sẽ để lại kiểu vết bánh đặc biệt như vậy.</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Ồ ồ —— nó không để lại vết trên chướng ngại vật, mà sẽ chủ động bước qua chướng ngại vật!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Neith! Cô chắc chắn mấy vết bánh xe này là lúc Jimmy bị bắt cóc để lại, đúng không!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="neithSeriousClose" position="right"/>
+ 			<speak chara="_Neith">(Hít, hít)</speak>
+ 			<show chara="neithLaughClose" position="right"/>
+ 			<speak chara="_Neith">Chắc chắn! Cứ đi theo chúng là đúng rồi!</speak>
+ 			<show chara="neithLaughClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="left"/>
+ 			<speak chara="_Bianka">Được!</speak>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Hừ hừ…… Lũ bắt cóc khốn kiếp, lần này các ngươi cứ chờ mà chịu trói đi!</speak>
+ 			<goto goto="140" clockwise="1"/>	
+	  </scene>
+	  <scene id="140" background="lakeSulfur.jpg">
+			<bgm src="legion.mp3" status="start"></bgm>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Oẹ —— tởm quá! Đây, đây là cái gì?!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">……Hồ lưu huỳnh. Chắc là hình thành do hoạt động núi lửa.</speak>
+ 			<show chara="champoDisgustedClose" position="right"/>
+ 			<speak chara="_Champollion">Chậc. Lần này thì phiền to rồi.</speak>
+ 			<show chara="champoDisgustedClose" position="right" opacity="0.8"/>
+ 			<show chara="neithComplainClose" position="left"/>
+ 			<speak chara="_Neith">Tiến sĩ! Chỗ này thối quá đi mất! Neith chẳng có cách nào lần theo mùi được nữa!</speak>
+ 			<show chara="neithComplainClose" position="left" opacity="0.8"/>
+ 			<show chara="champoDisgustedClose" position="right"/>
+ 			<speak chara="_Champollion">Ừ, tôi biết. Cái mùi trứng thối không lẫn đi đâu được này……</speak>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Hồ lưu huỳnh như thế này sẽ thải một lượng lớn hydro sunfua vào không khí. Khí hydro sunfua không chỉ cực độc, mà khi nồng độ cao lại còn không ngửi thấy mùi nữa…… Liều lĩnh tiến sâu vào thì chẳng khác nào nộp mạng.</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="left"/>
+ 			<speak chara="_Bianka">Vậy……</speak>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">……Thế thì chính lũ bắt cóc đi qua bằng cách nào?</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>		
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Chắc là được trang bị mặt nạ phòng độc hay thứ gì tương tự.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Cô nhìn này. Ở vị trí này, robot hình như đã dừng lại một lúc —— nên khi khởi động lại, nó để lại vết bánh sâu hơn cả đoạn trước lẫn đoạn sau.</speak>
+ 			<speak chara="_Champollion">……Đó là lúc chúng thay trang bị.</speak>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Neith. Em mau quay lại theo đường cũ, liên lạc với nhóm quản đốc, theo kế hoạch họ sẽ hội họp với bên Tòa Thị chính —— bảo họ chuẩn bị mặt nạ phòng độc và bình oxy, cả nhân lực để lục soát theo kiểu rải thảm nữa! Càng nhiều càng tốt!</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="neithSmileClose" position="left"/>
+ 			<speak chara="_Neith">Không vấn đề gì! Thưa tiến sĩ!</speak>
+ 			<goto goto="150" change="#ffffff"/>	
+	  </scene>
+	  <scene id="150" background="alexandriaOasis.jpg">
+			<bgm src="01_18_tango.mp3" status="start"></bgm>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">Vậy là giờ chúng ta…… lùi lại đây ngồi chờ không à?</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Không phải “ngồi chờ không”, mà là “nghỉ ngơi tại chỗ”.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Dưỡng sức chờ thời cơ là một khâu cực kỳ quan trọng khi tác chiến đấy. Nhắc mới nhớ…… cô Valkyrie, là quân nhân, cô từng chỉ huy chiến dịch nào chưa?</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">Chiến dịch? Chiến tranh? Ý cô là cái trò ngu xuẩn mà hàng nghìn hàng vạn người chém giết lẫn nhau đó á? Valkyrie chỉ chiến đấu vì vận mệnh của nhân loại, chứ không đời nào đi làm lính đánh thuê vì lợi ích của một nhóm người nào đó!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Ha ha, nói hay lắm!</speak>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Ừm, quả nhiên tôi rất ghen tị với thời đại của cô…… có thể khiến biết bao nhiêu người nhận ra chiến tranh chẳng hề cao thượng.</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="left"/>
+ 			<speak chara="_Bianka">……？</speak>
+ 			<show chara="biankaHesitateClose" position="left" opacity="0.8"/>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Chiến tranh là vinh quang của kẻ dã man, là nỗi nhục của người văn minh. Tất cả những ai từng đích thân trải qua chiến tranh đều sẽ nhận ra nó tàn khốc hơn tưởng tượng rất nhiều.</speak>
+ 			<speak chara="_Champollion">Sau cơn giận dữ tôi có thể vui trở lại, sau cơn phiền muộn cô có thể bình tâm trở lại —— nhưng một đất nước đã bị hủy diệt sẽ không còn tồn tại nữa, người đã bị giết cũng không thể nào sống lại.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Huống chi quân bạn hôm nay có thể là kẻ địch ngày mai, kẻ địch hôm nay cũng có thể là quân bạn ngày mai. Tất cả chỉ để tranh giành lợi ích, thế thôi.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Hừ. Vậy cô cứ ghen tị cho thỏa đi…… Các Valkyrie đúng là không tranh quyền đoạt lợi như đám quân nhân trong lịch sử đâu!</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">……Không. “Không tranh quyền đoạt lợi”? Chuyện đó là không thể.</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Này! Cô nói thế là có ý gì? Coi thường tôi hả?!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Không. Tôi không có ý nhằm vào cô —— tôi chỉ đang trình bày lý thuyết.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Cái gọi là “tác chiến”, suy cho cùng, chính là phân phối lại lợi ích thông qua bạo lực.</speak>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Chí công vô tư cũng vậy, ích kỷ vụ lợi cũng thế —— cho dù chỉ là đi săn, rốt cuộc người ta vẫn phải lột da con mồi, ăn vào bụng.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Vì vậy, “tác chiến” một khi đã nổ ra thì nhất định sẽ làm thế giới này thay đổi. Có những thay đổi là điều người ta mong muốn, có những thay đổi lại là điều người ta chẳng hề muốn.</speak>
+ 			<show chara="champoQuestionClose" position="right"/>
+ 			<speak chara="_Champollion">Nhưng dù thế nào đi nữa —— mọi người tham gia “tác chiến” đều nên ý thức được rằng mình tất yếu phải gánh lấy trách nhiệm của sự “thay đổi” ấy.</speak>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Khi một chiến binh ý thức được “trách nhiệm” đang đè trên vai mình, người đó mới là một “quân nhân” thực thụ —— chứ không phải một cỗ máy chỉ biết phục tùng mệnh lệnh.</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Cô…… cô có thật là “nhà khảo cổ học” không vậy? Chẳng giống lắm?</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion" remark="next">Ha ha —— không thì cô nghĩ tôi là gì? “Tổng tư lệnh Đạo quân Viễn chinh Phương Đông” chắc?</speak>
+			<remark post="U2FsdGVkX19MFk8yugUqbbug2iS2">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Năm 1798, Napoleon dẫn “Đạo quân Phương Đông” của Đệ nhất Cộng hòa Pháp xâm lược Ai Cập dưới quyền cai trị của người Mamluk —— đồng minh của Anh và là nước phụ thuộc của Đế quốc Ottoman. Mục đích là khai thông tuyến giao thông nối liền lục địa Á-Âu do Anh cùng các đồng minh kiểm soát, và sau cùng là giúp Tipu Sultan cùng những người khác ở Ấn Độ chống lại thành công ách thống trị của Anh, từ đó làm lung lay nền tảng của nước Anh.</p>
+				<p class="article-text">Tuy mục tiêu chiến lược của “Chiến dịch Ai Cập - Syria” này không đạt được, Napoleon đã nâng cao đáng kể thanh thế của bản thân nhờ hàng loạt chiến thắng lấy ít địch nhiều ở Ai Cập.</p>
+				<p class="article-text">p.s. Trước trận quyết chiến với quân Mamluk dưới chân các kim tự tháp, Napoleon khi ấy 29 tuổi đã mở đầu bài diễn thuyết trước trận của mình như sau: “Hỡi binh sĩ, hãy nhớ rằng —— từ trên đỉnh những kim tự tháp này, bốn mươi thế kỷ lịch sử đang lặng lẽ dõi nhìn các anh.”.</p>
+			</remark>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<goto goto="160" clockwise="1"/>	
+	  </scene>
+	  <scene id="160" background="jailComputerRoom.jpg">
+			<bgm src="theme.mp3" status="start"></bgm>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……Thế này…… rồi, rồi thế này.</speak>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Ra vậy, thao tác như thế này à.</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Alice! ……Tôi, tôi có thể bắt đầu rồi.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">Thật ạ? Thầy giỏi quá! Nắm được nhanh như vậy!</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Thật ra bản thân quy trình bảo trì chẳng có gì khó về mặt kỹ thuật…… chỉ thuần túy là lắt nhắt thôi.</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Nói vậy chứ…… tôi cũng không đủ khả năng gỡ bỏ thẳng cái giới hạn không cho cô đọc tài liệu…… chỉ có thể tự mình đọc trước một lượt rồi dạy lại cô bằng cách lòng vòng này.</speak>
+  		<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">……Xin lỗi nhé.</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Không, không có đâu! Tôi cũng…… muốn được cùng học…… với thầy Jimmy.</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Vậy, vậy chúng ta bắt đầu từ khoang số 1 nhé. Với lại…… sau này đừng, đừng dùng kính ngữ với tôi nữa…… Kỳ lắm.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">Được, được thôi!</speak>
+			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Kéo, kéo khay dinh dưỡng bằng kính ở đây ra…… rồi dựa vào tình trạng hiển thị trên thanh trạng thái…… mà bấm, bấm các nút khác nhau bên trong.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">Ưm…… Ra vậy, đơn giản thế này thôi à.</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Thảo nào trước đây lúc tiến sĩ thao tác với khay dinh dưỡng, chưa lần nào ông ấy cho tôi đứng bên cạnh quan sát.</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……</speak>
+ 			<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">Đối với tiến sĩ, Alice…… là gì vậy?</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">Chuyện này…… tôi cũng không rõ lắm.</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Kể cả việc đặt cho tôi…… cái tên “Alice” này…… có lẽ…… chính ông ấy cũng rất mâu thuẫn……</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……？</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">À này…… cậu có biết không? “Alice” là nhân vật chính của một câu chuyện cổ tích đấy.</speak>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Là cái câu chuyện…… nhìn thấy một con thỏ…… rồi đi theo con thỏ nhảy lên một cây đậu ấy.</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……Cây đậu?</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Ơ…… Xin lỗi…… Tôi chưa, chưa nghe câu chuyện nào như thế.</speak>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Nếu, nếu bám theo một con thỏ thì…… chẳng, chẳng phải là sẽ chui vào hang thỏ sao?</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Ưm…… Có lẽ…… con thỏ này khác thỏ thường chăng?</speak>
+ 			<hide position="left"></hide>
+ 			<hide position="right"></hide>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Tóm lại, nhân vật chính Alice đi theo một con thỏ mặc áo đuôi tôm, đến dưới gốc một cây đậu Hà Lan cao vút tận mây.</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Trên thân cây đậu có một cái lỗ —— con thỏ đã biến mất từ chính cái lỗ đó. Alice lại gần miệng lỗ thì phát hiện bên trong thân đậu vậy mà có một luồng khí mạnh thổi ngược lên trên!</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice nghĩ thầm: Không ổn không ổn, nếu mình cũng bắt chước ngài Thỏ bay lên trên đó thì cái váy biết làm sao đây!</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Đúng lúc Alice đang nghĩ vậy, một chiếc lá trên thân đậu chủ động vươn đến trước mặt cô —— trên lá đỡ một chiếc lọ thủy tinh xinh đẹp, trên lọ viết bằng nét chữ xinh đẹp: “Hãy uống ta”.</speak>
+ 			<hide position="center"></hide>
+			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Đáng ngờ quá đi mất……</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">À đúng rồi…… khoang số 5 tiếp theo…… cô có muốn…… tự thử quy trình bảo trì không?</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Được, được chứ! Chắc là…… không vấn đề gì!</speak>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">Kéo tủ kính ra…… thanh trạng thái có ba vạch…… nên phải bấm nút màu xanh lá…… đúng không?</speak>
+ 			<show chara="AliceSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Đúng rồi, chính là thế.</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Tiếp theo là khoang số 6…… Mà này, “Alice” trong truyện có uống thứ trong lọ thật không?</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Uống rồi…… sau đó…… linh hồn cô ấy bay ra ngoài.</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Linh, linh, linh hồn bay ra á?</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">……Chắc là một loại phép thuật trong truyện chăng?</speak>
+ 			<speak chara="_Alice">Tóm lại, linh hồn Alice theo luồng khí bay lên tận ngọn cây đậu. Khi cô ngoái lại muốn xem cây đậu cao đến đâu ——</speak>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">—— thì lại phát hiện cơ thể mình chẳng biết từ lúc nào cũng đã theo lên, đang nằm ngay trên một quả đậu dẹt lép!</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Nghe, nghe như biến thành truyện ma thật rồi……</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……Truyện ma à?</speak>
+ 			<show chara="AliceThinkClose" position="right"/>
+ 			<speak chara="_Alice">Tiến sĩ nói con người ai cũng sợ cảm giác linh hồn lìa khỏi thể xác…… Thì ra là thật……</speak>
+ 			<show chara="AliceThinkClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Nói là sợ cảm giác đó, chẳng bằng nói là sợ chính cái chết thì đúng hơn.</speak>
+ 			<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">Dù sao cũng chưa có ai từng trải qua chuyện “linh hồn lìa khỏi thể xác”…… Trong hiện thực, nó chỉ là một cách nói khác của “cái chết” thôi.</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceHmClose" position="right"/>
+ 			<speak chara="_Alice">……Tôi hiểu rồi. Nhưng Alice trong truyện dĩ nhiên là không chết đâu nhé!</speak>
+ 			<hide position="left"></hide>
+ 			<hide position="right"></hide>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice đưa tay định chạm vào cơ thể mình…… bỗng “bùm” một cái, linh hồn và thể xác lại hợp làm một!</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice nghĩ: Quả đậu như tấm thảm bay này sẽ đưa mình đến đâu đây nhỉ?</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Còn quả đậu dường như cảm nhận được suy nghĩ của cô, chở theo Alice, “vù” một cái bay thẳng lên trên những đám mây trắng!</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Ở đó, quả đậu đón gió mà lớn lên, chẳng mấy chốc đã to bằng cả một con tàu lớn.</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Trên “boong tàu” của quả đậu cũng hiện ra một cánh cửa, bên trên viết: “Lối vào thế giới diệu kỳ”.</speak>
+ 			<show chara="AliceCalmClose-up" position="center"/>
+ 			<speak chara="_Alice">Thế là Alice bước vào cánh cửa ấy. Bên trong là những bậc thang dẫn xuống dưới, ánh sáng vô cùng lờ mờ, cô phải thật cẩn thận mới khỏi bị ngã.</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Khi Alice xuống đến chân cầu thang, cô tình cờ phát hiện, bên dưới ngọn đèn dầu lập lòe ở góc tường có viết một dòng chữ nhỏ xíu:</speak>
+ 			<show chara="AliceCalmClose-up" position="center"/>
+ 			<speak chara="_Alice">“Kẻ nào bước qua cánh cửa này, phải vứt bỏ mọi lẽ thường của thế giới bên ngoài.”</speak>
+ 			<hide position="center"></hide>
+			<show chara="AliceSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">……Cảm giác đoạn này phỏng theo một câu trong “Thần khúc” nhỉ.</speak>
+ 			<show chara="wattInspiredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">“Thần khúc”?</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Cái, cái đó…… là câu ghi trên “Cổng Địa Ngục” ấy……</speak>
+ 			<show chara="wattSadClose" position="left"/>
+ 			<speak chara="_Watt">“Kẻ nào bước qua cánh cửa này, hãy vứt bỏ mọi hy vọng”.</speak>
+ 			<show chara="wattSadClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……Quả là một câu châm ngôn tuyệt vọng.</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Vì, vì là “địa ngục” mà.</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Thế, thế Alice trong truyện có bước qua cánh cửa “vứt bỏ lẽ thường” đó không?</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">Ừ. Tiến sĩ nói, vì Alice là một thiếu nữ thích phiêu lưu nên cô ấy thấy “vứt bỏ lẽ thường” là chuyện quá đỗi đơn giản.</speak>
+ 			<hide position="left"></hide>
+ 			<hide position="right"></hide>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Khi Alice đi qua cánh cửa thứ hai, mọi thứ bỗng trở nên rộng mở sáng sủa.</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Cô nhìn thấy nơi chân trời có một dãy núi tuyết hùng vĩ, trước mắt còn có một con sông lớn cuồn cuộn chảy. Bên bờ sông có một nhà ga xe lửa nho nhỏ, một cậu thiếu niên đang ngồi gặm táo trong phòng trực ga.</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice bước tới hỏi cậu: “Xin hỏi chuyến tàu tiếp theo mấy giờ mấy phút thì đến ạ?”</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Cậu thiếu niên đáp: “Vừa có một chuyến chạy qua ba phút trước.”</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice rất bối rối, cô nói: “Cảm ơn cậu đã giúp tôi chuẩn bị tâm lý, nhưng tôi đâu thể nào lên được chuyến tàu của ba phút trước chứ.”</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Cậu thiếu niên lắc đầu, đặt quả táo trong tay xuống: “Hãy quên ‘lẽ thường’ của cậu đi. Ở đây —— chỉ cần một tấm gương là cậu có thể khiến thời gian chảy ngược.”</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Nói rồi, cậu cầm một tấm gương nhỏ trên bàn mình lên, “soạt” một cái kéo nó to bằng khung cửa.</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">“Mời vào, bên kia là nhà ga này của năm phút trước.”</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Mọi thứ trong gương đều lộn ngược. Alice nửa tin nửa ngờ chọc ngón tay vào mặt gương, mặt gương lập tức gợn lên những làn sóng như mạng nhện.</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Một thiếu nữ ăn mặc giống cậu thiếu niên xuất hiện ở phía trong gương, vẫy tay với cô, ra hiệu cho Alice bước qua.</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice dè dặt nhấc mũi giày về phía mặt gương ——</speak>
+ 			<speak chara="_Alice">—— Khi mũi giày chạm vào trong mặt gương, cả thế giới trong gương bỗng lộn nhào trở lại: thế là Alice cứ vậy bước xuyên qua tấm gương mà chẳng gặp chút trở ngại nào.</speak>
+ 			<hide position="center"></hide>
+			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Tấm gương lộn ngược trên dưới…… không lẽ là kính phản xạ Newton?</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">Kính phản xạ Newton? Là…… loại dùng để quan sát thiên văn ấy à?</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Ừ. Loại kính viễn vọng này tạo ảnh nhờ sự phản xạ của gương lõm nên trường nhìn bị lộn ngược. Ngoài ra, vì phải trích ảnh từ giữa trường nhìn, giá đỡ của “gương phản xạ thứ cấp” sẽ để lại những vân nhiễu xạ hình mạng nhện trong quá trình tạo ảnh.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……Đúng là có mấy phần giống với khung cảnh tiến sĩ miêu tả trong truyện thật!</speak>
+ 			<show chara="AliceHmClose" position="right"/>
+ 			<speak chara="_Alice">A! Cậu “thiếu niên” ăn táo kia, chẳng lẽ chính là “Newton” lừng danh?</speak>
+ 			<show chara="AliceHmClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Cái, cái này thì tôi không biết……</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Phải, phải nói là, vì đây là truyện cổ tích…… nên muốn liên tưởng thế nào chắc cũng được cả nhỉ?</speak>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">……A, khoang số 17? Bất tri bất giác chúng ta đã bảo trì được nhiều khoang thế này rồi à?</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Cô thành thạo lắm rồi đấy, Alice!</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Có gì đâu…… Đây, đây là lẽ đương nhiên mà. Ngược lại là thầy Jimmy —— à không, Jimmy…… cậu…… cậu thật sự không gắng gượng đấy chứ?</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSmileClose" position="left"/>
+ 			<speak chara="_Watt">……Gắng, gắng gượng? Không, không, dĩ nhiên là không rồi! Cô, cô nói gì vậy chứ!</speak>
+ 			<show chara="wattSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Nhưng mà, gần như lần nào mở khoang, cậu…… cũng cố tranh thủ lúc tôi không để ý…… hít thở sâu mấy lần liền……</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">……Cái, cái đó…… chỉ là về mặt sinh lý……</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceHmClose" position="right"/>
+			<shake position="right" time="250"></shake>
+ 			<speak chara="_Alice">Thế chẳng phải là đang gắng gượng còn gì!</speak>
+ 			<speak chara="_Alice">Khó chịu về mặt sinh lý thì không phải là gánh nặng sao?</speak>
+ 			<show chara="AliceDeclineClose" position="right"/>
+ 			<speak chara="_Alice">……Tôi biết trong mắt con người bình thường, mấy thứ này trông ghê tởm đến mức nào ——</speak>
+ 			<show chara="AliceDeterminedClose" position="right"/>
+			<shake position="right" time="250"></shake>
+ 			<speak chara="_Alice">—— nên cậu thật sự không cần phải cố tỏ ra không sao cả!</speak>
+ 			<show chara="AliceDeterminedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">……Xin, xin lỗi.</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">……Không…… tôi…… tôi nói cũng hơi quá lời. Dù sao…… đó cũng là tấm lòng của cậu……</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">……</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSmileClose" position="right"/>
+ 			<speak chara="_Alice">Không sao không sao! Việc bảo trì tôi đã rất thành thạo rồi……</speak>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">……nên Jimmy chỉ cần ở bên trò, trò chuyện với tôi nhiều hơn là được!</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">……！</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Ơ…… Câu chuyện vừa nãy kể đến đâu rồi nhỉ……</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">“Alice”…… “Alice” bước qua tấm gương.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">A! Đúng rồi đúng rồi!</speak>
+ 			<hide position="left"></hide>
+ 			<hide position="right"></hide>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Sau khi Alice bước qua tấm gương, một đoàn tàu hơi nước làm bằng sô-cô-la vừa hay tiến vào sân ga, phả ra làn khói trắng như đường bột.</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Một chú sóc mặc đồ công nhân thò đầu ra khỏi buồng lái: “Tàu đi quần đảo Phô Mai đã vào ga! Tàu đi quần đảo Phô Mai đã vào ga!”</speak>
+ 			<show chara="AliceSurprisedClose-up" position="center"/>
+ 			<speak chara="_Alice">Alice không biết “quần đảo Phô Mai” là nơi thế nào, cô hỏi thiếu nữ trong nhà ga: “‘Quần đảo Phô Mai’ là nơi có rất nhiều rất nhiều phô mai ạ?”</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Thiếu nữ mỉm cười đáp: “Đúng vậy, quần đảo Phô Mai là chuỗi đảo đẹp nhất trong Dải Ngân Hà (Milky Way), ở đó có bãi cát vàng ấm áp trải bằng phô mai Gouda và tòa lâu đài sứ hoa lam xây bằng phô mai xanh! Còn có cây bánh kem và hoa kẹo ngọt nữa —— tất cả đều ăn được đấy nhé?”</speak>
+ 			<show chara="AliceShyClose-up" position="center"/>
+ 			<speak chara="_Alice">Tuy thích phiêu lưu nhưng Alice lại rất có ý thức về phát triển bền vững, nên cô hỏi tiếp: “Phô mai, bánh kem, rồi cả kẹo nữa…… không phải càng ăn sẽ càng vơi đi ạ?”</speak>
+ 			<show chara="AliceSmileClose-up" position="center"/>
+ 			<speak chara="_Alice">Thiếu nữ ở nhà ga bật cười: “Cậu chưa nghe câu này bao giờ à —— ‘Không giờ là khoảnh khắc chứng kiến kỳ tích’! Thôi nào, tàu sắp chạy rồi đó! Lên tàu trước đã!”</speak>
+ 			<hide position="center"></hide>
+			<show chara="AliceSmileClose" position="right" opacity="0.8"/>			
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Đoạn truyện này…… tự dưng thiếu nữ hẳn ra nhỉ.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Ơ? Vậy…… sao?</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Bản thân tôi không có cách nào nếm được vị của sô-cô-la, bánh kem hay phô mai……</speak>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……Ý cậu là, với con người, mọi món ăn nhiều calo đều gợi lên cảm giác “thiếu nữ” à?</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">……Không, không, chắc chắn không phải vậy đâu.</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Ưm…… Văn hóa của con người đúng là khó thật.</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Chuyện, chuyện này…… cũng đâu cần phải ủ rũ thế. Dù sao, bản thân “con người” đã là một cách nói khác của “mâu thuẫn” rồi mà.</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……</speak>
+ 			<speak chara="_Alice">Câu này, tiến sĩ cũng từng nói……</speak>
+ 			<show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Cái gọi là “con người” ấy, làm gì cũng muốn được hưởng trọn mọi cái lợi mà không phải chịu bất cứ cái hại nào —— nếu không làm được thì ít nhất cũng phải giữ gìn giấc mộng ấy ở vẻ bề ngoài.</speak>
+ 			<show chara="wattSmileClose" position="left"/>
+ 			<speak chara="_Watt">Con người…… giỏi tự lừa dối mình lắm đấy.</speak>
+ 			<show chara="wattSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">Tự…… lừa dối mình sao?</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">……Ví dụ…… tôi nói ví dụ thôi nhé…… vì có cái thiết bị đầu cuối đang đứng trước mặt cậu đây mà Alice có thể tự nhận là thiếu nữ —— là kiểu như vậy à?</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Phụt…… Cái này…… còn chẳng tính là tự lừa dối mình được ấy chứ?</speak>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Cho dù Alice chỉ có từng dãy “trung khu tính toán” này…… nếu cô thấy mình là thiếu nữ thì, thì cô chính là thiếu nữ mà.</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Đã, đã là cô cho rằng mình không thuộc về “con người”, thì, thì mấy cách gọi đó chẳng phải lại càng…… chỉ, chỉ là ký hiệu tinh thần thôi sao?</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">Ưm…… Hóa ra còn có…… góc nhìn này nữa…… à……</speak>
+ 			<show chara="AliceSmileClose" position="right"/>
+			<shake position="right" time="250"></shake>
+ 			<speak chara="_Alice">Hiểu rồi! Tôi sẽ đường đường chính chính thừa nhận mình là “thiếu nữ”! Hì hì!</speak>
+ 			<show chara="AliceHmClose" position="right"/>
+ 			<speak chara="_Alice">……Thanh trạng thái bốn vạch, nút màu vàng, khoang số 32 xong! Tuyệt, tiếp theo chỉ còn 26 khoang nữa thôi!</speak>
+ 			<show chara="AliceHmClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Xem, xem ra trước khi kể hết truyện thì việc bảo trì đã xong trước rồi nhỉ.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceSurprisedClose" position="right"/>
+ 			<speak chara="_Alice">……</speak>
+ 			<show chara="AliceSilentClose" position="right"/>
+ 			<speak chara="_Alice">Bảo trì xong rồi…… Jimmy…… sẽ phải đi sao?</speak>
+ 			<show chara="AliceSilentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Ưm…… Nói, nói theo lẽ thường thì…… đúng là vậy ——</speak>
+ 			<show chara="wattSchemingClose" position="left"/>
+ 			<speak chara="_Watt">—— nhưng mà!</speak>
+ 			<show chara="wattSchemingClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">……Nhưng mà?</speak>
+ 			<show chara="AliceShyClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSmileClose" position="left"/>
+ 			<speak chara="_Watt">Trước, trước khi rời đi 【lần này】, tôi, tôi vẫn muốn nghe cô kể cho hết đã —— câu chuyện về “Alice” ấy!</speak>
+ 			<show chara="wattSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="AliceShyClose" position="right"/>
+ 			<speak chara="_Alice">……！</speak>
+ 			<end post="U2FsdGVkX19ElKLrf7n7dD8pOCQG"/>	
+	  </scene>
+	</story>
+</data>

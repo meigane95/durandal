@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="cenote.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+	    <show chara="biankaDressHesitateClose" position="center"/>
+	    <speak chara="_Bianka">…… “Biến loạn” mà ông nói là chuyện “Hoàng đế” khởi động “bức tường” phải không?</speak>
+	    <show chara="biankaDressHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">À, đúng vậy. Dàn năng lượng đã phá hủy mọi tàn dư của trật tự cũ —— và đó chính là điều Hoàng đế cần.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Hoàng đế nói ngài muốn “trật tự mới” do người đi trước gây dựng thật sự vận hành.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">Ý ông là sao? “Trật tự mới” nào?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Cái gì? Vừa rồi tôi chưa nói à?</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……À, hình như là chưa nói thật.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Haizz, đến tuổi tôi rồi thì dẫu xem sách tranh, cùng một trang chắc cũng phải lật đi lật lại mấy lần mới hiểu……</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Cô vừa hỏi tôi “trật tự mới” là gì, phải không? Ừm…… chuyện này phải kể từ…… lịch sử của chính thế giới này.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Trước khi Hoàng đế đến, châu Âu 【ở đây】 từng xuất hiện một 【nhà tiên tri】.</speak>
+	    <show chara="BertrandSmile" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="center"/>
+	    <speak chara="_Bianka">Nhà tiên tri? Kiểu “nhà tiên tri” trong tôn giáo ấy hả?</speak>
+	    <show chara="biankaDressSneerClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Phải, đúng là kiểu “nhà tiên tri” ấy.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Làng mạc hay bộ lạc nào tôn sùng ông ta cũng đều duy trì một trạng thái bất thường, không có ngoại lệ: trong lòng ai nấy chỉ có tập thể, không có cá nhân.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">À, tiểu thư tôn quý, nhìn ánh mắt cô là tôi biết, cô thấy trên đời này vốn đâu thiếu người “vô tư”.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Điều đó không sai. Bản thân sự “vô tư” lại càng không sai! Nhưng đã là đức tính càng tốt đẹp thì càng không thể có chuyện “ai ai cũng làm được”!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Một tập thể, mặc cho năm tháng gột rửa, thế sự đổi thay, thông tin luân chuyển, mà vẫn luôn giữ được không khí “chí công vô tư”, người người như một —— tiểu thư tôn quý, hẳn cô hiểu điều đó khó đến nhường nào.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Vô tư” như nước trong, “ích kỷ” như giọt mực. Để đối phó với thứ thuốc độc đen ngòm ấy, một tổ chức có lý tưởng chỉ còn cách buộc mỗi người phải như giọt nước, không ngừng hóa thành mây rồi lại rơi xuống từ đỉnh núi.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Những cộng đồng làm được điều đó trong dòng chảy lịch sử có lẽ chỉ đếm trên đầu ngón tay —— vậy mà “nhà tiên tri” lại để lại vô số “trái quả” khắp cả lục địa, cứ như phép màu.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Hoàng đế nhận ra điều bất thường ấy. Ngài đã cố đi tìm lời giải.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">……Đừng úp mở nữa, ông ấy tìm ra cái gì?</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Tiểu thư tôn quý, cô nóng tính thật đấy.</speak>
+	    <speak chara="_bertrand">Lời giải rất đơn giản —— nhà tiên tri đã thay đổi bản tính bẩm sinh của những người này.</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">“Thay đổi bản tính bẩm sinh”?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Là biến đổi gen sao? Lẽ nào những người này đã bị cải tạo thành…… tư duy tổ ong?</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Ờ, tôi không biết “biến đổi gen” hay “tư duy tổ ong” mà cô nói là gì……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Lời giải Hoàng đế tìm được là…… phải rồi, bằng tiếng Latin. Bản di cảo của nhà tiên tri.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Nhà tiên tri nói rằng thứ ông ta có được là tri thức trong “trái cấm”; để tri thức ấy sau này không làm hại đến ai, ông ta chỉ chịu nói rõ mình đã làm gì, chứ mãi mãi không kể mình làm bằng cách nào.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Nhà tiên tri đã “gõ” ba nguyên tắc vào bản năng của những người dân bộ lạc ấy:</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ nhất, cá thể không được gây hại cho tổng thể, hoặc khoanh tay đứng nhìn tổng thể bị hại.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ hai, cá thể không được xâm phạm cá thể khác, trừ khi điều đó trái với nguyên tắc thứ nhất.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ ba, cá thể phải phục tùng mệnh lệnh của tổng thể, trừ khi điều đó trái với nguyên tắc thứ nhất hoặc thứ hai.</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka" remark="next">Sao, sao nghe giống “Ba định luật robot” thế?</speak>
+			<remark post="U2FsdGVkX1+qVHLfxjwj8NGnvMCM">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Ba định luật robot là bộ quy tắc hành vi mà Asimov đặt ra cho robot trong các tiểu thuyết khoa học viễn tưởng của mình ——</p>
+				<p class="article-text">1. Robot không được làm hại con người, hoặc khoanh tay đứng nhìn con người bị hại;</p>
+				<p class="article-text">2. Robot phải tuân theo mệnh lệnh của con người, trừ khi điều đó trái với định luật thứ nhất;</p>
+				<p class="article-text">3. Robot phải bảo vệ chính mình, trừ khi điều đó trái với định luật thứ nhất hoặc thứ hai.</p>
+				<p class="article-text">0. Ràng buộc đứng trước mọi định luật: robot không được làm hại toàn thể nhân loại, hoặc khoanh tay đứng nhìn toàn thể nhân loại bị hại.</p>
+			</remark>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……Có lẽ gọi là “Ba định luật quân nhân” thì sát hơn.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Tập thể không đồng nghĩa với toàn thể; “tập thể” hoàn toàn có thể chính là “bản thân quân đội”.</speak>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Với Hoàng đế của các ông, những người này hẳn là nguồn binh lính lý tưởng nhất thế giới nhỉ?</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Cô nói trúng phóc, tiểu thư tôn quý.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Thống soái giỏi biết khích lệ binh lính của mình, binh lính giỏi cũng biết khích lệ thống soái của mình.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Đó thật là một thời tươi đẹp, ai nấy đều hừng hực khí thế —— điều duy nhất gây khó chịu là những việc nguy hiểm mà Hudson Lowe cùng thuộc hạ của hắn gây ra.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……Hudson Lowe là ai?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Là viên sĩ quan Anh ban đầu phụ trách trấn giữ Saint Helena. Hắn và thuộc hạ thèm muốn sức mạnh của Hoàng đế ——</speak>
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— Hoàng đế! Hoàng đế đang ở ngay đây!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">Khoan đã, ông nói gì cơ??</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi cảm nhận được khí tức của Hoàng đế! Ở, ở đây có ai liên hệ với Hoàng đế sao? Hay các cô đã tìm thấy Hoàng đế rồi?</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">À, không, không đúng, chẳng lẽ Hoàng đế đến bắt kẻ đào ngũ là tôi? Không, không, làm sao có chuyện đó, Hoàng đế không thể nào rời khỏi ——</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="center"/>
+	    <shake position="center" time="250"></shake>	
+	    <speak chara="_Bianka">Bình tĩnh lại cho tôi, con rồng ngốc này!</speak>
+	    <show chara="biankaDressShoutClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">……！</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="center"/>
+	    <speak chara="_SwordDurandalQ">Đúng đấy, đúng đấy, từng này tuổi rồi mà còn la lối om sòm, còn ra thể thống gì nữa.</speak>
+	    <show chara="durandalOutstretchOpen" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Cái…… cái gì thế này? Yêu ma quỷ quái à?</speak>
+	    <hide position="center"></hide>
+	    <show chara="durandalSquint" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ồ? Ông nói tôi đấy à? E hèm, không phải tôi muốn dọa ông đâu, nhưng tôi đây chính là trên trời dưới đất chỉ có m ——</speak>
+	    <show chara="durandalSquint" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">—— một món vũ khí duy nhất lắm mồm đến mức khiến người ta chỉ muốn vặn nó thành quẩy rồi quẳng vào lò luyện thép.</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Thôi được, chuyện giấu tôi làm việc riêng thì tạm gác lại đã; cậu có mặt ở đây tức là những người khác đều hồi phục rồi phải không?</speak>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="caveEntranceChichenItza.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <show chara="shakesCasualLaughClose" position="center"/>
+	    <speak chara="_Shakespeare">Đúng thế, chào buổi trưa hai vị! Oa —— đánh một “giấc trưa” xong, thấy tinh thần sảng khoái hẳn ra!</speak>
+	    <show chara="shakesCasualNormalClose" position="center"/>
+	    <speak chara="_Shakespeare">Ồ? Cái gì kia? Thú cưng mới của các cô à?</speak>
+	    <show chara="shakesCasualNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">(Lạ thật…… Khí tức của Hoàng đế…… biến mất rồi?)</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Thuyền trưởng đúng là “sảng khoái” thật đấy. Nhưng đây không phải thú cưng, đây là thuộc hạ cũ của “Hoàng đế”, Chuẩn tướng Bertrand.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualQuestionClose" position="right"/>
+	    <speak chara="_Shakespeare">……Hoàng đế? Đừng nói là cái người dựng “bức tường” nhé? Cái tay “Hoàng đế” mà chúng ta đang định xử lý ấy?</speak>
+	    <show chara="shakesCasualQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Đúng. Chính là tay “Hoàng đế” đó.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">—— Theo lời con rồng này thì “Hoàng đế” tên là “Napoleon Bonaparte”.</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="champoQuestionClose" position="right"/>
+	    <speak chara="_Champollion">……Không, không thể nào?!</speak>
+	    <show chara="champoQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="cervantesSailorNormalClose" position="left"/>
+	    <speak chara="_Miguel">Tiến sĩ…… “Bonaparte” này là người quen của cô sao?</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">—— Không lẽ lại là họ hàng gì đó à?</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="champoSweatyClose" position="right"/>
+	    <speak chara="_Champollion">……</speak>
+	    <bgm src="01_18_tango.mp3" status="start"></bgm> 
+	    <show chara="champoDisgustedClose" position="right"/>
+	    <shake position="right" time="250"></shake>	
+	    <speak chara="_Champollion">Khoan, mọi người không đùa đấy chứ? Đó, đó là Napoleon đấy!</speak>
+	    <show chara="champoDisgustedClose" position="right"/>
+	    <speak chara="_Champollion">Napoleon Bonaparte, Hoàng đế của Đệ Nhất Đế chế Pháp, một trong những nhà quân sự vĩ đại nhất lịch sử nhân loại! Mọi người chưa từng đọc thấy trong tài liệu ở Đại Thư viện sao?</speak>
+	    <show chara="champoDisgustedClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualDislikeClose" position="left"/>
+	    <speak chara="_Shakespeare">À. Nghe cô nói thì hình như đúng là có người như thế. Ở vài thế giới, ông ta dẫn nước Pháp của cô đi chém giết tứ tung, làm cả châu Âu gà chó không yên.</speak>
+	    <show chara="shakesCasualDislikeClose" position="left" opacity="0.8"/>
+	    <show chara="champoSweatyClose" position="right"/>
+	    <speak chara="_Champollion">……Rồi, thuyền trưởng đúng là người Anh chính hiệu.</speak>
+	    <show chara="champoSweatyClose" position="right" opacity="0.8"/>
+	    <show chara="cervantesSailorStareClose" position="left"/>
+	    <speak chara="_Miguel">Ừm…… tóm lại, đó là một nhân vật cỡ Caesar phải không? Đối thủ sắp tới của chúng ta lại là bậc anh hùng tầm cỡ ấy sao?</speak>
+	    <show chara="cervantesSailorStareClose" position="left" opacity="0.8"/>
+	    <show chara="champoColdClose" position="right"/>
+	    <speak chara="_Champollion">……Giờ còn khó nói lắm. Dù sao chúng ta cũng mới chỉ có lời kể một phía của “Chuẩn tướng Bertrand” đây thôi.</speak>
+	    <show chara="champoQuestionClose" position="right"/>
+	    <speak chara="_Champollion">Khoan đã…… “Bertrand”?</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Sao hả! Cái cô điệu bộ này! Không tin lời lão Bertrand này à?!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">……Không, không phải “không tin”, mà là “không thể tin hoàn toàn”.</speak>
+	    <show chara="champoSmileClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Ý cô là gì! Tôi lừa các cô chỗ nào nào?</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoSweatyClose" position="center"/>
+	    <speak chara="_Champollion">Không, “không thể tin hoàn toàn” ở đây không mang nghĩa đó.</speak>
+	    <show chara="champoSweatyClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">……Vậy rốt cuộc ý cô là gì!?</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="center"/>
+	    <speak chara="_Champollion">Ông Bertrand, với chúng tôi, những gì ông kể đều thuộc loại gọi là “chứng cứ đơn độc”.</speak>
+	    <show chara="champoColdClose" position="center"/>
+	    <speak chara="_Champollion">Nghĩa là, về bất cứ chuyện gì liên quan đến “Napoleon Bonaparte” này, nếu ông nhớ nhầm hay lỡ miệng nói sai thì chúng tôi chẳng có cách nào chỉ ra được.</speak>
+	    <show chara="champoSweatyClose" position="center"/>
+	    <speak chara="_Champollion">—— Vì ngoài ông ra, chúng tôi không có nguồn tin nào khác.</speak>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">Ông có thừa nhận điều đó không?</speak>
+	    <show chara="champoSmileClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi, tôi tất nhiên là không thừa nhận! Tôi là Đại tá Bertrand, không, là Chuẩn tướng —— một trong những người theo Hoàng đế lâu nhất!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">Vâng, rồi sao nữa?</speak>
+	    <show chara="champoSmileClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Rồi sao? Còn rồi sao gì nữa? Đến cả rong rêu với giun dẹp cũng ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <shake position="center" time="250"></shake>	
+	    <speak chara="_bertrand">……Ôi trời, lũ rong rêu và giun dẹp chết tiệt!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Tôi phải thừa nhận cô nói đúng. Chính tôi cũng không dám chắc những ký ức còn sót lại đều chính xác.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nhưng! “Bức tường” là do Hoàng đế tìm ra, do Hoàng đế khởi động! Điểm này thì tôi tuyệt đối không nhầm!!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualDislikeClose" position="center"/>
+	    <speak chara="_Shakespeare">Ừm ừm, truyền thuyết cũng kể thế —— tuy trong đó không nhắc “Hoàng đế” rốt cuộc là ai.</speak>
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <show chara="shakesCasualMercyClose" position="center"/>
+	    <speak chara="_Shakespeare">Có điều, thứ chúng tôi quan tâm hơn cũng chính là động cơ của vị “Hoàng đế” này: với ông ta, “bức tường” rốt cuộc có lợi ích gì?</speak>
+	    <show chara="shakesCasualSeriousClose" position="center"/>
+	    <speak chara="_Shakespeare">Chuẩn tướng Bertrand, ông nghĩ sao về chuyện này?</speak>
+	    <show chara="shakesCasualSeriousClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……Dĩ nhiên là vì đế quốc cần có cương giới. Như tường thành Germania, như tường thành Hadrian vậy.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Không. So với La Mã, đế quốc mới của Hoàng đế còn cần “bức tường” ấy hơn rất, rất nhiều. Cực kỳ cần.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualQuestionClose" position="center"/>
+	    <speak chara="_Shakespeare">……Ý ông là sao?</speak>
+	    <show chara="shakesCasualQuestionClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Hãy nhìn tôi đây. Hãy nhìn con thú sống lay lắt này đây. Từ ngày bay khỏi “bức tường”, cơ thể tôi chẳng bao giờ đạt lại được trạng thái tốt nhất nữa.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Mụ phù thủy Ba Tư trời đánh! Mụ lừa tôi rằng có một viên đá quý màu tím có thể giúp tôi khôi phục sức mạnh!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand" remark="next">Kết quả thì sao? Tôi không nhúc nhích nổi, bị mụ dùng như một thứ “chai Leyden” để vắt kiệt thêm năng lượng!</speak>
+			<remark post="U2FsdGVkX18e7vGpcOTb1pyCt6c5">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Chai Leyden” là dụng cụ tích trữ tĩnh điện ở thế kỷ XVIII, được van Musschenbroek thử nghiệm đầu tiên tại Leiden, Hà Lan. Là dạng sơ khai của tụ điện, chai Leyden từng được dùng làm nguồn điện cho các thí nghiệm điện học.</p>
+			</remark>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nào! Ai giúp tôi cạy viên đá chết tiệt này ra với! Nó ở ngay sau gáy tôi đây!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi cũng ngốc thật, thấy nó có màu gần giống, khí tức cũng tương tự nguồn năng lượng của chúng tôi, liền ngây thơ tưởng chúng là cùng một thứ!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="durandalOpen" position="center"/>
+	    <speak chara="_SwordDurandalQ">Hử? Đá quý? Màu tím?</speak>
+	    <show chara="durandalOutstretchSquint" position="center"/>
+	    <speak chara="_SwordDurandalQ">Nào nào nào nào, để tôi bay lên xem nào ——</speak>
+	    <goto goto="30" change="0"/>
+    </scene>
+    <scene id="30" background="cenote.jpg">
+	    <bgm src="bigTask.mp3" status="start"></bgm>
+	    <show chara="durandalOutstretchOpen" position="center"/>
+	    <speak chara="_SwordDurandalQ">A! Đây, đây chẳng phải là “Tinh thể Chi Phối” “cao quý” của tôi sao? Sao lại ở trên lưng ông?</speak>
+	    <show chara="durandalOutstretchOpen" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Thanh kiếm ma thuật kỳ quặc kia, cậu bảo viên đá này là đồ của cậu à?</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="durandalWhite" position="center"/>
+	    <speak chara="_SwordDurandalQ">Đúng thế! Nhưng chuyện dài lắm, thôi để tôi gỡ nó xuống giúp ông trước đã!</speak>
+	    <show chara="durandalDeadfish" position="center"/>
+	    <speak chara="_SwordDurandalQ">Yên tâm, vì nó đổi được hướng chuyển động của năng lượng —— kể cả tín hiệu điện thần kinh của ông —— nên ông sẽ chẳng thấy đau tí nào đâu nhé!</speak>
+	    <goto goto="40" change="#000000"/>
+    </scene>
+    <scene id="40" background="cenote.jpg">
+	    <bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+	    <show chara="durandalSquint" position="center"/>
+	    <speak chara="_SwordDurandalQ">Tốt lắm, xong rồi!</speak>
+	    <show chara="durandalOutstretchSquint" position="center"/>
+	    <speak chara="_SwordDurandalQ">Sao nào, chẳng đau tí nào đúng không?</speak>
+	    <show chara="durandalOutstretchSquint" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">A a, sảng khoái cứ như vừa nặn được cái nhọt mủ! Ha ha ha ha!</speak>
+	    <hide position="center"></hide>
+	    <show chara="durandalStare" position="left"/>
+	    <speak chara="_SwordDurandalQ">Nhưng mà đúng là phí của trời…… lại bị ả rắn kia dùng một cách ngu xuẩn đến vậy……</speak>
+	    <show chara="durandalStare" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Vậy công dụng vốn có của “Tinh thể Chi Phối” là gì?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="durandalWhite" position="left"/>
+	    <speak chara="_SwordDurandalQ">Ưm…… lấy ví dụ mà tiến sĩ Schrödinger nghĩ ra để giải thích thì ——</speak>
+	    <show chara="durandalOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">“Con quỷ Maxwell”, các cô nghe bao giờ chưa?</speak>
+	    <show chara="durandalOpen" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">……Là gì thế, một loại quái thú Honkai à?</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="left"/>
+	    <speak chara="_Rita">Phụt. Bianka đại nhân, “con quỷ Maxwell” thực ra là một con quỷ do các nhà vật lý tưởng tượng ra ——</speak>
+	    <show chara="ritaVestSquintClose" position="left"/>
+	    <speak chara="_Rita">Con quỷ này điều khiển được hướng chuyển động của các hạt, nhờ đó can thiệp vào sự truyền năng lượng và tạo ra sự phân bố năng lượng có lợi cho mình.</speak>
+	    <show chara="ritaVestSquintClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ừm ừm, câu trả lời của cô Rita, điểm tuyệt đối! Có “Tinh thể Chi Phối” rồi, tôi có thể điều khiển đủ loại năng lượng trong phạm vi rộng hơn!</speak>
+	    <show chara="durandalClose" position="right"/>
+	    <speak chara="_SwordDurandalQ">Cảm ơn ngài Rồng! Ngài đã giúp chúng tôi một việc lớn! Xin cúi chào ngài!</speak>
+	    <show chara="durandalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">(Chậc. Trước mặt người lạ thì lại tỏ vẻ lịch sự nhã nhặn.)</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">(Phụt. Đó là vì nó quý ngài đấy, Bianka đại nhân.)</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">(Này! Được cái tên như thế quý thì tôi chỉ thấy phiền thôi, được chưa?!)</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="shakesCasualEmbarrassedClose" position="center"/>
+	    <speak chara="_Shakespeare">E hèm. Ta quay lại câu hỏi ban nãy đi.</speak>
+	    <bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+	    <show chara="shakesCasualQuestionClose" position="center"/>
+	    <speak chara="_Shakespeare">Ông Bertrand, vì sao ông nói “Hoàng đế” cực kỳ cần “bức tường” đó?</speak>
+	    <show chara="shakesCasualQuestionClose" position="center"/>
+	    <speak chara="_Shakespeare">Chẳng lẽ chỉ là để…… thu thập thứ năng lượng hiếm hoi ấy? Thứ mà “gã điên Ấn Độ” cho “Hoàng đế” của các ông uống?</speak>
+	    <show chara="shakesCasualQuestionClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— Không có “chỉ là” gì hết! Năng lượng ấy rất quan trọng với Hoàng đế!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Theo năm tháng, sức mạnh của Hoàng đế dần suy yếu —— nên biết rằng trước biến cố do gã điên Ấn Độ gây ra, với tư cách một con người, Hoàng đế đã gần đến ngày tận số rồi.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Nếu cứ để mọi thứ thuận theo tự nhiên, đến ngày sức mạnh “Siêu Nhân” tiêu tan hoàn toàn, rất có thể Hoàng đế sẽ chết…… và đế quốc mới ngài dựng trên đất Anh cũng rất có thể sụp đổ theo.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Vì vậy, ngài bắt đầu dùng có kế hoạch thứ thuốc bí ẩn mà gã điên Ấn Độ để lại và chúng tôi hoàn toàn không sao chế được; nhưng trong thời gian ấy lại xảy ra vụ đám cựu sĩ quan Anh thèm muốn “trường sinh bất lão” tìm cách trộm thuốc.</speak>
+	    <speak chara="_bertrand">—— Phải, chính là vụ Hudson Lowe tôi đã nhắc đến lúc trước.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Mọi chuyện đều nhắc Hoàng đế rằng ngài cần một nguồn năng lượng khác thay được thứ thuốc ấy. Tốt nhất là còn chia sẻ được cho thần dân của ngài.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Ưm, phải rồi…… trong thời gian ấy Hoàng đế còn phát hiện bí mật của “Thánh ca”…… Tôi không nhớ rõ mấy chuyện này cái nào trước cái nào sau. Tóm lại, Hoàng đế vừa nắm được sức mạnh của “Thánh ca”, vừa có trong tay bản thiết kế “bức tường”.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="center"/>
+	    <speak chara="_Shakespeare">Không sao, ông cứ kể lần lượt từng chuyện là được. “Thánh ca” là gì vậy?</speak>
+	    <show chara="shakesCasualNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Thánh ca” là một loại nhạc do “nhà tiên tri” sáng tạo, có thể đánh thức “phép rửa tội” đã khắc vào huyết mạch con người từ thời tổ tiên, để “phép rửa tội” ấy không phai nhạt dần qua các thế hệ.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Hoàng đế phát hiện ra bí mật ấy, và dùng sức mạnh của thứ âm nhạc này thuyết phục rất nhiều bộ lạc, làng mạc trên lục địa trung thành với đế quốc của ngài.</speak>
+	    <show chara="BertrandSmile" position="center" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="center"/>
+	    <speak chara="_Rita">“Phép rửa tội” ông nói chính là “ba nguyên tắc” ông vừa kể với chúng tôi phải không?</speak>
+	    <show chara="ritaVestNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Ừm, đúng vậy, tiểu thư tôn quý.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ nhất, cá thể không được gây hại cho tổng thể, hoặc khoanh tay đứng nhìn tổng thể bị hại.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ hai, cá thể không được xâm phạm cá thể khác, trừ khi điều đó trái với nguyên tắc thứ nhất.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thứ ba, cá thể phải phục tùng mệnh lệnh của tổng thể, trừ khi điều đó trái với nguyên tắc thứ nhất hoặc thứ hai.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">—— Những “bản năng” ấy in hằn trong huyết mạch họ, theo bước chân nhà tiên tri và sự di chuyển của dân cư mà lan ra khắp lục địa châu Âu.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Việc Hoàng đế cần làm chẳng qua chỉ là thu hút những “công dân bẩm sinh” ấy hòa vào đế quốc của mình mà thôi.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualDislikeClose" position="center"/>
+	    <speak chara="_Shakespeare">“Vị Hoàng đế xứ lạ dẫn đám tùy tùng xứ lạ của mình diễu võ giương oai trên phố lớn. Rồi chuyện lạ lùng xảy ra.”</speak>
+	    <show chara="shakesCasualDislikeClose" position="center"/>
+	    <speak chara="_Shakespeare">“Trong số những người trông thấy đoàn người ấy, một nửa bất giác gia nhập theo, cứ như thể họ sinh ra đã là tùy tùng của Hoàng đế.”</speak>
+	    <show chara="shakesCasualDislikeClose" position="center"/>
+	    <speak chara="_Shakespeare">“Tùy tùng của Hoàng đế không ăn không uống, cũng chẳng bao giờ ngủ: họ chỉ vây quanh Hoàng đế của mình, vừa hát bằng thứ tiếng chúng tôi không hiểu, vừa kiên định hành quân về phía trước.”</speak>
+	    <show chara="shakesCasualDislikeClose" position="center"/>
+	    <speak chara="_Shakespeare">—— Những truyền thuyết này có thật không?</speak>
+	    <show chara="shakesCasualDislikeClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Này…… nói gì thì nói…… thế cũng phóng đại quá rồi……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Không ăn không uống? Bất giác? Không, không, tôi đảm bảo với cô, người Anh —— Hoàng đế của người Pháp sẽ không bao giờ làm cái trò phù thủy ấy!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Truyền thuyết hoang đường quá. Khi ấy Hoàng đế chỉ lấy đám thuộc hạ cũ chúng tôi làm ví dụ, để cho thấy sức mạnh con người có thể vượt xa bản thân “nhân loại”. Chỉ thế thôi.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……Là sao? Đáng lẽ ông ấy phải lấy chính mình làm ví dụ mới đúng chứ?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Trước khi đổ bộ lên Amsterdam, Hoàng đế đã chia thuốc của ngài cho chúng tôi. Ngài đã đoán chắc mình không phải trường hợp độc nhất vô nhị; vả lại, lúc đó ngài cũng không cần cất giữ số thuốc ấy nữa.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Ngài biết, một khi “bức tường” mở ra thì cũng như chia thứ thuốc ấy cho vô số người. Tuy tôi không biết ngài có được tri thức về “bức tường” bằng cách nào…… có lẽ là trong một di tích nào đó……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">A…… thật muốn quay về lúc tôi chưa phản bội Hoàng đế. Trước đó, mọi chuyện vốn đơn giản và tốt đẹp biết bao.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Có lẽ Hoàng đế chưa hiểu hết kỹ thuật của “nhà tiên tri”. Có lẽ tính toán của Hoàng đế có sai sót. Nhưng sự thật không thể thay đổi là……</speak>
+	    <bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Sau khi “bức tường” mở ra, rất nhiều người vô tội đã chết. Rất nhiều.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Rõ ràng họ đều là thuộc hạ của Hoàng đế. Những thuộc hạ mới, mang “phép rửa tội” khắc trong huyết mạch, mới đây thôi còn vì tin Hoàng đế mà gia nhập với chúng tôi.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……Đến chính Hoàng đế cũng không lường trước được chuyện sẽ thảm khốc đến thế.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualMercyClose" position="center"/>
+	    <speak chara="_Shakespeare">……</speak>
+	    <show chara="shakesCasualMercyClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Về sau nhìn lại, “phép rửa tội” mà “nhà tiên tri” ban cho những người ấy không đủ để họ chịu nổi quá trình lột xác.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Trong số họ đúng là có vài người trụ được như tôi, thậm chí chuyển hóa hoàn hảo như Hoàng đế ——</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— nhưng còn nhiều người hơn thế! Chín phần mười! Nếu không biến thành quái thú như gã điên Ấn Độ thì cũng cháy thành tro ngay khi tắm trong năng lượng!</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">……！</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……Thảm khốc quá.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Phải. Mọi thứ đều rất thảm khốc.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Tuy chưa đến tuổi xuống địa ngục, nhưng tôi nghĩ dưới địa ngục chắc cũng chỉ đến thế là cùng……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Kẻ còn phát ra tiếng, kẻ không phát ra nổi tiếng nào; kẻ khóc than gào thét, kẻ cắn xé đồng loại; kẻ cháy thành tro bụi, kẻ vỡ thành từng mảnh……</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Còn một phần mười sót lại thì lạnh lùng đến mức dửng dưng trước tất cả, coi đó như vết bẩn trên sàn mà lau chùi, cạo bỏ.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— Chỉ vì “phép rửa tội” từ thuở xa xưa đã khắc quá sâu vào linh hồn họ!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……Tôi không chịu nổi tất cả những thứ đó.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Tôi không còn cách nào thuyết phục mình đi theo Hoàng đế nữa.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nỗi sợ đã đè bẹp lòng trung thành của tôi! Chạy trốn thành bản năng duy nhất của tôi! Cảnh tượng nực cười làm sao! Một con rồng!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Phải, thế này thậm chí còn chẳng đáng gọi là “phản bội”.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Tôi chỉ là…… không chịu nổi thảm cảnh ấy.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi đã bỏ chạy! Bertrand trung thành nhất vậy mà lại bỏ chạy! Mà còn dùng chính sức mạnh “Siêu Nhân” mới có được để bỏ chạy như một kẻ hèn nhát!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="center"/>
+	    <speak chara="_Rita">Tôi nghĩ…… đó không phải lỗi của ông.</speak>
+	    <show chara="ritaVestHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Đến hôm nay, chắc chắn Hoàng đế đã dựng nên ở phía trong “bức tường” một “vương quốc Siêu Nhân” tàn khốc chưa từng có, hùng mạnh chưa từng có. Còn Bertrand nhục nhã thì chỉ lang thang vô định bên ngoài “bức tường”.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Bertrand hèn nhát! Hắn chẳng đủ sức làm bất cứ việc gì! Đến truyền lại những điều mình biết —— cũng không làm nổi!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chẳng ai muốn dây vào một con ác long đáng sợ. Chẳng ai dám cùng ác long bàn những chuyện nguy hiểm này.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chín mươi chín phần trăm số người gặp tôi chỉ biết bỏ chạy thoát thân; còn một người còn lại thì định giết tôi để cầu danh lợi.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Đáng hận hơn nữa là mụ phù thủy Ba Tư ăn thịt không nhả xương kia! Mụ giam cầm lão Bertrand, chỉ để vắt kiệt chút năng lượng leo lét như ngọn nến trước gió trong người lão!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……</speak>
+	    <bgm src="noise.mp3" status="start"></bgm>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Hãy để tất cả kết thúc đi, các tiểu thư tôn quý.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Bí mật của Hoàng đế không còn do một kẻ hèn nhát gìn giữ nữa……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……Đã đến lúc giao trách nhiệm cho những người đáng tin hơn như các cô.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nào, các tiểu thư dũng cảm! Trước khi đối đầu với Hoàng đế, sao không giết một tên thuộc hạ đáng hổ thẹn của ngài để khởi động tay chân trước!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Chuẩn tướng Bertrand không thể viễn chinh được nữa…… nhưng Đại tá Bertrand khao khát được chết trong chiến đấu!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— Tới đi! Giết tôi đi! Hãy để tôi chết trong chiến đấu!</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">……Ông! Tự dưng ông nghĩ vớ vẩn gì thế hả! Hoang đường quá!</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">……Xin hãy bình tĩnh, ông Bertrand!</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="durandalClose" position="right"/>
+	    <speak chara="_SwordDurandalQ">E hèm. Tôi thì lại thấy……</speak>
+	    <speak chara="_SwordDurandalQ">……ông ấy muốn chết đến thế thì chúng ta cứ chiều ông ấy vậy?</speak>
+	    <show chara="durandalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Dudu! Cậu nói linh tinh gì đấy!?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="durandalStare" position="right"/>
+	    <speak chara="_SwordDurandalQ">Không, Bianka đại nhân, tôi không nói linh tinh.</speak>
+	    <bgm src="legion.mp3" status="start"></bgm> 
+	    <speak chara="_SwordDurandalQ">Con người các cô rồi ai cũng chết —— và chọn cách chết quả thật cũng rất quan trọng.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="durandalWhite" position="center"/>
+	    <speak chara="_SwordDurandalQ">Chỉ có điều, có một điểm hơi khác với những gì ngài Hèn Nhát tưởng tượng:</speak>
+	    <show chara="durandalOpen" position="center"/>
+	    <speak chara="_SwordDurandalQ">Nếu một người vô cùng khao khát được chết trong một trận chiến vinh quang…… vậy điều người đó thật sự nên thử, là xem con quái vật mang tên “cuộc sống” phải mất bao nhiêu hiệp mới giết nổi mình.</speak>
+	    <show chara="durandalOpen" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">…… “Cuộc sống”?</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="center"/>
+	    <speak chara="_SwordDurandalQ">Đúng, “cuộc sống”. Đó là con quái vật hung dữ nhất trên đời đấy nhé? Chẳng ai thoát nổi móng vuốt của nó; ngay cả anh hùng chân chính cũng chỉ dốc hết sức mà tận hưởng cuộc vật lộn với nó thôi.</speak>
+	    <show chara="durandalOutstretchWhite" position="center"/>
+	    <speak chara="_SwordDurandalQ">Xét thấy hạng lão tướng như ông thường khá là cứng đầu cứng cổ……</speak>
+	    <show chara="durandalSquint" position="center"/>
+	    <speak chara="_SwordDurandalQ">nên bây giờ tôi sẽ bắt đầu chửi. E hèm.</speak>
+	    <show chara="durandalDeadfish" position="center"/>
+	    <speak chara="_SwordDurandalQ">Cái lão lẩm cẩm này! Cái đồ già mãi không chết! Cái đồ bỏ đi vô tích sự!</speak>
+	    <show chara="durandalSquint" position="center"/>
+	    <speak chara="_SwordDurandalQ">Người chiến sĩ vừa hát vang “Hành khúc xuất quân” trước mặt các tiểu thư biến đâu mất rồi?</speak>
+	    <show chara="durandalStare" position="center"/>
+	    <speak chara="_SwordDurandalQ">“Cuộc sống” còn đang chờ ông ra đòn tiếp kia kìa, trên đời còn khối việc cần ông làm kia kìa! Cái đồ ——</speak>
+	    <hide position="center"></hide>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">—— Đúng, đúng thế!</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOutstretchStare" position="right"/>
+	    <speak chara="_SwordDurandalQ">(Khoan đã, Bianka đại nhân, tôi còn chưa chửi ——)</speak>
+	    <show chara="durandalOutstretchStare" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">(Cậu im đi! Giờ nghe tôi! Không thì tôi đem cậu cho dân làng mượn đi đào mỏ bây giờ!)</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <show chara="biankaDressNormalClose" position="center"/>
+	    <speak chara="_Bianka">Tướng quân Bertrand. Đúng là sắp tới chúng tôi định đối đầu trực diện với “Hoàng đế” của ông ——</speak>
+	    <show chara="biankaDressSmileClose" position="center"/>
+	    <speak chara="_Bianka">—— nhưng tôi cũng biết ông không làm được chuyện đó. Không sao cả! Thật ra ông có thể làm một việc khác, vừa khéo luôn!</speak>
+	    <show chara="biankaDressSmileClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……？</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="center"/>
+	    <speak chara="_Bianka">Ông nhìn xung quanh mình đi. Cái đất nước méo mó, khó hiểu, chỉ biết sùng bái “Siêu Nhân” này. Nó cũng đáng lo chẳng kém gì đám láng giềng mê tín của họ.</speak>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">Nếu tất cả chúng ta cứ thế “phủi tay ra đi” —— thì họ biết đi đâu về đâu?</speak>
+	    <show chara="biankaDressShoutClose" position="center"/>
+	    <speak chara="_Bianka">Tướng quân Bertrand, xin ông hãy giúp vùng đất này! Hãy dẫn dắt họ thoát khỏi đường mê, trở lại đường ngay, với tư cách một “Siêu Nhân” đích thực!</speak>
+	    <show chara="biankaDressScreamClose" position="center"/>
+	    <speak chara="_Bianka">Ông hợp với công việc này hơn cả “Hoàng đế” lẫn “phù thủy Ba Tư”! Vì ông có một trái tim nhân hậu! Điều đó quan trọng hơn tất cả!</speak>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <shake position="center" time="250"></shake>	
+	    <speak chara="_Bianka">Lòng tốt của ông đến thời gian cũng không mài mòn nổi —— vậy nên, xin đừng lãng phí nó!</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……</speak>
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="center"/>
+	    <speak chara="_Shakespeare">Nói hay lắm, Valkyrie.</speak>
+	    <show chara="shakesCasualConfidentClose" position="center"/>
+	    <speak chara="_Shakespeare">Ngài Rồng, người dân ở đây sẽ không ghét ông, họ chỉ sùng bái ông thôi —— tôi tin từ nay ông sẽ thấy rất dễ chịu.</speak>
+	    <show chara="shakesCasualConfidentClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">……Nhưng Bertrand trung thành nhất kia lại phản bội Hoàng đế một cách lố bịch!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoQuestionClose" position="center"/>
+	    <speak chara="_Champollion">Thế thì có sao? “Hoàng đế” của ông chẳng lẽ chưa từng phản bội người khác?</speak>
+	    <show chara="champoColdClose" position="center"/>
+	    <speak chara="_Champollion">Ông ta muốn xâm lược, muốn dựng đế quốc —— những người chết vì chuyện đó, dù có hết lòng hết dạ ủng hộ ông ta, chẳng lẽ có thể coi là “hy sinh vẻ vang” sao?</speak>
+	    <show chara="champoQuestionClose" position="center"/>
+	    <speak chara="_Champollion">Là một “Hoàng đế”, ông ta đã phản bội bao nhiêu người? Ông ta có thật sự bận tâm việc ông “phản bội” mình hay không?</speak>
+	    <show chara="champoQuestionClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Chuyện này……</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Thôi được, quả thật Hoàng đế sẽ chẳng bận tâm. Ngài chưa bao giờ để ý xem một người cụ thể nào đó có phản bội mình hay không.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Các cô thắng rồi! Tôi thừa nhận mình chỉ là một thằng ngốc không bước ra nổi tình cảnh khốn quẫn của chính mình!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— A! Lũ rong rêu và giun dẹp chết tiệt!</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nhìn cái đầu này của tôi xem, vừa rồi toàn nghĩ vớ vẩn những gì thế không biết!?</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="center"/>
+	    <speak chara="_Shakespeare">Ha ha, có sao đâu?</speak>
+	    <show chara="shakesCasualConfidentClose" position="center"/>
+	    <speak chara="_Shakespeare">Người ta vẫn bảo người có tuổi lại càng cần được người khác khuyên giải —— chính là trường hợp này đây nhỉ?</speak>
+	    <show chara="shakesCasualLaughClose" position="center"/>
+	    <speak chara="_Shakespeare">Không sao đâu, mọi người cùng nhau vui vẻ một trận, quên sạch sành sanh mấy chuyện tệ hại đi là được!</speak>
+	    <show chara="shakesCasualNormalClose" position="center"/>
+	    <speak chara="_Shakespeare">Đi nào, tôi giới thiệu ông với dân chúng ở đây ngay bây giờ, thấy sao?</speak>
+	    <goto goto="50" clockwise="1"/>
+    </scene>
+    <scene id="50" background="hallOfPriestChichenItza.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Rita.</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Sao vậy, Bianka đại nhân? Ngài có tâm sự gì ạ?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">……Chúng ta thuận nước đẩy thuyền thế này, liệu có hơi có lỗi với người ta không? Tự dưng đẩy một việc trách nhiệm nặng nề như vậy cho một ông lão?</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Phụt, Bianka đại nhân đúng là tốt bụng thật.</speak>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">—— Với một ý tưởng nảy ra lúc cấp bách thì chẳng còn phương án nào hay hơn nữa đâu.</speak>
+	    <show chara="ritaVestNaughtyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Thật không?</speak>
+	    <show chara="biankaDressSmileClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Ít nhất thì công việc mới này không dính dáng gì xấu đến những chuyện ông ấy từng trải qua, lại còn giúp ông ấy tìm lại giá trị tồn tại của mình.</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Suy cho cùng, chẳng có gì giúp người ta điều dưỡng cả thân lẫn tâm tốt hơn một công việc tử tế, phải không ạ?</speak>
+	    <goto goto="60" clockwise="1"/>
+    </scene>
+    <scene id="60" background="ballcourtFar.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+	    <show chara="shakesCasualConfidentClose" position="center"/>
+	    <speak chara="_Shakespeare">……Tóm lại, để ăn mừng Siêu Nhân cổ xưa nhất, “Tướng quân Rồng” Bertrand trở về với mặt đất ——</speak>
+	    <show chara="shakesCasualLaughClose" position="center"/>
+	    <speak chara="_Shakespeare">—— chúng ta hãy tổ chức một giải bóng thật hoành tráng! Đại chiến Đỏ - Xanh! Ai cũng được đăng ký tham gia!</speak>
+	    <hide position="center"></hide>
+	    <show chara="vilagerSmileClose" position="left"/>
+	    <speak chara="_citizenChichenItzaMan">Muôn năm! Nacom đại nhân muôn năm!</speak>
+	    <show chara="vilagerSmileClose" position="left" opacity="0.8"/>
+	    <show chara="vilagerWomanSmileClose" position="right"/>
+	    <speak chara="_citizenChichenItzaWoman">Trời tối thì thắp đuốc lên, cho bọn trẻ đón kỷ nguyên mới ngay trên sân bóng!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Mới ra muộn một chút mà có chuyện gì thế này? Ồn ào quá thể.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ôi chao, vừa rồi cô cũng nghe thấy mà? Để gây thanh thế cho “Tướng quân Rồng”, thuyền trưởng đang cổ động tất cả mọi người trong thành đi đấu bóng đấy!</speak>
+	    <show chara="durandalOutstretchOpen" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Đấu bóng? Bóng đá thì tôi biết chơi, nhưng “bóng” ở đây rốt cuộc là môn gì?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion" remark="next">Bóng nghi lễ Trung Mỹ. Theo tài liệu của Đại Thư viện, đó là môn thể thao được ưa chuộng nhất vùng này.</speak>
+			<remark post="U2FsdGVkX18XlOZKtpb4YulAHtLS">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Bóng nghi lễ” (tiếng Maya: pitz; tiếng Nahuatl: ōllamalīztli) là môn bóng bắt nguồn từ Trung Mỹ, có lịch sử hơn ba nghìn năm. Vì lịch sử quá lâu đời, luật chơi chi tiết của nó thay đổi theo thời gian và địa điểm. Nói chung, đây là môn thi đấu đối kháng giữa hai người hoặc hai đội.</p>
+				<p class="article-text">Thời cổ đại, môn bóng này mang ý nghĩa tôn giáo. Bản thân quả bóng tượng trưng cho mặt trời, và trận đấu chính thức thường được xem là cuộc chiến giữa thần linh trên trời với chúa tể thế giới ngầm. Cuối trận (trong các trận chính thức), thủ lĩnh bên thua sẽ bị chặt đầu hoặc moi tim làm vật tế sống, hộp sọ của người đó sẽ làm lõi cho quả bóng mới (bóng thời ấy đều là bóng cao su đặc).</p>
+			</remark>
+	    <show chara="champoSweatyClose" position="right"/>
+	    <speak chara="_Champollion">Nói đơn giản thì hai đội thay phiên nhau đánh bóng, giữ cho bóng không ra ngoài biên —— nhưng chỉ được đánh bằng khuỷu tay, đầu gối hoặc hông mông.</speak>
+	    <show chara="champoSweatyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Ờ…… môn thể thao quái dị thật……</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion">À, còn một luật bổ sung: đội nào đưa được bóng qua vòng đá của đối phương thì thắng luôn cả trận.</speak>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion">Khi đó, số điểm nhỏ tính theo số lần bóng ra biên hay số lần phạm lỗi trước đó đều thành vô nghĩa.</speak>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion">—— Tất nhiên, ghi điểm kiểu này cực kỳ, cực kỳ khó.</speak>
+	    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">……Ồ? Nhất kích tất sát à? Nghe cũng kích thích đấy chứ.</speak>
+	    <goto goto="70" change="#000000"/>
+    </scene>
+    <scene id="70" background="ballcourtClose.jpg">
+	    <bgm src="11_29_lab.mp3" status="continue"></bgm>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">A, tiến sĩ thám tử —— vòng đá cô nói là cái trên tường kia phải không?</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="right"/>
+	    <speak chara="_Champollion">Đúng, chính là nó.</speak>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion">Như cô thấy đấy, vòng đá treo tít trên đỉnh tường, mà lòng vòng cũng chẳng rộng hơn quả bóng bao nhiêu.</speak>
+	    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Hừ hừ, với Valkyrie thì không có gì là không thể!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Tôi phải ra chỗ thuyền trưởng đăng ký đây! Nhất kích tất sát trong truyền thuyết —— mọi người cứ mở to mắt ra mà xem!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Phụt. Nếu vậy thì để tôi làm đối thủ của Bianka đại nhân nhé.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Ô hô? Rita, quả nhiên chị vẫn muốn phân cao thấp với tôi chứ gì?</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Ừm ừm, thế mới giống một Valkyrie thực thụ chứ! Được lắm, được lắm, rất tốt! Đáng khen!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Không ạ, Bianka đại nhân…… Tôi chỉ lo nếu không có một Valkyrie khác làm đối thủ của ngài thì trận đấu có khi sẽ nghiêng hẳn về một bên……</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Gì chứ, mất cả hứng.</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Mà nói vậy thôi —— vào sân rồi chị cũng sẽ không nương tay đâu nhỉ? Phụ tá Rita?</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Tất nhiên rồi. Tôi sẽ cố không làm Bianka đại nhân thất vọng.</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Không sao, thế là đủ rồi.</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Đi, mình mau đi đăng ký thôi!</speak>
+	    <goto goto="80" clockwise="1"/>
+    </scene>
+    <scene id="80" background="CG17-1.jpg">
+	    <bgm src="bigTask.mp3" status="start"></bgm>
+	    <speak chara="_Shakespeare">Vậy thì, tiếp theo là hiệp đặc biệt được bổ sung vào phút chót của Đại chiến Đỏ - Xanh!</speak>
+	    <speak chara="_citizenChichenItzaFan">Ồ ồ ồ ồ ồ ồ ồ!</speak>
+	    <speak chara="_Shakespeare">Đội đại diện đặc biệt của phe Đỏ —— “Nhất Kích Tất Sát”!</speak>
+	    <speak chara="_Shakespeare">Đội trưởng: Valkyrie, Bianka Ataegina!</speak>
+	    <speak chara="_citizenChichenItzaFan">Bianka đại nhân! Bọn tôi đặt hết cửa cô rồi! Cố lên!!</speak>
+	    <speak chara="_Shakespeare">Đội đại diện đặc biệt của phe Xanh —— “Xin Tuân Lệnh Tuyệt Đối Không Nương Tay Nên Lơ Là Là Thua Đấy Nhé Bianka Đại Nhân”!</speak>
+	    <speak chara="_Shakespeare">Đội trưởng: Valkyrie, Rita Rossweisse!</speak>
+	    <speak chara="_citizenChichenItzaFan">Rita đại nhân muôn năm! Cho lũ con bạc bên kia thua sạch cửa sạch nhà đi!</speak>
+	    <speak chara="_Shakespeare">Ừm ừm, xem ra mọi người nhiệt tình lắm! Chắc các tuyển thủ cũng ngứa ngáy tay chân lắm rồi nhỉ?</speak>
+	    <speak chara="_Shakespeare">Vậy, tôi xin tuyên bố ——</speak>
+	    <speak chara="_Shakespeare">—— Bóng lăn!</speak>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="ballcourtClose.jpg">
+	    <bgm src="bigTask.mp3" status="continue"></bgm>
+	    <speak chara="_Shakespeare">Ồ ồ ồ, vừa giao bóng xong, hai bên đã lập tức giáp lá cà!</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="CG17-2.jpg">
+	    <bgm src="bigTask.mp3" status="continue"></bgm>
+	    <speak chara="_Shakespeare">Oa! Đẹp mắt quá! Bianka dùng khuỷu tay đánh một quả bật tường bên phần sân đối phương, nhưng Rita tùy cơ ứng biến, đội bóng vào khoảng trống phía sau!</speak>
+	    <speak chara="_Shakespeare">Đội Đỏ cứu bóng thất bại, đội Xanh ghi điểm! 1 - 0!</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="ballcourtClose.jpg">
+	    <bgm src="bigTask.mp3" status="continue"></bgm>
+	    <speak chara="_Shakespeare">Trời ơi! Đội Đỏ đáp trả ngay tức khắc! Bianka quét một quả bóng nhắm thẳng người đối thủ, ăn điểm trực tiếp từ pha trả giao bóng! 1 - 1!</speak>
+	    <speak chara="_Shakespeare">Trận đấu giờ có vẻ đã rơi vào thế giằng co…… Một lúc rồi chưa bên nào ghi được điểm……</speak>
+	    <speak chara="_Shakespeare">Ơ? Lỗi rồi? Bianka mắc lỗi rồi! Dùng sức quá đà, cô ấy đánh bóng bay thẳng lên khán đài! 1 - 2, đội Xanh lại vượt lên dẫn trước!</speak>
+	    <speak chara="_Shakespeare">Ôi chao! Đội Đỏ liên tiếp mắc lỗi!</speak>
+	    <speak chara="_Shakespeare">Có vẻ bị ảnh hưởng bởi cú lỗi vừa rồi, hậu vệ đội Đỏ đỡ bóng không vững, đệm bóng ra luôn ngoài vạch cuối sân nhà! 1 - 3!</speak>
+	    <speak chara="_Shakespeare">Đội Đỏ không chịu kém cạnh, liên tục chuyền bóng lên phía trước —— họ định đưa thẳng bóng vào vòng đá chăng?</speak>
+	    <speak chara="_Shakespeare">A! Đội Xanh bất ngờ lại đánh bóng về phần sân sau của đội Đỏ! Một pha cứu bóng rất chật vật…… Chạm bóng sai vị trí! Đội Đỏ phạm lỗi! 1 - 4!</speak>
+	    <speak chara="_Shakespeare">Tỷ số hiện giờ là 4 - 1 nghiêng về đội Xanh! Thêm một điểm nữa là họ thắng trận! Mọi áp lực dồn cả lên vai đội Đỏ!</speak>
+	    <speak chara="_Shakespeare">Các thành viên đội Đỏ hình như đang ra hiệu gì đó với nhau…… Giao bóng! Đội Đỏ dốc toàn lực dâng lên, quyết một phen sống mái! Đội Xanh bình tĩnh ứng phó, đội hình không hề rối loạn ——</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="CG17-3.jpg">
+	    <bgm src="bigTask.mp3" status="continue"></bgm>
+	    <speak chara="_Shakespeare">Oa! Trời ơi! Chuyện gì vừa xảy ra vậy?! Tiên giáng trần!</speak>
+	    <speak chara="_Shakespeare">Bianka thừa lúc toàn đội dâng lên đã dạt sang cánh, tung người dùng đầu gối vô-lê ngay trên không! Bóng bay gọn qua vòng đá!</speak>
+	    <goto goto="130" change="0"/>
+    </scene>
+    <scene id="130" background="ballcourtClose.jpg">
+	    <bgm src="bigTask.mp3" status="continue"></bgm>	    
+	    <speak chara="_Shakespeare">Bóng đã qua vòng đá! Đội Đỏ lội ngược dòng kết liễu trận đấu ngay trong thế bất lợi 1 - 4!</speak>
+	    <speak chara="_Shakespeare">Đội Đỏ thắng! Đội Đỏ thắng! Đúng như tên đội mình, họ đã “nhất kích tất sát”!</speak>
+	    <speak chara="_Shakespeare">Chúc mừng họ! Chúc mừng Bianka! Đây là bàn thắng đẹp nhất từ đầu ngày đến giờ!</speak>
+	    <speak chara="_Shakespeare">Hiệp đặc biệt của Đại chiến Đỏ - Xanh, phe Đỏ có thêm một điểm trên bảng tổng tỷ số! Tổng tỷ số hai bên là 14 - 12, phe Đỏ tiếp tục dẫn trước!</speak>
+	    <goto goto="140" clockwise="1"/>
+    </scene>
+    <scene id="140" background="ballcourtFar.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Rita, đúng là một trận đấu hay! Bên tôi suýt nữa thì thua rồi!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Vâng, cú đánh ấy thật sự quá kinh ngạc.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Khán giả cũng nhiệt tình ghê! Không khí tuyệt thật!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Đúng vậy…… Chuyện này thật khó hiểu……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Chẳng phải họ vừa mới mất đi vị quân chủ cũ sao? Vậy mà quay đi quay lại đã ăn mừng tưng bừng trên sân bóng! Lẽ nào lòng thành kính trước đây của họ chỉ là cái vỏ bề ngoài?</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">—— Đây chắc là cái gọi là “khác biệt văn hóa” chăng? Với lại, nói thật, tôi khá ghen tị với họ.</speak>
+	    <show chara="champoSmileClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Ghen tị?</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="center"/>
+	    <speak chara="_Champollion">Đúng thế. Với họ, kẻ cai trị chẳng qua chỉ là một vật tổ —— ngày thường sống thế nào thì vẫn cứ sống thế ấy, tâm trạng không bị những thứ cao vời vợi kia ảnh hưởng.</speak>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">Thế chẳng phải rất tuyệt sao? Điều đó cho thấy kẻ cai trị rất ít khi can thiệp vào đời sống hằng ngày của họ.</speak>
+	    <show chara="champoSweatyClose" position="center"/>
+	    <speak chara="_Champollion">Ta khoan bàn người Ba Tư kia ở những mặt khác ra sao —— chỉ xét riêng mặt này, phải thừa nhận cô ta là một quân chủ tốt hiếm có.</speak>
+	    <show chara="champoNormalClose" position="center"/>
+	    <speak chara="_Champollion">Người dân ở đây biết tôn kính chế độ, chứ không chỉ tôn kính người cai trị —— dù chế độ của họ rất có vấn đề, nhưng vậy vẫn hơn là có chế độ mà chẳng ai tin.</speak>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">—— Vậy nên, tuy “đại tư tế” đã đổi thành “Tướng quân Rồng”, những điều thật sự tốt đẹp trong xã hội này cũng sẽ không “người mất thì việc tan”.</speak>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">À phải, tạm gác những khác biệt về giới luật sang một bên —— ông có thật sự bận tâm tên của Thượng Đế bắt đầu bằng chữ J hay chữ A không?</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chuyện này……</speak>
+	    <show chara="champoSmileClose" position="center"/>
+	    <speak chara="_Champollion">Hãy suy nghĩ kỹ xem nhé, “Tướng quân Rồng” của chúng ta.</speak>
+	    <end post="U2FsdGVkX19GiBRUa512FcBs35kF"/>
+    </scene>
+  </story>
+</data>

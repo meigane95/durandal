@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="seaWaveIslandNoName.jpg">
+			<bgm src="seaAndSky.mp3" status="start"></bgm>
+ 			<text>Biển cả có ma lực.</text>
+ 			<text>Ở nơi đây, dù là ồn ào náo động đến đâu cũng chỉ thoáng qua trong chớp mắt ——</text>
+ 			<text>Thứ duy nhất vĩnh hằng bất biến là nỗi cô độc có thể nuốt chửng tất cả, nằm giữa sóng nước và bọt biển.</text>
+			<text article="1">&lt;p class="article-text">Chiếc tàu ngầm bí ẩn rẽ sóng vọt lên, sau khi dội cho ba người một già hai trẻ trên thuyền sậy ướt sũng từ đầu đến chân, lúc này đang lặng lẽ nổi trên mặt biển.&lt;/p> &lt;p class="article-text">Dưới vòm trời, chỉ còn con quái vật “Leviathan” đáng thương đang rên rỉ hấp hối.&lt;/p></text>			
+ 			<speak chara="_Rita">Ngài không sao chứ, Bianka đại nhân?</speak> 			
+ 			<speak chara="_Bianka">T-tất nhiên. Có ai mà chưa từng ướt như chuột lột đâu.</speak>
+ 			<speak chara="_Bianka">—— Ưm, cảm ơn chị vì cái khăn.</speak>
+ 			<goto goto="15" change="0"/>	
+	  </scene>
+	  <scene id="15" background="seaWaveIslandNoNameRS.jpg"> 			
+ 			<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<show chara="cervantesShoutClose-up" position="center"/> 	 			
+ 			<speak chara="_Miguel">Trời đất ơi! Thứ, thứ này……</speak> 
+ 			<show chara="biancaSeriousClose-up" position="center"/> 		
+ 			<speak chara="_Bianka">Sao thế? Ông biết gì à, ông Miguel?</speak>
+ 			<show chara="cervantesSeriousClose-up" position="center"/>	
+ 			<speak chara="_Miguel">……Không. Nói thẳng ra, cả đời ta chưa từng thấy thứ gì như vậy.</speak> 			
+ 			<speak chara="_Miguel">Toàn thân bằng kim loại, rạch bụng “Leviathan” như xé giấy, lại còn chui từ dưới nước lên nữa ——</speak>
+ 			<show chara="cervantesShoutClose-up" position="center"/> 		
+ 			<speak chara="_Miguel">—— Tàu thuyền ở thời bốn trăm năm sau của các cháu đều lợi hại thế này sao?</speak> 
+ 			<show chara="biancaSighClose-up" position="center"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biancaSneerClose-up" position="center"/> 			
+ 			<speak chara="_Bianka">Ông ơi, ông đúng là “chuyện bé xé ra to” rồi.</speak> 			
+ 			<speak chara="_Bianka">Ông biết không —— chỉ riêng tàu vận tải “Hestia” của bọn cháu thôi cũng mạnh gấp vạn lần cái thùng sắt gỉ trước mặt này!</speak>
+ 			<show chara="rita17SquintClose-up" position="center"/> 			
+ 			<speak chara="_Rita">……Tuy là chúng tôi không có cách nào lái bất kỳ chiến hạm nào trong số đó vào thế giới này.</speak>				 					
+ 			<goto goto="20" change="0"/>	
+	  </scene>
+	  <scene id="20" background="CG2-1-1.jpg">
+ 			<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Không sao đâu ông! Dù bọn họ đến với ý đồ xấu, chúng ta cũng có thừa cách đối phó!</speak>
+	  	<goto goto="30" change="0"/>	
+	  </scene>
+	  <scene id="30" background="CG2-1-2.jpg">
+	  	<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">(Ơ? Thanh năng lượng của thánh di vật…… lại chẳng hồi phục chút nào?)</speak>
+	  	<goto goto="40" change="0"/>	
+	  </scene>
+	  <scene id="40" background="seaWaveIslandNoNameRS.jpg">
+	  	<bgm src="noise.mp3" status="start"></bgm>
+	  	<show chara="rita17NormalClose-up" position="center"/>
+ 			<speak chara="_Rita">Nhìn kìa! Có người từ trong tàu ngầm đi ra!</speak>
+ 			<show chara="cervantesGazeClose-up" position="center"/>
+ 			<speak chara="_Miguel">……Họ kéo cờ lên rồi?</speak>
+ 			<show chara="cervantesShoutClose-up" position="center"/> 	
+ 			<speak chara="_Miguel">Đ-đó là ——</speak> 			
+	  	<goto goto="50" change="0"/>	
+	  </scene>
+	  <scene id="50" background="CG2-2.jpg">
+	  	<bgm src="noise.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">……Cờ hải tặc?</speak>
+	  	<goto goto="60" clockwise="1"/>	
+	  </scene>	
+	  <scene id="60" background="seaWaveIslandNoName.jpg">
+	  	<bgm src="theme.mp3" status="start"></bgm>
+ 			<text>Con quái vật thép treo cờ hải tặc thả xuống bốn chiếc xuồng nhỏ.</text>
+ 			<text>Ba chiếc vây quanh xác “Leviathan”, có vẻ đang tiến hành công việc cắt xẻ gì đó;</text>
+ 			<text>Chiếc còn lại thì chạy thẳng về phía thuyền sậy của ba người.</text>
+ 			<text>Nếu có điều gì khiến họ cảm thấy những kẻ đang tới không phải hải tặc “bình thường” ——</text>
+ 			<text>—— thì đó là cậu thiếu niên dẫn đầu phía bên kia, trông cậu ta căng thẳng cứ như chính mình mới là người gặp phải hải tặc.</text>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_WattNoName">Ch-chào mọi người.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">……Chào cậu.</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_WattNoName">Ch-chuyện là……</speak>
+ 			<speak chara="_WattNoName">Vô cùng xin lỗi……</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Hả?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_WattNoName">Th-thì là……</speak>
+ 			<speak chara="_WattNoName">Hình như bọn tôi đã cướp mất con mồi của mọi người……</speak> 
+ 			<show chara="wattShyClose" position="left"/>			
+ 			<speak chara="_WattNoName">……Thật sự rất xin lỗi.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<speak chara="_Bianka">Vậy là cậu cất công đến đây chỉ để xin lỗi bọn tôi thôi à? Thuyền trưởng nhí?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_WattNoName">A —— không không không, tôi không phải thuyền trưởng.</speak>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_WattNoName">……</speak> 			
+ 			<speak chara="_WattNoName">Thôi, hay là chị giải thích đi, chị Lalla.</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSighClose" position="right"/>
+ 			<speak chara="_Lalla">Haiz……</speak>
+ 			<speak chara="_Lalla">……Em trai à, mấy chuyện thế này em đúng là vô dụng thật đấy.</speak>
+			<hide position="left"></hide>
+			<hide position="right"></hide> 		
+ 			<show chara="lallaNormalClose" position="center"/>
+ 			<speak chara="_Lalla">Thưa các vị, chúng tôi là thủy thủ của thiết giáp hạm lưỡng cư “Caledonia”.</speak> 			
+ 			<speak chara="_Lalla">Tôi là thủy thủ trưởng Lalla, còn cậu ấy là thợ máy Jimmy —— như các vị thấy, đều là hải tặc cả.</speak>
+ 			<show chara="lallaSmileClose" position="center"/>
+ 			<speak chara="_Lalla">Thế nên, dù rất xin lỗi vì đã cướp con mồi của các vị, nhưng con vật khổng lồ kia chúng tôi xin nhận nhé. Để đền bù ——</speak> 			
+ 			<speak chara="_Lalla">Thuyền trưởng nhà chúng tôi muốn mời các vị tham quan tàu “Caledonia”……</speak>
+ 			<speak chara="_Lalla">……Không biết ý các vị thế nào?</speak>
+	  	<goto goto="70" clockwise="1"/>	
+	  </scene>	
+	  <scene id="70" background="submarinePipe.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+	  	<text>……</text>
+ 			<text>Bóng đèn sợi đốt vàng vọt, lớp sơn phai màu, những con ốc hoen gỉ, dây cáp bọc cao su đã cũ nhưng được bảo dưỡng khá tốt.</text>
+	  	<goto goto="80" change="0"/>	
+	  </scene>
+	  <scene id="80" background="submarineEngine.jpg">
+			<bgm src="legion.mp3" status="continue"></bgm>
+			<text>Với Bianka Ataegina và Rita Rossweisse, tàu “Caledonia” là một viên nang thời gian khổng lồ ——</text>
+			<text>—— khiến người đứng bên trong ngỡ như mình đã bước vào “thời đại điện khí” dưới ngòi bút Jules Verne.</text>
+	  	<goto goto="90" change="0"/>	
+	  </scene>
+	  <scene id="90" background="submarineCorridor.jpg">
+	  	<bgm src="legion.mp3" status="continue"></bgm>
+	  	<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">Thiết kế cơ khí cuối thế kỷ 19, đầu thế kỷ 20……</speak>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">……Các người kiếm đâu ra chiếc “thiết giáp hạm lưỡng cư” này vậy?</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSighClose" position="right"/>
+ 			<speak chara="_Lalla">Cô…… đang hỏi tôi sao?</speak>
+ 			<show chara="lallaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Chứ còn ai vào đây nữa. Thợ máy của các người nói còn không nên câu, tôi hỏi cậu ta làm gì?</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSmileClose" position="right"/>
+ 			<speak chara="_Lalla">Phụt…… Thật ra Jimmy hay chuyện lắm đấy —— chỉ là cậu ấy chưa quen các vị thôi, đúng không?</speak>
+ 			<show chara="wattShyClose" position="right"/>
+ 			<speak chara="_Watt">Ưm…… ừm. Ch-chắc vậy.</speak>
+ 			<show chara="wattShyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……Vậy rốt cuộc các người kiếm chiếc tàu ngầm này ở đâu ra?</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Nhìn cách ăn mặc thì các người thật sự chẳng giống người thế kỷ 20 chút nào?!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaNormalClose" position="right"/>	
+ 			<speak chara="_Lalla">Đúng là không phải.</speak>
+ 			<show chara="lallaSighClose" position="right"/>		
+ 			<speak chara="_Lalla">Có điều, các vị cũng không cần sốt ruột thế đâu ——</speak>
+ 			<show chara="lallaSmileClose" position="right"/>
+ 			<speak chara="_Lalla">Lát nữa thuyền trưởng sẽ đích thân giải đáp thắc mắc của các vị —— tôi không cần phải nói leo ở đây làm gì.</speak>
+ 			<show chara="lallaSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSmileClose" position="right"/>
+ 			<speak chara="_Lalla">Đi thôi, thuyền trưởng đang chờ chúng ta trên đài chỉ huy rồi.</speak>
+ 			<bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+	  	<goto goto="100" clockwise="1"/>	
+	  </scene>
+	  <scene id="100" background="CG2-3.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="continue"></bgm>
+ 			<speak chara="_ShakespeareNoName">Hỡi các vị đến từ thế kỷ 20…… không, có lẽ là thế kỷ 21 ——</speak>
+ 			<speak chara="_ShakespeareNoName">Chào mừng đến với tàu “Caledonia”!</speak>
+ 			<speak chara="_ShakespeareNoName">Thuyền trưởng “Barbarossa”, thay mặt toàn thể thủy thủ đoàn, xin gửi lời chào đến các vị!</speak>
+	  	<goto goto="110" change="0"/>	
+	  </scene>
+	  <scene id="110" background="submarineCabinBlur.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="continue"></bgm>
+	  	<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">Chậc. Rõ ràng là một đám hải tặc mà lại làm bộ làm tịch như diễn viên.</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_ShakespeareBarbarossa">“King's Men” xin cảm ơn lời khen của cô.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">……？</speak>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">……Đoàn kịch “King's Men”? Của Shakespeare đó sao?</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_ShakespeareBarbarossa">Chính xác.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_ShakespeareBarbarossa">Còn tại hạ, người thủ vai thuyền trưởng hải tặc “Barbarossa” ——</speak> 			
+ 			<speak chara="_ShakespeareBarbarossa">—— chính là “William Shakespeare” bằng xương bằng thịt.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">……？！</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ưm. Nếu cô không thích vở này, tôi cũng có thể đóng vai “thuyền trưởng Nemo”.</speak>
+ 			<show chara="shakesDisgustedClose" position="right"/>
+ 			<speak chara="_Shakespeare">Dù là…… tôi chẳng biết gì về sự tích của vị thuyền trưởng này, chỉ nhặt được một con tàu nát mà ông ta bỏ lại thôi.</speak>
+ 			<show chara="shakesDisgustedClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">Nhặt được?</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">Đúng thế.</speak>
+ 			<show chara="shakesQuestionClose" position="right"/>
+ 			<speak chara="_Shakespeare">Một buổi sáng trời trong gió nhẹ, vị trưởng đoàn đang đứng trước biển luyện thanh ——</speak>
+			<speak chara="_Shakespeare">bỗng thấy một con quái vật thép, “rầm” một tiếng, vọt ra từ xoáy nước vực sâu ——</speak>
+			<show chara="shakesDisgustedClose" position="right"/>
+			<speak chara="_Shakespeare">Bên trong chẳng có lấy một bóng người, đến nhật ký hải trình cũng rách nát, mất trang.</speak>
+ 			<speak chara="_Shakespeare">……Với tôi, “thuyền trưởng Nemo” và tàu “Nautilus” của ông ta là một câu chuyện kỳ quặc không đầu không đuôi như vậy đấy.</speak>
+ 			<show chara="shakesDisgustedClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……Cô đang đùa đấy à?</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Đùa?</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">A, phải rồi, đây đúng là một trò đùa không lớn không nhỏ trong vở kịch mang tên “số phận”.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Nhưng cô phải thừa nhận —— lật đổ trật tự, thay đổi số phận, thay trời hành đạo —— tất cả những chuyện đó quả thật rất thú vị.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……Trong cái dị giới trông chẳng có chút trật tự nào này ấy hả?</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ưm, xem ra cô rất coi trọng trật tự nhỉ, cô “kỵ sĩ” vô danh.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">……Vậy sao chúng ta không giữ đúng lễ nghi, tự giới thiệu trước một chút nhỉ?</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">……Hả?</speak>
+ 			<speak chara="_Bianka">(Làm thế nào mà cô ta nhảy thẳng từ chủ đề vừa rồi sang tự giới thiệu được vậy?)</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Tôi là Marian William Shakespeare, thuyền trưởng tàu “Caledonia”, đến từ nước Anh thế kỷ 16.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Nếu thấy cái tên “Marian” ngốc quá, các vị cũng có thể gọi thẳng tôi là “William” hoặc “Shakespeare”. Sao cũng được.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">(Thế kỷ 16, tức là sau năm 1500…… Ơ?)</speak>
+ 			<show chara="lallaSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Vị này là Lalla Sayyida al-Hurra, thủy thủ trưởng, đến từ Maroc cùng thời với tôi.</speak>
+ 			<show chara="wattShyClose" position="left" opacity="0.8"/>
+ 			<speak chara="_Shakespeare" remark="next">Còn đây là James “Jimmy” Watt, thợ máy, đến từ Scotland thế kỷ 18. Cái tên “Caledonia” là do cậu ấy đặt giúp chúng tôi ——</speak>
+			<remark post="U2FsdGVkX1+ddeoBsDMLAmG62QhQ">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Caledonia là địa danh tiếng Latin thời La Mã cổ đại, tức vùng Scotland ngày nay.</p>
+			</remark>	 			
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">(……James Watt? Cái ông máy hơi nước ấy hả? Sao trông còn nhỏ tuổi hơn cả mình?)</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">—— Tuy cứ gọi là “Nautilus” như cũ cũng hay, nhưng các thủy thủ nhất trí rằng chúng tôi phải tôn trọng công lao tu sửa cả con tàu của cậu thiếu niên Scotland này.</speak>
+ 			<show chara="shakesConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">……Này nhé, rõ ràng lúc đó là chính cô muốn đổi tên mà?</speak>
+ 			<speak chara="_Watt">Với lại, tôi thật sự cũng có làm được gì to tát đâu. Chỉ là cứ theo bản vẽ mà làm thôi.</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="right"/>
+ 			<speak chara="_Shakespeare">……</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">A, phải rồi.</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<show chara="ironWhiteClose" position="left" opacity="0.8"/>
+ 			<speak chara="_Shakespeare">Vị này là “Người Mặt Sắt”, đại phó.</speak>
+ 			<show chara="ironWhiteClose" position="left"/>
+ 			<speak chara="_Ironface">……Mong được giúp đỡ.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<show chara="ironWhiteClose" position="left" opacity="0.8"/>
+ 			<speak chara="_Shakespeare">Chúng tôi tôn trọng mong muốn giấu tên của cô ấy, nên mong các vị cũng đừng dò hỏi những chuyện riêng tư không cần thiết.</speak> 			
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……Này này, thế này thì đáng ngờ quá rồi còn gì?</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ưm, với những người lạ như các vị, tôi lại thấy cô ấy là người thành thật và đáng tin nhất trong chúng tôi đấy.</speak>
+ 			<show chara="shakesSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">Thôi bỏ đi. Mặc kệ cái “Người Vỏ Sắt” này rốt cuộc ra sao ——</speak>
+ 			<show chara="biankaConfidentClose" position="left"/>
+ 			<speak chara="_Bianka">—— Thuyền trưởng đã giới thiệu lai lịch của mình, thì để công bằng, bọn tôi cũng phải nói về mình rồi.</speak>
+ 			<show chara="biankaProudClose" position="left"/>
+ 			<show chara="rita17SquintClose" position="right" opacity="0.8"/>
+ 			<speak chara="_Bianka">Tôi là Bianka Ataegina, chị ấy là phụ tá Rita Rossweisse; bọn tôi là Valkyrie, phụng mệnh Schicksal đến thế giới này thám hiểm.</speak> 			
+ 			<show chara="biankaProudClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">……？</speak>
+ 			<show chara="lallaQuestionClose" position="right"/>
+ 			<speak chara="_Lalla">……？</speak>
+ 			<show chara="ironWhiteClose" position="right"/>
+ 			<speak chara="_Ironface">……</speak>
+ 			<show chara="shakesDisgustedClose" position="right"/>
+ 			<speak chara="_Shakespeare">…… “Schicksal”? “Valkyrie”? Mấy thứ đó là cái quái gì vậy?</speak>
+ 			<show chara="shakesDisgustedClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="left"/>
+ 			<speak chara="_Bianka">……Hả?</speak>
+ 			<show chara="biankaProudClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha ha ha!</speak>
+ 			<show chara="shakesLaughClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">……？</speak>
+ 			<show chara="ironWhiteClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Quả nhiên cô nói không sai chút nào, hỡi “ngài” đại phó thân mến của tôi!</speak>
+ 			<show chara="shakesLaughClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha ha ha!</speak>
+ 			<show chara="shakesLaughClose" position="right" opacity="0.8"/>
+ 			<show chara="ironRedClose" position="left"/>
+ 			<speak chara="_Ironface">……Trưởng đoàn, ngài thất thố rồi.</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Này!</speak>
+ 			<speak chara="_Bianka">Rốt cuộc cô đang giở trò bí hiểm gì vậy hả, đồ lùn đỏ?!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesDisgustedClose" position="right"/>
+ 			<speak chara="_Shakespeare">Chậc. Chửi người khác là không tốt đâu nhé, cô bé.</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">……Để tôi nói thế này nhé.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ban đầu, tôi hoàn toàn không biết cái “Schicksal” mà cô nói là gì cả.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……Cái gì?</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">—— Nhưng “Người Mặt Sắt” đây đã kể cho tôi nghe.</speak> 			
+ 			<speak chara="_Shakespeare">Cô ấy nói, trong một số dị giới, có một loại năng lượng tên là “Honkai” dồi dào đến bất thường.</speak>
+ 			<show chara="shakesQuestionClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ừm…… đại khái là giống như thế giới phép thuật vậy.</speak>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">Đặc biệt, do ảnh hưởng của “Honkai”, có một thế giới bị ma vật hoành hành, phải gánh chịu khổ nạn vô cùng nặng nề ——</speak> 			
+ 			<speak chara="_Shakespeare">—— Và trước những khổ nạn ấy, một tổ chức tên là “Schicksal” đã đứng lên đầu tiên.</speak> 			
+ 			<speak chara="_Shakespeare">Ở thế giới đó, “Schicksal” không ai không biết, không người không hay.</speak> 	
+ 			<speak chara="_Shakespeare">Tổ chức này tuyển chọn trong các cô gái những siêu chiến binh có thể chống lại ma vật, gọi họ là “Valkyrie”.</speak> 		
+ 			<speak chara="_Shakespeare">Các “Valkyrie” này có thể kháng lại sự xâm thực của “Honkai”, rồi dùng ngược chính nó để chiến đấu vì nhân loại.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">—— Hỡi hai người tự xưng là “Valkyrie”, những truyền thuyết trên đây, phải chăng là lịch sử có thật ở thế giới của hai cô?</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">Nghe cô kể thì có hơi kỳ quặc……</speak>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">Nhưng đúng vậy. Những gì cô nói…… đều có thật.</speak>
+ 			<show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Vậy thì, hai vị —— lời khuyên chân thành sau đây của tôi chắc là có chút ý nghĩa rồi.</speak>
+ 			<show chara="shakesConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">…… “Lời khuyên chân thành”?</speak>
+ 			<show chara="biankaAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">A, thật ra là chuyện rất cơ bản thôi.</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Nói gọn một câu —— muốn sống sót ở thế giới này, từ nay các cô phải tiết kiệm đạn dược cho kỹ vào.</speak>
+ 			<show chara="shakesConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">Không có gì ghê gớm đâu. Dù sao thì các cô cũng không phải là không được bổ sung năng lượng, mà là tốc độ bổ sung chậm đi mấy trăm lần.</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Giống như tàu “Caledonia” của chúng tôi, dù đã cải tạo quy mô lớn cũng chỉ mang được sáu quả ngư lôi thôi.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">……Hay là, quá trình huấn luyện chiến đấu từ bé đến lớn đã khiến các cô không thể rời khỏi thứ “Honkai” này nữa rồi?</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Này, đừng có mà coi thường người khác!</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Nói nãy giờ…… chính cô có dám tỉ thí với tôi không? Tôi đảm bảo không dùng năng lượng Honkai!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha!</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Tỉ thí cái gì? Võ cận chiến à?</speak>
+ 			<show chara="shakesDisgustedClose" position="right"/>
+ 			<speak chara="_Shakespeare">Đại phó, cô có hứng đấu vài chiêu với con bé ngông cuồng này không?</speak>
+ 			<show chara="shakesDisgustedClose" position="right" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="left"/>
+ 			<speak chara="_Ironface">……Tôi từ chối.</speak> 			
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Thấy chưa? Đến người của cô cũng chẳng ưa nổi cô kìa!</speak>
+ 			<show chara="ironBlueClose" position="left"/>
+ 			<speak chara="_Ironface">—— Nhưng nếu tháng này trưởng đoàn phát thêm tiền thưởng cho tôi…… thì tôi có thể cân nhắc.</speak>
+ 			<show chara="ironBlueClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Hả? Cô là lính đánh thuê chắc?</speak>
+ 			<show chara="shakesLaughClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha!</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Dễ thôi, dễ thôi! Ông bầu mà quỵt tiền tăng ca thì đâu phải thuyền trưởng tốt!</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<speak chara="_Rita">Đã vậy, Rita Rossweisse này có một thỉnh cầu mạo muội.</speak>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="back"/>
+ 			<speak chara="_Bianka">？</speak>
+ 			<show chara="biankaSeriousClose" position="back" opacity="0.8"/>
+ 			<show chara="rita17NaughtyClose" position="left"/>
+ 			<speak chara="_Rita">Nếu thuyền trưởng Shakespeare chọn cử phụ tá của mình ra tỉ thí ——</speak>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">—— thì cùng là phụ tá, Rita mong được thay Bianka đại nhân ra trận.</speak>
+ 			<show chara="rita17NaughtyClose" position="left"/>
+ 			<speak chara="_Rita">Dù sao thì tỉ võ cũng phải môn đăng hộ đối, đúng không ạ?</speak>
+ 			<show chara="rita17NaughtyClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="right"/>
+ 			<speak chara="_Shakespeare">Ha ha ha! Thú vị!</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">……Hay là thế này đi.</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Tôi với cô Bianka, cô Rita với “Người Mặt Sắt” ——</speak>
+ 			<speak chara="_Shakespeare">—— hai bên bắt cặp, mỗi cặp đấu một trận, thấy sao?</speak>
+	  	<goto goto="120" clockwise="1"/>	
+	  </scene>
+	  <scene id="120" background="beachIslandNoName.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+	  	<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Phù…… phù……</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">Mạnh quá……</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">Không không không, các cô mới là những chiến binh thật sự đáng nể.</speak>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">Không được dùng vũ khí và kỹ thuật quen thuộc mà vẫn thể hiện xuất sắc đến thế. Đáng kính phục.</speak>
+ 			<show chara="ironBlueClose" position="right"/>
+ 			<speak chara="_Ironface">……Chỉ cần duy trì luyện tập, nhất định các cô sẽ vượt xa chúng tôi về mặt cận chiến.</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Tóm lại, đã xả hết cảm xúc nhờ vận động rồi ——</speak>
+ 			<show chara="shakesConfidentClose" position="right"/>
+ 			<speak chara="_Shakespeare">—— thì chúng ta hãy trao đổi những thông tin thật sự nào.</speak>
+ 			<show chara="shakesConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">……？</speak>
+ 			<show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="right"/>
+ 			<speak chara="_Shakespeare">【Mục tiêu thám hiểm của các cô rốt cuộc là gì.】</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Đổi lại, chúng tôi cũng sẽ cho các cô biết mục đích chuyến viễn dương của tàu “Caledonia”.</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……。</speak>
+ 			<show chara="biankaAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesDisgustedClose" position="right"/>
+ 			<speak chara="_Shakespeare">“Miễn bình luận” sao?</speak>
+ 			<show chara="shakesSmileClose" position="right"/>
+ 			<speak chara="_Shakespeare">Vậy thì các cô sẽ bỏ lỡ cơ hội trở thành hành khách của tàu “Caledonia” đấy nhé?</speak>
+ 			<show chara="shakesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Chậc.</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="cervantesSmileClose" position="right"/>
+ 			<speak chara="_Miguel">……Ưm. Nếu các cháu có chuyện gì không muốn cho ta biết ——</speak>
+ 			<show chara="cervantesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Ông cứ ở lại đây!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="cervantesNormalClose" position="right"/>
+ 			<speak chara="_Miguel">……！</speak>
+ 			<show chara="cervantesNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……Không sao đâu ạ.</speak>
+ 			<speak chara="_Bianka">Tóm lại, ông có ơn với bọn cháu…… nên ông tuyệt đối đừng coi mình là người ngoài.</speak>
+ 			<show chara="biankaProudClose" position="left"/>
+ 			<speak chara="_Bianka">Trở lại chuyện chính ——</speak> 			
+ 			<speak chara="_Bianka">Rita, chị giải thích cho mọi người đi.</speak>
+ 			<show chara="biankaConfidentClose" position="left"/>
+ 			<speak chara="_Bianka">Rốt cuộc chúng ta đến đây để làm gì.</speak>
+ 			<show chara="biankaConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="right"/>
+ 			<speak chara="_Rita">……Vâng, thưa Bianka đại nhân.</speak>
+ 			<show chara="rita17SquintClose" position="right"/>
+ 			<bgm src="11_16_themeOtto.mp3" status="start"></bgm>
+ 			<speak chara="_Rita">Trước tiên —— các vị đã từng nghe đến cái tên “Biển Lượng Tử” chưa ạ?</speak>
+	  	<goto goto="130" clockwise="1"/>	
+	  </scene>
+	  <scene id="130" background="11_15_gallery.jpg">
+	  	<bgm src="11_16_themeOtto.mp3" status="continue"></bgm>
+ 			<show chara="ottoSuitsKindFar" position="back"/>
+ 			<show chara="memoryLoading" position="center" opacity="0.6"/>
+ 			<speak chara="_Otto">Nói ngắn gọn, nhiệm vụ của các con là lần theo một bình diện dị thứ nguyên có tên “Biển Lượng Tử”, tìm kiếm một loại cấu trúc đặc biệt gọi là “Mỏ Neo Ether”.</speak> 			
+ 			<speak chara="_Otto">Khái quát về mặt toán học, “Biển Lượng Tử” không thuộc không - thời gian bốn chiều mà ta đã biết, nó là cả một lớp “bình diện gấp” tồn tại song song với chúng ta;</speak>
+ 			<speak chara="_Otto" remark="next">Còn “Mỏ Neo Ether” là một dạng biến đổi tô-pô giữa các “đa tạp bình diện”, thực thể của nó có thể là một cấu trúc tự nhiên nào đó, thậm chí là máy móc nhân tạo.</speak>
+			<remark post="U2FsdGVkX18NMIcI27DMkplacYO6">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đa tạp (Manifolds) là không gian mang tính chất Euclid ở mức cục bộ, là sự mở rộng của các khái niệm đường cong, mặt cong trong không gian Euclid. Một đa tạp thông thường có thể tạo thành bằng cách “uốn cong” rồi “dán” nhiều “mảnh” phẳng lại với nhau.</p>
+				<p class="article-text">Riemann (Bernhard Riemann) là nhà toán học đầu tiên triển khai rộng rãi “công việc thực sự đòi hỏi phải mở rộng đa tạp lên nhiều chiều”. Trên thực tế, chính danh từ "Manifolds" bắt nguồn từ thuật ngữ tiếng Đức "Mannigfaltigkeit" của Riemann (còn tên gọi “lưu hình” trong tiếng Trung là sáng kiến của ông Khương Trạch Hàm).</p>
+			</remark>	
+ 			<speak chara="_Otto">Khác với “không - thời gian cổ điển” mà chúng ta đang sống, “Biển Lượng Tử” ở thang lớn có thể nói là “tan vỡ rời rạc” ——</speak>
+ 			<speak chara="_Otto">Ngay cả những tham số vật lý cơ bản cũng không ngừng thay đổi theo độ lệch tọa độ, các thế giới chẳng khác nào bong bóng xà phòng, không có chút ổn định nào ——</speak>
+ 			<speak chara="_Otto">—— nhưng chính giữa sự tan vỡ ấy, vẫn có vô số “đảo ổn định” được “Mỏ Neo Ether” “neo” lại;</speak>
+ 			<speak chara="_Otto">Những thế giới ở đó cũng giống như nơi này của chúng ta, tự có một bộ quy luật cố định.</speak>
+ 			<speak chara="_Otto">Thôi, ta nói luôn kết luận vậy:</speak>
+ 			<speak chara="_Otto">“Hình chiếu” của Hệ Mặt Trời trên “Biển Lượng Tử” nằm cực kỳ gần “hồng tâm” của một “Mỏ Neo Ether”.</speak>
+ 			<speak chara="_Otto">Điều đó có nghĩa là, nếu chúng ta có thể theo đúng cách mà “hình chiếu” này được tạo ra để dịch chuyển sang phía “Biển Lượng Tử”……</speak>
+ 			<speak chara="_Otto">……có lẽ chúng ta sẽ thấy một “Trái Đất nhân bản” gần như y hệt.</speak>
+ 			<speak chara="_Otto">—— Như thế thì rất đáng để thám hiểm rồi.</speak>
+ 			<speak chara="_Otto">May mắn là, nhờ gợi ý từ một số tư liệu kỹ thuật của nền văn minh trước, chúng ta đã chế tạo được vài thiết bị thí nghiệm có thể đưa các con đi về “Biển Lượng Tử” ——</speak>
+ 			<speak chara="_Otto">—— “Genius”.</speak>
+ 			<speak chara="_Otto">Có điều, tuy về lý thuyết, “Genius” đúng là có thể giúp chúng ta trở về từ “thế giới hình chiếu” đó bất cứ lúc nào ——</speak>
+ 			<speak chara="_Otto">Nhưng nếu muốn xuất phát từ phía “hiện thực”, thì do hạn chế kỹ thuật, chỉ khi xuất hiện một “cửa sổ không - thời gian” cực kỳ hiếm gặp mới dùng được chúng.</speak>
+ 			<speak chara="_Otto">“Cửa sổ” gần chúng ta nhất sẽ xuất hiện vào một lúc nào đó trong khoảng 11 giờ 15 ~ 12 giờ 15 ngày 29 tháng 2, gần vịnh hẹp số 1054 thuộc Vườn quốc gia Đông Bắc Greenland, kéo dài chừng 100 giây.</speak>
+ 			<speak chara="_Otto">Cơ hội tự nhiên này còn hiếm hơn cả hiện tượng “Sao Kim đi qua Mặt Trời” —— để chờ “cửa sổ” tương tự tiếp theo, không chừng chúng ta lại phải đợi thêm mấy thế kỷ.</speak>
+ 			<speak chara="_Otto">—— Thế nào, có thấy hăng hái hẳn lên không?</speak>
+	  	<goto goto="140" clockwise="1"/>	
+	  </scene>
+	  <scene id="140" background="beachIslandNoName.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+ 			<show chara="rita17SquintClose" position="right"/>
+ 			<speak chara="_Rita">……Nói đơn giản thì là như vậy ạ.</speak>
+ 			<show chara="rita17SmileClose" position="right"/>
+ 			<speak chara="_Rita">Nhiệm vụ của chúng tôi là tìm kiếm “Mỏ Neo Ether” —— về thứ này, mọi người có nghĩ ra manh mối nào không ạ?</speak>
+ 			<show chara="rita17SmileClose" position="right" opacity="0.8"/>
+ 			<show chara="cervantesLaughClose" position="left"/>
+ 			<speak chara="_Miguel">Ta thì chịu rồi…… Cái đầu tội nghiệp này đã bị xoay cho mù mịt cả rồi, ha ha ha ha.</speak>
+ 			<show chara="cervantesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="right"/>
+ 			<speak chara="_Shakespeare">……Người Mặt Sắt, cái này hình như cũng na ná mấy thứ cô từng kể? Đa vũ trụ gì gì đó.</speak>
+ 			<show chara="shakesQuestionClose" position="right" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="left"/>
+ 			<speak chara="_Ironface">……Có lẽ vậy.</speak>
+ 			<show chara="ironBlueClose" position="left"/>
+ 			<speak chara="_Ironface">Dù thế nào…… vị “Giáo chủ” này của họ quả là có tài.</speak>
+ 			<show chara="ironWhiteClose" position="left"/>
+ 			<speak chara="_Ironface">Vậy thì…… tiếp theo, để tôi giảng giải về tình hình cơ bản bên trong “Biển Lượng Tử”.</speak> 			
+	  	<end post="U2FsdGVkX19isr5qAfmCyerhHwtc"/>
+	  </scene>	  	  	  	  	  	  	      	  
+	</story>
+</data>

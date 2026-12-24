@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="parisPalace.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="start"></bgm>
+	    <text>Trong đời mình, ai cũng không ngừng vứt bỏ quá khứ của chính mình.</text>
+	    <text article="1">&lt;p class="article-text">Theo năm tháng, chúng ta dần rời khỏi tử cung và bầu sữa mẹ, rời khỏi chiếc nôi ấm áp êm ái, rời khỏi quê hương đã nuôi mình khôn lớn, từng bước trở thành một con người chẳng còn nét nào giống với bản thân thuở trước.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Ngày 27 tháng Frimaire.&lt;/p> &lt;p class="article-text">Ngày 13 tháng Vendémiaire.&lt;/p> &lt;p class="article-text">Ngày 13 tháng Messidor.&lt;/p> &lt;p class="article-text">Ngày 18 và 19 tháng Brumaire.&lt;/p> &lt;p class="article-text">Ngày 8 tháng Ventôse.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Chính chuỗi phản bội quá khứ ấy đã khiến người đàn ông mang tên “Napoleon Bonaparte” cuối cùng trở thành phiên bản mà lịch sử ghi lại.&lt;/p></text>
+	    <text>Ông đã quen với việc phản bội bản thân như thế từ lâu, và luôn lấy đó làm tự hào.</text>
+	    <text>Dù sa cơ đến mức nào…… chỉ cần còn cơ hội trở lại, ông nhất định sẽ tiếp tục tiến lên.</text>
+	    <text>—— Từ điển của ông chưa bao giờ có hai chữ “thất bại”.</text>
+	    <text>Trong những cuộc chiến ngày trước, vì hạn chế về vũ khí, hậu cần, sĩ khí và thời vận, ông cũng từng phải bất lực đầu hàng, từng sợ rằng mình sẽ không bao giờ thấy được ngày gượng dậy.</text>
+	    <text>Nhưng đến hôm nay, tất cả những điều đó chẳng qua chỉ là thứ lịch sử đã bị ông san phẳng từ lâu.</text>
+	    <text>Ông từng bị “Tướng quân Mùa Đông” của nước Nga đánh tan tác, để liên quân đối phương tiến thẳng một mạch vào chiếm Paris ——</text>
+	    <text>Vậy mà chỉ chớp mắt sau, ông đã từ đảo Elba lẻn về cố quốc, và quân đội của nhà Bourbon quay giáo theo ông như nước triều dâng.</text>
+	    <text>Thế nhưng trận quyết chiến Waterloo ngay sau đó đã khiến Vương triều Một Trăm Ngày vội vã khép lại. Bản thân ông bị trừng phạt nặng gấp bội, đày ra tận Nam Đại Tây Dương xa xôi ——</text>
+	    <text>Rồi khi tất cả đều cho rằng cuộc đời vị Hoàng đế này sẽ không còn gợn sóng nào nữa, ông, lúc ấy đã vào buổi xế chiều, lại bị cuốn vào thí nghiệm của “Rắn”, và nhờ một sự tình cờ trớ trêu mà gây dựng lại uy quyền của mình ở một cõi khác.</text>
+	    <text>Nhưng cuộc đời mới đang thuận buồm xuôi gió lại nổi sóng vì chính lòng tham của ông: để mãi mãi nắm giữ sức mạnh to lớn ấy, ông đã thử kích hoạt cỗ máy mà nền văn minh viễn cổ dùng để điều khiển thế giới thu nhỏ này……</text>
+	    <text>……Và vì thế, ông đã biến toàn bộ thần dân của mình thành những tồn tại hoàn toàn không còn là người.</text>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="parisPalaceDark.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+	    <text>Nhưng dù vậy, Hoàng đế vẫn không nản lòng.</text>
+	    <text>Sau cơn đau buồn ngắn ngủi, ông nhận ra đây chẳng qua là điểm khởi đầu của một hành trình còn vĩ đại hơn ——</text>
+	    <text>Ông và những thần dân sống sót chỉ là đã chuyển từ một dạng sống “tiêu thụ năng lượng hóa học” sang một dạng sống khác “tiêu thụ năng lượng Honkai”.</text>
+	    <text>Ngôi vị Hoàng đế vẫn vững vàng. Sức mạnh quân sự của đế chế còn hơn cả ngày trước.</text>
+	    <text>Sau một thời gian xáo động ngắn ngủi, thần dân nay đã đồng tâm nhất thể, và tấm lòng son ấy còn nồng nhiệt, hùng tráng hơn cả “thời đại Thánh ca” thuở nào.</text>
+	    <text>Tuy những con người mới sinh cần có “bức tường” để từng bước cải tạo mảnh đất dưới chân —— nhưng với một Hoàng đế bất tử, kiểu bành trướng chậm mà chắc này cũng có cái ung dung riêng của nó.</text>
+	    <goto goto="30" change="0"/>
+    </scene>
+    <scene id="30" background="spaceNight.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+	    <text>Cũng chính vì thế, có thể nói Hoàng đế lúc này đang vô cùng phẫn nộ.</text>
+	    <text>Ông cứ ngỡ rằng khi thế giới này dần được cải tạo thành quê hương thích hợp hơn cho thần dân của mình, kẻ địch sẽ chỉ ngày càng yếu ớt, ngày càng mất đi sức tấn công ——</text>
+	    <text>Vậy mà lũ sâu kiến chỉ biết cố thủ trong pháo đài, đám ô hợp chẳng khác gì phái Girondin, những kẻ ngu xuẩn khư khư ôm lấy cái cũ, không chịu tiếp nhận dạng sống hoàn toàn mới ấy……</text>
+	    <text>Chúng lại có thể làm tan rã một phần thế giới. Lại có thể hủy diệt phần lãnh thổ thiêng liêng tràn đầy năng lượng của đế chế.</text>
+	    <text>Lại có thể dồn Hoàng đế vào tuyệt cảnh mà không tốn một binh một tốt.</text>
+	    <goto goto="40" change="0"/>
+    </scene>
+    <scene id="40" background="CG28-3.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+	    <text>……Nhưng Hoàng đế không vì thế mà dao động.</text>
+	    <text>Đời ông đủ dài, và đây chẳng qua chỉ là một “tuyệt cảnh” mới mà thôi.</text>
+	    <text>Kẻ địch dường như cho rằng nền tảng tồn tại của đế chế chính là phần lãnh thổ thiêng liêng.</text>
+	    <text>“Da không còn thì lông bám vào đâu” —— thông thường thì đúng là như vậy.</text>
+	    <text>Có điều, bị “bức tường” ngăn cách, chỉ dựa vào những lần tiếp xúc ít ỏi, đương nhiên chúng không thể nào suy ra được……</text>
+	    <text>……rằng Hoàng đế và thần dân của đế chế từ lâu đã là một khối không thể phá vỡ. Dù có tan tác khắp hư không, họ vẫn có cách bảo tồn những chức năng cốt lõi nhất.</text>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="01_19_scienceEngineWarning.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>Đế chế được dựng nên trên nguyên tắc của “sự sống mới”.</text>
+	    <text>Rồi sẽ có ngày nó phá kén hóa bướm, vượt khỏi chiếc lồng giam mang tên “thế giới” này.</text>
+	    <text>Không bệnh tật, không đàn áp, không khốn cùng, không chết chóc.</text>
+	    <text>—— Và rồi sẽ có cả sự thấu hiểu tuyệt đối, sự tự do tuyệt đối.</text>
+	    <text>Nó sẽ hoàn thành sự phục sinh mà nhà tiên tri đã giao ước với những người được chọn, và sẽ giáng phán xét cuối cùng xuống mọi sinh mệnh thấp kém hơn.</text>
+	    <text>Đến lúc này, sinh vật duy nhất vừa là thần dân vừa là Hoàng đế ấy chỉ còn một điều duy nhất không hiểu……</text>
+	    <text>……Vì sao mãi đến hôm nay mới có người kế thừa và phát huy nguồn sức mạnh nóng bỏng này.</text>
+	    <text>Bởi lẽ, cội nguồn của sức mạnh ấy không phải là “Napoleon Bonaparte”, cũng chẳng phải bất cứ bậc trí giả nào cùng thời với ông ——</text>
+	    <text>Sức mạnh này bắt nguồn từ một bí ẩn hàng vạn năm trước. Như vầng dương giữa kỳ nhật thực, nó đã bất hạnh chết yểu ngay khi tia nắng sớm vừa hé;</text>
+	    <text>và phải đợi mãi đến khi vật đổi sao dời, nó mới có cơ hội hùng tráng mọc lên giữa đêm sâu của bờ bên kia.</text>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="lavaEarth.jpg">
+	    <bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+			<show chara="wristClose-up" position="left"/>
+	    <text>……Nó vứt bỏ mọi tạp chất không cần thiết, chỉ giữ lại phần cường tráng nhất, mộc mạc nhất, nguyên bản nhất của sự sống.</text>
+	    <text>Không cần ngôn ngữ, không cần sắc đẹp, chỉ riêng việc nó tồn tại đã là biểu tượng của một chân lý.</text>
+	    <text>—— Không nghi ngờ gì nữa, đây chính là hình thái tối hậu của mọi sự sống.</text>
+	    <text>Kẻ nào toan giết nó từ trong nôi, khi đối mặt với sức mạnh này sẽ chỉ tự chuốc lấy nhục nhã.</text>
+	    <text>Huống hồ thế trận của đối phương lại quá lệ thuộc vào các “đường ống” của thế giới này ——</text>
+	    <text>—— Trong mắt Hoàng đế, đối phương đã thua ngay từ đầu.</text>
+	    <goto goto="70" clockwise="1"/>
+    </scene>
+    <scene id="70" background="lavaFlow.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="start"></bgm>
+	    <text>……Mùi máu tràn ngập khắp chiến trường.</text>
+	    <text>Xác binh sĩ lấp đầy mọi hào rãnh gần đó, như những bao cát chống lũ.</text>
+	    <text>Thế nhưng, người đang tạm giữ quyền tổng chỉ huy tiền tuyến lại không thể ra lệnh rút lui.</text>
+	    <text>Kẻ địch từ trên không ập xuống, chiếm giữ lối vào chính dẫn tới Mỏ Neo tại đây, cắt đứt đường lui của tất cả mọi người.</text>
+	    <text>Vì vậy, chừng nào những người chỉ huy như họ còn chưa định bỏ mặc binh sĩ mà chạy trước ——</text>
+	    <text>—— thì họ buộc phải thay tất cả mọi người, kể cả chính mình, chọn một trong hai: “xung phong về phía kẻ địch” hoặc “ngồi yên chờ chết”.</text>
+	    <text>Kẻ địch đang bóp chặt yết hầu của quân ta. Đường thông của Mỏ Neo thì dễ thủ khó công.</text>
+	    <text>Đưa quân sang từ phía bên kia bong bóng thế giới chỉ khiến những binh sĩ ấy bị kẻ địch quái dị này tiêu diệt hàng loạt trước khi kịp triển khai đội hình.</text>
+	    <text>……Vào giờ phút này, trên hòn đảo cô độc giữa Biển Bắc, họ chỉ có thể đơn độc chiến đấu.</text>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="CG28-3.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="continue"></bgm>
+	    <text>Ban đầu, khi con quái vật hình cánh cổng ấy hiện ra giữa nền trời sao, các binh sĩ còn lạc quan cho rằng đó chỉ là thứ cặn bã sót lại sau khi cắt rời thế giới ——</text>
+	    <text>—— Có thể là tàn dư của máy móc, cũng có thể là một kẻ địch yếu ớt bị lạc đàn.</text>
+	    <text>Thế nhưng, khi đánh chặn vô hiệu, pháo kích vô hiệu, còn đối phương thì vững như tòa thành trên đỉnh núi, hạ xuống ngay lối vào Mỏ Neo rồi vươn ra vô số xúc tu……</text>
+	    <text>……thì ai cũng hiểu, thứ đang chắn trước mặt họ tuyệt không phải một tồn tại tầm thường.</text>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="CG29-1.jpg">
+ 			<bgm src="01_04_Miracle.mp3" status="stop"></bgm>
+ 			<sound src="01_19_claw.mp3"/>
+ 			<cg src="01_19_bloodWhite.jpg" bg="CG29-1.jpg" fadeIn="0" fadeOut="1"></cg>    	
+	    <bgm src="01_04_Miracle.mp3" status="start"></bgm>
+	    <text>Các binh sĩ của nước Cộng hòa đã chiến đấu rất anh dũng.</text>
+	    <text>Lớp trước ngã xuống, lớp sau tiến lên, chỉ để giành đủ thời gian cho đồng đội.</text>
+	    <text>Người mới cưới, người mới làm cha mẹ, con một trong nhà, người trẻ tuổi……</text>
+	    <text>Binh đoàn mắc kẹt trên hòn đảo cô độc giữa Biển Bắc đang theo đúng thứ tự ấy, dùng đường thông dự phòng còn trong tay mình để sơ tán chiến hữu, từng người, từng người một.</text>
+	    <text>Nếu so về thông lượng thông tin, “băng thông” của đường Mỏ Neo dự phòng này chỉ bằng khoảng một phần vạn đường thông chính ——</text>
+	    <text>Nghĩa là binh sĩ ngoài tiền tuyến cầm cự được một giờ thì cũng chỉ đổi lấy khoảng hai mươi đồng đội rút lui thành công.</text>
+	    <text>—— Mà hôm nay, để thực hiện trọn vẹn kế hoạch cắt rời bong bóng thế giới, hòn đảo chẳng lấy gì làm lớn này đã tập trung gần ba nghìn chiến sĩ tinh nhuệ nhất của nước Cộng hòa.</text>
+	    <text>……Tức là, dù binh sĩ tiền tuyến có trụ được mãi, họ vẫn cần cả một tuần mới rút hết khỏi đảo.</text>
+	    <text>Đúng là họ vẫn còn tàu “Caledonia” có thể lặn dưới nước, vượt qua cuồng phong sóng dữ chỉ thế giới này mới có ——</text>
+	    <text>Nhưng phương tiện bổ sung duy nhất ấy, tính kịch kim, cũng chỉ đưa được năm mươi kẻ may mắn rời đi mỗi hai ngày.</text>
+	    <goto goto="100" change="#000000"/>
+    </scene>
+    <scene id="100" background="CG29-2.jpg">
+	    <bgm src="07_07_wind.mp3" status="start"></bgm>
+	    <speak chara="_ThinkerChampollion">—— Bianka và thánh kiếm đều đã tiêu hao quá nhiều năng lượng trong hành động vừa rồi. Dù có Rita chăm sóc, xem ra họ cũng khó mà tỉnh lại trong thời gian ngắn.</speak>
+	    <speak chara="_ThinkerChampollion">Các Tinh Ngữ Giả dưới quyền ngài, thậm chí cả thủy thủ đoàn tàu “Caledonia”, hễ ai tự thấy mình có thể sống sót trên chiến trường thì đều đã lao ra tiền tuyến.</speak>
+	    <speak chara="_ThinkerChampollion">Ai trong số họ cũng rất anh dũng…… nhưng có lẽ chính họ mới là người hiểu rõ nhất ——</speak>
+	    <speak chara="_ThinkerChampollion">—— rằng họ chỉ đang đánh một trận chắc chắn sẽ thua.</speak>
+	    <speak chara="_ThoreauNoName">……Vậy thì sao?</speak>
+	    <speak chara="_ThoreauNoName">Nếu cô có cách nào xoay chuyển được cục diện thì đừng vòng vo ở đây nữa.</speak>
+	    <speak chara="_ThoreauNoName">Có gì cứ nói thẳng.</speak>
+	    <speak chara="_ThinkerChampollion">Tôi nghĩ…… nếu chuyện tôi hỏi Schrödinger mười ngày trước quả thật đúng, thì tôi có cách giết chết cánh cổng đó ——</speak>
+	    <speak chara="_ThinkerChampollion">—— Nhưng tôi cần ngài ra lệnh cho tất cả mọi người rời khỏi chiến trường.</speak>
+	    <goto goto="110" change="#000000"/>
+    </scene>
+    <scene id="110" background="CG29-3.jpg">
+	    <bgm src="noise.mp3" status="start"></bgm>
+	    <speak chara="_Dracula">……Cô nói gì? Rút lui? Rời khỏi chiến tuyến?</speak>
+	    <speak chara="_Dracula">Cô điên rồi à? Chúng tôi đang quay lưng ra biển mà đánh đây, cô bảo tôi lui đi đâu?</speak>
+	    <speak chara="_Dracula">—— Chẳng lẽ bỏ luôn trận địa phòng ngự duy nhất này, lui thẳng về sở chỉ huy của các cô chắc?</speak>
+	    <speak chara="_Dracula">Làm thế mới đúng là tự sát về mặt quân sự, cô có biết không?</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="CG29-4.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <speak chara="_ChampollionNotSure">……Đừng hoảng, người Wallachia.</speak>
+	    <speak chara="_ChampollionNotSure">Nghị trưởng lệnh cho các vị lui về sau là có lý do ——</speak>
+	    <speak chara="_ChampollionNotSure">—— Bởi vì từ đây, tôi sẽ là người phụ trách tiêu diệt kẻ địch này.</speak>
+	    <goto goto="130" change="0"/>
+    </scene>
+    <scene id="130" background="CG29-3.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Dracula">……Cô? Một nhà khảo cổ học?</speak>
+	    <speak chara="_Dracula">Chẳng lẽ cô chỉ thay một bộ đồ mà thuyết phục được họ sao?</speak>
+	    <speak chara="_Dracula">……Rốt cuộc cô định làm gì?</speak>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="CG29-4.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_ChampollionNotSure">Trước hết, tôi phải xin lỗi các vị ——</speak>
+	    <speak chara="_ChampollionNotSure">Vì cái tên “Champollion” mà tôi vẫn dùng trước mặt các vị, thật ra chỉ là mượn từ một người đồng bào thuộc thế hệ sau.</speak>
+	    <speak chara="_ChampollionNotSure">Để tôi tự giới thiệu lại nhé, hỡi những chiến sĩ kiên cường, những quân nhân anh dũng ——</speak>
+	    <speak chara="_ThinkerChampollion">Tên tôi là “Napoleon”, họ tôi là “Bonaparte” —— tôi đến từ đảo Corsica.</speak>
+	    <speak chara="_NapoleonNotSure">Tôi không phải một “Tinh Ngữ Giả” bình thường. Tôi là “cuộc đời của một người bình thường” mà con quái vật trước mắt các vị đã dứt khoát vứt bỏ năm nó hai mươi lăm tuổi ——</speak>
+	    <speak chara="_NapoleonNotSure">—— là thành phần đầu tiên, cũng là nguyên bản nhất, trong vô số lần “phản bội” mà nó đã quên từ lâu.</speak>
+	    <speak chara="_NapoleonNotSure">Nhờ đường thông dự phòng và sự điều chỉnh qua Mỏ Neo, tôi đã trở về trạng thái ban đầu, lúc vừa bị con quái vật này vứt bỏ, đồng thời cố ý đảo ngược hoàn toàn cực tính ảo của cấu trúc cơ thể.</speak>
+	    <speak chara="_NapoleonNotSure">Nói đơn giản, vào lúc này, con quái vật trước mặt các vị không thể làm tôi tổn hại dù chỉ một sợi tóc ——</speak>
+	    <speak chara="_NapoleonNotSure">—— còn tôi, chỉ cần chạm vào nó là có thể hủy diệt nó hoàn toàn.</speak>
+	    <goto goto="150" change="0"/>
+    </scene>
+    <scene id="150" background="CG29-3.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Dracula">Chuyện này……</speak>
+	    <speak chara="_Dracula">Nếu thật sự có chuyện tiện lợi đến thế, sao đến giờ cô mới chịu đứng ra?!</speak>
+	    <speak chara="_Dracula">……Cô có biết chúng tôi đã hy sinh bao nhiêu người rồi không?!</speak>
+	    <goto goto="160" change="0"/>
+    </scene>
+    <scene id="160" background="CG29-5.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_NapoleonNotSure">……Xin lỗi.</speak>
+	    <speak chara="_NapoleonNotSure">Để mọi người ở đây phải chịu hy sinh nặng nề đến vậy…… tôi thật sự rất áy náy.</speak>
+	    <speak chara="_NapoleonNotSure">Nhưng dù vì mục đích gì đi nữa…… nếu một người phải chủ động từ bỏ sinh mạng của mình ——</speak>
+	    <speak chara="_NapoleonNotSure">—— thì tôi nghĩ, rốt cuộc cô ấy vẫn phải trải qua một phen giằng xé trong lòng thôi.</speak>
+	    <goto goto="170" change="0"/>
+    </scene>
+    <scene id="170" background="CG29-3.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Dracula">Cô……</speak>
+	    <speak chara="_Dracula">Cô định chết chung với nó sao?!</speak>
+	    <goto goto="180" change="0"/>
+    </scene>
+    <scene id="180" background="CG29-6.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_NapoleonNotSure">……Nói cho chính xác thì chỉ là bắt nó “chôn cùng” tôi thôi.</speak>
+	    <speak chara="_NapoleonNotSure">Điều chỉnh cực tính ảo của cấu trúc vật lý toàn thân —— bản thân việc đó đã là tự sát, một trăm phần trăm.</speak>
+	    <speak chara="_NapoleonNotSure">Tôi bây giờ chẳng qua là một cái xác biết đi đã nuốt thạch tín ——</speak>
+	    <speak chara="_NapoleonNotSure">—— chỉ muốn tìm cho mình một chỗ chôn thân coi như có chút vinh quang mà thôi.</speak>
+	    <goto goto="190" change="0"/>
+    </scene>
+    <scene id="190" background="CG29-7.jpg">
+	    <bgm src="01_19_bellaCiao.mp3" status="start"></bgm>
+	    <speak chara="_NapoleonNotSure">……Hỡi kẻ cũng là “Napoleon Bonaparte” như ta.</speak>
+	    <speak chara="_NapoleonNotSure">Giờ đây, ngươi có thấy nhục nhã vì sự xuất hiện của ta không?</speak>
+	    <speak chara="_NapoleonNotSure">Giờ đây, ngươi có bỗng thấy sợ hãi vì sự xuất hiện của ta không?</speak>
+	    <speak chara="_NapoleonNotSure">Suốt cuộc đời đằng đẵng, ngươi không ngừng phủ định bản thân, vậy mà giờ lại sắp bị chính quá khứ của mình phủ định ——</speak>
+	    <speak chara="_NapoleonNotSure">—— Ngươi, kẻ đã hợp nhất toàn bộ thần dân và đánh mất cả cơ quan phát âm, vào giờ phút này có thấy tủi hổ, căm phẫn đến không chịu nổi không?</speak>
+	    <speak chara="_NapoleonNotSure">Hay là ngươi đang bận khởi động lại thân xác nặng nề kia, hòng trốn tránh cái chết đang từng bước áp sát?</speak>
+	    <speak chara="_NapoleonNotSure">……Hừ. Không sao, với ta, những điều đó chẳng quan trọng.</speak>
+	    <speak chara="_NapoleonNotSure">Ta chỉ mong ngươi biết rằng ——</speak>
+	    <speak chara="_NapoleonNotSure">Ngươi đã đi vào một con đường lầm lạc thảm hại đến mức ——</speak>
+	    <speak chara="_NapoleonNotSure">lịch sử của ngươi, tâm nguyện thuở đầu của ngươi, ước mơ đầu tiên của ngươi ——</speak>
+	    <speak chara="_NapoleonNotSure">—— đều thà lấy cái chết của chính mình để đổi lấy sự diệt vong của ngươi.</speak>
+	    <goto goto="200" change="0"/>
+    </scene>
+    <scene id="200" background="CG29-8.jpg">
+	    <bgm src="01_19_bellaCiao.mp3" status="continue"></bgm>
+	    <speak chara="_NapoleonNotSure">……Bianka.</speak>
+	    <speak chara="_NapoleonNotSure">Khi cầm lại thánh kiếm, có lẽ cô sẽ hơi buồn vì chuyện xảy ra lúc này.</speak>
+	    <speak chara="_NapoleonNotSure">Chúng ta là những người bạn đồng hành, là những nhà thám hiểm không ngừng tìm tòi để cứu lấy thế giới;</speak>
+	    <speak chara="_NapoleonNotSure">Nhưng hôm nay, thế giới này lại phải chịu nhiều đau khổ không đáng có, cũng chỉ vì tôi hành động chậm trễ.</speak>
+	    <speak chara="_NapoleonNotSure">Có điều, nói đi cũng phải nói lại ——</speak>
+	    <speak chara="_NapoleonNotSure">Nếu là cô ——</speak>
+	    <speak chara="_NapoleonNotSure">Cô nhất định sẽ càng ngẩng cao đầu, vẫn theo nhịp bước của riêng mình mà tiếp tục tiến lên, vững vàng hơn nữa, đúng không?</speak>
+	    <speak chara="_NapoleonNotSure">Bởi vì cô biết, chỉ có như thế, những câu chuyện không hoàn mỹ kia mới có thể trở nên hoàn mỹ ——</speak>
+	    <speak chara="_NapoleonNotSure">những thế giới không hoàn mỹ kia mới có thể có một ngày mai khiến mọi người mong đợi hơn.</speak>
+	    <goto goto="210" change="0"/>
+    </scene>
+    <scene id="210" background="white.jpg">
+	    <bgm src="01_19_bellaCiao.mp3" status="continue"></bgm>
+	    <speak chara="_NapoleonNotSure">Bianka…… và cả Rita, người sẽ mãi mãi ở bên cô……</speak>
+	    <speak chara="_NapoleonNotSure">……Tôi nói không sai, phải không?</speak>
+	    <end post="U2FsdGVkX1+oXCYaOQzPLggAhFhF"/>
+    </scene>
+  </story>
+</data>

@@ -1,0 +1,84 @@
+10010|Chuyện hệ trọng nhất đời thiếu nữ|
+10011|Napoleon và Napoli|bánh mille-feuille
+10012|Đại văn hào vĩ đại nhất Tây Ban Nha|Cervantes
+10020|Odyssey Lượng Tử|
+10021|Trái tim dũng cảm|Caledonia
+10022|Thế giới nhiều tầng của Riemann|đa tạp
+10030|Thanh kiếm của Roland|
+10031|Vương miện thất lạc của Poseidon|sự sa mạc hóa Địa Trung Hải
+10040|Bài học đầu tiên|
+10041|Chúa đã chết|“Zarathustra đã nói như thế”
+10042|Ta có nên ví em với ngày hè|“Sonnet 18”
+10043|Nàng đã thay đổi Ai Cập|Alexandria
+10050|Cô dâu của Địa Trung Hải|
+10051|Thép đã tôi thế đấy|N. Ostrovsky
+10052|Cái chết của Hy Lạp cổ đại|Đại Thư viện
+10053|Phép biện chứng|“Tiểu Logic”
+10060|Phép phản chứng cơ bản|
+10061|Trò chơi bắt chước|phép thử Turing
+10062|Nghệ thuật chiến tranh|“Binh pháp Tôn Tử”
+10070|Nỗi “phiền muộn” của chàng Watt trẻ|
+10071|Lịch sử bốn mươi thế kỷ|chiến dịch Ai Cập và Syria
+10080|Dưới lớp mặt nạ|
+10081|Giới hạn của nhận thức|các định luật Clarke
+10090|Ly kinh phản đạo|
+10091|Những điều cần biết về an toàn|khí hydro sulfide
+10100|Giao dịch sau màn|
+10110|Mặt trăng và Atlantis|
+10111|Vùng đất của người Yupik|cầu lục địa Bering
+10112|Đẩy tảng đá lên đỉnh núi|“Thần thoại Sisyphus”
+10113|Thế giới mới lạ|“Brave New World”
+10120|Bài diễn văn của thuyền trưởng|
+10121|Một viên còn mãi?|kim cương Cullinan
+10122|Truyền thuyết năm mặt trời|lịch Đếm Dài
+10130|Hóa thân của thần linh|
+10131|Đây không phải chuỗi khinh thường|Karl V và tiếng Tây Ban Nha
+10132|Nơi giọt lệ vĩnh hằng rơi|pháo đài Agra
+10140|“Siêu Nhân”|
+10141|Cái đuôi của ác quỷ|hố thiên thạch Chicxulub
+10150|Rắn|
+10151|Quân đoàn bất tử|đội quân Bất Tử
+10160|Khảo sát về giết người|
+10161|Người Pháp nên trao hòa bình và tự do cho thế giới|“Hành khúc xuất quân”
+10162|S.P.Q.R.|Imperator
+10170|Chiến binh sân cỏ thế kỷ mới|
+10171|Quy tắc trong tiểu thuyết sinh ra là để bị phá vỡ|ba định luật robot
+10172|Mjölnir?|chai Leyden
+10173|Bóng quan trọng hơn sống chết|môn bóng nghi lễ Trung Mỹ
+10180|Ký ức về vương miện trắng tinh|
+10190|Roland Inca|
+10191|Nơi săn đuổi mặt trời|Ecuador
+10200|Bậc thượng trí làm gián điệp|
+10201|Hai vạn dặm dưới đáy biển|đơn vị độ dài “lý” (league)
+10202|Giờ Phối hợp Quốc tế|kinh tuyến gốc
+10203|Con thuyền tuyết tùng của Mustafa|“Nhà tiên tri”
+10210|Protubérance solaire|
+10211|R. Mutt|“Đài phun nước”
+10212|Trajno Esperanto|“Đêm trên đường sắt Ngân Hà”
+10213|Se toma un mate?|trà mate
+10220|Thần tượng và nước Cộng hòa|
+10221|Khít khao không kẽ hở|Sacsayhuamán
+10230|Bờ bên kia của Walden|
+10231|Bọ ngựa bắt ve|trận Cajamarca
+10232|Đại lộ giữa núi|dãy Cordillera
+10233|Lần này chẳng liên quan gì đến câu trả lời cuối cùng cho sự sống, vũ trụ và vạn vật|“Tòa nhà 42”
+10240|Một kế hoạch nọ|
+10241|Người La Mã cuối cùng|Belisarius
+10242|Người La Mã cuối cùng (như trên)|Justinianus I
+10243|Rongorongo lặng thinh|tượng đá Moai
+10250|Ngày lịch sử chuyển động trở lại|
+10251|Cái lợi của tiến bộ luôn nhiều hơn cái hại|nitroglycerin
+10252|Quê hương của bộ lông cừu vàng|Colchis
+10260|Khúc dạo đầu của chương bốn|
+10261|Bờ bên kia nơi hoa trắng nở|“Bắt trẻ đồng xanh”
+10262|Cá|“Ông già và biển cả”
+10270|Khúc ca ngợi Valkyrie|
+10271|Tiên cảnh trời Nam|đảo Chiloé
+10272|Logic của anh hùng|“Bhagavad Gita”
+10273|Vị thần của Machu Picchu|Pachacuti
+10280|Ngày khai thiên lập địa|
+10281|Bài ca Armageddon|“Sách Khải Huyền”
+10290|Cái chết của một thanh niên|
+10300|Trận chiến cuối cùng|
+10310|Ngày sau ngày mai|
+10311|Bãi bể nương dâu|“Câu chuyện của loài người”

@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="CG23-1.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <speak chara="_Thoreau">Tôi thật lòng tán đồng câu châm ngôn này: “Chính quyền tốt nhất là chính quyền cai trị ít nhất.”</speak>
+	    <speak chara="_Thoreau">Vì áp lực từ bên ngoài, hệ thống chính quyền của nước Cộng hòa không cho phép tôi thực hiện lý tưởng ấy —— có lẽ tổ chức mà các cô trực thuộc ở thế giới bên kia cũng vậy.</speak>
+	    <speak chara="_Thoreau">Khi con người buộc phải để xã hội vận hành hết công suất mới mong sống sót, họ chỉ còn cách gửi gắm vận mệnh của mình vào tay một số ít người đại diện; đó là chuyện chẳng đặng đừng.</speak>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="palaceMeetingQuito.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Nghe nói sứ mệnh mà hai cô mang theo từ dị giới là điều tra “Mỏ Neo Ether” của chúng tôi.</speak>
+	    <show chara="thorSighClose" position="left"/>	
+	    <speak chara="_Thoreau">Nói cách khác, mục đích cốt lõi của các cô gắn liền trực tiếp với 【huyết mạch】 của thế giới này.</speak>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Vậy thì một câu hỏi rất tự nhiên nảy sinh: tầm quan trọng của “Mỏ Neo” đối với mỗi bên chúng ta tương xứng với nhau đến mức nào?</speak>
+	    <show chara="thorNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">……Tôi không thể trả lời thẳng câu hỏi này.</speak>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Nhưng ở thế giới của chúng tôi, mỗi mét khối không khí đều tràn ngập năng lượng Honkai, đủ để vũ khí của tôi nhanh chóng hồi phục năng lượng.</speak>
+	    <show chara="biankaDressHateClose" position="right"/>
+	    <speak chara="_Bianka">Ở đó, Honkai và hòa bình không có ranh giới rõ ràng; con người chỉ có thể chấp nhận số phận của mình một cách bị động và tê dại.</speak>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Còn vị lãnh đạo dẫn dắt chúng tôi chống lại Honkai ở thế giới đó —— ông ấy cho rằng việc điều tra “Mỏ Neo” rất có giá trị với sự nghiệp của chúng tôi.</speak>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">……Tôi nghĩ, ít nhiều điều đó cũng cho thấy nhiệm vụ của chúng tôi là một việc nghiêm túc.</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha, cố tình nhấn mạnh chữ “nghiêm túc” là vì ngày thường tôi thiếu nghiêm túc quá sao?</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Này……</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">Đừng để bụng, đùa chút thôi mà.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Tôi là nghệ sĩ, cũng là một kẻ mộng mơ.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Lúc nào tôi cũng muốn thử làm những việc có thể thay đổi thế giới.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Thế nên —— thay đổi được vận mệnh của hai thế giới cùng một lúc, chẳng phải càng tuyệt hơn sao?</speak>
+	    <show chara="shakesCasualSeriousClose" position="left"/>
+	    <speak chara="_Shakespeare">Bianka, cô là một đứa trẻ ngoan hiếm có.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Tôi tin rằng tất cả những người cô gặp trong đời, rốt cuộc rồi sẽ ủng hộ cô, giúp đỡ cô.</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">……Cảm ơn.</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Khụ khụ.</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <speak chara="_Thoreau">Trở lại chuyện chính. Nếu các cô thật sự sẵn lòng giúp nước Cộng hòa, giúp thế giới này ——</speak>
+	    <show chara="thorSmileClose" position="left"/>
+	    <speak chara="_Thoreau">Vậy để đáp lại, chúng tôi sẽ trao cho các cô thứ còn giá trị hơn nhiều so với một “kết quả điều tra” thông thường.</speak>
+	    <show chara="thorConfidentClose" position="left"/>
+	    <speak chara="_Thoreau">—— Đúng thế, có lẽ nó còn quý gấp vô số lần hai viên đá quý của “Durandal” trong tay tôi đây.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="thorSmileClose" position="center"/>
+	    <speak chara="_Thoreau">……Trước khi đi vào chi tiết, tôi xin nói kết luận trước.</speak>
+	    <show chara="thorConfidentClose" position="center"/>
+	    <speak chara="_Thoreau">Đối mặt với mối đe dọa của Honkai, từ rất lâu rồi nước Cộng hòa đã chuẩn bị sẵn một kế hoạch chủ động tấn công, cứu lấy thế giới này một cách triệt để.</speak>
+	    <show chara="thorNormalClose" position="center"/>
+	    <speak chara="_Thoreau">Đó là một kế hoạch vô cùng táo bạo, và gần như không có khuyết điểm ——</speak>
+	    <show chara="thorSighClose" position="center"/>
+	    <speak chara="_Thoreau">—— Ngoại trừ việc thiếu người thực hiện cần thiết.</speak>
+	    <show chara="thorSmileClose" position="center"/>
+	    <speak chara="_Thoreau">Tất nhiên, giờ mọi chuyện đã khác. Số phận đã để các cô tình cờ gặp gỡ nước Cộng hòa.</speak>
+	    <show chara="thorConfidentClose" position="center"/>
+	    <speak chara="_Thoreau">Được rồi, lời mở đầu đến đây là hết. Nói cho chính xác, chúng tôi hy vọng cô có thể đóng một vai như thế này ——</speak>
+	    <goto goto="30" clockwise="1"/>
+    </scene>
+    <scene id="30" background="palaceMeetingQuito.jpg">
+	    <bgm src="morning.mp3" status="start"></bgm>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressHateClose" position="left"/>
+	    <speak chara="_Bianka">Tôi chỉ hỏi một câu thôi.</speak>
+	    <show chara="biankaDressHateClose" position="left" opacity="0.8"/>
+	    <show chara="thorSmileClose" position="right"/>
+	    <speak chara="_Thoreau">Xin mời.</speak>
+	    <show chara="thorSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Tỷ lệ thành công của kế hoạch này…… theo ngài là bao nhiêu?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="thorConfidentClose" position="right"/>
+	    <speak chara="_Thoreau">Bước thứ nhất hẳn là đạt 99% —— 1% còn lại là khả năng chúng tôi đánh giá sai sức kháng năng lượng Honkai của cô.</speak>
+	    <show chara="thorSighClose" position="right"/>
+	    <speak chara="_Thoreau">Nhưng bước thứ hai…… tôi không có cách nào gói gọn nó thành một con số cho cô được.</speak>
+	    <show chara="thorNormalClose" position="right"/>
+	    <speak chara="_Thoreau">Khi thời khắc ấy đến, mọi sự chuẩn bị trước đó của chúng tôi đều có thể trở nên vô nghĩa chỉ trong chớp mắt.</speak>
+	    <show chara="thorConfidentClose" position="right"/>
+	    <speak chara="_Thoreau">Dù vậy —— ngay cả trong tình huống xấu nhất, chúng tôi vẫn có cách để mọi việc không hoàn toàn vượt khỏi tầm kiểm soát.</speak>
+	    <show chara="thorNormalClose" position="right"/>
+	    <speak chara="_Thoreau">“Tinh Ngữ Giả” không có người kế tục, điều đó chắc chắn khiến chúng tôi rơi vào thế yếu về chiến lược lâu dài;</speak>
+	    <speak chara="_Thoreau">Nhưng 【Constantinople】 trước năm 1453 cũng đâu dễ thất thủ đến thế.</speak>
+	    <show chara="thorNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Tôi hiểu rồi.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Sau khi lấy được “Tinh thể Phồn Thịnh” trên đảo Rapa Nui, tôi sẽ cho ngài câu trả lời chính thức.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Cảm ơn sự chân thành của ngài.</speak>
+	    <goto goto="40" clockwise="1"/>
+    </scene>
+    <scene id="40" background="quitoPalaceOutside.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">……Phù.</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Bianka đại nhân……</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">A. Rita.</speak>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Xin lỗi, làm chị lo rồi.</speak>
+	    <show chara="biankaDressSmileClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Kế hoạch của nghị trưởng ghê gớm như vậy, ngài có do dự cũng là chuyện bình thường mà.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Ưm. Chuyện đó thì thật ra cũng không sao. Tôi không thấy nó mâu thuẫn gì với nhiệm vụ của chúng ta.</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Ơ?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Tôi chỉ…… lo mình không thể làm việc này thật hoàn hảo thôi.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Dù sao thì với thế giới này, chúng ta đúng thật là “nhân tố X” nằm ngoài mọi dự tính.</speak>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Nếu chúng ta làm hỏng việc, chắc chắn sẽ có rất, rất nhiều người phải nếm trải áp lực của “ngày tận thế”.</speak>
+	    <show chara="biankaDressSorrowClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">À. Chắc là vậy.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Nhưng cô có tin không? Sang hôm sau, ai uống rượu vẫn cứ uống rượu, ai ca hát vẫn cứ ca hát.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">——</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Đừng nghĩ mình là đấng cứu thế gì cả, cô bé ạ.</speak>
+	    <show chara="shakesCasualSeriousClose" position="right"/>
+	    <speak chara="_Shakespeare">Cô đâu phải đang bán vé một màn trình diễn, hay đang thực hiện sự cứu rỗi đã hứa với ai —— cô và vũ khí của cô trao cho người dân nơi đây một cơ hội, chỉ thế thôi.</speak>
+	    <show chara="shakesCasualNormalClose" position="right"/>
+	    <speak chara="_Shakespeare">Dù vận mệnh thế giới có thay đổi hay không, những gì chúng ta làm rốt cuộc cũng chỉ là một mẩu tin trên báo.</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare" remark="next">Người dân Constantinople có thật sự bận tâm chuyện Belisarius đã giành lại cố đô La Mã hay chưa không?</speak>
+			<remark post="U2FsdGVkX18WuUH6eUef0oepgNf3">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Belisarius (Flavius Belisarius, khoảng 500 ~ 565) là danh tướng của Đế quốc Đông La Mã thế kỷ 6. Ông lần lượt thu hồi cho hoàng đế Justinian vùng Bắc Phi và nước Ý, những nơi đã bị các tộc “man di” cai trị gần trăm năm.</p>
+			</remark>
+	    <show chara="shakesCasualNormalClose" position="right"/>
+	    <speak chara="_Shakespeare">Không hề.</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare" remark="next">Họ chỉ quan tâm hoàng đế Justinian có tăng thuế không, có trưng dụng thuyền buôn vào quân đội không thôi.</speak>
+			<remark post="U2FsdGVkX1+pjzGzv6ESAibLPgbh">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Justinian I (Flavius Petrus Sabbatius Justinianus, khoảng 482 ~ 565) là hoàng đế Đế quốc Đông La Mã (Byzantine), trị vì từ năm 527 đến năm 565. (Với sự phò tá của hoàng hậu Theodora và nhiều người khác) ông đã thu hồi nhiều vùng đất bị mất, cho biên soạn “Bộ luật Justinian”, được xưng tụng là “Đại đế” và “người La Mã cuối cùng”.</p>
+			</remark>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Cho nên cô cứ thoải mái đi —— “làm sao để người dân vui lòng” là trách nhiệm của nghị trưởng, không phải của cô.</speak>
+	    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ưm…… Nhưng thậm chí tôi còn không chắc mình có thật sự phù hợp ——</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">Ha ha, thế thì cô lại càng nên thoải mái chứ!</speak>
+	    <show chara="champoBlanketSmileClose" position="right"/>
+	    <speak chara="_Champollion">Xét theo kết quả cuối cùng, trong chuyện này các cô chẳng qua chỉ có hai lựa chọn:</speak>
+	    <show chara="champoBlanketNormalClose" position="right"/>
+	    <speak chara="_Champollion">Hoặc là tham gia kế hoạch của nghị trưởng, rồi mang thêm nhiều thông tin về “Mỏ Neo” về nhà; hoặc là từ chối lời mời ấy, rồi tổng kết thành quả thám hiểm tại đây, hay qua mặt cô ta mà đánh cắp những thông tin giá trị hơn.</speak>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">Cách sau tuy có vẻ chẳng ích gì cho thế giới này…… nhưng suy cho cùng 【các cô】 đang mạo hiểm vì thế giới của chính mình, đúng không?</speak>
+	    <show chara="champoBlanketLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left"/>
+	    <speak chara="_ShigureKira">Này. Cô nói thế là có ý gì hả? Bianka của chúng ta mà là loại người đó sao?</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketEmbarrassClose" position="right"/>
+	    <speak chara="_Champollion">Xin lỗi, xin lỗi. Tôi chỉ muốn giúp họ thả lỏng thần kinh thôi mà.</speak>
+	    <show chara="champoBlanketEmbarrassClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="left"/>
+	    <speak chara="_ShigureKira">……Nói mấy chuyện đó thì thả lỏng thần kinh kiểu gì chứ. Cái nhà cô “Indiana” này, tư tưởng nguy hiểm thật đấy.</speak>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">“Indiana”? Đó là biệt danh thịnh hành gì ở thời tương lai à?</speak>
+	    <show chara="champoBlanketLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">Hừ, tự đoán đi. Ai bảo cô rõ ràng là học giả mà trong đầu lúc nào cũng toàn những thứ kiểu “ba mươi sáu kế” chứ.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">À, nhân tiện nói luôn, “Indiana” xịn người ta giỏi hơn cô nhiều.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketEmbarrassClose" position="right"/>
+	    <speak chara="_Champollion">……V-Vậy thì cho tôi xin lỗi nhé.</speak>
+	    <show chara="champoBlanketEmbarrassClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Được rồi mà……</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Không hẳn là tôi chưa quyết định phải làm gì, mà đúng hơn là tôi cần sắp xếp lại tâm trạng để nghiêm túc đối diện với kế hoạch đó.</speak>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Cứ lên đường trước đã —— dù thế nào thì chúng ta vẫn phải đến đảo Rapa Nui lấy viên đá quý màu lục lam “Tinh thể Phồn Thịnh” về.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Dù sao người ta cũng đã nói thẳng thông tin này cho mình, coi như một món ân tình rồi.</speak>
+	    <goto goto="50" clockwise="1"/>
+    </scene>
+    <scene id="50" background="beachRapaNui.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <text>—— Hai ngày sau, giữa vùng biển sâu Nam Thái Bình Dương.</text>
+	    <show chara="caravaArrogantClose" position="center"/>
+	    <speak chara="_CaravaggioNoName">……Chào.</speak>
+	    <speak chara="_CaravaggioNoName">Chào mừng đến đảo Rapa Nui.</speak>
+	    <speak chara="_CaravaggioNoName">Cứ gọi tôi là “Caravaggio”.</speak>
+	    <hide position="center"></hide>
+	    <show chara="caravaArrogantClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">Ưm…… Chào cô, cô Caravaggio.</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="caravaFocusClose" position="left"/>
+	    <speak chara="_Caravaggio">Chuyện thì tôi nghe cả rồi.</speak>
+	    <show chara="caravaColdClose" position="left"/>
+	    <speak chara="_Caravaggio">Lên núi thôi. “Tinh thể Phồn Thịnh” ở ngay gần đỉnh.</speak>
+	    <goto goto="60" change="#ffffff"/>
+    </scene>
+    <scene id="60" background="treeRapaNui.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="continue"></bgm>
+	    <show chara="ritaVestNormalClose" position="left"/>
+	    <speak chara="_Rita">Nghe nói ngài Caravaggio là Tinh Ngữ Giả chuyên canh giữ “Tinh thể Phồn Thịnh”…… Viên đá quý này hiện giờ nguy hiểm lắm sao?</speak>
+	    <show chara="ritaVestNormalClose" position="left" opacity="0.8"/>
+	    <show chara="caravaColdClose" position="right"/>
+	    <speak chara="_Caravaggio">Không. Nó chưa bao giờ nguy hiểm.</speak>
+	    <show chara="caravaFocusClose" position="right"/>
+	    <speak chara="_Caravaggio">Về cơ bản, nó chỉ khiến sức sống của một người trở nên ngoan cường hơn thôi.</speak>
+	    <show chara="caravaFocusClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Ơ? Vậy sao phải có người chuyên trông giữ nó trên một hòn đảo hẻo lánh thế này?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="caravaSurpriseClose" position="right"/>
+	    <speak chara="_Caravaggio">À, chỗ này thì cô nhầm rồi.</speak>
+	    <show chara="caravaArrogantClose" position="right"/>
+	    <speak chara="_Caravaggio">Không phải là “Tinh thể Phồn Thịnh được người ta trông giữ trên đảo Rapa Nui hẻo lánh” ——</speak>
+	    <show chara="caravaFocusClose" position="right"/>
+	    <speak chara="_Caravaggio">Mà là “Tinh thể Phồn Thịnh chỉ có thể nằm lại trên đảo Rapa Nui hẻo lánh, và có một người đang trông giữ nó”.</speak>
+	    <show chara="caravaFocusClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="caravaFocusClose" position="right"/>
+	    <speak chara="_Caravaggio">Không sao. Nghe không hiểu cũng chẳng sao. Trăm nghe không bằng một thấy mà.</speak>
+	    <show chara="caravaArrogantClose" position="right"/>
+	    <speak chara="_Caravaggio">Nghề gốc của tôi là họa sĩ, không khéo mồm khéo miệng như một bà trưởng đoàn kịch tóc đỏ nào đó đã nhảy ra biển kiếm ăn.</speak>
+	    <show chara="caravaArrogantClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>    
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Khoan đã —— nghe giọng điệu này —— chẳng lẽ cô với thuyền trưởng Shakespeare vốn quen nhau từ trước?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="caravaFocusClose" position="right"/>
+	    <speak chara="_Caravaggio">……Hừm, ai biết được.</speak>
+	    <show chara="caravaDisgustedClose" position="right"/>
+	    <speak chara="_Caravaggio">Mấy chuyện cũ rích mốc meo ấy, cứ để thuyền trưởng của các cô tự khai ra thì hơn.</speak>
+	    <show chara="caravaDisgustedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Đừng nhìn tôi chứ. Tôi chẳng nhớ năm nào tháng nào mình ra tay nghĩa hiệp mà lại đổ oan cho một tay họa sĩ nóng tính cả.</speak>
+	    <show chara="caravaSurpriseClose" position="right"/>
+	    <speak chara="_Caravaggio">Hừ. Thấy chưa, cái người này cũng chỉ được đến thế thôi.</speak>
+	    <show chara="caravaArrogantClose" position="right"/>
+	    <speak chara="_Caravaggio">Các vị, giờ có ai chợt nhớ ra chuyện gì từng bị cô ta ậm ờ lấp liếm cho qua không?</speak>
+	    <show chara="caravaArrogantClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">—— A!</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualQuestionClose" position="right"/>
+	    <speak chara="_Shakespeare">……Khoan, có thật à?</speak>
+	    <show chara="shakesCasualQuestionClose" position="right" opacity="0.8"/>	    
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Thuyền trưởng, lần này cô không được nói nhăng nói cuội nữa đâu đấy ——</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">—— Còn nhớ hồi chúng ta mới gặp nhau, cô giải thích lai lịch của “Durandal” thế nào không?</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">“Nhặt được”?</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Đúng, chính nó, “nhặt được”. Hoang đường như thế đấy. Đã vậy thì ——</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <bgm src="11_29_themeTesla.mp3" status="start"></bgm>
+	    <show chara="durandalWhite" position="right"/>
+	    <speak chara="_SwordDurandalQ">Khoan đã, chủ nhân mới. Xin lỗi vì ngắt lời cô.</speak>
+	    <show chara="durandalWhite" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">—— Sao thế?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="durandalClose" position="right"/>
+	    <speak chara="_SwordDurandalQ">……Chuyện đó là thật. Đúng là tôi được cô ấy tình cờ nhặt được.</speak>
+	    <show chara="durandalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Lúc đến thế giới này, chẳng phải tôi bị lạc mất tiến sĩ Schrödinger sao?</speak>
+	    <show chara="durandalClose" position="right"/>
+	    <speak chara="_SwordDurandalQ">—— Thuyền trưởng Shakespeare nhặt được tôi đúng vào khoảng thời gian đó.</speak>
+	    <show chara="durandalWhite" position="right"/>
+	    <speak chara="_SwordDurandalQ">Còn về sau……</speak>
+	    <show chara="durandalOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ơ? Nhật ký của tôi ghi là…… lúc đó hệ thống từng xảy ra một lỗi nghiêm trọng……</speak>
+	    <show chara="durandalWhite" position="right"/>
+	    <speak chara="_SwordDurandalQ">Lạ thật, sao ở tầng ý thức của tôi lại không có ký ức nào về việc này? Hay là lỗi nặng đến mức mất luôn cả ký ức?</speak>
+	    <show chara="durandalWhite" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Ờ……</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">Chuyện của chính cô thì để sau đã……</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Tóm lại, đúng là cô được cái đồ lùn tóc đỏ này…… ăn may nhặt được thật hả?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ừm. Điểm này thì thật một trăm phần trăm.</speak>
+	    <show chara="durandalOpen" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Còn tiến sĩ Schrödinger cũng là sau này mới tình cờ gặp?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="durandalClose" position="right"/>
+	    <speak chara="_SwordDurandalQ">Ưm…… Cái này thì tôi không rõ lắm. Lúc đó “Tinh thể Lý Trí” đang bị người khác lấy dùng vào việc khác, nên tôi không có ký ức liên quan.</speak>
+	    <show chara="schroCalmClose" position="right"/>
+	    <speak chara="_Schrodinger">Là tôi tìm đến thuyền trưởng.</speak>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Hồi đó cô ta cứ như trọc phú mới nổi, vác thanh kiếm báu to tướng nghênh ngang khắp phố —— bị ai tìm ra thì cũng chỉ là chuyện sớm muộn thôi, đúng không?</speak>
+	    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Cô đừng có tả sống động thế chứ! Cái bộ dạng ngốc nghếch cười ngô nghê hồi trước của cô ta lại hiện ra trong đầu tôi rồi đây này!</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha. Cười ngô nghê vô tư lự chính là thương hiệu “số một thiên hạ” của tôi đấy nhé?</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">……Sao cô ngứa đòn thế hả?!</speak>
+	    <goto goto="70" clockwise="1"/>
+    </scene>
+    <scene id="70" background="rockRapaNui.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <text>Đường núi quanh co đi lên, càng lên cao, mặt đất càng bị sa mạc hóa nặng.</text>
+	    <text remark="next">“Chỗ chúng tôi có mấy pho tượng đá gọi là ‘Moai’,” Tinh Ngữ Giả ăn vận như thổ dân nhún vai nói, “nhưng toàn là đồ phỏng theo dị giới cả thôi.”</text>
+			<remark post="U2FsdGVkX1+zb5o1703+UTqcrTik">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Moai là loại tượng người khổng lồ bằng đá đã khiến đảo Rapa Nui (tên cũ là đảo Phục Sinh) nổi tiếng thế giới. Trên đảo hiện biết có 887 pho tượng Moai, phần lớn chỉ có đầu, một số ít có vai, cánh tay và thân mình, ngoài ra còn những pho bị bỏ dở khi chưa hoàn thành.</p>
+				<p class="article-text">Đảo Rapa Nui ngày nay cây cối thưa thớt, đất đai cằn cỗi, xói mòn nghiêm trọng, một khung cảnh hoang vu. Nhưng khảo cổ học cho thấy nơi đây từng là thiên đường sinh thái —— chính việc người bản địa xây dựng ồ ạt không kiềm chế đã gây ra thảm họa môi trường, khiến một nền văn minh từng hưng thịnh (có thời sở hữu cả chữ viết lẫn kỹ thuật hàng hải viễn dương) thoái hóa rồi tiêu vong.</p>
+			</remark>
+	    <speak chara="_Caravaggio">Có một dạo, người nước này thích sao chép mọi thứ đến từ dị giới. Nói theo lời nghị trưởng của chúng tôi thì ——</speak>
+	    <speak chara="_Caravaggio">“Chúng ta thà tốn nhiều tiền hơn cho sự xa hoa của việc bài trí, chứ chẳng đoái hoài đến an toàn và tiện lợi.”</speak>
+	    <speak chara="_Caravaggio">“Quê hương chúng ta chẳng khác nào một phòng khách hậu hiện đại, có ghế dài Ấn Độ, giường êm Thổ Nhĩ Kỳ, màn trướng Ả Rập;</speak>
+	    <speak chara="_Caravaggio">“Chúng ta khuân cả trăm nghìn món kiểu cách từ một thế giới khác về nhà mình: mà công dụng ban đầu của những món ấy, đến vua David và bạn bè của ông nghe xong cũng phải thấy ngượng.”</speak>
+	    <speak chara="_Caravaggio">—— Tất nhiên, lúc nói những lời này cô ấy vẫn chưa làm nghị trưởng. Hồi đó cô ấy có thể nói mà chẳng kiêng dè gì: “Ngoài ba bữa cơm và một chiếc giường, con người chẳng cần thêm bất cứ thứ xa xỉ thừa thãi nào.”</speak>
+	    <speak chara="_Caravaggio">Lạc đề rồi. So với thứ các cô sắp thấy thì chuyện này chẳng đáng nói.</speak>
+	    <speak chara="_Caravaggio">Tất nhiên, nó cũng chẳng liên quan gì đến mấy chuyện dở hơi ngày xưa của thuyền trưởng các cô.</speak>
+	    <speak chara="_Caravaggio">……Đó không phải lỗi của bất kỳ một 【cá nhân】 nào.</speak>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="moaiRapaNui.jpg">
+	    <bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+	    <text>Trên khoảnh đất bằng ở đỉnh núi không có lấy một ngọn gió.</text>
+	    <text>Dẫu vậy, vòng xoáy năng lượng Honkai vẫn khiến ai nấy cảm thấy ngạt thở rõ rệt ——</text>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="CG24-1.jpg">
+	    <bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+	    <text>—— Nơi sâu nhất của vòng xoáy ấy không phải là một pho tượng.</text>
+	    <text>Người đó vẫn còn sống.</text>
+	    <text>Vẫn sống như thế, từ rất lâu về trước.</text>
+	    <end post="U2FsdGVkX18wG6R8wEzF+R78AexS"/>
+    </scene>
+  </story>
+</data>

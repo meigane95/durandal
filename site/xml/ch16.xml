@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="asteroidPalace.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <text>Linh hồn có vị ngọt ngào.</text>
+	    <text>Phủ tạng tí hon của loài ong không chứa nổi linh hồn khổng lồ của cây cỏ —— nên chúng ủ nó thành mật, thứ mật có hậu vị dài lâu hơn.</text>
+	    <text>……Có điều, trước lúc ấy, mật hoa tươi cũng rất đáng để nếm thử.</text>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="CG15-1.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Nào, những đứa trẻ đáng yêu, những vị người lớn phong lưu ——</speak>
+	    <speak chara="_ZarathustraDaughter">—— ta nên bắt đầu thưởng thức từ ai trong số các vị đây?</speak>
+	    <goto goto="30" change="0"/>
+    </scene>
+    <scene id="30" background="CG16-1-1.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <speak chara="_ZarathustraDaughter">？</speak>
+	    <speak chara="_Rita">Cô…… đừng hòng động đến Bianka đại nhân…… dù chỉ một ngón tay……</speak>
+	    <speak chara="_ZarathustraDaughter">Ồ? Hít phải ngần ấy khí gây mê mà vẫn còn sức gượng đứng dậy sao?</speak>
+	    <speak chara="_ZarathustraDaughter">Nhưng với bộ dạng lảo đảo thế kia, cô làm được gì cho “Bianka đại nhân” của mình nào?</speak>
+	    <goto goto="40" change="0"/>
+    </scene>
+    <scene id="40" background="CG16-1-2.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Rita">Xem ra…… đại tư tế không biết rồi……</speak>
+	    <speak chara="_Rita">Khi vũ khí đủ sắc bén……</speak>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="CG16-2-1.jpg">
+	    <bgm src="07_07_wind.mp3" status="start"></bgm>
+	    <speak chara="_Rita">……thì giết người chẳng cần đến sức lực.</speak>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="CG16-2-2.jpg">
+	    <bgm src="02_22_amazingGrace.mp3" status="start"></bgm>
+	    <speak chara="_ZarathustraDaughter">Sao…… sao có thể……</speak>
+	    <speak chara="_Rita">Hẳn là cô…… ngạc nhiên lắm……</speak>
+	    <speak chara="_Rita">Có điều…… bí mật trong đó…… cô không cần biết đâu……</speak>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="CG16-3.jpg">
+	    <bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+	    <speak chara="_Rita">Tôi đã nói rồi……</speak>
+	    <speak chara="_Rita">Cô…… đừng hòng động đến Bianka đại nhân…… dù chỉ một ngón tay……</speak>
+	    <speak chara="_Rita">Vĩnh biệt…… “Xà Vương”…… đời thứ hai……</speak>
+	    <goto goto="80" change="#000000"/>
+    </scene>
+    <scene id="80" background="black">
+	    <bgm src="morning.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">(Ưm…… mình…… bị sao thế này……)</speak>
+	    <speak chara="_Bianka">(Khắp người lạnh toát…… đầu óc cứ mụ mị……)</speak>
+	    <speak chara="_Bianka">(A…… có gì đó đang lại gần……)</speak>
+	    <speak chara="_Bianka">(Ấm quá…… thơm thơm……)</speak>
+	    <speak chara="_Bianka">(Hơi giống…… mùi của mẹ……)</speak>
+	    <speak chara="_Bianka">（……）</speak>
+	    <speak chara="_Bianka">(Khoan. Không đúng ——)</speak>
+	    <speak chara="_Bianka">(Mình, mình vẫn đang —— sao mình lại ngủ quên được chứ?)</speak>
+	    <goto goto="90" change="#ffffff"/>
+    </scene>
+    <scene id="90" background="CG16-4.jpg">
+	    <bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Chào buổi trưa, Bianka đại nhân.</speak>
+	    <speak chara="_Rita">Ngài ngủ có ngon không?</speak>
+	    <speak chara="_Bianka">Rita? Tôi, tôi bị sao vậy? Sao tôi lại ở đây? Tôi ngủ bao lâu rồi?</speak>
+	    <speak chara="_Rita">Đây là thành Chichén Itzá; nói chính xác thì là sân sau của tòa kiến trúc thiên thạch Chicxulub.</speak>
+	    <speak chara="_Rita">Khoảng một tiếng trước, có người giăng bẫy khiến chúng ta hít phải một lượng lớn khí gây mê.</speak>
+	    <speak chara="_Rita">……Bianka đại nhân dù sao cũng đang tuổi lớn, nên hồi phục chậm hơn tôi một chút cũng là bình thường.</speak>
+	    <speak chara="_Bianka">Ưm…… vậy à…… khí gây mê……</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="cenote.jpg">
+	    <bgm src="06_01_ChichenItza.mp3" status="continue"></bgm>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Phải rồi, những người khác đâu? Thuyền trưởng và mọi người sao rồi?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Ngài đừng lo. Dudu đang dùng thiết bị của đại tư tế cho họ thở oxy và trông chừng họ; chừng nửa tiếng nữa là mọi người sẽ tỉnh lại cả thôi.</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">……Dudu? Thanh kiếm đó á? Nó đi theo từ lúc nào vậy?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Nó vẫn luôn theo chúng ta từ sáng nay mà. Thu hồi được hai viên đá quý rồi, nó có thể tàng hình bằng cách thay đổi sự phân bố chất khí quanh mình.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Cái gì? Cái tên đó tự khoác được ngụy trang quang học cho mình á?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Đúng vậy. Nên tôi và tiến sĩ Schrödinger đã cùng thuyết phục nó làm con át chủ bài giấu trong tay áo.</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng, nhưng chuyện quan trọng như thế, sao mọi người lại giấu tôi? Quá đáng lắm nhé!</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Thành thật xin lỗi ngài, Bianka đại nhân. Nhưng tôi và tiến sĩ đều cho rằng càng ít người biết rõ tình hình thì át chủ bài càng khó lộ trước những kẻ địch tiềm tàng.</speak>
+	    <speak chara="_Rita">Thế nên, không riêng gì ngài ——</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">—— A, rồi, rồi, tôi biết rồi, tôi vốn không biết giữ mặt lạnh như người chơi bài chứ gì!</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Thôi được, vậy rốt cuộc kẻ nào đã tấn công chúng ta và đại tư tế? Quân phiến loạn à?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Không ạ.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Bianka đại nhân. Kẻ dùng khí gây mê tấn công chúng ta chính là “đại tư tế”.</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……Cái gì?</speak>
+	    <goto goto="110" clockwise="1"/>
+    </scene>
+    <scene id="110" background="cenote.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Chuyện này…… Ban đầu cô ta làm bộ nghênh đón chúng ta, hóa ra chỉ để lừa chúng ta vào không gian kín rồi xả khí độc đúng lúc chúng ta mất cảnh giác nhất?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Xét theo kết quả thì đúng là vậy. Theo lời cô ta, hình như cô ta có thể ăn thịt chúng ta để đoạt lấy sức mạnh của từng người.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">……Giống như truyền thuyết “Xà Vương” đã kể.</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Đây là vài trang ghi chép cô ta để lại. Để tôi dịch giúp ngài.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <text article="1">&lt;p class="article-text">12.14.11.15.1.&lt;/p> <br /> &lt;p class="article-text">Rốt cuộc tôi vẫn dùng đến sức mạnh của “rắn”. Đành chịu thôi, ở đây toàn một lũ man rợ chỉ biết nói chuyện bằng nắm đấm. Bắt nạt kẻ yếu, khiếp sợ kẻ mạnh.&lt;/p> &lt;p class="article-text">Tin tốt là giờ đây tôi nói gì cũng thành luật. Tôi có thừa thời gian để thuần hóa thứ sức mạnh này.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.14.11.15.2.&lt;/p> <br /> &lt;p class="article-text">“Hỡi Siêu Nhân! Người ban lòng nhân từ, thành công và bí quyết chiến thắng của mình cho những kẻ bình phàm; họ thể hiện được một phần đức hạnh của Người, nhờ vậy Người không phải chán chường, đau khổ hay buồn thương. Ở nơi ấy, người ta kiên trì đi theo con đường chân lý, và cho rằng Siêu Nhân là đấng đáng tôn thờ, đáng ngợi ca nhất.”&lt;/p> &lt;p class="article-text">—— Cứ thế mà viết tiếp cho họ vậy.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.14.14.3.0.&lt;/p> <br /> &lt;p class="article-text">Đã bốn mươi ngày không ăn não. Cơ thể thấy ổn. Hấp thụ những người tự nguyện hiến thân quả thật giúp kìm nén ham muốn của “rắn”.&lt;/p> &lt;p class="article-text">Phải cố truyền bá tín ngưỡng của chúng tôi cho nhiều người hơn nữa.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.15.1.0.8.&lt;/p> <br /> &lt;p class="article-text">Nghe nói đội quân đi khai khẩn vùng cao nguyên đã làm phản. Khó mà biết thực hư, nên tôi ăn một miếng thịt của người báo tin.&lt;/p> &lt;p class="article-text">—— Là vu cáo. Có điều tướng lĩnh biên phòng đúng là cũng cần được luân chuyển định kỳ.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.15.6.1.15.&lt;/p> <br /> &lt;p class="article-text">Thế hệ được dạy tín ngưỡng mới ngay từ trên ghế nhà trường đã trưởng thành. Có lẽ nên đi tuần các vùng đất mới khai phá nhiều hơn, củng cố ý thức quốc gia cho cư dân biên giới.&lt;/p> &lt;p class="article-text">…… Tôi nhận ra mình không già đi như người bình thường. Chẳng biết có phải vì “rắn” hay không.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.15.10.15.6.&lt;/p> <br /> &lt;p class="article-text">Sau bao nhiêu năm, tôi lại ăn não một lần nữa.&lt;/p> &lt;p class="article-text">Đám thị vệ vớt được từ khúc gỗ trôi một ông chú bị sứa đốt gần chết. Ông ta tự xưng là “họa sĩ”, tên là “Matisse”. Mong ông ta đem lại cho tôi được chút tế bào nghệ thuật.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.15.10.15.7.&lt;/p> <br /> &lt;p class="article-text">Chết tiệt, não của ông chú này còn phê hơn cả cà độc dược trộn nấm.&lt;/p> &lt;p class="article-text">Giờ tôi cứ không nhịn được mà vẽ mặt trời màu xanh cỏ, vẽ nước biển màu hồng. Mong là không ai nghĩ đại tư tế của họ phát điên. Có lẽ nên nhân đây bổ sung vài tín điều, kẻo lại có người kém thành kính.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">12.15.10.15.8.&lt;/p> <br /> &lt;p class="article-text">Tôi đã dành riêng một phần trong giáo lý để bàn về sự khác biệt giữa hai loại tự do. Tự do của người phàm và tự do của Siêu Nhân. Vốn dĩ chúng là hai thứ hoàn toàn khác nhau.&lt;/p> &lt;p class="article-text">Người phàm tồn tại là để trở thành Siêu Nhân. Họ không có khả năng, cũng chẳng có lý do gì để can thiệp vào bất cứ hành động nào của Siêu Nhân.&lt;/p></text>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……Dù sao thì cũng nhờ thứ tín ngưỡng cô ta truyền bá mà người Maya ở đây không thù địch với chúng ta vì cái chết của “đại tư tế”.</speak>
+	    <show chara="ritaVestHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ơ? Tôi cứ tưởng chắc chắn là chị đã trấn áp một nhúm tín đồ cuồng nhiệt nhất rồi chứ……</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Tóm lại, họ cho rằng cuộc tranh đấu giữa các “Nacom” là thiêng liêng, xảy ra chuyện gì cũng là lẽ đương nhiên.</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Nguyện vọng hiện giờ của họ là trong chúng ta có ít nhất một người ở lại làm “đại tư tế” mới.</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Sao tôi thấy quẳng Giáo chủ Otto cho họ mới là hợp nhất nhỉ.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Phụt, nếu là ngài Giáo chủ thì mỗi ngày chỉ cần bớt ra thời gian uống một tách trà là đủ xử lý hết mọi việc ở đây rồi.</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">—— Nhắc mới nhớ, hình như Bianka đại nhân không sợ ngài Giáo chủ như các Valkyrie khác. Từng có chuyện gì thú vị sao ạ?</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">À. Dù gì thì ông ấy cũng từng là bác sĩ điều trị chính của tôi mà. Hồi tôi mới tỉnh lại trong bệnh viện ấy.</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Chính ông ấy bảo tôi cứ coi ông ấy như một bác sĩ bình thường, nên tôi cứ thế mà làm.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Kết quả là lúc đến tổng bộ thật, tôi lại thấy cái kiểu khúm núm của các Valkyrie khác trước mặt ông ấy mất tự nhiên hết sức.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">—— Giáo chủ của chúng ta đáng sợ đến thế cơ à?</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Phụt. Chắc tại họ không may mắn được như Bianka đại nhân thôi.</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Dù sao với hầu hết mọi người, ngài Giáo chủ là bậc bề trên cao vời vợi, gần như chẳng liên quan gì đến mình, lại còn khó lường nữa. Phải không ạ?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Rồi, người tôi cũng hồi phục kha khá rồi, đến lúc ——</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="cenote.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+			<sound src="se_spring.mp3"/>
+			<shake position="all" time="250"></shake>	
+	    <speak chara="_Bianka">—— Chuyện gì thế?</speak>
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Có thứ gì đó sắp chui lên từ đáy đầm!</speak>
+	    <show chara="BertrandSmile" position="center"/>
+			<shake position="all" time="250"></shake>	
+	    <speak chara="_bertrand">"Le Peuple souverain s'avance," (Nhân dân tự chủ đang tiến bước,)</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand" remark="next">"Tyrans descendez au cercueil! " (Lũ bạo chúa, hãy xuống mồ đi!)</speak>
+			<remark post="U2FsdGVkX1+JMOsAqrORmyQBW1vO">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đây là hai câu trong lời bài “Hành khúc xuất quân”.</p>
+				<p class="article-text">“Hành khúc xuất quân” (tiếng Pháp: Chant du départ; nhạc: Étienne Nicolas Méhul, lời: Marie-Joseph Chénier) là một ca khúc thời Chiến tranh Cách mạng Pháp, ra mắt năm 1794, đồng thời là quốc ca chính thức của Đệ Nhất Đế chế Pháp.</p>
+			</remark>
+			<bgm src="01_18_tango.mp3" status="start"></bgm>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Thưa các tiểu thư tôn quý, cảm ơn các cô đã giúp tôi giành lại tự do. Tên tôi là Bertrand, đại tá thuộc quân đoàn viễn chinh phương Đông của Cộng hòa Pháp!</speak>
+	    <speak chara="_bertrand">Nghiêm! Chào!</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="center"/>
+	    <speak chara="_Bianka">……Đại tá? Quân viễn chinh? Pháp? Ông nói gì vậy?</speak>
+	    <show chara="biankaDressShoutClose" position="center"/>
+	    <speak chara="_Bianka">Không, không đúng, trước hết thì —— rốt cuộc ông là cái thứ gì? Sao lại biết nói hả?!</speak>
+	    <show chara="biankaDressShoutClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……À. Giờ tôi —— không còn mang dáng vẻ của “người thường” nữa rồi nhỉ.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Xin lỗi tiểu thư tôn quý. Cô hiểu cho, người có tuổi hay sinh ra một thứ ảo giác: họ ngỡ mình hãy còn trẻ, ngỡ mình vẫn đang trải qua những chuyện đã trải qua từ thuở nào.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Ba nghìn năm! À không…… có lẽ là ba tháng…… ba năm? Không, dù thế nào đi nữa, mụ phù thủy đáng ghét đã tước đoạt sức mạnh của tôi, cứ thế nhốt sống tôi trong đầm nước sâu không thấy đáy.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Vậy hãy cho tôi biết, thưa các tiểu thư tôn quý: mụ phù thủy Ba Tư ấy đã bị công lý trừng trị rồi phải không?</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">…… “Esther Zarathustra” đúng là chết rồi. Cô ta tìm cách ám sát chúng tôi nhưng thất bại. Tự vệ chính đáng thôi.</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Hà hà…… Người ta thường phải trả cái giá đau đớn nhất trong chính lĩnh vực mình giỏi nhất. Như Hoàng đế của chúng tôi vậy.</speak>
+	    <show chara="BertrandSmile" position="center" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="center"/>
+	    <speak chara="_Rita">…… “Hoàng đế”?</speak>
+	    <show chara="ritaVestNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand" remark="next">Phải, Hoàng đế, “Imperator”.</speak>
+			<remark post="U2FsdGVkX19v4Kx0G0CAr4k8kjaj">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Imperator (dịch nghĩa: tướng quân khải hoàn, hoàng đế) là một danh hiệu thời La Mã cổ đại. Dưới thời Cộng hòa La Mã, nó tương đương với tổng chỉ huy quân đội; đến thời Đế quốc La Mã, nó trở thành một trong các danh hiệu của “Nguyên thủ” (Princeps, nghĩa là “Đệ nhất công dân”).</p>
+				<p class="article-text">—— Imperator cũng là từ gốc của "Emperor" (“hoàng đế”) trong tiếng Anh.</p>
+			</remark>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Không phải người La Mã, không phải người Hy Lạp, không phải người Đức, càng không phải người Thổ Nhĩ Kỳ hay người Nga ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Ngài là vị Hoàng đế duy nhất của người Pháp chúng tôi ——</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">—— tên của ngài là Napoleon Bonaparte!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……Tôi chưa từng nghe nói Napoleon phong cho con rồng nào làm đại tá cả.</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Ồ, tiểu thư tôn quý, từ Alexandria đến Saint Helena, Bertrand trung thành mãi mãi là người lính đáng tin cậy nhất của Hoàng đế.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Một người lính! Không phải rồng! Thứ phun lửa là nòng súng, không phải cái miệng!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">À, không…… giờ thì đúng là rồng thật rồi.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">Này này, rốt cuộc ông muốn nói gì?</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Ồ, tiểu thư tôn quý, xin cô nhất định thứ lỗi cho cái đầu ngày một lẩm cẩm này của tôi.</speak>
+	    <speak chara="_bertrand">Bertrand trung thành nhất lại đi phản bội Hoàng đế, sự thật đau buồn khôn xiết ấy khiến lòng tôi không yên, có miệng mà khó nói nên lời.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Phải, phải. Tôi đã phản bội Hoàng đế. Tất cả đã kết thúc rồi. Tất cả lại bắt đầu lại rồi.</speak>
+	    <speak chara="_bertrand">Hoàng đế đã khởi động “bức tường”. Ngài đang kiến tạo một thế giới mới, còn tôi lại bỏ trốn khỏi chiến hào của ngài.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="center"/>
+	    <speak chara="_Bianka">(…… “Hoàng đế”…… “bức tường”…… “thế giới mới”?)</speak>
+	    <show chara="biankaDressShockClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">……A! Lũ rong rêu đáng ghét! Lũ giun dẹp chết tiệt!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chắc chắn chúng đã gặm nhấm cái đầu vốn đã ngày một lẩm cẩm này, khiến Bertrand tội nghiệp suýt nữa thì phát điên.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Tiểu thư tôn quý, xin cô nhất định thứ lỗi cho con rồng già vô dụng này.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">Được rồi, được rồi, nhất định tôi sẽ thứ lỗi —— miễn là ông trả lời câu hỏi của chúng tôi cho đàng hoàng.</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Nhất định, nhất định. Tôi xin rửa tai lắng nghe.</speak>
+	    <show chara="BertrandSmile" position="center" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="center"/>
+	    <speak chara="_Bianka">…… “Đại tá” Bertrand. Rốt cuộc làm sao mà ông biến thành “rồng”?</speak>
+	    <show chara="biankaDressNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Rồng ư? …… Rồng thì tất nhiên có liên quan đến Hoàng đế rồi, chí ít thì các truyền thuyết phương Đông cho là thế.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Nhưng tôi cũng phải nhắc cô, tiểu thư tôn quý, ở phương Đông vốn chẳng có “Imperator” nào cả ——</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">—— “Thần thánh” chỉ là trí tưởng tượng tầm thường, “Siêu Nhân” mới là chân nghĩa của “tướng quân khải hoàn”.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Phải, tiểu thư tôn quý, cô phải tin rằng: Hoàng đế của chúng tôi là người hết sức quang minh lỗi lạc ——</speak>
+	    <speak chara="_bertrand">—— dẫu cho ngài và mụ phù thủy đáng ghét chuyên ngấm ngầm hại người kia đều thuộc giống dị hình đáng sợ mang tên “Siêu Nhân”.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="center"/>
+	    <speak chara="_Bianka">…… “Người rắn” hay “người rồng” thì có khác gì nhau?</speak>
+	    <show chara="biankaDressHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Không. Mây với cầu vồng thì khác nhau được bao nhiêu?</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Nhưng nếu kẻ làm ra mây đi tìm mưa, còn kẻ làm ra cầu vồng đi tìm nắng, thì chuyện lại khác hẳn.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Ý tôi là, Hoàng đế mãi mãi là người…… chí ít thì bề ngoài chắc chắn là vậy. Bậc vĩ nhân như ngài đâu thể biến thành thứ nửa người nửa thú như tôi.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Hoàng đế từng nói, “Thần” là kim tự tháp con người dựng lên trong lòng, là nấm mồ tinh thần con người chuẩn bị sẵn cho chính mình, để trốn tránh những tai ương và đau khổ mà họ không dám đối mặt.</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Ôi, Hoàng đế vĩ đại: ngài luôn nhìn thẳng vào nhiệt huyết của bản thân, và dùng nó để lay động những người quanh mình.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Napoleon Bonaparte có một không hai! Tôi mãi mãi trung thành với ngài! Nhân dân Pháp mãi mãi trung thành với ngài!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">……Này! Ông vừa mới bảo chính ông đã phản bội “Hoàng đế” đấy!</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi ư? Henri Gatien Bertrand ư? Phản bội Hoàng đế ư? Ha ha ha ha, đùa kiểu gì mà đáng sợ thế ——</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">—— À, không. Đúng là tôi đã phản bội Hoàng đế. Vì vậy tôi mới ở đây. Bị rong rêu và giun dẹp chi phối.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Xin lỗi, tiểu thư tôn quý. Trong cái đầu vô dụng này của tôi chắc đã rỗng tuếch từ lâu…… nhưng tôi sẽ cố nhớ lại xem đã xảy ra chuyện gì.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Ưm…… là Moscow chăng? Là Waterloo chăng? Là Saint Helena chăng? …… Không đúng, không đúng, bướm ở Saint Helena chí ít cũng rất đẹp.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……Bướm?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrand">Không, không, chẳng liên quan gì đến bướm cả. Bướm chỉ là ảo tưởng do rong rêu và giun dẹp gây ra…… là tinh linh trong hư không mà thôi.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Ưm…… hư không…… khoan đã, tôi nhớ ra rồi! Đúng là mọi chuyện bắt đầu từ Saint Helena!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Tiểu thư tôn quý, Saint Helena thuộc quyền quản lý của Công ty Đông Ấn, nên đám người Anh canh giữ chúng tôi cũng đều là nhân viên của công ty.</speak>
+	    <speak chara="_bertrand">……Cô biết đấy, Hoàng đế bại trận, ngài và chúng tôi, những người đi theo ngài, đều bị đày ra hòn đảo nhỏ này.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Viên quan đứng đầu đảo là một quý ông Anh truyền thống, nhưng dưới trướng ông ta cũng có một số lính đánh thuê, phu tạp dịch, kiến trúc sư —— thậm chí cả nhà thiên văn, đều tuyển từ Ấn Độ.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Mà thật ra, kiến trúc sư hay nhà thiên văn thì cũng là cùng một người; tên gã rất kỳ quặc, gọi là…… “Bha”…… “Bhara”……</speak>
+	    <speak chara="_bertrand">……Không đúng, phải là “Bhaskara XVIII” mới phải.</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Ôi trời, cái gã Ấn Độ điên trời đánh ấy! Đáng hận hết chỗ nói!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="center"/>
+	    <speak chara="_Rita">Tôi nhớ Bhaskara II là một trong những nhà toán học vĩ đại nhất thế kỷ XII……</speak>
+	    <show chara="ritaVestNormalClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Tôi không rõ gã “XVIII” này có được tính là nhà toán học hay không ——</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Tôi chỉ nhớ suốt cả năm 1820, gã cứ lắp đặt những cỗ máy quái dị khắp đảo! Những cỗ máy báng bổ đáng nguyền rủa!</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Tuy là người Ấn Độ, gã lại có trọn bộ giấy đặc cách do vua Anh ban, nên không ai được phép cản trở gã “nghiên cứu khoa học” trên đảo.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">Vậy…… máy móc của gã thì liên quan gì đến ông hay “Hoàng đế”? Sao tôi càng nghe càng rối thế này?</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">À, tiểu thư tôn quý, cô không cần sốt ruột. Cỗ máy của Bha…… “Bhaskara” quả thật có liên hệ rất sâu xa với kết cục của tôi hôm nay…… Cô chỉ cần nghe tôi thong thả kể.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chuyện thứ nhất. Gã Ấn Độ ấy mất hơn một năm để lắp những cỗ máy báng bổ của mình ở khắp nơi trên Saint Helena; rồi vào đêm trăng non tháng 5 năm 1821 ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">gã đánh tráo cả hòn đảo ra khỏi Trái Đất —— không, phải nói là ra khỏi vũ trụ của chúng tôi.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="center"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="biankaDressShoutClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Theo lời gã, đêm trăng non đầu tiên của tháng 5 năm 1821 là “khi các vì sao vào đúng vị trí”; vào một thời điểm nhất định, tại một địa điểm nhất định trong đêm ấy, chúng tôi có thể trao đổi vật chất với dị giới kề bên.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="center"/>
+	    <speak chara="_Rita">……！</speak>
+	    <speak chara="_Rita">Người Ấn Độ này có nhắc đến tên của cỗ máy không ạ?</speak>
+	    <show chara="ritaVestAngryClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Ưm…… tôi nhớ gã gọi nó là “Gloria”…… không đúng, “Generis”…… không đúng, “Genius”……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Phải rồi! “Genius”! “Cụm Genius”! Đúng là cái tên này, không sai được!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="center"/>
+	    <speak chara="_Bianka">(……Lại một vụ nữa có dùng “Genius” sao?)</speak>
+	    <show chara="biankaDressShockClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Gã Ấn Độ dùng “Cụm Genius” dịch chuyển cả hòn đảo đến một không gian lạ…… rồi làm chuyện thứ hai.</speak>
+	    <show chara="BertrandThink" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">Không gian lạ? Không phải thế giới chúng ta đang ở đây à?</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">……Chắc là không. Vì bầu trời sao trông khác hẳn.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Gã Ấn Độ cũng từng lấy điều đó ra dọa, bảo rằng nếu không hợp tác với gã, chúng tôi sẽ lạc trong kẽ hở thời gian, lặp đi lặp lại sự hủy diệt trong nỗi đau không đầu không cuối, đời đời kiếp kiếp không thoát ra được.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">Nên các ông đành phải nghe theo gã?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Ồ, tiểu thư tôn quý, tôi rất muốn đáp là “không”, nhưng tiếc là sự thật không phải vậy.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Gã lôi ra nguyên một thùng thuốc bí ẩn, rồi tự mình uống cạn một lọ. Cả cơ thể gã bắt đầu biến dạng…… biến thành quái vật.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">……？！</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Chúng tôi cứ ngỡ gã định dùng ma thuật để khống chế tất cả…… nhưng gã lại nói với chúng tôi rằng……</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Ta biết rất rõ, ta không có tố chất để trở thành ‘Siêu Nhân’.”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Uống lọ thuốc này rồi, lý trí của ta sẽ sớm chết đi, ta sẽ biến thành ‘quái thú Honkai’ tàn bạo, chỉ chực hủy diệt tất cả.”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Nhưng ta biết, trong các ngươi có ít nhất một người đã hiển lộ ‘Stigmata’ ——”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“—— Napoleon Bonaparte, Hoàng đế vĩ đại của người Pháp.”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Nếu uống cùng thứ thuốc ấy, ngài sẽ tiến hóa thành ‘Siêu Nhân’.”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Như vậy, ngài không chỉ đánh bại được ta, bảo toàn thuộc hạ cùng con cái của họ, mà còn có thể dùng tài liệu ta để lại để đưa hòn đảo hạ xuống một thế giới ổn định.”</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Da ta đã biến thành lớp xương ngoài cứng hơn cả thép…… Ngài còn 10 giây để lựa chọn, thưa Hoàng đế.”</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="center"/>
+	    <speak chara="_Bianka">……Gã điên thật rồi.</speak>
+	    <show chara="biankaDressHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Quân Anh đồn trú trên đảo cố dùng súng và lưỡi lê ngăn gã điên Ấn Độ lại, nhưng hoàn toàn vô ích. Hiện trường hỗn loạn hết cả ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">—— đúng lúc ấy, một lọ thuốc lăn tới ngay dưới chân Hoàng đế.</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="center"/>
+	    <speak chara="_Bianka">……Ông ấy uống à?</speak>
+	    <show chara="biankaDressBiteClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Phải. Những gì diễn ra sau đó hình như khớp hoàn toàn với lời gã điên Ấn Độ: Hoàng đế không biến thành quái vật như gã, mà biến thành “Siêu Nhân” còn mạnh hơn cả quái vật.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Dường như chỉ trong chớp mắt, ngài đã trẻ ra ba mươi tuổi ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">không, kể cả người lính trai tráng khỏe mạnh nhất cũng chẳng thể nào sánh được với ngài ——</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">Nắm đấm của ngài xé toạc được bầu trời! Bàn chân của ngài đá nứt được mặt đất! Ngài tay không chế ngự con quái thú đao thương bất nhập, xé phăng vảy giáp, cắt lìa đầu nó!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Sau đó, Hoàng đế nhanh chóng tập hợp người Pháp lẫn người Anh trên đảo, dựa vào tài liệu gã điên Ấn Độ để lại, điều khiển cả hòn đảo trở về thế giới hiện thực……</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">……Đáng ra mọi thứ đã trở lại quỹ đạo như thế.</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">Nhưng mãi đến khi thuyền của chúng tôi áp sát đất Anh, chúng tôi mới phát hiện rõ ràng nó không thuộc về thế giới ban đầu mà chúng tôi quen thuộc:</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrand">người có học trên khắp hòn đảo ấy đều nói tiếng Pháp! Cứ như thời Trung Cổ sau “cuộc chinh phạt của người Norman” vậy!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">……Chuyện này thì chúng tôi quen quá rồi. Khi đó ông vẫn chưa thành ra thế này đúng không? Sau đó đã xảy ra chuyện gì?</speak>
+	    <show chara="biankaDressSighClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Đứng trước dị giới xa lạ, Hoàng đế không hề nản lòng. Ngài nói ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrand">“Vậy thì chúng ta hãy bắt đầu cuộc sống mới, dựng nên một đế quốc mới từ nơi này!”</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrand">Có điều, sau này nghĩ lại thì…… đó cũng chính là ngọn nguồn của mọi biến loạn.</speak>
+	    <end post="U2FsdGVkX19wRxPb54i8CCP+o3ni"/>
+    </scene>
+  </story>
+</data>

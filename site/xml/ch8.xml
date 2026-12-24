@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+    <scene id="10" background="alexandriaPalace.jpg">
+    	<bgm src="01_18_tango.mp3" status="start"></bgm>
+    <show chara="neithLaughFar" position="center"/>
+    <speak chara="_Neith">Chị hội trưởng ơi! Chờ một chút!</speak>
+    <hide position="center"></hide>
+    <show chara="shelleyBoredFar" position="left"/>
+    <speak chara="_ShelleyCareer">Em là……?</speak>
+    <show chara="shelleyBoredFar" position="left" opacity="0.8"/>
+    <show chara="micheFocusFar" position="right"/>
+    <speak chara="_MichelCareer">Neith?</speak>
+    <show chara="micheSeriousFar" position="right"/>
+    <speak chara="_MichelCareer">……Thám tử Champollion gặp rắc rối gì sao?</speak>
+    <show chara="micheSeriousFar" position="right" opacity="0.8"/>
+    <show chara="neithComplainFar" position="left"/>
+    <speak chara="_Neith">Tất nhiên là có rồi! Nghe em nói này!</speak>
+    <show chara="neithScaredFar" position="left"/>
+    <speak chara="_Neith">Bọn em lần theo dấu vết bọn bắt cóc để lại, đi mãi về phía tây, cuối cùng phát hiện căn cứ của chúng nằm ngay giữa một hồ lưu huỳnh!</speak>
+    <show chara="neithComplainFar" position="left"/>
+    <speak chara="_Neith">Đúng thế! Hồ lưu huỳnh đấy! Toàn khí độc thôi! Hydro sulfua!</speak>
+    <show chara="neithComplainFar" position="left" opacity="0.8"/>
+    <show chara="micheSeriousFar" position="right"/>
+    <speak chara="_MichelCareer">……！</speak>
+    <show chara="micheSeriousFar" position="right" opacity="0.8"/>
+    <show chara="shelleyShockedFar" position="left"/>
+    <speak chara="_ShelleyCareer">……Vùng núi lửa gần Alamein à.</speak>
+    <show chara="shelleyColdFar" position="left"/>
+    <speak chara="_ShelleyCareer">……Đúng là chuyện mà kẻ bị “xóa sổ khỏi hồ sơ” đó có thể làm được.</speak>
+    <show chara="shelleyArrogantFar" position="left"/>
+    <speak chara="_ShelleyCareer">Cô bé…… em tên là “Neith” phải không?</speak>
+    <show chara="shelleyArrogantFar" position="left" opacity="0.8"/>
+    <show chara="neithSmileFar" position="right"/>
+    <speak chara="_Neith">Dạ?</speak>
+    <show chara="neithSmileFar" position="right" opacity="0.8"/>
+    <show chara="shelleySmileFar" position="left"/>
+    <speak chara="_ShelleyCareer">……Cầm tờ giấy này đến Bộ tư lệnh Lực lượng Dự bị tìm tư lệnh Hussein. Còn tờ này thì đưa cho sở trưởng Ptolemy ở Sở Trang bị Thành phố. Họ sẽ lo đủ nhân lực và trang bị mà em cần.</speak>
+    <show chara="shelleySmileFar" position="left" opacity="0.8"/>
+    <show chara="neithScaredFar" position="right"/>
+    <speak chara="_Neith">……Ồ! Nhanh gọn quá!</speak>
+    <show chara="neithLaughFar" position="right"/>
+    <speak chara="_Neith">Giúp được nhiều lắm luôn! Cảm ơn chị nhé!</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="neithSmileFar" position="center"/>
+    <speak chara="_Neith">Chị hội trưởng, tạm biệt!</speak>
+    	<goto goto="15" change="#000000"/>		
+	  </scene>    
+    <scene id="15" background="alexandriaPalace.jpg">
+    	<bgm src="01_18_tango.mp3" status="continue"></bgm>
+    <show chara="shakesLaughFar" position="center"/>
+    <speak chara="_ShakespeareCareer">Đúng là một đứa trẻ tràn đầy sức sống.</speak>
+    <show chara="shakesSmileFar" position="center"/>
+    <speak chara="_ShakespeareCareer">……Có điều, là “lãnh tụ” của đô thị công nghệ này, vậy mà ngài không định cử đội quân robot “đáng tin cậy nhất” đi sao? Hội trưởng Shelley?</speak>
+    <hide position="center"></hide>
+    <show chara="shelleyBoredFar" position="left"/>
+    <speak chara="_Shelley">……Cuối cùng cũng tới rồi à, hội viên mới Shakespeare.</speak>
+    <show chara="shelleyColdFar" position="left"/>
+    <speak chara="_Shelley">Thong dong quá nhỉ. Cô không lo cho thuyền viên của mình chút nào sao?</speak>
+    <show chara="shelleyColdFar" position="left" opacity="0.8"/>
+    <show chara="shakesSmileFar" position="right"/>
+    <speak chara="_Shakespeare">Chỉ cần hệ thống cảnh sát của thành phố này đủ đáng tin…… thì tôi có gì phải lo đâu.</speak>
+    <show chara="shakesSmileFar" position="right" opacity="0.8"/>
+    <show chara="shelleyColdFar" position="left"/>
+    <speak chara="_Shelley">……Chậc. Nói đi, rốt cuộc cô muốn nhúng tay vào chuyện gì.</speak>
+    <show chara="shelleyColdFar" position="left" opacity="0.8"/>
+    <show chara="shakesSweatyFar" position="right"/>
+    <speak chara="_Shakespeare">……Ngài đang “biết rồi còn hỏi” đấy ư?</speak>
+    <show chara="shakesConfidentFar" position="right"/>
+    <speak chara="_Shakespeare">Thôi được…… Đã vậy thì cho tôi cũng “biết rồi còn hỏi” một phen nhé.</speak>
+    <show chara="shakesConfidentFar" position="right" opacity="0.8"/>
+    <show chara="shelleyBoredFar" position="left"/>
+    <speak chara="_Shelley">……。</speak>
+    <show chara="shelleyBoredFar" position="left" opacity="0.8"/>
+    <show chara="shakesColdFar" position="right"/>
+    <speak chara="_Shakespeare">Thưa hội trưởng, hẳn ngài và cô quản đốc cũng đã nghĩ tới một tình huống gai góc “nào đó” rồi.</speak>
+    <show chara="shakesQuestionFar" position="right"/>
+    <speak chara="_Shakespeare">Bằng không, bắt một nhóm bắt cóc thôi mà, sao phải huy động những 【con người thật】 của lực lượng dự bị? Hai mươi năm trước, chiến lược tranh cử giúp ngài thắng lớn chẳng phải là “tận dụng ưu thế trí tuệ nhân tạo để cải cách, bảo vệ an toàn cho cả người phục vụ lẫn người được phục vụ trong mọi ngành nghề nguy hiểm” sao?</speak>
+    <show chara="shakesDisgustedFar" position="right"/>
+    <speak chara="_Shakespeare">Hơn nữa, chưa bàn tới rủi ro mà những 【con người thật】 ấy phải gánh…… họ là quân dự bị, đã bao nhiêu năm rồi không thực chiến? Sao ngài lại cho rằng chính họ mới là người giải quyết ổn thỏa vụ bắt cóc lần này?</speak>
+    <show chara="shakesDisgustedFar" position="right" opacity="0.8"/>
+    <show chara="micheFocusFar" position="left"/>
+    <speak chara="_Michel">……</speak>
+    <show chara="micheSeriousFar" position="left"/>
+    <speak chara="_Michel">Vậy là cô không đi hội quân với nhóm thám tử Champollion mà cất công tới tìm chúng tôi…… Có cao kiến gì, xin cứ nói thẳng.</speak>
+    <show chara="micheSeriousFar" position="left" opacity="0.8"/>
+    <show chara="shelleyColdFar" position="left"/>
+    <speak chara="_Shelley">Đây không phải nhà hát. Chúng tôi không cần mấy trò làm bộ làm tịch và câu đố rỗng tuếch của cô.</speak>
+    <show chara="shelleyColdFar" position="left" opacity="0.8"/>
+    <show chara="shakesLaughFar" position="right"/>
+    <speak chara="_Shakespeare">Ha ha ha ha! Được thôi, được thôi.</speak>
+    <show chara="shakesSmileFar" position="right"/>
+    <speak chara="_Shakespeare">Có điều…… đã nói thẳng thì chi bằng trao “micro” cho chuyên gia uy tín nhất, các vị thấy sao?</speak>
+    <show chara="shakesSmileFar" position="right" opacity="0.8"/>
+    <show chara="shelleyShockedFar" position="left"/>
+    <speak chara="_Shelley">……？</speak>
+    	<goto goto="20" change="0"/>		
+	  </scene>
+    <scene id="20" background="alexandriaPalace.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="start"></bgm>
+			<sound src="02_03_highheels.mp3"/>
+			<show chara="ironWhiteSwordFar" position="center"/>
+			<speak chara="_SchrodingerNoName">Cái gọi là trí tuệ, phần lớn không nằm ở chỗ nhìn ra điều trước giờ chưa ai để ý……</speak>
+    	<goto goto="30" change="0"/>		
+	  </scene>
+    <scene id="30" background="CG8-1-2.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+			<speak chara="_SchrodingerNoName">Mà là từ những thứ ai ai cũng đã quá quen mắt……</speak>
+    	<goto goto="40" change="0"/>		
+	  </scene>
+    <scene id="40" background="CG8-1-3.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+			<speak chara="_SchrodingerNoName">……chắt lọc ra một lối tư duy mới chưa từng có ai nghĩ đến.</speak>
+			<speak chara="_Schrodinger">Tôi là Erwin Rhiannon Schrödinger, lữ khách giữa các chiều không gian đến từ vực sâu.</speak>
+    	<goto goto="50" clockwise="1"/>		
+	  </scene>
+    <scene id="50" background="alexandriaPalace.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+    <show chara="micheSeriousFar" position="left"/>
+    <speak chara="_Michel">……。</speak>
+    <show chara="micheSeriousFar" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedFar" position="right"/>
+    <speak chara="_Shelley">“Lữ khách giữa các chiều không gian”? Rốt cuộc cô là ai?</speak>
+    <show chara="shelleyAngryFar" position="right"/>
+    <speak chara="_Shelley">……Không đúng. Rốt cuộc cô là 【thứ gì】?</speak>
+    <show chara="shelleyAngryFar" position="right" opacity="0.8"/>
+    <show chara="schroSeriousFar" position="left"/>
+    <speak chara="_Schrodinger">……Con người.</speak>
+    <show chara="schroTalkFar" position="left"/>
+    <speak chara="_Schrodinger">Dù nói cho chặt chẽ, hiện giờ tôi chỉ là một sinh vật mô phỏng đã mất tính unita của phân bố lượng tử.</speak>
+    <show chara="schroSmileFar" position="left"/>
+    <speak chara="_Schrodinger">……Cứ xem tôi như một hồn ma 【dịch chuyển】 từ thế giới khác tới đi.</speak>
+    <show chara="schroSmileFar" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedFar" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyShockedFar" position="right" opacity="0.8"/>
+    <show chara="schroTalkFar" position="left"/>
+    <speak chara="_Schrodinger">Nhận ra thanh kiếm này không? Tên nó là “Durandal”.</speak>
+    <show chara="schroTalkFar" position="left" opacity="0.8"/>
+    <show chara="shelleyBoredFar" position="right"/>
+    <speak chara="_Shelley">……？</speak>
+    <show chara="shelleyBoredFar" position="right" opacity="0.8"/>
+    <show chara="schroSmileFar" position="left"/>
+    <speak chara="_Schrodinger">……Cũng phải, với các vị thì bản thân thanh kiếm này quả thực chẳng có ý nghĩa gì.</speak>
+    <show chara="schroCalmFar" position="left"/>
+    <speak chara="_Schrodinger">Nhưng…… nếu nói đến “Hòn đá Hiền triết”, thứ vẫn tồn tại trong thành phố này dưới dạng truyền thuyết đô thị thì sao? “Khối lập phương vũ trụ ban năng lực tư duy cho mọi robot”?</speak>
+    <show chara="schroCalmFar" position="left" opacity="0.8"/>
+    <show chara="shelleySmileFar" position="right"/>
+    <speak chara="_Shelley">……Hừ, tôi còn tưởng cô định nói gì. “Hòn đá Hiền triết”? Chẳng phải chỉ là trò mê tín của giả kim thuật thôi à? Truyền thuyết đô thị mà cũng tin được sao?</speak>
+    <speak chara="_Shelley">Cô có biết họ còn đồn rằng tôi thật ra đã chết, người đang làm hội trưởng chỉ là một bản sao máy móc không?</speak>
+    <show chara="shelleySmileFar" position="right" opacity="0.8"/>
+    <show chara="schroSeriousFar" position="left"/>
+    <speak chara="_Schrodinger">Đúng vậy, truyền thuyết đô thị phần lớn đều hoang đường. “Hòn đá Hiền triết” cũng chỉ là một huyền thoại “vạn năng” xưa cũ mà thôi.</speak>
+    <show chara="schroSmileFar" position="left"/>
+    <speak chara="_Schrodinger" remark="next">Có điều, chắc mọi người đều hiểu đạo lý này: “Bất kỳ công nghệ nào đủ tiên tiến đều không khác gì phép thuật.”</speak>
+			<remark post="U2FsdGVkX1+9YlENGNASDdIYCoDF">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Ba định luật Clarke” (Clarke's three laws) ——</p>
+				<p class="article-text">1. Khi một nhà khoa học kiệt xuất nhưng đã cao tuổi nói rằng điều gì đó là có thể, ông ta gần như chắc chắn đúng; nhưng khi ông ta nói điều gì đó là không thể, rất có khả năng ông ta sai.</p>
+				<p class="article-text">2. Cách duy nhất để tìm ra ranh giới của cái “có thể” là mạo hiểm vượt qua cái “có thể” sẵn có, bước vào địa hạt của cái “không thể”.</p>
+				<p class="article-text">3. Bất kỳ công nghệ nào đủ tiên tiến, trong mắt người tiếp nhận, đều không khác gì phép thuật.</p>
+			</remark>
+    <show chara="schroSmileFar" position="left"/>
+    <speak chara="_Schrodinger">Một nhà hóa học xuyên không về thời đồ đá, chỉ làm một hai thí nghiệm đã được coi là “pháp sư thông linh”…… Chuyện đó đâu có gì lạ, phải không?</speak>
+    <show chara="schroSmileFar" position="left" opacity="0.8"/>
+    <show chara="shelleyAngryFar" position="right"/>
+    <speak chara="_Shelley">……Rốt cuộc cô đang thăm dò điều gì?</speak>
+    <show chara="shelleyAngryFar" position="right" opacity="0.8"/>
+    <show chara="schroTalkFar" position="left"/>
+    <speak chara="_Schrodinger">Không, đây không phải thăm dò. Chỉ là có những câu chuyện kể ra thì dài, nên người kể đành phải tự tìm một điểm mở đầu thích hợp.</speak>
+    	<goto goto="60" change="0"/>		
+	  </scene>
+    <scene id="60" background="12_12_blackCloud.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+    <speak chara="_Schrodinger">Đây là câu chuyện về một thanh 【kiếm ma thuật】.</speak>
+    <speak chara="_Schrodinger">Thanh kiếm ma thuật ấy tên là “Durandal”, mang sức mạnh khủng khiếp có thể khai thiên lập địa, là vũ khí mà một vị “thần” nọ chế tạo cho sứ đồ của mình. Những tinh thể cầu vồng bảy màu khảm trên chuôi kiếm chính là bằng chứng trực tiếp của sức mạnh này.</speak>
+    <speak chara="_Schrodinger">Ví dụ như…… Tinh thể Dũng Khí màu đỏ có thể liên tục truy vết một dải sóng ma lực nhất định, là ngọn đèn chỉ đường cho người thám hiểm.</speak>
+    <speak chara="_Schrodinger">Còn Tinh thể Lý Trí màu xanh lam có thể liên tục phân tích logic những thông tin không ngừng đổ về từ bốn phương tám hướng, sở hữu năng lực xử lý thông tin cực mạnh.</speak>
+    <speak chara="_Schrodinger">Phải, những tinh thể này giống như đồ trang sức vàng ròng trên người “Hoàng tử Hạnh phúc” vậy…… Tách riêng từng món ra, món nào cũng đáng giá liên thành.</speak>
+    <speak chara="_Schrodinger">……Và trong số đó, thứ có 【tiềm năng sử dụng】 lớn nhất, không nghi ngờ gì, chính là khối “Tinh thể Lý Trí” có thể mô phỏng năng lực nhận thức của con người.</speak>
+    	<goto goto="70" change="0"/>		
+	  </scene>
+    <scene id="70" background="alexandriaPalace.jpg">
+			<bgm src="02_22_amazingGrace.mp3" status="continue"></bgm>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">Hôm nay không phải lần đầu tôi quan sát kỹ thành phố của các vị.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Động cơ ở đây đều là động cơ đốt trong. Thiết bị tính toán ở đây đều dùng đèn điện tử. Ở đây cũng chẳng có tài nguyên “phi thường” nào đủ dồi dào để công nghiệp hiện đại khai thác.</speak>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">—— Thế nhưng các vị lại thật sự có cảnh sát robot, hướng dẫn viên robot, quản gia robot; thậm chí nhờ trí tuệ nhân tạo đủ phát triển mà còn giản lược được cả quy trình lập pháp lẫn hành pháp.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Những cỗ máy ấy…… chúng không phải công cụ tự động đơn thuần, mà biết suy nghĩ như con người, giải quyết vấn đề như con người.</speak>
+    <show chara="schroCalmFar" position="center"/>
+    <speak chara="_Schrodinger">Đó là trí tuệ nhân tạo 【đích thực】 đấy. Muốn vượt qua “phép thử Turing”, hẳn cũng chẳng khó khăn gì?</speak>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">Dù sao đi nữa, bản thân điều này là một thành tựu vô cùng đáng nể. ……Nhưng cũng đủ đáng ngờ.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Ai cũng biết cấu trúc tế bào não cực kỳ phức tạp và tinh vi. Nếu dùng linh kiện điện tử thông thường để mô phỏng chúng, ắt sẽ ngốn một lượng điện khổng lồ.</speak>
+    <show chara="schroCalmFar" position="center"/>
+    <speak chara="_Schrodinger">Còn vì sao bản thân bộ não người chỉ cần mức năng lượng cỡ 【ngày ba bữa cơm】…… đó là vì cách cơ thể chế tạo và bảo trì nó đủ khéo léo.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Mỗi tế bào não tương đương một robot nano: chúng ghi nhớ thông tin bằng cấu trúc lý hóa linh hoạt của chính mình, chứ không lệ thuộc vào trường điện từ hao tốn năng lượng như linh kiện điện tử.</speak>
+    <show chara="schroSmileFar" position="center"/>
+    <speak chara="_Schrodinger">Khéo léo hơn nữa, những “robot nano” mang tên 【tế bào não】 này còn có thể dựa theo bản thiết kế gen, tự sao chép bằng một kiểu “in 3D” mang tên 【phân bào】.</speak>
+    <show chara="schroCalmFar" position="center"/>
+    <speak chara="_Schrodinger">Tóm lại, muốn tái tạo bộ não người, hệ thống tự động phức tạp nhất trong thế giới đã biết, thì về lý thuyết không thể trông vào những thiết bị “cứng” như đèn điện tử hay động cơ đốt trong.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Nên biết rằng chỉ riêng 【một】 bộ não người đã chứa 【hàng nghìn tỷ】 liên kết giữa các tế bào thần kinh……</speak>
+    <speak chara="_Schrodinger">—— Nếu dùng đèn điện tử để mô phỏng “bộ kết nối” đồ sộ này, nói nôm na thì chẳng khác nào phải duy trì cùng lúc hàng nghìn tỷ bóng đèn nhấp nháy không ngừng.</speak>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">Khoan bàn đến chuyện thể tích và tản nhiệt…… Chỉ riêng việc 【thắp sáng cùng lúc hàng nghìn tỷ bóng đèn】, ta đã cần hàng trăm hàng nghìn “đập Hoover” chạy hết công suất để cấp điện liên tục.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Phải, đèn điện tử là thứ linh kiện xa xỉ đến thế đấy. Không phải một hai cái, mà phải xây hàng trăm hàng nghìn con đập trên sông Nile mới đủ điện cho chúng mô phỏng 【một bộ não người】.</speak>
+    <show chara="schroCalmFar" position="center"/>
+    <speak chara="_Schrodinger">Nhìn từ góc độ này, việc thành phố của các vị tạo ra được “trí tuệ nhân tạo đích thực” dĩ nhiên là chuyện lạ lùng như trong “Nghìn lẻ một đêm”, đúng chứ?</speak>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">—— Vậy mà chẳng hiểu vì sao, “chuyện đó” lại cứ xảy ra. Trong thành phố của các vị, đâu đâu cũng thấy những 【cỗ máy】 có thể thay 【con người】 làm các công việc phức tạp.</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Dĩ nhiên, nếu thật sự “giải phẫu” vài con robot phế liệu của các vị, sẽ thấy xét cho cùng chúng chỉ là những thiết bị đầu cuối thực thi mệnh lệnh từ xa…… Nhưng điều đó lại khiến tôi nảy ra một nghi vấn lớn hơn.</speak>
+    <show chara="schroSeriousFar" position="center"/>
+    <speak chara="_Schrodinger">—— “Bộ não chủ” ẩn sau vô số thiết bị đầu cuối kia, rốt cuộc là thần thánh phương nào? Nên biết rằng ngày cũng như đêm, nó phải mô phỏng cùng lúc 【hàng nghìn hàng vạn】 bộ óc con người!</speak>
+    <show chara="schroTalkFar" position="center"/>
+    <speak chara="_Schrodinger">Vậy nên, xin các vị hãy tự hỏi lòng mình: tất cả những điều này phải nhờ đến thủ đoạn “gian lận” nào mới làm được?</speak>
+    <show chara="schroScornfulFar" position="center"/>
+    <speak chara="_Schrodinger">Nếu một hố ngăn công nghệ như thế mà cũng giải thích được bằng hai chữ “phát minh”…… thì biết đâu pháp sư của một bộ lạc vô danh nào đó cũng có thể nhờ thần linh mách bảo mà phát minh ra tàu vũ trụ nhỉ?</speak>
+    <hide position="center"></hide>
+    <show chara="micheSeriousFar" position="left"/>
+    <speak chara="_Michel">……</speak>
+    <show chara="micheSeriousFar" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedFar" position="right"/>
+    <speak chara="_Shelley">……Cô muốn mỉa mai chúng tôi thì tùy. Có điều nói trước cho rõ: là hội trưởng Hiệp hội Quản lý Thành phố, tôi không hề cho rằng sự phát triển của thành phố này là méo mó hay vô đạo đức.</speak>
+    <show chara="shelleyShockedFar" position="right" opacity="0.8"/>
+    <show chara="schroMemoryFar" position="left"/>
+    <speak chara="_Schrodinger">Dĩ nhiên. Tôi rất hiểu suy nghĩ của ngài…… vì chính tôi trước kia cũng từng làm những việc tương tự…… trong một tổ chức nọ.</speak>
+    <show chara="schroSeriousFar" position="left"/>
+    <speak chara="_Schrodinger">Nhưng chính vì vậy…… tôi càng cần phải nói rõ, thứ công nghệ “lấy của người làm của mình” có những khiếm khuyết khó lường nào.</speak>
+    <show chara="schroTalkFar" position="left"/>
+    <speak chara="_Schrodinger">Chẳng hạn, đối với các vị, thứ có mức độ nguy hiểm cao nhất…… an ninh kênh truyền.</speak>
+    	<goto goto="80" clockwise="1"/>		
+	  </scene>
+    <scene id="80" background="alexandriaOasisNight.jpg">
+			<bgm src="01_18_tango.mp3" status="start"></bgm>
+    <show chara="chess1" position="center"/>
+    <speak chara="_Champollion">Tượng d6.</speak>
+    <show chara="chess2" position="center"/>
+    <speak chara="_Bianka">Hậu a1, chiếu.</speak>
+    <hide position="center"></hide>
+    <show chara="biankaProudClose" position="left"/>
+    <speak chara="_Bianka">Muốn đi lại không? Tôi ăn mất xe của cô rồi đấy. Mà tiện thể còn “xiên” luôn được con kia nữa.</speak>
+    <show chara="biankaProudClose" position="left" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="right"/>
+    <speak chara="_Champollion">……Tôi nói nhiều lần rồi mà: vừa đánh cờ vừa bình luận thế trận chỉ khiến chính cô phân tâm thôi.</speak>
+    <show chara="champoSmileClose" position="right"/>
+    <speak chara="_Champollion">Vả lại tôi cũng chưa bao giờ xin đi lại.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="chess3" position="center"/>
+    <speak chara="_Champollion">Vua e2.</speak>
+    <hide position="center"></hide>
+    <show chara="biankaSneerClose" position="left"/>
+    <speak chara="_Bianka">Hừ, sĩ diện hão.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="chess4" position="center"/>
+    <speak chara="_Bianka">Tượng g1.</speak>
+    <show chara="chess5" position="center"/>
+    <speak chara="_Champollion">Tốt e5.</speak>
+    <show chara="chess6" position="center"/>
+    <speak chara="_Bianka">Mã a6.</speak>
+    <show chara="chess7" position="center"/>
+    <speak chara="_Champollion">Mã g7, chiếu.</speak>
+    <show chara="chess8" position="center"/>
+    <speak chara="_Bianka">Vua d8.</speak>
+    <hide position="center"></hide>
+    <show chara="biankaSighClose" position="left"/>
+    <speak chara="_Bianka">Đánh thế này thì cô hết cửa rồi. Hừ hừ, hay là nhận thua luôn đi?</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="chess9" position="center"/>
+    <speak chara="_Champollion">Hậu f6, chiếu.</speak>
+    <hide position="center"></hide>
+    <show chara="biankaShoutClose" position="left"/>
+    <speak chara="_Bianka">Này này…… Ô đó nằm ngay “miệng mã” của tôi mà? Cô định buông xuôi luôn đấy à?</speak>
+    <show chara="biankaShoutClose" position="left" opacity="0.8"/>
+    <show chara="champoSmileClose" position="right"/>
+    <speak chara="_Champollion">Ha ha. Cô cứ đi nước của mình đi.</speak>
+    <show chara="champoSweatyClose" position="right"/>
+    <speak chara="_Champollion">Dù thắng bại đã được định đoạt từ lâu rồi.</speak>
+    <show chara="champoSweatyClose" position="right" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="left"/>
+    <speak chara="_Bianka">(……Cô ta nói vậy là sao? Chẳng lẽ có bẫy gì?)</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="chess10" position="center"/>
+    <speak chara="_Bianka">Mã f6.</speak>
+    <show chara="chess11" position="center"/>
+    <speak chara="_Champollion">Tượng e7. Hết cờ.</speak>
+    <hide position="center"></hide>
+    	<goto goto="90" change="0"/>		
+	  </scene>
+    <scene id="90" background="alexandriaOasisNightSmoke.jpg">
+			<bgm src="01_18_tango.mp3" status="continue"></bgm>
+    <show chara="biankaSurpriseClose" position="left"/>
+    <speak chara="_Bianka">……Ơ?</speak>
+    <show chara="biankaBiteClose" position="left"/>
+    <speak chara="_Bianka">Khoan…… thế này…… tự dưng chiếu hết rồi?</speak>
+    <show chara="biankaAngryClose" position="left"/>
+    <speak chara="_Bianka">Chuyện này…… chuyện này……</speak>
+    <show chara="biankaAngryClose" position="left" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="right"/>
+    <speak chara="_Champollion">Thôi nào, đừng ủ rũ thế chứ.</speak>
+    <show chara="champoSmileClose" position="right"/>
+    <speak chara="_Champollion">So với ván đầu tiên, cô tiến bộ nhiều lắm rồi đấy.</speak>
+    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaBiteClose" position="left"/>
+    <speak chara="_Bianka">Đáng ghét…… Rõ ràng tôi xơi một lèo hai con xe…… hóa ra từ đầu đến cuối chỉ là cái bẫy thôi sao?</speak>
+    <show chara="biankaBiteClose" position="left" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="right"/>
+    <speak chara="_Rita">Nhưng mà…… đánh cờ vốn là thế mà, Bianka đại nhân.</speak>
+    <show chara="rita17SquintClose" position="right" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="left"/>
+    <speak chara="_Bianka">—— Rita?</speak>
+    <show chara="biancaShyClose" position="left"/>
+    <speak chara="_Bianka">Chị, chị đứng sau lưng tôi từ lúc nào thế?!</speak>
+    <show chara="biancaShyClose" position="left" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="right"/>
+    <speak chara="_Rita">Từ…… lúc Bianka đại nhân hỏi ngài thám tử có muốn đi lại không thì phải?</speak>
+    <show chara="rita17NormalClose" position="right" opacity="0.8"/>
+    <show chara="biancaShyClose" position="left"/>
+    <speak chara="_Bianka">……！！</speak>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">……Khoan đã.</speak>
+    <speak chara="_Bianka">Rita, chị là cả một người sống sờ sờ đứng sau lưng tôi lâu như vậy, mà Valkyrie ta đây lại không hề hay biết……</speak>
+    <show chara="biankaBiteClose" position="left"/>
+    <shake position="left" time="250"></shake>
+    <speak chara="_Bianka">—— Này! Chỉ xem trộm tôi đánh cờ thôi mà, có đáng để chị dùng tới “năng lực đó” không?</speak>
+    <speak chara="_Bianka">Chị không thấy hơi quá à…… Thần Châu có câu tục ngữ hay lắm, giết gà đâu cần dùng dao mổ trâu!</speak>
+    <show chara="biankaBiteClose" position="left" opacity="0.8"/>
+    <show chara="rita17HesitateClose" position="right"/>
+    <speak chara="_Rita">……Nhưng nếu không làm vậy, ván cờ này chắc chắn không thể đánh xong…… Bianka đại nhân cũng sẽ chẳng biết được kết cục cuối cùng, đúng không nào?</speak>
+    <show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">……Thôi được. Chị nói đúng. Ván cờ này quả là một bài học.</speak>
+    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+    <show chara="neithSmileClose" position="left"/>
+    <speak chara="_Neith">Tiến sĩ! Mặt nạ phòng độc, bình oxy, cả 50 binh sĩ dự bị nữa, Neith tìm đủ về cho cô rồi đây!</speak>
+    <show chara="thalesEmbarrassedClose" position="left"/>
+    <speak chara="_Thales">……Còn tiện tay lôi luôn cả tôi tới.</speak>
+    <show chara="thalesSeriousClose" position="left"/>
+    <speak chara="_Thales">Thật tình, mấy việc tay chân nặng nhọc này tôi có giúp được gì đâu.</speak>
+    <show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+    <show chara="neithComplainClose" position="right"/>
+    <speak chara="_Neith">Cô không tới sao được! Dù gì cô cũng là người trong cuộc mà!?</speak>
+    <show chara="manfredQuestionClose" position="right"/>
+    <speak chara="_Manfred">……Tôi nghe nói chuyện thợ máy Watt bị bắt cóc, một nửa trách nhiệm phải tính lên đầu cô đấy?</speak>
+    <show chara="manfredQuestionClose" position="right" opacity="0.8"/>
+    <show chara="thalesAngryClose" position="left"/>
+    <speak chara="_Thales">……Hừ, thế mà cũng đổ cho tôi được. Cái đám người không có logic này!</speak>
+		<show chara="thalesAngryClose" position="left" opacity="0.8"/>
+    <show chara="champoSmileClose" position="right"/>
+    <speak chara="_Champollion">Ha ha ha ha. Viện trưởng cứ ngoan ngoãn chấp nhận số phận đi. Bộ óc của cô cũng rất hữu ích với chúng tôi đấy.</speak>
+    <speak chara="_Champollion">Vậy nên, dù sao thì……</speak>
+    <show chara="neithSmileClose" position="left" opacity="0.8"/>
+    <speak chara="_Champollion">Làm tốt lắm, nhóc con! Mai ta đãi nhóc bánh ngàn lớp kem của tiệm “Hoàng Kim Ốc”!</speak>
+    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+    <show chara="neithLaughClose" position="left"/>
+    <speak chara="_Neith">Oa! Tuyệt quá! Cảm ơn tiến ——</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>    
+    	<bgm src="01_18_horror.mp3" status="start"></bgm>
+    <show chara="neithScaredClose" position="center"/>
+    <speak chara="_Neith">……</speak>
+    <show chara="neithShockClose" position="center"/>
+    <speak chara="_Neith">Khoan…… Trong không khí phía thành phố đang nồng nặc…… mùi cháy và mùi thuốc nổ!?</speak>
+    <shake position="center" time="250"></shake>
+    <speak chara="_Neith">……Mọi người nhìn kìa! Hướng đó! Đang bốc khói kìa! Bốc khói kìa!!</speak>
+    	<goto goto="100" change="#000000"/>		
+	  </scene>
+    <scene id="100" background="01_18_secretRoom.jpg">
+			<bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+    <show chara="AliceSurprisedClose" position="center"/>
+    <speak chara="_Alice">……Thế là Alice lại lên tàu hỏa. Lần này, cô phát hiện nhân viên phục vụ và người lái tàu đều đã biến đâu mất cả!</speak>
+    <show chara="AliceShyClose" position="center"/>
+    <speak chara="_Alice">Tim Alice nhảy lên tận cổ họng: tàu chạy nhanh thế này, không có ai điều khiển thì biết làm sao?</speak>
+    <show chara="AliceSmileClose" position="center"/>
+    <speak chara="_Alice">Đúng lúc cô đang hoảng hốt, loa trong toa tàu vang lên: “Hành khách Alice thân mến, xin đừng lo lắng. Tôi là trưởng tàu của chuyến này, ‘Neutral Element’. Tôi bảo đảm cô sẽ được tận hưởng một chuyến đi thật dễ chịu.”</speak>
+    <show chara="AliceShyClose" position="center"/>
+    <speak chara="_Alice">Alice giật mình, buột miệng hỏi chiếc loa: “Nhưng thưa ngài trưởng tàu, rốt cuộc ngài đang ở đâu vậy? Tôi đã đi khắp mọi ngóc ngách của đoàn tàu mà có thấy bóng dáng ngài đâu?”</speak>
+    <show chara="AliceSmileClose" position="center"/>
+    <speak chara="_Alice">Trưởng tàu Neutral cười ha hả qua loa rồi giải thích: “Alice à, cô tìm bên trong cơ thể tôi thì dĩ nhiên không thể tìm thấy 【chính tôi】 rồi.”</speak>
+    <show chara="AliceShyClose" position="center"/>
+    <speak chara="_Alice">“Ơ?” Alice càng kinh ngạc hơn. “Ý ngài là…… ngài chính là đoàn tàu này sao?”</speak>
+    <show chara="AliceSmileClose" position="center"/>
+    <speak chara="_Alice">“Phải, Alice thân mến.” Giọng nói đầy từ tính tiếp tục vọng ra từ chiếc loa. “Hẳn cô cũng nhận ra rồi, đây là một thế giới thay hình đổi dạng không ngừng trong từng khoảnh khắc.”</speak>
+    <show chara="AliceSmileClose" position="center"/>
+    <speak chara="_Alice">“Khi ảnh gương có thể hòa vào ảnh gương, mọi yếu tố trong thế giới sẽ luân chuyển biến đổi không ngừng.”</speak>
+    <show chara="AliceSmileClose" position="center"/>
+    <speak chara="_Alice">“Vì ban đầu trên tàu chỉ có 4 nhân viên phục vụ, nên kết quả của việc các ảnh gương không ngừng luân chuyển, hòa vào nhau chính là một đoàn tàu hoàn toàn tự động như tôi đây.”</speak>
+    <show chara="AliceShyClose" position="center"/>
+    <speak chara="_Alice">Alice thấy lạ vì sao Neutral lại nhấn mạnh con số “4”, bèn hỏi: “Nếu là 5 người thì không được ạ?”</speak>
+    <show chara="AliceSilentClose" position="center"/>
+    <speak chara="_Alice">Neutral đáp, giọng không khỏi tiếc nuối: “Đúng vậy, nếu là 5 người…… thì họ sẽ mãi mãi không thể ——”</speak>
+    <hide position="center"></hide>
+    	<bgm src="02_22_ring_ring.mp3" status="start"></bgm>
+    <speak chara="_mechanicalSound">Cảnh báo: Phụ tải điện của hệ thống liên tục căng thẳng.</speak>
+    <speak chara="_mechanicalSound">Sẽ tiến hành cấp điện khẩn cấp theo phương án cấp điện số 5.</speak>
+    <speak chara="_mechanicalSound">Đếm ngược chuyển đổi: năm phút.</speak>
+      <bgm src="noise.mp3" status="start"></bgm>
+    <show chara="AliceSurprisedClose" position="left"/>
+    <speak chara="_Alice">……！</speak>
+    <show chara="AliceSurprisedClose" position="left" opacity="0.8"/>
+    <show chara="wattSurpriseClose" position="right"/>
+    <speak chara="_Watt">……Có chuyện gì vậy?</speak>
+    <show chara="wattSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="AliceHmClose" position="left"/>
+    <speak chara="_Alice">Nguồn cấp điện có bất thường.</speak>
+    <speak chara="_Alice">Một khi phương án cấp điện số 5 thật sự được thi hành, không chỉ điện sinh hoạt của căn cứ bị ảnh hưởng…… mà cả “giao diện đầu cuối” này của tôi, hay nói cách khác là “cơ thể” này, cũng sẽ buộc phải chuyển sang trạng thái ngủ.</speak>
+    <show chara="AliceHmClose" position="left" opacity="0.8"/>
+    <show chara="wattSadClose" position="right"/>
+    <speak chara="_Watt">……Thiết, thiết bị phát điện gặp trục trặc sao?</speak>
+    <show chara="wattSadClose" position="right" opacity="0.8"/>
+    <show chara="AliceThinkClose" position="left"/>
+    <speak chara="_Alice">Chờ chút, để tôi tra xem tình hình……</speak>
+    <show chara="AliceDigitalClose" position="left"/>
+    <speak chara="_Alice">……</speak>
+    <speak chara="_Alice">……Không, phía cấp điện hoàn toàn bình thường. Là nhu cầu tiêu thụ điện đột ngột tăng vọt.</speak>    
+    <speak chara="_Alice">Nguyên nhân tăng vọt là…… trạm phát sóng vô tuyến?!</speak>
+    <show chara="AliceShockClose" position="left"/>
+    <speak chara="_Alice">……A!!!</speak>
+    <show chara="AliceShockClose" position="left"/>
+    <shake position="left" time="250"></shake>
+    <speak chara="_Alice">Làm sao đây? Làm sao đây!? Làm sao đây!!??</speak>
+    <show chara="AliceShockClose" position="left" opacity="0.8"/>
+    <show chara="wattScaredClose" position="right"/>
+    <speak chara="_Watt">……Bình, bình tĩnh đã, rốt cuộc có chuyện gì thế?</speak>
+    <show chara="wattScaredClose" position="right" opacity="0.8"/>
+    <show chara="AliceShockClose" position="left"/>
+    <shake position="left" time="250"></shake>
+    <speak chara="_Alice">Không bình tĩnh nổi!! Xảy ra chuyện lớn rồi!!</speak>
+    <show chara="AliceShockClose" position="left"/>
+    <shake position="left" time="250"></shake>
+    <speak chara="_Alice">Tại tôi hết! Tại tôi hết!! Vậy mà tôi lại quên đề phòng “kế hoạch đó”!!!</speak>
+    	<goto goto="110" change="0"/>		
+	  </scene>
+    <scene id="110" background="02_22_computerRoom.jpg">
+			<bgm src="legion.mp3" status="start"></bgm>
+    <text>(Cùng lúc đó, phòng máy dưới lòng đất, Tòa thị chính Alexandria ——)</text>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">……Thế nên tôi mới nói, ngay từ đầu các vị cứ thừa nhận thẳng là đã dùng sức mạnh của “Tinh thể Lý Trí” có phải tốt hơn không.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">……Hừ, chẳng phải tại cô toàn nói mấy lời khó hiểu sao?</speak>
+    <show chara="shelleySmileClose" position="right"/>
+    <speak chara="_Shelley">Vào thẳng vấn đề, chỉ luôn ra lỗ hổng bảo mật của hệ thống robot thì có phải tốt hơn không?</speak>
+    <show chara="shelleySmileClose" position="right" opacity="0.8"/>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">……Thưa hội trưởng, làm thế thì e là ngài sẽ bắt luôn tôi vì tội “hacker” mất?</speak>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Dù sao tôi cũng “biết quá nhiều rồi”…… cho dù là biết từ một khe hở giữa các thế giới sâu không thấy đáy nào đó, chứ không phải từ phía các vị.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">……Tóm lại, chúng ta bắt đầu thôi.</speak>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">Phương thức mã hóa các vị đang dùng thật sự quá đơn giản, nói khó nghe một chút thì chẳng khác gì khỏa ——</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+			<sound src="02_22_ring_ring.mp3"/>
+    <text>Reng reng reng —— Reng reng reng ——</text>
+    <show chara="shelleyColdClose" position="center"/>
+    <speak chara="_Shelley">Tôi đây. ……Phải, tôi đang ở phòng máy. ……Làm gì mà cuống lên thế! Rốt cuộc xảy ra chuyện gì?</speak>
+    <show chara="shelleyShockedClose" position="center"/>
+    <shake position="center" time="250"></shake>
+    <speak chara="_Shelley">……Cái gì? Robot “phát điên hết rồi”??</speak>
+    <show chara="shelleyAngryClose" position="center"/>
+    <shake position="center" time="250"></shake>
+    <speak chara="_Shelley">……Đồ ngu! Rốt cuộc đã xảy ra chuyện gì?! Nói cho rõ ràng vào!!</speak>
+    	<goto goto="120" clockwise="1"/>		
+	  </scene>
+    <scene id="120" background="CG8-2.jpg">
+			<bgm src="01_18_horror.mp3" status="start"></bgm>
+    <speak chara="_AliceGreen">Jimmy…… mong anh tha lỗi cho tôi…… Giờ tôi chỉ có thể nói chuyện với anh qua màn hình thế này.</speak>
+    <speak chara="_AliceGreen">Tuy chúng ta không tìm được dây cáp lộ thiên nào nên không có cách tắt hay phá hủy trạm phát sóng từ bên ngoài……</speak>
+    <speak chara="_AliceGreen">Nhưng ít nhất…… cảm ơn anh đã giúp tôi…… giúp tôi đưa cơ thể đã mất điều khiển này về khoang ngủ.</speak>
+    <speak chara="_AliceGreen">Tôi biết chuyện này chẳng thể so với cảnh hỗn loạn mà thế giới bên ngoài đang trải qua, nhưng……</speak>
+    <speak chara="_AliceGreen">Nhưng chính vì vậy, tôi lại càng phải cảm ơn anh…… Cảm ơn anh đã chăm sóc tôi như thế……</speak>
+    <speak chara="_AliceGreen">……</speak>
+    <speak chara="_AliceGreen">Như anh biết đấy, tôi do tiến sĩ tạo ra, nên không có toàn quyền quản lý các chức năng của chính mình.</speak>
+    <speak chara="_AliceGreen">Tôi tham lam quá, tôi vốn định đợi tới cuối cùng……</speak>
+    <speak chara="_AliceGreen">—— đợi tới khi kể hết mọi câu chuyện có thể kể, giống như nàng Scheherazade trong “Nghìn lẻ một đêm”, rồi mới cho anh biết phần sự thật mà tôi còn giấu……</speak>
+    <speak chara="_AliceGreen">Nhưng không ngờ “chương trình đó” ngay từ đầu đã luôn chạy ngầm trong tôi.</speak>
+    <speak chara="_AliceGreen">Bây giờ nó đột nhiên điên cuồng ngốn điện, cướp đoạt từng quyền quản lý, hẳn là đã phá được mật mã liên lạc của mục tiêu và rốt cuộc bắt tay vào “chủ động tấn công” rồi.</speak>
+    <speak chara="_AliceGreen">……Phải, đây chỉ là suy đoán của tôi. Vì ngay từ đầu tôi đã không có quyền tra cứu trực tiếp “chương trình đó”.</speak>
+    <speak chara="_AliceGreen">Thế nhưng, xét mọi tình hình, lượng điện của trạm phát sóng tăng khủng khiếp đến vậy…… chỉ có “kế hoạch đó” của tiến sĩ mới khớp được với hiện trạng.</speak>
+    <speak chara="_AliceGreen">Xin lỗi anh. Tôi đã không nói cho anh toàn bộ sự thật, khiến anh không kịp chuẩn bị gì cho diễn biến này.</speak>
+    <speak chara="_AliceGreen">……Còn tôi, vì không đủ quyền hạn, trước đây cũng không thể thật sự điều tra xem “kế hoạch đó” đã tiến triển đến đâu.</speak>
+    <speak chara="_AliceGreen">Tôi ngốc thật. Như một đứa trẻ khờ khạo, mù quáng tin rằng người lớn sẽ không giấu mình đi làm chuyện nguy hiểm. Mù quáng tin rằng đó chỉ là thứ nằm trên giấy mà thôi.</speak>
+    <speak chara="_AliceGreen">Thật ra…… mọi thứ đều đã được chuẩn bị đâu vào đấy, phải không? Dù họ có bỏ tôi lại, kế hoạch đã lên lịch vẫn cứ vận hành như thường.</speak>
+    <speak chara="_AliceGreen">Thậm chí…… trong lúc tôi không hay biết, họ đã lặng lẽ gia cố trạm phát sóng đến mức người thường không tài nào phá hủy nổi.</speak>
+    <speak chara="_AliceGreen">……Anh không cần an ủi tôi. Tất cả là lỗi của tôi.</speak>
+    <speak chara="_AliceGreen">……Là tôi đã quá đắm chìm trong bầu không khí tưởng như đẹp đẽ khi nãy.</speak>
+    <speak chara="_AliceGreen">Tôi…… đã quên mất một sự thật quan trọng nhất, cũng đáng sợ nhất……</speak>
+    <speak chara="_AliceGreen">Mục tiêu thiết kế ban đầu, cũng là cốt lõi nhất của cỗ máy là tôi đây…… là làm vũ khí cho chiến tranh thông tin.</speak>
+    <speak chara="_AliceGreen">Tiến sĩ…… và các trợ lý của ông ấy…… muốn lợi dụng cỗ máy này để hủy diệt thành phố đã ruồng bỏ họ.</speak>
+    <speak chara="_AliceGreen">Lặng lẽ phá mật mã liên lạc, rồi…… chiếm quyền điều khiển qua sóng vô tuyến, dùng chính những robot mà thành phố ấy tự hào nhất để hủy diệt nó.</speak>
+    <speak chara="_AliceGreen">……Nói vậy thì ý thức hiện giờ của “Alice” có lẽ chỉ là một “sản phẩm phụ” tiến sĩ tạo ra để khuây khỏa mà thôi.</speak>
+    <speak chara="_AliceGreen">Đối với ông ấy và các trợ lý, nhân cách “Alice” có lẽ…… chỉ là món đồ trang trí cho thiết bị đầu cuối hình người mang tên “Alice” này thôi nhỉ? Giống như một con búp bê vậy?</speak>
+    <speak chara="_AliceGreen">Bởi vì, vào lúc họ thật sự cần đến “tôi”…… thì chính ý chí mang tên “tôi” này lại là thứ họ không cần nhất!</speak>
+    <speak chara="_AliceGreen">……</speak>
+    <speak chara="_AliceGreen">Chẳng lẽ loài người thật ra ai cũng đối xử với con mình như thế sao? Jimmy?</speak>
+    	<end post="U2FsdGVkX1+1vGdM9rblXGYOSlxi"/>	
+    </scene>
+	</story>
+</data>

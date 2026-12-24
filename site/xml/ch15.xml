@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="20" change="#000000"/>
+    </scene>
+    <scene id="20" background="iranStory.jpg">
+	    <bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+	    <show chara="memoryLoading" position="back"/>
+	    <show chara="zahhakYoung" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Rất lâu, rất lâu về trước, từng có một vị “Xà Vương” cai trị người dân Iran.</speak>
+	    <speak chara="_ZarathustraDaughter">Vị vua ấy tên là Zahhak, vốn là hoàng tử của một bộ lạc vùng biên.</speak>
+	    <speak chara="_ZarathustraDaughter">Zahhak nhỏ thó, gầy yếu, tính tình bộp chộp; dẫu vậy, tấm lòng chàng vẫn lương thiện và tràn đầy hiếu kỳ.</speak>
+	    <show chara="graySnakeNormal" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Một ngày nọ, chàng trượt chân rơi xuống hẻm núi trong lúc đi săn —— và ở dưới đáy vực, chàng gặp một phù thủy tự xưng là “Xà Xám”.</speak>
+	    <speak chara="_ZarathustraDaughter">Tương truyền, phù thủy khẽ hôn lên vai trái và vai phải hoàng tử mỗi bên một cái, thế là cái chân gãy của chàng lành lại như có phép màu: thậm chí còn rắn rỏi hơn trước rất nhiều.</speak>
+	    <show chara="zahhakYoung" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Hoàng tử vô cùng biết ơn phù thủy, chàng hỏi nàng muốn được đáp lễ bằng thứ gì.</speak>
+	    <show chara="graySnakeSmile" position="center"/>
+	    <speak chara="_ZarathustraDaughter">“Xà Xám” chỉ cười nhạt rồi từ biệt: “Tâu bệ hạ, Vua của các vị vua trong tương lai, ngài đã đáp lễ cho ta đủ rồi. Ngài được định sẵn sẽ vượt lên trên phàm nhân, mang niềm vui đến cho chúng ta.”</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_ZarathustraDaughter">Khi ấy Zahhak vẫn chưa hiểu cơ thể mình rốt cuộc đã thay đổi ra sao. Thoát khỏi hẻm núi, chàng tức tốc phi ngựa về hoàng cung, mong kịp cho vua cha thấy phép màu này trước khi đêm xuống.</speak>
+	    <show chara="oldKingMoon" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Vua cha của chàng, Mardas già nua, tối nào cũng dạo bước một mình trong vườn thượng uyển. Khi hoàng tử hớn hở xông vào khu vườn, ông lão đang một mình ngắm trăng bên khóm hoa.</speak>
+	    <show chara="oldKingNormal" position="center"/>
+	    <speak chara="_ZarathustraDaughter">“Con của ta…… Con sao vậy? Sắc mặt đáng sợ quá.” Ông lão nghi hoặc hỏi đứa con trai độc nhất.</speak>
+	    <speak chara="_ZarathustraDaughter">Chính Zahhak cũng không hiểu vì sao khi lại nhìn thấy bóng dáng cha mình đầu đội vương miện, tay cầm quyền trượng, cơ thể chàng lại dấy lên một cơn đói khát dị thường.</speak>
+	    <speak chara="_ZarathustraDaughter">Chàng thấy hai vai mình ngứa ngáy không chịu nổi. Chàng ra sức cào cấu hai mảng da ấy, rồi đột nhiên ——</speak>
+	    <show chara="zahhakNormal" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Một cặp đầu rắn từ hai chỗ đó phóng vọt ra.</speak>
+	    <speak chara="_ZarathustraDaughter">Chưa đợi hoàng tử đang hoảng loạn kịp phản ứng, hai đầu rắn đã như tên rời dây cung, ngoạm lấy cổ họng vị vua già nhanh và chuẩn xác.</speak>
+	    <show chara="black" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Zahhak kinh hoàng tột độ, chàng rút đao bên hông, nhắm nghiền mắt chém về phía hai con rắn ——</speak>
+	    <show chara="zahhakNormal" position="center"/>
+	    <speak chara="_ZarathustraDaughter">—— nhưng khi mở mắt ra lần nữa, chàng lại thấy một cặp đầu rắn mới mọc lên từ hai vai mình.</speak>
+	    <speak chara="_ZarathustraDaughter">Còn phía bên kia, nọc rắn phát tác, vị vua già đã ngã gục xuống đất, sùi bọt mép, thoi thóp hơi tàn.</speak>
+	    <show chara="zahhakSword" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Lúc này, Zahhak không sao chịu đựng nổi cơn đói khát dị thường trong cơ thể nữa:</speak>
+	    <show chara="black" position="back"/>
+	    <show chara="bloodStain" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Hắn dùng thanh đao trong tay bổ đôi đầu vị vua già, mặc cho hai đầu rắn trên vai nuốt chửng bộ não của chính cha ruột mình.</speak>
+	    <show chara="memoryLoading" position="back"/>
+	    <show chara="zahhakSmile" position="center"/>
+	    <speak chara="_ZarathustraDaughter">……Từ giây phút ấy, hắn trở thành “Xà Vương” đáng sợ.</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_ZarathustraDaughter">Kể từ hôm sau, đêm nào Zahhak cũng phải tìm một tên tội phạm khỏe mạnh cường tráng, để những đầu rắn trên vai được hưởng não người.</speak>
+	    <speak chara="_ZarathustraDaughter">Chẳng bao lâu, tội phạm trong bộ lạc đã bị Zahhak giết sạch. Để lương tâm mình khỏi bị cắn rứt nhiều hơn, hắn bắt đầu tuyên chiến với các bộ lạc xung quanh, đánh bại họ, xét xử họ ——</speak>
+	    <show chara="zahhakAxe" position="center"/>
+	    <speak chara="_ZarathustraDaughter">—— rồi đường đường chính chính chặt những cái đầu “tội ác tày trời” ấy xuống.</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_ZarathustraDaughter">“Xà Vương” lúc này từ lâu đã không còn là chàng hoàng tử đi săn cũng trượt chân ngã nữa ——</speak>
+	    <speak chara="_ZarathustraDaughter">Đôi tay hắn khỏe vô cùng, đủ sức xé toạc kẻ địch làm đôi; da hắn mọc lên lớp vảy cứng đao thương bất nhập, dù là bò tót nổi điên cũng chẳng làm hắn sứt mẻ chút nào.</speak>
+	    <show chara="zahhakSmile" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Nhờ thế, quân đội của “Xà Vương” thắng liền trận này đến trận khác.</speak>
+	    <show chara="zahhakShah" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Hắn không chỉ thống nhất các bộ lạc vùng biên mà còn đánh bại cả vương triều trung ương, cướp về danh hiệu bá chủ thế giới “Vua của các vị vua”.</speak>
+	    <show chara="zahhakAxe" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Từ đó, vị “Vua của các vị vua” này bắt đầu thi hành những hình phạt hà khắc trên lãnh thổ rộng lớn mà mình chinh phục ——</speak>
+	    <speak chara="_ZarathustraDaughter">—— để bảo đảm ngày nào cũng có người bị xử tử, còn bản thân thì có thể thanh thản hưởng dụng những bộ não tươi ngon ấy.</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_ZarathustraDaughter">Cứ như vậy, mấy trăm năm trôi qua.</speak>
+	    <speak chara="_ZarathustraDaughter">“Xà Vương” bắt đầu già đi, luật pháp và thủ đoạn chính trị của hắn dần không theo kịp thời đại; tính tình hắn cũng mỗi lúc một ngang ngược, tàn bạo ——</speak>
+	    <speak chara="_ZarathustraDaughter">—— và cuối cùng, người anh hùng chống lại hắn đã ra đời.</speak>
+	    <speak chara="_ZarathustraDaughter">Người anh hùng dẫn dắt dân chúng khởi nghĩa đánh gục Zahhak, để rồi phát hiện tên ma vương này lại sở hữu một thân xác bất tử. Anh chém bay đầu Zahhak ——</speak>
+	    <speak chara="_ZarathustraDaughter">—— nhưng cặp đầu rắn kia vẫn tiếp tục điều khiển thân xác, ngoan cố chống cự đến cùng.</speak>
+	    <show chara="zahhakNoHead" position="center"/>
+	    <speak chara="_zahhak">Lũ bạo dân khốn kiếp…… Bao nhiêu năm nay, ta thống nhất đất nước, tiêu diệt kẻ thù, giết sạch trộm cướp, xử tử hết lớp này đến lớp khác những tên tham quan ô lại……</speak>
+	    <speak chara="_zahhak">Vậy mà các ngươi “biết ơn báo đáp” như thế này sao?</speak>
+	    <speak chara="_zahhak">Các ngươi nên hỏi cho kỹ liệt tổ liệt tông nhà mình, hỏi xem vì sao họ lại tung hô “Xà Vương” vạn tuế!</speak>
+	    <show chara="zahhakNoHead" position="center" opacity="0.8"/>
+	    <show chara="graySnakeNormal" position="center"/>
+	    <speak chara="_ZarathustraDaughter">……Lúc này, phù thủy tự xưng là “Xà Xám” chẳng biết từ khi nào đã hiện ra trước mặt mọi người.</speak>
+	    <show chara="graySnakeSmile" position="center"/>
+	    <speak chara="_ZarathustraDaughter">“Ôi, vua Zahhak đáng buồn.” Phù thủy nói bằng giọng bi thương. “Ngươi đã nhầm lẫn điều quan trọng nhất, nên mới ra nông nỗi đáng thương thế này.”</speak>
+	    <show chara="graySnakeSmile" position="center" opacity="0.8"/>
+	    <show chara="graySnakeNormal" position="center"/>
+	    <speak chara="_graySnake">Con người là một thứ gì đó cần phải được vượt qua:</speak>
+	    <speak chara="_graySnake">là một tồn tại mà khi đã vượt qua rồi, ngươi sẽ thấy nực cười; là một đối tượng mà khi đã vượt qua rồi, ngươi sẽ thấy hổ thẹn.</speak>
+	    <speak chara="_graySnake">Ta cho ngươi đi lại con đường từ sâu bọ đến con người: nhưng ngươi đã làm những gì? Nội tâm ngươi trái lại đã bị sâu bọ gặm nhấm hoàn toàn.</speak>
+	    <show chara="graySnakeSmile" position="center"/>
+	    <speak chara="_graySnake">Hỡi những người khởi nghĩa, ta cũng phải nhắc nhở các ngươi: thể xác con người chưa bao giờ tôn trọng linh hồn con người.</speak>
+	    <show chara="graySnakeNormal" position="center"/>
+	    <speak chara="_graySnake">Bản năng của tất cả chúng ta chẳng qua chỉ là những dòng sông khó lòng gọi là trong sạch ——</speak>
+	    <speak chara="_graySnake">—— chỉ có biển cả, chỉ có biển cả vượt lên trên mọi sông hồ, mới dung chứa được những thứ dơ bẩn ấy mà không khiến chính mình biến chất.</speak>
+	    <speak chara="_graySnake">Hỡi vua Zahhak đáng buồn: ta đã cho ngươi một cơ hội vượt qua 【con người】; còn ngươi lại dùng nó để làm tan rã linh hồn mình.</speak>
+	    <speak chara="_graySnake">Linh hồn ngươi nhìn thể xác bằng ánh mắt khinh miệt, ngươi tưởng như vậy là có thể thoát khỏi gông cùm mà nó đặt lên ngươi.</speak>
+	    <speak chara="_graySnake">Thế nhưng, ngươi càng muốn thể xác mình gầy mòn, xấu xí, thì linh hồn ngươi lại càng gầy mòn, xấu xí gấp mười lần; thật ra, chính ngươi đã tự bỏ đói linh hồn mình đến chết rồi.</speak>
+	    <show chara="graySnakeSilence" position="center"/>
+	    <speak chara="_graySnake">Hỡi vua Zahhak đáng thương: linh hồn ngươi trước sau vẫn không chịu thấu hiểu thể xác mình, nên thể xác ngươi đã dùng những dục vọng hèn hạ nhất để kéo ngươi xuống vực thẳm.</speak>
+	    <speak chara="_graySnake">Hai con rắn trên vai ngươi vốn đâu cần những bộ não ấy: khi đó chúng chỉ muốn giúp ngươi, để ngươi có thể trở thành một vị vua lão luyện nhanh nhất có thể.</speak>
+	    <show chara="graySnakeSpeak" position="center"/>
+	    <speak chara="_graySnake">Ngươi không nhận ra sao? Phàm là bộ não bị ngươi nuốt chửng, trí tuệ chứa trong đó đều trở thành một phần của chính ngươi.</speak>
+	    <speak chara="_graySnake">Bởi vậy, ngươi mới có thể trở thành một kẻ cai trị hùng mạnh; bởi vậy, ngươi mới có thể trở thành một tên tội phạm xuất chúng.</speak>
+	    <speak chara="_graySnake">Quả thật ta từng gọi ngươi là “Vua của các vị vua trong tương lai”. Tiếc rằng thời gian đã chứng minh, cách ngươi hiểu điều đó nông cạn đến nực cười.</speak>
+	    <speak chara="_graySnake">Hai con rắn kia chẳng qua chỉ đang giúp thể xác ngươi thực hiện nguyện vọng mà thôi.</speak>
+	    <show chara="graySnakeNormal" position="center"/>
+	    <speak chara="_graySnake">Hỡi vua Zahhak ngu muội: sinh mệnh là một cuộc trao đổi không thể nuốt lời; còn ngươi, thậm chí chẳng biết mình đang trao đổi thứ gì.</speak>
+	    <speak chara="_graySnake">Ta đã cho ngươi tiềm năng vượt lên trên mọi phàm nhân; còn ngươi, lại chỉ dùng nó để “chơi đồ hàng”.</speak>
+	    <speak chara="_graySnake">Zahhak, ngươi không còn bất cứ khả năng nào để “vượt qua con người” nữa.</speak>
+	    <speak chara="_graySnake">Giờ đã đến lúc chấm dứt cuộc trao đổi này rồi.</speak>
+	    <show chara="graySnakeSmile" position="center"/>
+	    <speak chara="_graySnake">……Ngươi là một mẫu vật hiếm có; nhưng ngươi không phải là “Siêu Nhân” mà chủ nhân ta mong đợi.</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_ZarathustraDaughter">Dứt lời, phù thủy bí ẩn ném ra một chiếc “phi tiêu”; phi tiêu cắm trúng ngay giữa ngực Zahhak.</speak>
+	    <speak chara="_ZarathustraDaughter">“Vua của các vị vua” của ngày hôm qua nặng nề ngã vật xuống đất, đôi rắn trên vai nhanh chóng khô héo rồi chết; còn phù thủy thì quay về phía đám dân chúng đang hoang mang, thong thả kể lại quá khứ của “vật tế” trước mắt.</speak>
+	    <goto goto="30" change="#ffffff"/>
+    </scene>
+    <scene id="30" background="asteroidPalace.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="ZarathustraThinkClose" position="center"/>
+	    <speak chara="_ZarathustraDaughter">—— Đó chính là câu chuyện về “Xà Vương” mà cha đã kể cho ta.</speak>
+	    <speak chara="_ZarathustraDaughter">Trước năm mười lăm tuổi, ta vẫn luôn cho rằng đó chỉ là một truyền thuyết hư vô mờ mịt.</speak>
+	    <speak chara="_ZarathustraDaughter">Thế nhưng……</speak>
+	    <goto goto="40" change="#000000"/>
+    </scene>
+    <scene id="40" background="scythianStory.jpg">
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <show chara="memoryLoading" position="back"/>
+	    <show chara="oldZaraNormal" position="center"/>
+	    <speak chara="_oldZara">Esther. Tuy chuyện quá đột ngột, nhưng rất có thể đây là lần cuối cha con ta gặp nhau.</speak>
+	    <show chara="oldZaraAngry" position="center"/>
+	    <speak chara="_oldZara" remark="next">Chiến cuộc đã xảy ra biến đổi thảm khốc…… Người Saka dùng mai phục tiêu diệt toàn bộ “Quân đoàn Đồng Hành” do đích thân bệ hạ chỉ huy. E rằng bản thân bệ hạ cũng đã gặp chuyện chẳng lành.</speak>
+			<remark post="U2FsdGVkX18ZP0Od3QyqZ58AYwfj">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đội quân Bất Tử (Ἀθάνατοι) —— đây là tên mà sử gia Hy Lạp cổ đại Herodotus (Ἡρόδοτος, khoảng 484~425 TCN) dùng để gọi cấm quân trung ương của vương triều Achaemenes.</p>
+				<p class="article-text">Herodotus mô tả “Đội quân Bất Tử” là một đơn vị tinh nhuệ gồm bộ binh hạng nặng, với quân số luôn giữ đúng một vạn người. Ông cho rằng trong đơn vị này, bất cứ binh sĩ nào tử trận, trọng thương hay bệnh nặng đều lập tức được thay bằng một binh sĩ mới.</p>
+				<p class="article-text">Tuy nhiên, ghi chép phía Ba Tư dù xác nhận sự tồn tại của một đội cấm quân tinh nhuệ như vậy, lại gọi họ là “Quân đoàn Đồng Hành” chứ không phải “Đội quân Bất Tử”. Có thể Herodotus, hoặc một nguồn tin nào đó của ông, đã nhầm lẫn "Anûšiya" (“bạn đồng hành”) với "Anauša" (“người bất tử”) trong tiếng Ba Tư cổ, rồi tự thêm mắm dặm muối mà giải thích.</p>
+			</remark>
+	    <show chara="oldZaraNormal" position="center"/>
+	    <speak chara="_oldZara">Hiện giờ đại quân như rắn mất đầu, hoàng tử Cambyses lại đang ở tận Babylonia xa xôi; cha là đại tư tế, chỉ còn cách lập tức ra tiền tuyến, thay vị bệ hạ đang bặt vô âm tín mà đốc chiến.</speak>
+	    <speak chara="_oldZara">Chuyến đi này lành ít dữ nhiều…… Vì vậy bây giờ cha giao cho con hai thứ. Nếu tình hình thật sự đến lúc nguy cấp nhất, chúng có thể cứu mạng con.</speak>
+	    <show chara="oldZaraInjector" position="center"/>
+	    <speak chara="_oldZara">Đầu tiên là ống thuốc này. Nếu con cần sức mạnh để chiến đấu, hãy rút nút chặn bên dưới, rồi đâm mũi kim rỗng vào da mình.</speak>
+	    <speak chara="_oldZara">Như vậy, con sẽ có được sức mạnh từng thuộc về “Xà Vương”.</speak>
+	    <speak chara="_ZarathustraDaughter">……“Xà Vương”?</speak>
+	    <speak chara="_oldZara">Phải. “Xà Vương”. Truyền thuyết đó không hoàn toàn là do các thi nhân bịa đặt.</speak>
+	    <speak chara="_oldZara">Cả bệ hạ và cha đều từng gặp phù thủy có tên “Xà Xám” ấy. Ống thuốc này cũng lấy được từ chỗ ả.</speak>
+	    <speak chara="_ZarathustraDaughter">Nhưng mà……</speak>
+	    <speak chara="_oldZara">Cha biết, sức mạnh này vô cùng nguy hiểm. Về lý thuyết, nó cũng là một cách để trở thành “Siêu Nhân” —— nhưng lại thuộc loại tồi tệ nhất.</speak>
+	    <speak chara="_oldZara">Đó cũng là lý do cha chuẩn bị cho con món thứ hai.</speak>
+	    <show chara="oldZaraGenius" position="center"/>
+	    <speak chara="_oldZara">Đây là một thiết bị dịch chuyển do nền văn minh thượng cổ để lại. Chỉ cần dùng nó, con sẽ tìm lại được cuộc đời vốn có của mình.</speak>
+	    <speak chara="_ZarathustraDaughter">Cuộc đời…… vốn có?</speak>
+	    <speak chara="_ZarathustraDaughter">Thế nghĩa là…… sao ạ?</speak>
+	    <bgm src="02_22_amazingGrace.mp3" status="start"></bgm>
+	    <speak chara="_oldZara">Esther…… Cha không phải cha ruột của con.</speak>
+	    <speak chara="_oldZara">Con không hề có người mẹ nào khó sinh mà chết cả…… Lần đầu tiên cha và con gặp nhau là ở trong hang ổ của phù thủy “Xà Xám”.</speak>
+	    <speak chara="_ZarathustraDaughter">Cha nói…… gì cơ?</speak>
+	    <speak chara="_oldZara">Thuở trẻ, bệ hạ vẫn còn là một hoàng tử đang chu du thế giới; còn cha cũng chỉ là một nhà vạn vật học chẳng có tiếng tăm gì.</speak>
+	    <speak chara="_oldZara">Trên đường cùng nhau phiêu lưu, bọn cha phát hiện ra tung tích của phù thủy trong truyền thuyết —— “Xà Xám”.</speak>
+	    <speak chara="_oldZara">Bọn cha khi ấy cũng coi như “nghé non không sợ hổ”, giả làm tín đồ chủ động tiếp cận phù thủy, rồi chờ thời cơ ám sát ả.</speak>
+	    <speak chara="_oldZara">Trong hang ổ của “Xà Xám”, bọn cha tìm thấy rất nhiều đạo cụ ma pháp —— trong số đó có cả cỗ máy về sau đã thai nghén ra con.</speak>
+	    <speak chara="_ZarathustraDaughter">……Cỗ máy? Ý cha con là người nhân tạo sao?</speak>
+	    <speak chara="_oldZara">Cha không biết.</speak>
+	    <speak chara="_oldZara">Cỗ máy ấy rất đặc biệt —— dù khi đó bọn cha không đọc hiểu được chữ nào trên nó —— nhưng rõ ràng là nó đang thực hiện một cuộc đếm giờ đằng đẵng.</speak>
+	    <speak chara="_oldZara">Cha khác với bệ hạ, cha không mang trách nhiệm “là hoàng tử thì phải chu du thế giới” như ngài ấy;</speak>
+	    <speak chara="_oldZara">vì thế, sau khi ám sát “Xà Xám”, cha ở lại luôn trong hang ổ của ả, dốc lòng nghiên cứu quy luật của những ma pháp ấy.</speak>
+	    <speak chara="_oldZara">……Hai mươi năm cứ thế trôi qua.</speak>
+	    <speak chara="_oldZara">Dù ma pháp “Xà Xám” để lại tinh diệu tuyệt luân —— nhưng ngoài một số ít cụm từ, cha hoàn toàn không có cách nào giải mã thứ ngôn ngữ thần kỳ dùng để viết nên chúng.</speak>
+	    <speak chara="_oldZara">Đúng vào lúc cha thấy sự nghiệp nghiên cứu của mình rồi cũng chỉ đến thế, cuối cùng đã hạ quyết tâm rời khỏi cái chốn quỷ quái đó về dưỡng già ——</speak>
+	    <speak chara="_oldZara">vào buổi chạng vạng đầu hè ấy, cỗ máy thai nghén ra con đột nhiên ngừng cuộc đếm giờ đã kéo dài chẳng biết bao nhiêu năm.</speak>
+	    <speak chara="_oldZara">Lớp vỏ cỗ máy hé mở như những cánh hoa súng, luồng hơi lạnh thấm vào tận ruột gan chảy tràn qua chân cha.</speak>
+	    <speak chara="_oldZara">……Và con, Esther, đã chào đời từ giữa những cánh hoa như thế.</speak>
+	    <speak chara="_oldZara">Nuôi nấng con đã đem lại cho cha một cuộc đời hoàn toàn mới; hơn thế, còn cho cha được thoáng thấy những điều huyền bí của “ma pháp” và “thần”.</speak>
+	    <speak chara="_oldZara">Dường như con là đứa trẻ mà “Xà Xám” đã dùng cỗ máy chỉ vận hành được một lần kia để đánh cắp từ những mảnh vỡ của thời gian.</speak>
+	    <speak chara="_oldZara">Dù là phù thủy đương thời hay bậc hiền giả thuở xưa —— thứ ngôn ngữ mà họ dùng, con sinh ra đã biết nói, biết đọc.</speak>
+	    <speak chara="_oldZara">Phải, cha con hoàn toàn không phải nhờ “đốn ngộ” của bản thân mà giải mã được ngôn ngữ này, sáng lập nên tôn giáo của chúng ta.</speak>
+	    <speak chara="_oldZara">Cha con chỉ học được nó từ chính con, khi con còn chưa nhớ được gì nhiều. Chỉ vậy mà thôi.</speak>
+	    <speak chara="_oldZara">Nhờ con ra đời, chúng ta mới biết đến tinh thần bất diệt của nền văn minh thượng cổ.</speak>
+	    <speak chara="_oldZara">Nhờ con ra đời, chúng ta mới biết đến khái niệm và giá trị của “Siêu Nhân”.</speak>
+	    <speak chara="_oldZara">Nhờ con ra đời, chúng ta mới biết hai vị thần đối lập nhau rốt cuộc đang tranh giành điều gì.</speak>
+	    <speak chara="_oldZara">Esther, đứa con của những vì sao……</speak>
+	    <speak chara="_oldZara">Trong mắt người cha không tròn bổn phận này, con là “đứa con của thần” đích thực. Dù lũ người Saka tàn ác sắp tới có muốn dồn chúng ta vào chỗ chết, con cũng nhất định phải tìm cách để mình sống tiếp.</speak>
+	    <speak chara="_ZarathustraDaughter">Nhưng mà……</speak>
+	    <speak chara="_oldZara">Cha nhấn mạnh lại lần nữa: bất kể cha, bất kỳ ai khác, hay thậm chí cả đất nước này có ra sao; con, nhất định phải để mình sống tiếp.</speak>
+	    <speak chara="_oldZara">Cha tin rằng, khi cần thiết, thiết bị dịch chuyển mang tên “Genius” này sẽ giúp con nhảy vọt qua thời không, băng qua “Biển Thần Bí”, đưa con bằng chính thân xác này đến “Thế Giới Ánh Sáng” nơi các vị thần sinh sống.</speak>
+	    <speak chara="_oldZara">Bởi trong mắt cha, con vốn dĩ thuộc về nơi đó.</speak>
+	    <goto goto="50" change="#ffffff"/>
+    </scene>
+    <scene id="50" background="asteroidPalace.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">“Genius”? Chẳng phải đó là ——</speak>
+	    <show chara="ritaVestHesitateClose" position="left"/>
+	    <speak chara="_Rita">—— Vậy có phải nghĩa là, thưa đại tư tế Esther, 【vốn dĩ】 ngài chính là cư dân của thế giới này?</speak>
+	    <show chara="ritaVestHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ZarathustraSorrowClose" position="right"/>
+	    <speak chara="_ZarathustraDaughter">……Không. Đó chẳng qua chỉ là mong ước đơn phương cuối cùng của cha ta mà thôi.</speak>
+	    <show chara="ZarathustraNormalClose" position="right"/>
+	    <speak chara="_ZarathustraDaughter">Khi người Saka xông vào lâu đài, ta đã tiêu hủy mọi tài liệu nghiên cứu có thể tiêu hủy, rồi khởi động “Genius”.</speak>
+	    <show chara="ZarathustraThinkClose" position="right"/>
+	    <speak chara="_ZarathustraDaughter">Thế giới nhanh chóng méo mó trong mắt ta, ta bắt đầu mong chờ “Thế Giới Ánh Sáng” mà cha đã nói ——</speak>
+	    <goto goto="60" change="#000000"/>
+    </scene>
+    <scene id="60" background="manderlbrot13.jpg">
+	    <bgm src="06_14_equipment.mp3" status="start"></bgm>
+	    <speak chara="_ZarathustraDaughter">—— Thế nhưng, thứ chờ đợi ta dường như lại là một vực thẳm hư vô.</speak>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="manderlbrot12.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Rõ ràng đã nhắm mắt, vậy mà vẫn nhìn thấy những vết nứt trên bầu trời.</speak>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="manderlbrot11.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Rõ ràng đã bịt tai, vậy mà vẫn nghe thấy tiếng thì thầm từ ngoài hành tinh.</speak>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="manderlbrot10.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Rõ ràng đã mím chặt môi, vậy mà trong miệng vẫn đầy vị đắng chát như gỉ sắt.</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="manderlbrot09.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Rõ ràng đã nín thở, vậy mà trong cổ họng vẫn cuộn trào lửa dữ và khói đặc.</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="manderlbrot08.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Rõ ràng đã liều mạng nuốt cà độc dược, vậy mà đầu ngón tay vẫn như bị lửa đốt, đau thấu tim gan.</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="manderlbrot07.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Ở bên ngoài vực thẳm ấy, có thể người ta chỉ dừng lại trong một khoảnh khắc; còn ở trong vực thẳm ấy, có lẽ ta đã trải qua cả nghìn năm.</speak>
+	    <goto goto="130" change="0"/>
+    </scene>
+    <scene id="130" background="manderlbrot06.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">—— Thời gian và không gian ở nơi này dường như đều mất hết ý nghĩa. Không cột mốc tín hiệu, không kim chỉ nam, chỉ có bản ngã vỡ vụn đang lang thang trong trống rỗng.</speak>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="manderlbrot05.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Thể xác, linh hồn; thần kinh, não bộ; máu, trái tim —— thứ ta cảm nhận được là nỗi đau khi từng linh kiện trong cơ thể đều không thể vận hành bình thường.</speak>
+	    <goto goto="150" change="0"/>
+    </scene>
+    <scene id="150" background="manderlbrot04.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Đây hoàn toàn không phải “Thế Giới Ánh Sáng” nào cả.</speak>
+	    <goto goto="160" change="0"/>
+    </scene>
+    <scene id="160" background="manderlbrot03.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Đây hẳn phải là…… địa ngục, nơi vĩnh hằng, vĩnh kiếp, từng giờ từng khắc lặp đi lặp lại việc xé sống con người ta thành từng mảnh.</speak>
+	    <goto goto="170" change="0"/>
+    </scene>
+    <scene id="170" background="manderlbrot02.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Và khi cuối cùng ta cũng quen được với mọi nỗi đau ấy, khi ba ngôi hợp nhất trong ta bắt đầu tự ý thức trở lại ——</speak>
+	    <goto goto="180" change="0"/>
+    </scene>
+    <scene id="180" background="manderlbrot01.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">rốt cuộc ta đã thấy rõ bộ mặt thật của khe nứt này, của vực sâu không đáy này trong vòng tuần hoàn vô tận. Không phải sự thật trong mắt, mà là sự thật trong tim.</speak>
+	    <goto goto="190" change="0"/>
+    </scene>
+    <scene id="190" background="manderlbrot00.jpg">
+	    <bgm src="06_14_equipment.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">Nó là phương trình bị thần ánh sáng ruồng bỏ: một trái tim của ác quỷ.</speak>
+	    <goto goto="200" change="#ffffff"/>
+    </scene>
+    <scene id="200" background="asteroidPalace.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="ZarathustraSmileClose" position="center"/>
+	    <speak chara="_ZarathustraDaughter">Được rồi, chuyện của ta, kể đến đây chắc cũng tạm đủ.</speak>
+	    <speak chara="_ZarathustraDaughter">Cơn gió nhẹ đêm khuya đã thổi tới, những người say ngủ đang neo mình trong cõi mộng.</speak>
+	    <speak chara="_ZarathustraDaughter">Không có bất kỳ đau đớn nào, không có bất kỳ sầu thương nào.</speak>
+	    <speak chara="_ZarathustraDaughter">Hỡi những linh hồn, hãy để ta gột đi những nỗi nhục nhỏ nhoi và đôi chút lỗi lầm trên mình các ngươi, để tất cả lại có thể tắm mình trong ánh huy hoàng dưới mặt trời.</speak>
+	    <goto goto="210" change="0"/>
+    </scene>
+    <scene id="210" background="CG15-1.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="continue"></bgm>
+	    <speak chara="_ZarathustraDaughter">—— Hãy đến và gia nhập cùng ta. Gia nhập vào thân xác ta sau cái chết, gia nhập vào linh hồn ta trong giấc ngủ.</speak>
+	    <speak chara="_ZarathustraDaughter">Trong chiếc vỏ hạt trôi dạt bên ngoài vô tận và hư vô này, chúng ta chỉ cần 【một】 Siêu Nhân.</speak>
+	    <end post="U2FsdGVkX18hKC2MgZAA1oJbC8G9"/>
+    </scene>
+  </story>
+</data>

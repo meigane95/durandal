@@ -1,0 +1,189 @@
+26:0000|Rita. Lần đầu gặp Bianka, cô có cảm nghĩ gì?
+26:0001|…… Tôi thấy cô ấy là một người rất đặc biệt.
+26:0002|Nói tiếp đi.
+26:0003|Chỉ là trực giác thôi…… nhưng tôi có cảm giác cô ấy tuy còn nhỏ mà lại thuộc kiểu người “hoài cựu” đến bất ngờ.
+26:0004|Ý tôi là, một khi đã nhận định điều gì, cô ấy sẽ không dễ dàng thay đổi suy nghĩ và cách làm của mình.
+26:0005|Trên đời này có rất nhiều người tuyên bố rằng suy nghĩ của mình sẽ không dễ bị lay chuyển……
+26:0006|…… Nhưng những hành vi sớm nắng chiều mưa đã tố cáo họ từ lâu.
+26:0007|Xét từ góc độ này, tôi cho rằng chỉ cần được bồi dưỡng đúng cách, tiểu thư Bianka tương lai nhất định sẽ trở thành trụ cột của Schicksal.
+26:0008|…… Nhưng ngài Otto đang đứng đây đâu phải một lãnh đạo giỏi bồi dưỡng Valkyrie?
+26:0009|Giáo chủ nói đùa rồi.
+26:0010|Không, ta không đùa đâu.
+26:0011|Một tổ chức như Schicksal không thích hợp để cấp trung trưởng thành…… Dù sao thì mọi chuyện đều do một mình ta quyết.
+26:0012|Tất nhiên, làm vậy có cái lợi của nó, nên ta cũng không định thay đổi tận gốc.
+26:0013|—— Nếu ta nói, dù là thế, ta vẫn muốn tạo ra cho thế giới này một siêu chiến binh có thể bảo vệ nó trong tương lai: cô nghĩ có khả thi không?
+26:0014|Ngài Giáo chủ…… ngài đang…… hỏi tôi sao?
+26:0015|Ta cho rằng hiện giờ cô là người duy nhất đủ khả năng giúp ta làm việc này —— trong số những người có thân phận phù hợp.
+26:0016|Sớm muộn gì cũng có ngày, giống như các tiền bối của mình, Bianka sẽ nhận ra vị giáo chủ của mình không phải kiểu người mà cô bé thấy ở bề ngoài —— trong xương tủy, ông ta thậm chí còn hoàn toàn trái ngược.
+26:0017|Khi thời khắc ấy đến, liệu cô bé có còn giữ được đủ bình tĩnh hay không…… Việc này giao cho cô đấy, Rita Rossweisse.
+26:0018|Lúc đầu, tôi gần như không hiểu ngài Giáo chủ đang nói gì.
+26:0019|Ngài đưa cho tôi hồ sơ của mấy người hoàn toàn khác nhau:
+26:0020|Eleanor, Ottavilla, Rhiannon, Theresa.
+26:0021|Trong số họ, có người từ chối danh hiệu Valkyrie cấp S rồi rời khỏi tổng bộ;
+26:0022|Có người bất hạnh biến thành quái thú Honkai trong một thí nghiệm cấp tiến, để rồi đồng đội chỉ còn cách hạ sát ngay tại chỗ;
+26:0023|Thậm chí có người phản bội thẳng chính Schicksal, chết rồi còn bị phán quyết “xóa bỏ mọi ghi chép”.
+26:0024|Còn ngoại lệ duy nhất sót lại…… thậm chí còn chẳng phải Valkyrie.
+26:0025|Dường như dưới sự cai trị của Schicksal…… nếu muốn trưởng thành đến mức có thể một mình cứu cả thế giới, ta nhất định sẽ nảy sinh đủ loại xung đột không ngờ tới với chính tổ chức này.
+26:0026|Vậy còn bản thân ngài Giáo chủ, công việc mà ngài thật sự mong tôi hoàn thành là gì đây……
+26:0027|Ưm…… Cô Ragna……
+26:0028|(…… Nói mớ sao?)
+26:0029|Em…… có nhiều chỗ…… không giống các bạn ấy……
+26:0030|Bản thân em thì chẳng sao cả……
+26:0031|Nhưng đã có những người hâm mộ hoặc ghen tị với em, bắt đầu bắt chước em……
+26:0032|Em nhìn ra được…… họ chỉ đang tự ép mình thôi……
+26:0033|Nên rất vất vả…… mà lại chẳng nắm được mấu chốt……
+26:0035|Cô ơi…… Em thấy Rita cũng rất mạnh…… Chị ấy làm thế nào mà được vậy?
+26:0038|Thế ạ, ra là vậy.
+26:0039|Chuyện thường ngày của kẻ mạnh…… chính là sự lãng mạn của kẻ yếu…… ạ.
+26:0040|Dù là niềm vui, hay nỗi đau…… đều là lãng mạn……
+26:0041|…… Nhưng mà, sẽ luôn có người không thể tận hưởng những “lãng mạn” ấy, đúng không? Họ phải làm sao đây?
+26:0043|Đúng nhỉ.
+26:0044|Cô nói đúng…… Người không lãng mạn thì không thể nào làm Valkyrie mãi được……
+26:0046|Ơ?
+26:0047|Rồi sẽ có một ngày…… các bạn ấy cũng sẽ dùng cách của riêng mình…… để bảo vệ em sao?
+26:0049|Cô Rita, tình hình…… giờ thế nào rồi?
+26:0050|Không sao đâu, cô ấy ngủ rất yên, thậm chí còn nói mớ một hồi nữa cơ.
+26:0051|Ngược lại là cô Yukimura…… Cô đã thức trắng cả đêm rồi phải không? Tuy “Tinh Ngữ Giả” thể chất cường tráng, nhưng cô cũng phải giữ gìn sức khỏe vừa mới hồi phục chứ.
+26:0052|Người Thần Châu xưa có câu: “Ơn một giọt nước, đền cả dòng suối” —— huống chi đây còn là ơn cứu mạng.
+26:0053|Vả lại, cô Rita —— thật ra cô cũng có nghỉ ngơi tử tế đâu?
+26:0054|Tôi là phụ tá của Bianka đại nhân. Đây là phận sự của tôi.
+26:0055|Tôi rất hiểu và cảm động trước tấm lòng muốn báo ơn của cô Yukimura…… nhưng cũng xin cô nhất định phải chăm sóc tốt cho bản thân.
+26:0056|Vài tiếng nữa thôi là Bianka đại nhân sẽ hồi phục hoàn toàn —— từ giờ đến lúc đó, nếu cô muốn tranh thủ nghỉ một lát, tôi có thể chuẩn bị cho cô ít thuốc ngủ.
+26:0058|Cũng được, vậy thì tôi “cung kính không bằng tuân mệnh”.
+26:0059|Tiền bối Ragna từng nói, hầu gái là vô địch.
+26:0060|Lúc đầu, tôi chỉ nghĩ đó là câu nói đùa, hoặc là sở thích cá nhân của tiền bối……
+26:0061|Nhưng giờ đây, tôi dần hiểu ra hàm ý thật sự của câu nói ấy.
+26:0062|Nó không có nghĩa là một người trở nên vô địch nhờ làm hầu gái; mà là một người chỉ có thể làm tốt vai trò hầu gái khi luôn ở trạng thái hoàn hảo nhất.
+26:0063|—— Cũng giống như câu “người mẹ là vô địch” vậy.
+26:0064|Nếu không có thể chất chỉ cần ngủ bốn tiếng là tỉnh táo được cả ngày, hẳn tôi cũng chẳng thể đóng tròn vai này.
+26:0065|…… Không hiểu sao, tôi lại nhớ đến một trang sách rời kẹp trong tập hồ sơ của các Valkyrie ấy.
+26:0066|Nó được cắt ra từ một cuốn tiểu thuyết, mép cắt phẳng phiu, ngay ngắn ——
+26:0067|“Trong đầu anh cứ hiện ra mãi một cảnh tượng, có cả một đám trẻ con chơi đùa trong một cánh đồng lúa mạch rộng lớn.”
+26:0068|“Hàng nghìn hàng vạn đứa nhóc, xung quanh chẳng có lấy một người lớn, ý anh là —— ngoại trừ anh.”
+26:0069|“Còn anh thì đứng ngay bên mép cái vực chết tiệt ấy; việc của anh là canh ở đó, hễ có đứa nào chạy về phía mép vực thì anh tóm nó lại ——”
+26:0070|“Ý anh là bọn trẻ cứ chạy như điên, chẳng biết mình đang chạy đi đâu —— anh phải từ đâu đó nhảy ra mà tóm chúng lại.”
+26:0071|“Cả ngày anh chỉ làm mỗi việc đó, anh chỉ muốn làm người bắt trẻ đồng xanh.”
+26:0072|“Anh biết chuyện này điên rồ, nhưng đó cũng là việc duy nhất anh thật lòng muốn làm.”
+26:0073|Chú thích:
+26:0074|“Bắt trẻ đồng xanh” (The Catcher in the Rye) là tiểu thuyết của nhà văn Mỹ J.D. Salinger, xuất bản năm 1951.
+26:0075|Khi “Bắt trẻ đồng xanh” mới ra mắt, nhiều trường học và thư viện đã liệt nó vào danh sách sách cấm; nhưng ngày nay, nó lại là sách đọc bắt buộc ở nhiều trường học Mỹ. Có nhà phê bình nói rằng cuốn sách đã “ảnh hưởng to lớn đến mấy thế hệ thanh niên Mỹ”.
+26:0076|—— Chủ nhân của trang sách này, cuối cùng đã phản bội Schicksal.
+26:0077|Trong tương lai, đường đời của tôi và người ấy nhiều khả năng sẽ chẳng có điểm nào giống nhau……
+26:0078|…… Nhưng cũng không phải là tôi không thể hiểu được tâm trạng ấy.
+26:0079|Huống hồ, tuy là một kẻ phản bội, cô ấy cũng là một kẻ mạnh.
+26:0080|Nếu như cô ấy còn sống đến thời đại này của chúng tôi ——
+26:0081|Có lẽ Bianka đã không cô độc đến vậy.
+26:0082|…… Không, với đứa trẻ ấy, cô độc chưa bao giờ là một nỗi cô đơn.
+26:0083|Thứ cô ấy cần không phải là cái mạnh có được nhờ so sánh ——
+26:0084|—— Mà là sự thật rằng chính mình đang “không ngừng mạnh lên”.
+26:0085|Cô ấy là một người đặc biệt như thế đấy.
+26:0087|Hình như tôi đã mơ một giấc mơ rất dài.
+26:0088|Vụn vỡ, hỗn loạn, loang loáng như đèn kéo quân…… nhưng chi tiết thì tôi chẳng nhớ nổi chút nào.
+26:0089|Ánh nắng xuyên qua ô cửa tròn rọi vào phòng —— đây chắc là phòng y tế, còn các thủy thủ có lẽ đang nghỉ trưa.
+26:0090|Đúng rồi, nỗ lực trước đó của tôi hẳn là đã thành công. Thế nên họ mới thong thả quay về như thế này.
+26:0091|Nếu nói có gì lạ thì……
+26:0092|Cứ như phép màu ——
+26:0093|Lúc tôi tự tỉnh giấc, chăn vẫn còn đắp ngay ngắn trên người.
+26:0094|…… Ơ?
+26:0095|Ngay khoảnh khắc ngồi dậy trên giường bệnh, tôi liền hiểu “phép màu” nhỏ bé ấy từ đâu mà có.
+26:0096|…… Chị ấy đang gục ngủ say bên cuối giường tôi.
+26:0097|Không chút phòng bị, khiến người ta thấy vừa thân quen, lại vừa xa lạ.
+26:0099|Hồi đầu, nói thật, tôi chỉ coi chị ấy là một kẻ quái gở.
+26:0100|Chẳng biết cái ông Otto kia lại giở trò gì, rõ ràng là nhiệm vụ quan trọng đến thế, vậy mà lại xếp cho tôi một phụ tá chẳng dính dáng gì tới hai chữ “nghiêm túc”.
+26:0101|Về sau, tôi nhận ra người này cũng có sự kiên định của riêng mình…… So với bản thân nhiệm vụ, dường như chị ấy coi trọng sự tồn tại của 【con người】 “Bianka” này hơn.
+26:0102|Tuy nghĩa vụ của phụ tá thường vẫn là thế……
+26:0103|Nhưng sau đó chị ấy đã cứu tôi, cứu tất cả chúng tôi —— dù đó chỉ là một phương án đã được tính sẵn từ trước, và chỉ giấu mỗi mình tôi.
+26:0105|Lạ thật, sao tôi phải nghĩ về chuyện này chứ?
+26:0106|Chẳng phải tất cả chỉ là công việc của chị ấy thôi sao?
+26:0107|Bản ngã của chị ấy, điều chị ấy theo đuổi, thật ra tôi đâu nhất thiết phải truy hỏi cho đến cùng……
+26:0108|Nhưng mà ——
+26:0109|Làm phiền nhé, chị vào ——
+26:0110|(Suỵt ——)
+26:0111|(Cứ để chị ấy ngủ một lát đi.)
+26:0112|(Có gì mình ra ngoài nói.)
+26:0113|Tuyệt quá, cuối cùng em cũng tỉnh rồi!
+26:0114|Trong người có chỗ nào khó chịu không?
+26:0115|Vẫn nhận ra mọi người là ai đấy chứ?
+26:0116|Ưm……
+26:0117|Khó chịu thì không, đúng hơn là tràn trề sinh lực hơn bao giờ hết ấy chứ?
+26:0118|Còn chị võ sĩ kia sau đó thế nào rồi? Người không sao chứ?
+26:0119|Không sao, giờ cô ấy đang nhờ thuốc ngủ mà ngủ bù trong phòng thủy thủ rồi.
+26:0120|Cô ấy lo cho em lắm, nghe nói tối qua đã canh ở ngoài này suốt cả đêm —— thậm chí còn vì em mà lấy nước biển làm “mizugori” nữa.
+26:0121|…… Đó là cái gì vậy?
+26:0122|Là một kiểu cầu nguyện ở vùng Cực Đông thời xưa: cởi hết quần áo, dội nước lạnh khắp người để cầu phúc cho người khác.
+26:0123|Nhưng mà Tinh Ngữ Giả thì không bị cảm đâu, nên em cũng khỏi phải lo ngược lại cho cô ấy.
+26:0124|Phì. …… Thuyền trưởng đâu rồi?
+26:0125|Ở ngoài đài chỉ huy. Em định lên tìm cô ấy à?
+26:0126|Ừm. Cái phương án mà nghị trưởng nhắc đến hôm trước…… tôi muốn vì thế giới này mà thử một lần.
+26:0127|…… Em không suy nghĩ thêm chút nữa sao? Người thực hiện kế hoạch đó sẽ phải mạo hiểm tính mạng không ít đâu.
+26:0128|Em…… thật sự không phải đang ngủ mê đấy chứ?
+26:0129|…… Tất nhiên là không rồi.
+26:0130|Chị quên rồi à? Tôi và Rita đều đeo “Genius” mà.
+26:0131|Trong khoảng thời gian hai thế giới tiến lại gần nhau này, chúng tôi có thể rút về thế giới ban đầu bất cứ lúc nào, ở bất cứ đâu.
+26:0132|—— Chị nghĩ còn ai hợp để gánh loại rủi ro ấy hơn chúng tôi nữa?
+26:0133|Với lại, cứ xem tình hình từ hôm qua đến hôm nay thì sức kháng năng lượng Honkai của tôi cũng chắc chắn không có vấn đề gì, đúng không?
+26:0134|Em…… không lẽ cũng là để chứng minh điều đó nên mới……
+26:0136|À, không có gì. Chị nghĩ sang chuyện không liên quan thôi.
+26:0137|(Nếu làm việc gì cũng nghĩ phức tạp đến thế thì đã chẳng phải là Bianka của bây giờ rồi…… Ha ha.)
+26:0138|Chào. Cô đến rồi đấy à.
+26:0139|Ha ha ha ha, nghe tiếng leo thang vừa nãy là tôi biết chắc cô rồi.
+26:0140|Thuyền trưởng ở đây ngắm cảnh à?
+26:0141|Ừ.
+26:0142|…… Còn cô? Đến để báo tôi biết cô quyết định tham gia kế hoạch của nghị trưởng rồi à?
+26:0143|Ơ? Sao…… sao cô biết?
+26:0144|Ha ha, bỏ quá cho tôi nhé, tôi ăn bánh mì nhiều hơn cô hai mươi năm mà.
+26:0145|Vừa nãy, lúc cô còn chưa tới —— tôi cứ nhớ lại mãi một cuốn sách ở Đại Thư viện.
+26:0146|Nó mở đầu thế này:
+26:0147|“Ông là một ông già đơn độc trên chiếc thuyền nhỏ, câu cá giữa dòng Gulf Stream, và đã tám mươi tư ngày liền ông chẳng câu được con cá nào.”
+26:0148|…… “Con người có thể bị hủy diệt, nhưng không thể bị đánh bại?”
+26:0149|Chú thích:
+26:0150|“Ông già và biển cả” (The Old Man and the Sea) là tác phẩm cuối cùng xuất bản lúc sinh thời và cũng là tác phẩm quan trọng nhất của Ernest Miller Hemingway: theo lời chính ông, đó là “tác phẩm hay nhất đời ông”.
+26:0151|p.s. Hai đoạn dưới đây đều là tổng kết của chính tác giả, và chúng 【không hề mâu thuẫn】 ——
+26:0152|“Chủ nghĩa tượng trưng là trò mới của mấy ông học giả. Chẳng có gì là tượng trưng cả. Biển là biển. Ông già là ông già. Cậu bé là cậu bé. Cá là cá. Cá mập thì toàn là cá mập, không tốt hơn cũng chẳng xấu hơn những con cá mập khác. Tất cả những thứ tượng trưng mà người ta nói đều là nhảm nhí.”
+26:0153|“Tôi cố gắng viết về một ông già thật, một cậu bé thật, một vùng biển thật, một con cá thật và những con cá mập thật. Nhưng nếu tôi viết về họ đủ hay và đủ thật, họ có thể tượng trưng cho rất nhiều điều.”
+26:0154|Ha ha ha ha, người đến từ “tương lai” như cô quả nhiên rành tác phẩm này thật.
+26:0155|Có điều…… nếu ai đó chưa từng nghiêm túc nếm trải chuyện “bắt cá” —— thì với người đó, câu nói mang tính đúc kết này chẳng qua chỉ là một món đồ trang trí để tự lừa mình dối người thôi.
+26:0156|Người trẻ dễ hô khẩu hiệu “không sợ thất bại” nhất…… nhưng không may là, người trẻ làm việc cũng thường dễ bỏ dở giữa chừng nhất.
+26:0157|—— Thế nên cô mới là ngoại lệ trong những ngoại lệ. Nếu ai cũng có mục tiêu rõ ràng như cô, hẳn thế giới này sẽ vận hành hiệu quả hơn.
+26:0159|Nhưng mà, “không có nghị lực” cũng là quyền tự do của họ, đúng không?
+26:0160|Tuy tôi không biết người ta “ba lòng hai ý” kiểu gì…… nhưng tôi hiểu, đó cũng là một lối sống có thể khiến người ta vui vẻ tận hưởng.
+26:0161|“Một người phụ nữ nhìn xuống mặt nước, giữa đống lon bia rỗng và xác cá nhồng, thấy một bộ xương sống trắng, vừa to vừa dài,”
+26:0162|“cuối bộ xương là một cái đuôi khổng lồ, cứ dập dềnh đong đưa theo con nước, trong khi ngọn gió đông mạnh mẽ không ngừng cuộn lên những đợt sóng lớn ngoài cửa vịnh.”
+26:0163|“‘Cái gì thế kia?’ Cô chỉ vào bộ xương sống dài của con cá lớn mà hỏi một người bồi bàn. Bộ xương giờ đây chỉ còn là thứ rác rưởi chờ thủy triều cuốn đi.”
+26:0164|“‘Cá mập,’ người bồi bàn nói, ‘Haiz, cá mập.’ Anh ta vốn định giải thích đầu đuôi câu chuyện.”
+26:0165|“‘Ồ, tôi chưa từng biết cá mập lại có cái đuôi bề thế, dáng đẹp đến vậy đấy.’”
+26:0166|“‘Anh cũng không biết.’ Người đàn ông đi cùng cô nói.”
+26:0167|—— Người ba lòng hai ý không nhìn thấy con cá. Họ chỉ thấy miếng thịt trên đĩa, và bộ hài cốt chẳng khác gì rác rưởi.
+26:0168|Cô thấy dù số phận đã định những người đó chỉ có thể như vậy thì cũng chẳng sao à?
+26:0169|Chẳng sao cả.
+26:0170|Cô nghĩ xem, trên đời này đâu thể ai cũng làm ngư dân được?
+26:0171|Nghề ngư dân tồn tại, chẳng phải là để trên đĩa của mọi người có được miếng thịt ngon hiếm thấy, và để họ nhìn vào bộ xương, tiêu bản hay đoạn phim mà tưởng tượng ra con cá lớn trong lòng mình sao?
+26:0172|Ha ha ha ha, nhưng đó làm sao mà là con 【cá】 thật được? Họ còn chưa thấy nó bao giờ cơ mà!
+26:0173|…… Chuyện đó cũng đành chịu thôi. Dù sao thì ai cũng có giới hạn của mình mà.
+26:0174|Hơn nữa, khi tôi một lòng một dạ đuổi theo mục tiêu, hẳn tôi cũng đã bỏ lỡ nhiều cảnh đẹp ở những lĩnh vực khác, đúng không?
+26:0175|Tuy người ta hay nói “đỉnh cao hiểm trở mới lắm phong quang”……
+26:0176|…… Nhưng rốt cuộc, mỗi người cũng chỉ có thể chọn một tuyến tham quan mà mình có thể 【tự thân trải nghiệm】 thôi, phải không?
+26:0178|Ha ha ha ha, cô nói đúng.
+26:0179|Chỉ là, lúc nào cũng có những kẻ tự cho mình là phi thường, cứ thích thử những việc mà xem chừng họ chẳng thể nào làm nổi.
+26:0180|Đôi khi họ may mắn thành công; còn phần nhiều thì thua tan tác, chẳng ngoài dự đoán.
+26:0181|…… Nhưng dù vậy, họ cũng giống như người ngư dân kia, ít nhất đã được thấy con cá lớn thật sự, tươi sống, đúng không?
+26:0182|Ha ha ha ha! Nói hay lắm!
+26:0183|Là tôi tự coi nhẹ mình rồi. Đúng thật, đâu thể cứ lấy thành bại mà luận anh hùng.
+26:0184|Ngay cả tôi cũng phải tôn trọng quá khứ của chính mình mới được.
+26:0185|…… Hửm? Quá khứ của thuyền trưởng? Với tư cách nhà soạn kịch, chẳng phải cô đã ở tầm thế giới rồi sao?
+26:0186|…… À. Không phải nói chuyện đó đâu.
+26:0187|Chẳng bao lâu nữa, chúng ta sẽ có dịp thật sự thích hợp để nói về nó.
+26:0189|Không có gì. Còn lúc này, cô cứ tạm coi như là……
+26:0190|…… “Ông già đang mơ về những con sư tử” đi!
+26:0191|Rạng sáng hôm sau. Ai Cập, cảng Alexandria, trung tâm điều khiển vệ tinh ——
+26:0192|…… Tốt lắm, mọi thứ đã sẵn sàng.
+26:0193|Cô thật sự quyết định làm vậy à?
+26:0194|Tất nhiên. Sứ mệnh của “giám đốc thư viện” sắp kết thúc tại đây —— tôi đâu thể để lại cho các vị một mớ hỗn độn bỏng tay được?
+26:0195|…… Đây cũng là thứ duy nhất mà một kẻ tu hú chiếm tổ như tôi có thể bù đắp cho các vị.
+26:0196|Cô cũng nhẫn tâm với chính mình thật đấy, giám đốc.
+26:0198|…… Nhưng nói ngược lại, chúng tôi cũng có thể giúp cô mà, đúng không?
+26:0199|Phải đấy. Theo lời cô thì đây là một hành động giải cứu thế giới cơ mà.
+26:0200|Không cho chúng tôi giúp một tay là không được đâu nhé?
+26:0201|Phì. Tất nhiên rồi. Đúng hơn là tôi cũng đang cần các vị giúp đây.
+26:0202|Chỉ có điều —— đừng để lại bằng chứng nào lộ liễu quá nhé? Trên danh nghĩa, các vị đều là “con tin” quý giá của tôi mà.
+26:0203|—— Các vị, hãy cùng chơi một ván cờ lớn chưa từng có trong lịch sử nào!

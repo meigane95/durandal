@@ -1,0 +1,198 @@
+8:0000|Chị chủ tịch ơi! Chờ một chút!
+8:0001|Em là……?
+8:0002|Neith?
+8:0003|……Thám tử Champollion gặp rắc rối gì sao?
+8:0004|Tất nhiên là có rồi! Nghe em nói này!
+8:0005|Bọn em lần theo dấu vết bọn bắt cóc để lại, đi mãi về phía tây, cuối cùng phát hiện căn cứ của chúng nằm ngay giữa một hồ lưu huỳnh!
+8:0006|Đúng thế! Hồ lưu huỳnh đấy! Toàn khí độc thôi! Hydro sulfua!
+8:0008|……Vùng núi lửa gần Alamein à.
+8:0009|……Đúng là chuyện mà kẻ bị “xóa sổ khỏi hồ sơ” đó có thể làm được.
+8:0010|Cô bé…… em tên là “Neith” phải không?
+8:0011|Dạ?
+8:0012|……Cầm tờ giấy này đến Bộ tư lệnh Lực lượng Dự bị tìm tư lệnh Hussein. Còn tờ này thì đưa cho sở trưởng Ptolemy ở Sở Trang bị Thành phố. Họ sẽ lo đủ nhân lực và trang bị mà em cần.
+8:0013|……Ồ! Nhanh gọn quá!
+8:0014|Giúp được nhiều lắm luôn! Cảm ơn chị nhé!
+8:0015|Chị chủ tịch, tạm biệt!
+8:0016|Đúng là một đứa trẻ tràn đầy sức sống.
+8:0017|……Có điều, là “lãnh tụ” của đô thị công nghệ này, vậy mà ngài không định cử đội quân robot “đáng tin cậy nhất” đi sao? Chủ tịch Shelley?
+8:0018|……Cuối cùng cũng tới rồi à, hội viên mới Shakespeare.
+8:0019|Thong dong quá nhỉ. Cô không lo cho thuyền viên của mình chút nào sao?
+8:0020|Chỉ cần hệ thống cảnh sát của thành phố này đủ đáng tin…… thì tôi có gì phải lo đâu.
+8:0021|……Chậc. Nói đi, rốt cuộc cô muốn nhúng tay vào chuyện gì.
+8:0022|……Ngài đang “biết rồi còn hỏi” đấy ư?
+8:0023|Thôi được…… Đã vậy thì cho tôi cũng “biết rồi còn hỏi” một phen nhé.
+8:0025|Thưa chủ tịch, hẳn ngài và cô giám đốc thư viện cũng đã nghĩ tới một tình huống gai góc “nào đó” rồi.
+8:0026|Bằng không, bắt một nhóm bắt cóc thôi mà, sao phải huy động những 【con người thật】 của lực lượng dự bị? Hai mươi năm trước, chiến lược tranh cử giúp ngài thắng lớn chẳng phải là “tận dụng ưu thế trí tuệ nhân tạo để cải cách, bảo vệ an toàn cho cả người phục vụ lẫn người được phục vụ trong mọi ngành nghề nguy hiểm” sao?
+8:0027|Hơn nữa, chưa bàn tới rủi ro mà những 【con người thật】 ấy phải gánh…… họ là quân dự bị, đã bao nhiêu năm rồi không thực chiến? Sao ngài lại cho rằng chính họ mới là người giải quyết ổn thỏa vụ bắt cóc lần này?
+8:0029|Vậy là cô không đi hội quân với nhóm thám tử Champollion mà cất công tới tìm chúng tôi…… Có cao kiến gì, xin cứ nói thẳng.
+8:0030|Đây không phải nhà hát. Chúng tôi không cần mấy trò làm bộ làm tịch và câu đố rỗng tuếch của cô.
+8:0031|Ha ha ha ha! Được thôi, được thôi.
+8:0032|Có điều…… đã nói thẳng thì chi bằng trao “micro” cho chuyên gia uy tín nhất, các vị thấy sao?
+8:0034|Cái gọi là trí tuệ, phần lớn không nằm ở chỗ nhìn ra điều trước giờ chưa ai để ý……
+8:0035|Mà là từ những thứ ai ai cũng đã quá quen mắt……
+8:0036|……chắt lọc ra một lối tư duy mới chưa từng có ai nghĩ đến.
+8:0037|Tôi là Erwin Rhiannon Schrödinger, lữ khách giữa các chiều không gian đến từ vực sâu.
+8:0039|“Lữ khách giữa các chiều không gian”? Rốt cuộc cô là ai?
+8:0040|……Không đúng. Rốt cuộc cô là 【thứ gì】?
+8:0041|……Con người.
+8:0042|Dù nói cho chặt chẽ, hiện giờ tôi chỉ là một sinh vật mô phỏng đã mất tính unita của phân bố lượng tử.
+8:0043|……Cứ xem tôi như một hồn ma 【dịch chuyển】 từ thế giới khác tới đi.
+8:0045|Nhận ra thanh kiếm này không? Tên nó là “Durandal”.
+8:0047|……Cũng phải, với các vị thì bản thân thanh kiếm này quả thực chẳng có ý nghĩa gì.
+8:0048|Nhưng…… nếu nói đến “Hòn đá Hiền triết”, thứ vẫn tồn tại trong thành phố này dưới dạng truyền thuyết đô thị thì sao? “Khối lập phương vũ trụ ban năng lực tư duy cho mọi robot”?
+8:0049|……Hừ, tôi còn tưởng cô định nói gì. “Hòn đá Hiền triết”? Chẳng phải chỉ là trò mê tín của giả kim thuật thôi à? Truyền thuyết đô thị mà cũng tin được sao?
+8:0050|Cô có biết họ còn đồn rằng tôi thật ra đã chết, người đang làm chủ tịch chỉ là một bản sao máy móc không?
+8:0051|Đúng vậy, truyền thuyết đô thị phần lớn đều hoang đường. “Hòn đá Hiền triết” cũng chỉ là một huyền thoại “vạn năng” xưa cũ mà thôi.
+8:0052|Có điều, chắc mọi người đều hiểu đạo lý này: “Bất kỳ công nghệ nào đủ tiên tiến đều không khác gì phép thuật.”
+8:0053|Chú thích:
+8:0054|“Ba định luật Clarke” (Clarke's three laws) ——
+8:0055|1. Khi một nhà khoa học kiệt xuất nhưng đã cao tuổi nói rằng điều gì đó là có thể, ông ta gần như chắc chắn đúng; nhưng khi ông ta nói điều gì đó là không thể, rất có khả năng ông ta sai.
+8:0056|2. Cách duy nhất để tìm ra ranh giới của cái “có thể” là mạo hiểm vượt qua cái “có thể” sẵn có, bước vào địa hạt của cái “không thể”.
+8:0057|3. Bất kỳ công nghệ nào đủ tiên tiến, trong mắt người tiếp nhận, đều không khác gì phép thuật.
+8:0058|Một nhà hóa học xuyên không về thời đồ đá, chỉ làm một hai thí nghiệm đã được coi là “pháp sư thông linh”…… Chuyện đó đâu có gì lạ, phải không?
+8:0059|……Rốt cuộc cô đang thăm dò điều gì?
+8:0060|Không, đây không phải thăm dò. Chỉ là có những câu chuyện kể ra thì dài, nên người kể đành phải tự tìm một điểm mở đầu thích hợp.
+8:0061|Đây là câu chuyện về một thanh 【kiếm ma thuật】.
+8:0062|Thanh kiếm ma thuật ấy tên là “Durandal”, mang sức mạnh khủng khiếp có thể khai thiên lập địa, là vũ khí mà một vị “thần” nọ chế tạo cho sứ đồ của mình. Những tinh thể cầu vồng bảy màu khảm trên chuôi kiếm chính là bằng chứng trực tiếp của sức mạnh này.
+8:0063|Ví dụ như…… Tinh thể Dũng Khí màu đỏ có thể liên tục truy vết một dải sóng ma lực nhất định, là ngọn đèn chỉ đường cho người thám hiểm.
+8:0064|Còn Tinh thể Lý Trí màu xanh lam có thể liên tục phân tích logic những thông tin không ngừng đổ về từ bốn phương tám hướng, sở hữu năng lực xử lý thông tin cực mạnh.
+8:0065|Phải, những tinh thể này giống như đồ trang sức vàng ròng trên người “Hoàng tử Hạnh phúc” vậy…… Tách riêng từng món ra, món nào cũng đáng giá liên thành.
+8:0066|……Và trong số đó, thứ có 【tiềm năng sử dụng】 lớn nhất, không nghi ngờ gì, chính là khối “Tinh thể Lý Trí” có thể mô phỏng năng lực nhận thức của con người.
+8:0067|Hôm nay không phải lần đầu tôi quan sát kỹ thành phố của các vị.
+8:0068|Động cơ ở đây đều là động cơ đốt trong. Thiết bị tính toán ở đây đều dùng đèn điện tử. Ở đây cũng chẳng có tài nguyên “phi thường” nào đủ dồi dào để công nghiệp hiện đại khai thác.
+8:0069|——Thế nhưng các vị lại thật sự có cảnh sát robot, hướng dẫn viên robot, quản gia robot; thậm chí nhờ trí tuệ nhân tạo đủ phát triển mà còn giản lược được cả quy trình lập pháp lẫn hành pháp.
+8:0070|Những cỗ máy ấy…… chúng không phải công cụ tự động đơn thuần, mà biết suy nghĩ như con người, giải quyết vấn đề như con người.
+8:0071|Đó là trí tuệ nhân tạo 【đích thực】 đấy. Muốn vượt qua “phép thử Turing”, hẳn cũng chẳng khó khăn gì?
+8:0072|Dù sao đi nữa, bản thân điều này là một thành tựu vô cùng đáng nể. ……Nhưng cũng đủ đáng ngờ.
+8:0073|Ai cũng biết cấu trúc tế bào não cực kỳ phức tạp và tinh vi. Nếu dùng linh kiện điện tử thông thường để mô phỏng chúng, ắt sẽ ngốn một lượng điện khổng lồ.
+8:0074|Còn vì sao bản thân bộ não người chỉ cần mức năng lượng cỡ 【ngày ba bữa cơm】…… đó là vì cách cơ thể chế tạo và bảo trì nó đủ khéo léo.
+8:0075|Mỗi tế bào não tương đương một robot nano: chúng ghi nhớ thông tin bằng cấu trúc lý hóa linh hoạt của chính mình, chứ không lệ thuộc vào trường điện từ hao tốn năng lượng như linh kiện điện tử.
+8:0076|Khéo léo hơn nữa, những “robot nano” mang tên 【tế bào não】 này còn có thể dựa theo bản thiết kế gen, tự sao chép bằng một kiểu “in 3D” mang tên 【phân bào】.
+8:0077|Tóm lại, muốn tái tạo bộ não người, hệ thống tự động phức tạp nhất trong thế giới đã biết, thì về lý thuyết không thể trông vào những thiết bị “cứng” như đèn điện tử hay động cơ đốt trong.
+8:0078|Nên biết rằng chỉ riêng 【một】 bộ não người đã chứa 【hàng nghìn tỷ】 liên kết giữa các tế bào thần kinh……
+8:0079|——Nếu dùng đèn điện tử để mô phỏng “bộ kết nối” đồ sộ này, nói nôm na thì chẳng khác nào phải duy trì cùng lúc hàng nghìn tỷ bóng đèn nhấp nháy không ngừng.
+8:0080|Khoan bàn đến chuyện thể tích và tản nhiệt…… Chỉ riêng việc 【thắp sáng cùng lúc hàng nghìn tỷ bóng đèn】, ta đã cần hàng trăm hàng nghìn “đập Hoover” chạy hết công suất để cấp điện liên tục.
+8:0081|Phải, đèn điện tử là thứ linh kiện xa xỉ đến thế đấy. Không phải một hai cái, mà phải xây hàng trăm hàng nghìn con đập trên sông Nile mới đủ điện cho chúng mô phỏng 【một bộ não người】.
+8:0082|Nhìn từ góc độ này, việc thành phố của các vị tạo ra được “trí tuệ nhân tạo đích thực” dĩ nhiên là chuyện lạ lùng như trong “Nghìn lẻ một đêm”, đúng chứ?
+8:0083|——Vậy mà chẳng hiểu vì sao, “chuyện đó” lại cứ xảy ra. Trong thành phố của các vị, đâu đâu cũng thấy những 【cỗ máy】 có thể thay 【con người】 làm các công việc phức tạp.
+8:0084|Dĩ nhiên, nếu thật sự “giải phẫu” vài con robot phế liệu của các vị, sẽ thấy xét cho cùng chúng chỉ là những thiết bị đầu cuối thực thi mệnh lệnh từ xa…… Nhưng điều đó lại khiến tôi nảy ra một nghi vấn lớn hơn.
+8:0085|——“Bộ não chủ” ẩn sau vô số thiết bị đầu cuối kia, rốt cuộc là thần thánh phương nào? Nên biết rằng ngày cũng như đêm, nó phải mô phỏng cùng lúc 【hàng nghìn hàng vạn】 bộ óc con người!
+8:0086|Vậy nên, xin các vị hãy tự hỏi lòng mình: tất cả những điều này phải nhờ đến thủ đoạn “gian lận” nào mới làm được?
+8:0087|Nếu một hố ngăn công nghệ như thế mà cũng giải thích được bằng hai chữ “phát minh”…… thì biết đâu pháp sư của một bộ lạc vô danh nào đó cũng có thể nhờ thần linh mách bảo mà phát minh ra tàu vũ trụ nhỉ?
+8:0089|……Cô muốn mỉa mai chúng tôi thì tùy. Có điều nói trước cho rõ: là chủ tịch Hiệp hội Quản lý Thành phố, tôi không hề cho rằng sự phát triển của thành phố này là méo mó hay vô đạo đức.
+8:0090|Dĩ nhiên. Tôi rất hiểu suy nghĩ của ngài…… vì chính tôi trước kia cũng từng làm những việc tương tự…… trong một tổ chức nọ.
+8:0091|Nhưng chính vì vậy…… tôi càng cần phải nói rõ, thứ công nghệ “lấy của người làm của mình” có những khiếm khuyết khó lường nào.
+8:0092|Chẳng hạn, đối với các vị, thứ có mức độ nguy hiểm cao nhất…… an ninh kênh truyền.
+8:0093|Tượng d6.
+8:0094|Hậu a1, chiếu.
+8:0095|Muốn đi lại không? Tôi ăn mất xe của cô rồi đấy. Mà tiện thể còn “xiên” luôn được con kia nữa.
+8:0096|……Tôi nói nhiều lần rồi mà: vừa đánh cờ vừa bình luận thế trận chỉ khiến chính cô phân tâm thôi.
+8:0097|Vả lại tôi cũng chưa bao giờ xin đi lại.
+8:0098|Vua e2.
+8:0099|Hừ, sĩ diện hão.
+8:0100|Tượng g1.
+8:0101|Tốt e5.
+8:0102|Mã a6.
+8:0103|Mã g7, chiếu.
+8:0104|Vua d8.
+8:0105|Đánh thế này thì cô hết cửa rồi. Hừ hừ, hay là nhận thua luôn đi?
+8:0106|Hậu f6, chiếu.
+8:0107|Này này…… Ô đó nằm ngay “miệng mã” của tôi mà? Cô định buông xuôi luôn đấy à?
+8:0108|Ha ha. Cô cứ đi nước của mình đi.
+8:0109|Dù thắng bại đã được định đoạt từ lâu rồi.
+8:0110|(……Cô ta nói vậy là sao? Chẳng lẽ có bẫy gì?)
+8:0111|Mã f6.
+8:0112|Tượng e7. Hết cờ.
+8:0113|……Ơ?
+8:0114|Khoan…… thế này…… tự dưng chiếu hết rồi?
+8:0115|Chuyện này…… chuyện này……
+8:0116|Thôi nào, đừng ủ rũ thế chứ.
+8:0117|So với ván đầu tiên, cô tiến bộ nhiều lắm rồi đấy.
+8:0118|Đáng ghét…… Rõ ràng tôi xơi một lèo hai con xe…… hóa ra từ đầu đến cuối chỉ là cái bẫy thôi sao?
+8:0119|Nhưng mà…… đánh cờ vốn là thế mà, Bianka đại nhân.
+8:0120|——Rita?
+8:0121|Chị, chị đứng sau lưng tôi từ lúc nào thế?!
+8:0122|Từ…… lúc Bianka đại nhân hỏi ngài thám tử có muốn đi lại không thì phải?
+8:0124|……Khoan đã.
+8:0125|Rita, chị là cả một người sống sờ sờ đứng sau lưng tôi lâu như vậy, mà Valkyrie ta đây lại không hề hay biết……
+8:0126|——Này! Chỉ xem trộm tôi đánh cờ thôi mà, có đáng để chị dùng tới “năng lực đó” không?
+8:0127|Chị không thấy hơi quá à…… Thần Châu có câu tục ngữ hay lắm, giết gà đâu cần dùng dao mổ trâu!
+8:0128|……Nhưng nếu không làm vậy, ván cờ này chắc chắn không thể đánh xong…… Bianka đại nhân cũng sẽ chẳng biết được kết cục cuối cùng, đúng không nào?
+8:0130|……Thôi được. Chị nói đúng. Ván cờ này quả là một bài học.
+8:0131|Tiến sĩ! Mặt nạ phòng độc, bình oxy, cả 50 binh sĩ dự bị nữa, Neith tìm đủ về cho cô rồi đây!
+8:0132|……Còn tiện tay lôi luôn cả tôi tới.
+8:0133|Thật tình, mấy việc tay chân nặng nhọc này tôi có giúp được gì đâu.
+8:0134|Cô không tới sao được! Dù gì cô cũng là người trong cuộc mà!?
+8:0135|……Tôi nghe nói chuyện thợ máy Watt bị bắt cóc, một nửa trách nhiệm phải tính lên đầu cô đấy?
+8:0136|……Hừ, thế mà cũng đổ cho tôi được. Cái đám người không có logic này!
+8:0137|Ha ha ha ha. Viện trưởng cứ ngoan ngoãn chấp nhận số phận đi. Bộ óc của cô cũng rất hữu ích với chúng tôi đấy.
+8:0138|Vậy nên, dù sao thì……
+8:0139|Làm tốt lắm, nhóc con! Mai ta đãi nhóc bánh ngàn lớp kem của tiệm “Hoàng Kim Ốc”!
+8:0140|Oa! Tuyệt quá! Cảm ơn tiến——
+8:0142|Khoan…… Trong không khí phía thành phố đang nồng nặc…… mùi cháy và mùi thuốc nổ!?
+8:0143|……Mọi người nhìn kìa! Hướng đó! Đang bốc khói kìa! Bốc khói kìa!!
+8:0144|……Thế là Alice lại lên tàu hỏa. Lần này, cô phát hiện nhân viên phục vụ và người lái tàu đều đã biến đâu mất cả!
+8:0145|Tim Alice nhảy lên tận cổ họng: tàu chạy nhanh thế này, không có ai điều khiển thì biết làm sao?
+8:0146|Đúng lúc cô đang hoảng hốt, loa trong toa tàu vang lên: “Hành khách Alice thân mến, xin đừng lo lắng. Tôi là trưởng tàu của chuyến này, ‘Neutral Element’. Tôi bảo đảm cô sẽ được tận hưởng một chuyến đi thật dễ chịu.”
+8:0147|Alice giật mình, buột miệng hỏi chiếc loa: “Nhưng thưa ngài trưởng tàu, rốt cuộc ngài đang ở đâu vậy? Tôi đã đi khắp mọi ngóc ngách của đoàn tàu mà có thấy bóng dáng ngài đâu?”
+8:0148|Trưởng tàu Neutral cười ha hả qua loa rồi giải thích: “Alice à, cô tìm bên trong cơ thể tôi thì dĩ nhiên không thể tìm thấy 【chính tôi】 rồi.”
+8:0149|“Ơ?” Alice càng kinh ngạc hơn. “Ý ngài là…… ngài chính là đoàn tàu này sao?”
+8:0150|“Phải, Alice thân mến.” Giọng nói đầy từ tính tiếp tục vọng ra từ chiếc loa. “Hẳn cô cũng nhận ra rồi, đây là một thế giới thay hình đổi dạng không ngừng trong từng khoảnh khắc.”
+8:0151|“Khi ảnh gương có thể hòa vào ảnh gương, mọi yếu tố trong thế giới sẽ luân chuyển biến đổi không ngừng.”
+8:0152|“Vì ban đầu trên tàu chỉ có 4 nhân viên phục vụ, nên kết quả của việc các ảnh gương không ngừng luân chuyển, hòa vào nhau chính là một đoàn tàu hoàn toàn tự động như tôi đây.”
+8:0153|Alice thấy lạ vì sao Neutral lại nhấn mạnh con số “4”, bèn hỏi: “Nếu là 5 người thì không được ạ?”
+8:0154|Neutral đáp, giọng không khỏi tiếc nuối: “Đúng vậy, nếu là 5 người…… thì họ sẽ mãi mãi không thể——”
+8:0155|Cảnh báo: Phụ tải điện của hệ thống liên tục căng thẳng.
+8:0156|Sẽ tiến hành cấp điện khẩn cấp theo phương án cấp điện số 5.
+8:0157|Đếm ngược chuyển đổi: năm phút.
+8:0159|……Có chuyện gì vậy?
+8:0160|Nguồn cấp điện có bất thường.
+8:0161|Một khi phương án cấp điện số 5 thật sự được thi hành, không chỉ điện sinh hoạt của căn cứ bị ảnh hưởng…… mà cả “giao diện đầu cuối” này của tôi, hay nói cách khác là “cơ thể” này, cũng sẽ buộc phải chuyển sang trạng thái ngủ.
+8:0162|……Thiết, thiết bị phát điện gặp trục trặc sao?
+8:0163|Chờ chút, để tôi tra xem tình hình……
+8:0165|……Không, phía cấp điện hoàn toàn bình thường. Là nhu cầu tiêu thụ điện đột ngột tăng vọt.
+8:0166|Nguyên nhân tăng vọt là…… trạm phát sóng vô tuyến?!
+8:0167|……A!!!
+8:0168|Làm sao đây? Làm sao đây!? Làm sao đây!!??
+8:0169|……Bình, bình tĩnh đã, rốt cuộc có chuyện gì thế?
+8:0170|Không bình tĩnh nổi!! Xảy ra chuyện lớn rồi!!
+8:0171|Tại tôi hết! Tại tôi hết!! Vậy mà tôi lại quên đề phòng “kế hoạch đó”!!!
+8:0172|(Cùng lúc đó, phòng máy dưới lòng đất, Tòa thị chính Alexandria ——)
+8:0173|……Thế nên tôi mới nói, ngay từ đầu các vị cứ thừa nhận thẳng là đã dùng sức mạnh của “Tinh thể Lý Trí” có phải tốt hơn không.
+8:0174|……Hừ, chẳng phải tại cô toàn nói mấy lời khó hiểu sao?
+8:0175|Vào thẳng vấn đề, chỉ luôn ra lỗ hổng bảo mật của hệ thống robot thì có phải tốt hơn không?
+8:0176|……Thưa chủ tịch, làm thế thì e là ngài sẽ bắt luôn tôi vì tội “hacker” mất?
+8:0177|Dù sao tôi cũng “biết quá nhiều rồi”…… cho dù là biết từ một khe hở giữa các thế giới sâu không thấy đáy nào đó, chứ không phải từ phía các vị.
+8:0178|……Tóm lại, chúng ta bắt đầu thôi.
+8:0179|Phương thức mã hóa các vị đang dùng thật sự quá đơn giản, nói khó nghe một chút thì chẳng khác gì khỏa——
+8:0180|Reng reng reng —— Reng reng reng ——
+8:0181|Tôi đây. ……Phải, tôi đang ở phòng máy. ……Làm gì mà cuống lên thế! Rốt cuộc xảy ra chuyện gì?
+8:0182|……Cái gì? Robot “phát điên hết rồi”??
+8:0183|……Đồ ngu! Rốt cuộc đã xảy ra chuyện gì?! Nói cho rõ ràng vào!!
+8:0184|Jimmy…… mong anh tha lỗi cho tôi…… Giờ tôi chỉ có thể nói chuyện với anh qua màn hình thế này.
+8:0185|Tuy chúng ta không tìm được dây cáp lộ thiên nào nên không có cách tắt hay phá hủy trạm phát sóng từ bên ngoài……
+8:0186|Nhưng ít nhất…… cảm ơn anh đã giúp tôi…… giúp tôi đưa cơ thể đã mất điều khiển này về khoang ngủ.
+8:0187|Tôi biết chuyện này chẳng thể so với cảnh hỗn loạn mà thế giới bên ngoài đang trải qua, nhưng……
+8:0188|Nhưng chính vì vậy, tôi lại càng phải cảm ơn anh…… Cảm ơn anh đã chăm sóc tôi như thế……
+8:0190|Như anh biết đấy, tôi do tiến sĩ tạo ra, nên không có toàn quyền quản lý các chức năng của chính mình.
+8:0191|Tôi tham lam quá, tôi vốn định đợi tới cuối cùng……
+8:0192|——đợi tới khi kể hết mọi câu chuyện có thể kể, giống như nàng Scheherazade trong “Nghìn lẻ một đêm”, rồi mới cho anh biết phần sự thật mà tôi còn giấu……
+8:0193|Nhưng không ngờ “chương trình đó” ngay từ đầu đã luôn chạy ngầm trong tôi.
+8:0194|Bây giờ nó đột nhiên điên cuồng ngốn điện, cướp đoạt từng quyền quản lý, hẳn là đã phá được mật mã liên lạc của mục tiêu và rốt cuộc bắt tay vào “chủ động tấn công” rồi.
+8:0195|……Phải, đây chỉ là suy đoán của tôi. Vì ngay từ đầu tôi đã không có quyền tra cứu trực tiếp “chương trình đó”.
+8:0196|Thế nhưng, xét mọi tình hình, lượng điện của trạm phát sóng tăng khủng khiếp đến vậy…… chỉ có “kế hoạch đó” của tiến sĩ mới khớp được với hiện trạng.
+8:0197|Xin lỗi anh. Tôi đã không nói cho anh toàn bộ sự thật, khiến anh không kịp chuẩn bị gì cho diễn biến này.
+8:0198|……Còn tôi, vì không đủ quyền hạn, trước đây cũng không thể thật sự điều tra xem “kế hoạch đó” đã tiến triển đến đâu.
+8:0199|Tôi ngốc thật. Như một đứa trẻ khờ khạo, mù quáng tin rằng người lớn sẽ không giấu mình đi làm chuyện nguy hiểm. Mù quáng tin rằng đó chỉ là thứ nằm trên giấy mà thôi.
+8:0200|Thật ra…… mọi thứ đều đã được chuẩn bị đâu vào đấy, phải không? Dù họ có bỏ tôi lại, kế hoạch đã lên lịch vẫn cứ vận hành như thường.
+8:0201|Thậm chí…… trong lúc tôi không hay biết, họ đã lặng lẽ gia cố trạm phát sóng đến mức người thường không tài nào phá hủy nổi.
+8:0202|……Anh không cần an ủi tôi. Tất cả là lỗi của tôi.
+8:0203|……Là tôi đã quá đắm chìm trong bầu không khí tưởng như đẹp đẽ khi nãy.
+8:0204|Tôi…… đã quên mất một sự thật quan trọng nhất, cũng đáng sợ nhất……
+8:0205|Mục tiêu thiết kế ban đầu, cũng là cốt lõi nhất của cỗ máy là tôi đây…… là làm vũ khí cho chiến tranh thông tin.
+8:0206|Tiến sĩ…… và các trợ lý của ông ấy…… muốn lợi dụng cỗ máy này để hủy diệt thành phố đã ruồng bỏ họ.
+8:0207|Lặng lẽ phá mật mã liên lạc, rồi…… chiếm quyền điều khiển qua sóng vô tuyến, dùng chính những robot mà thành phố ấy tự hào nhất để hủy diệt nó.
+8:0208|……Nói vậy thì ý thức hiện giờ của “Alice” có lẽ chỉ là một “sản phẩm phụ” tiến sĩ tạo ra để khuây khỏa mà thôi.
+8:0209|Đối với ông ấy và các trợ lý, nhân cách “Alice” có lẽ…… chỉ là món đồ trang trí cho thiết bị đầu cuối hình người mang tên “Alice” này thôi nhỉ? Giống như một con búp bê vậy?
+8:0210|Bởi vì, vào lúc họ thật sự cần đến “tôi”…… thì chính ý chí mang tên “tôi” này lại là thứ họ không cần nhất!
+8:0212|Chẳng lẽ loài người thật ra ai cũng đối xử với con mình như thế sao? Jimmy?

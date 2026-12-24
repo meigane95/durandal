@@ -1,0 +1,846 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="deepWater.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+ 			<text>Hình như bạn vừa có một giấc mơ. Bạn mơ thấy mình vẫn còn sống ở viện điều dưỡng bên Nga.</text>
+ 			<text>Thành phố nơi viện điều dưỡng tọa lạc tên là Sochi. Ba mặt là núi, một mặt hướng biển, bốn mùa đều như mùa xuân.</text>
+ 			<text>Bạn thảnh thơi len lỏi qua những con ngõ trải nhựa chật hẹp trong khu phố, không khí trong lành cuốn sạch mọi u ám khỏi buồng phổi.</text>
+ 			<text>Đang độ tháng Sáu, bên những phiến đá lề đường loang lổ vì mưa gió, dăm ba bông kế dại nhô đầu lên khỏi đám cỏ.</text>
+ 			<text>Đó là loài hoa màu đỏ tía, đầy gai, kiêu hãnh và bướng bỉnh, có thể tự do vươn lên cả trên mảnh đất cằn cỗi nhất.</text>
+ 			<text>Hệt như tất cả những con người nghèo khó mà cần cù.</text>
+ 			<text>Đàn ong bận rộn bay qua bay lại giữa những đóa hoa. Quả thật, bạn đã ngửi thấy mùi hương của mẹ.</text>
+ 			<text>Chẳng rõ khi nào. Chẳng rõ nơi đâu. Có lẽ chỉ là một ảo giác kỳ quặc nào đó.</text>
+ 			<text>Nhưng ít nhất là trong giấc mơ này, bạn tin chắc rằng những điều nay đã chẳng còn quan trọng, mà vẫn khiến lòng người hụt hẫng ấy, đang say ngủ trên mảnh đất này như một chiếc hộp thời gian.</text>
+ 			<text>Băng qua làn sương mỏng từ suối nước nóng, bạn đứng bên bờ Biển Đen xanh thẳm.</text>
+ 			<text remark="next">Từ các thủy thủ tàu Argo cho đến Ostrovsky sau khi mù cả hai mắt: vô số anh hùng, hữu danh lẫn vô danh, đều từng lắng nghe tiếng sóng ở nơi đây.</text>
+			<remark post="U2FsdGVkX18Hb7L85UTiSUAt87Ml">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Nikolai Alekseyevich Ostrovsky (Николай Алексеевич Островский, 1904 - 1936) là một nhà văn Liên Xô với cuộc đời như huyền thoại. Ông nhập ngũ năm 15 tuổi, 16 tuổi bị thương ở đầu khi chiến đấu và mù mắt phải, 23 tuổi thì liệt toàn thân, mù cả hai mắt. Vậy mà chính trong tình cảnh ấy, ông vẫn kiên trì đọc cho vợ chép lại, và đến năm 29 tuổi thì hoàn thành một cuốn tiểu thuyết mang tính tự truyện về niềm tin, nghị lực và sự khẳng định bản thân: “Thép đã tôi thế đấy”.</p>
+			</remark>	
+ 			<text>Những cánh hải âu tự do nô đùa giữa đất trời. Quả thật, bạn đã ngửi thấy mùi hương của mẹ.</text>
+ 			<text>Chẳng rõ khi nào. Chẳng rõ nơi đâu. Có lẽ chỉ là một ảo giác kỳ quặc nào đó.</text>
+ 			<goto goto="20" change="#000000"/>
+	  </scene>
+	  <scene id="20" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Yo, chào buổi sáng.</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ở trong khoang tàu cách biệt với thiên nhiên thế này, muốn giữ nếp ngủ sớm dậy sớm thật ra cũng khó phết đấy.</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Chà, với một thuyền trưởng phải đợi báo thức reo mười lần mới chịu bò dậy thì chắc là vậy nhỉ?</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Tất nhiên, một Valkyrie đạt chuẩn sẽ không đời nào để thói quen sinh hoạt xấu của mình làm phiền đến đồng đội!</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/> 			
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ơ, nhưng chuyện tôi nghe được từ cô Rita hình như hơi khác thì phải?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<speak chara="_Bianka">…………</speak>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">……Này. Chị, chị ấy đã nói những gì?</speak>
+ 			<show chara="biancaShyClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Cô ấy có nói gì đâu? Chẳng qua là ——</speak> 			
+ 			<show chara="shakesBagaLeftClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Ngủ một hồi thì đầu bị vùi luôn dưới gối” này ——</speak>
+ 			<show chara="shakesBagaRightClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Một đêm đạp chăn xuống giường năm lần” này ——</speak>
+ 			<show chara="shakesBagaLeftClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Cuối cùng cũng hết lăn lộn, ai dè sáng ra nước dãi đã thấm ướt cả ga giường” này ——</speak>
+ 			<show chara="shakesBagaLeftClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Dừng! Dừng! Dừng lại!</speak>
+ 			<show chara="biankaChayaoClose" position="right"/>
+ 			<speak chara="_Bianka">Sao chị ấy lại kể cho cô nghe —— không đúng, sao chị ấy lại đi bịa cho cô nghe mấy chuyện không hề có thật đó chứ!</speak>
+ 			<show chara="biankaChayaoClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha! Cái đó thì cô phải đi hỏi chính chủ chứ nhỉ?</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Ưm ưm ưm ưm ưm……</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Bianka đại nhân, thuyền trưởng Shakespeare, tôi xin phép.</speak>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">Đây là bữa sáng hôm nay: món chính là bánh mì lát chiên mỡ cá voi, món kèm có thịt xông khói trứng ốp, măng tây muối xào tôm nõn và salad táo, món súp là súp kem nấm ——</speak>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">—— Xin mời dùng bữa.</speak>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">(Đáng ghét, lờ đẹp luôn chủ đề ban nãy! Nhưng mà……)</speak>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">……Thơm quá!</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">(Nhồm nhoàm nhồm nhoàm)</speak>
+ 			<show chara="biankaChayaoClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Bánh, bánh mì chiên này ngon quá trời ngon?!!</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">Rita, sao chị giỏi thế hả?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">Được Bianka đại nhân khen ngợi là vinh hạnh của tôi.</speak>
+ 			<show chara="rita17SmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">……Đừng, đừng tưởng hối lộ kiểu này là tôi, tôi sẽ tha cho chị nhé?</speak>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">Tùy, tùy tiện đem chuyện riêng tư của đội trưởng đi kể với người khác là không tốt! Biết chưa hả, phụ tá?!</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Phụt, Rita sẽ khắc cốt ghi tâm ạ.</speak>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">……Nhìn kiểu gì cũng thấy là chị chẳng định nhớ mà?!</speak>
+ 			<goto goto="30" clockwise="1"/>	
+	  </scene>
+	  <scene id="30" background="submarineCabinBlurSunset.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+ 			<text>Chẳng biết cánh đàn ông xứ nào vẫn truyền tai nhau một câu nói cổ xưa thế này ——</text>
+ 			<text>“Muốn nắm được trái tim một cô gái, trước hết phải nắm được dạ dày của cô ấy.”</text>
+ 			<text>Đúng lúc đang ăn sáng no đến ợ lên ợ xuống, câu ngạn ngữ chẳng có chút logic nào ấy lại hiện ra trong đầu bạn, không lệch đi đâu được.</text>
+ 			<show chara="shakesConfidentClose" position="center"/>
+ 			<speak chara="_Shakespeare">Ừm, xem ra mọi người đều ăn sáng xong cả rồi. “Caledonia” cũng đã nổi lên mặt nước và sắp cập cảng.</speak>
+ 			<show chara="shakesSmileClose" position="center"/>
+ 			<speak chara="_Shakespeare">Hôm nay trời đẹp, nên tôi mong các vị sẽ chấp nhận một quyết định đột xuất có phần “lỗ mãng” ——</speak>
+ 			<show chara="shakesLaughClose" position="center"/>
+ 			<speak chara="_Shakespeare">—— Tất cả mọi người, 24 giờ, nghỉ xả hơi một ngày cho đã!!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="pirateGirlClose" position="left"/>			
+ 			<speak chara="_pirateFollower">Oa hô!!!</speak>
+ 			<show chara="pirateGirlClose" position="left" opacity="0.8"/>
+ 			<show chara="pirateBoyClose" position="right"/> 
+ 			<speak chara="_pirateFollower">Tuyệt cú mèo!!!</speak>
+			<hide position="left"></hide>
+			<hide position="right"></hide>
+ 			<show chara="shakesSmileClose" position="center"/>
+ 			<speak chara="_Shakespeare">Những người “đi nhờ tàu” muốn định cư ở Alexandria sẽ được đích thân thuyền trưởng tôi đây lo liệu thủ tục;</speak>
+ 			<show chara="shakesLaughClose" position="center"/>
+ 			<speak chara="_Shakespeare">còn các vị ở đây, xin cứ thỏa sức ăn uống vui chơi trong thành phố không ngủ này đi! Miễn là không cờ bạc, chi phí tôi bao hết!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="pirateGirlClose" position="left"/>
+ 			<speak chara="_pirateFollower">Thuyền trưởng muôn năm!!!</speak>
+ 			<show chara="pirateGirlClose" position="left" opacity="0.8"/>
+ 			<show chara="pirateBoyClose" position="right"/> 
+ 			<speak chara="_pirateFollower">Kỳ nghỉ muôn năm!!!</speak>
+			<hide position="left"></hide>
+			<hide position="right"></hide>
+ 			<show chara="shakesConfidentClose" position="center"/>
+ 			<speak chara="_Shakespeare">E hèm. Các vị đã theo tôi ngang dọc khắp nơi thì dĩ nhiên quá quen với “quê nhà” rồi; nhưng giờ chúng ta cũng có vài người bạn mới lên tàu.</speak>
+ 			<show chara="shakesSmileClose" position="center"/>
+ 			<speak chara="_Shakespeare">Vì vậy, với tư cách thuyền trưởng, ngay lúc sắp cập cảng này, tôi xin ban bố mệnh lệnh có lẽ là quan trọng nhất trong cả ngày ——</speak>
+ 			<show chara="shakesLaughClose" position="center"/>
+ 			<speak chara="_Shakespeare">Thuyền viên cũ mới nghe đây, mọi người phải bốc thăm bắt cặp để đi chơi cùng nhau! Cấm tụ tập bè phái, phải thật thà hai người một nhóm đấy! Cứ như đi hẹn hò vậy!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="lallaSmileClose" position="right"/>
+ 			<speak chara="_Lalla">Phụt.</speak>
+ 			<show chara="lallaSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">Hả?</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="right"/>
+ 			<speak chara="_Watt">Ơ……</speak>
+ 			<show chara="wattScaredClose" position="right" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="left"/>
+ 			<speak chara="_Ironface">……</speak>
+			<hide position="left"></hide>
+			<hide position="right"></hide>
+ 			<show chara="shakesSweatyClose" position="center"/>
+ 			<speak chara="_Shakespeare">Nào nào, đồ bốc thăm tôi cũng chuẩn bị sẵn hết rồi nhé?</speak>
+ 			<show chara="shakesSmileClose" position="center"/>
+ 			<speak chara="_Shakespeare">Các vị muốn tự mình chọn lấy vận mệnh —— hay để thuyền trưởng tôi quyết định thay đây?</speak>
+ 			<show chara="shakesBagaLeftClose" position="center"/>
+ 			<speak chara="_Shakespeare">Nếu là vế sau thì tôi không đảm bảo là không gian lận đâu đấy!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Chậc…… Cái gọi là “trưởng đoàn kịch”, ai cũng cứ liên tục tự thêm đất diễn cho mình thế này à?</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="cervantesLaughClose" position="right"/>
+ 			<speak chara="_Miguel">Ha ha ha ha, thế cũng hay mà.</speak>
+ 			<show chara="cervantesSmileClose" position="right"/>
+ 			<speak chara="_Miguel">Mấy đứa đã ngại thì để ông đây “bốc thăm” trước cho!</speak>
+ 			<show chara="cervantesGazeClose" position="right"/>
+ 			<speak chara="_Miguel">(Khuấy khuấy)</speak>
+ 			<show chara="cervantesShoutClose" position="right"/>
+ 			<speak chara="_Miguel">Được, lấy cái này! Hấp!!</speak>
+ 			<show chara="cervantesLaughClose" position="right"/>
+ 			<speak chara="_Miguel">Ô ô ô! "S"! Đây chẳng lẽ là chỉ chính cô sao, cô thuyền trưởng?</speak>
+ 			<show chara="cervantesLaughClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha, đúng rồi đúng rồi! Có điều thế này thì ông phải đi cùng tôi thu xếp cho đồng bào của ông trước đã nhé, hì hì.</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="cervantesLaughClose" position="right"/>
+ 			<speak chara="_Miguel">Chuyện đó không thành vấn đề! Mấy năm nay họ đều chăm lo cho lão, lão cũng nên có trách nhiệm đến cùng mới phải.</speak>
+ 			<show chara="cervantesSmileClose" position="right"/>
+ 			<speak chara="_Miguel">Được…… Vậy ai tiếp theo nào?</speak>
+ 			<show chara="cervantesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredSmileClose" position="left"/>
+ 			<speak chara="_Manfred">……Hôm qua đã để mọi người phải bận tâm rồi.</speak>
+ 			<show chara="manfredColdClose" position="left"/>
+ 			<speak chara="_Manfred">(Khuấy khuấy)</speak>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_Manfred">"I"...？</speak>
+ 			<show chara="manfredQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="right"/>
+ 			<speak chara="_Ironface">……Xem ra chúng ta chung một nhóm.</speak>
+ 			<show chara="ironBlueClose" position="right"/>
+ 			<speak chara="_Ironface">Tôi chẳng có mấy thiện cảm với quân nhân —— nhưng vì chúng ta có chung tiếng mẹ đẻ, làm hướng dẫn viên cho anh thì vẫn được thôi.</speak>
+ 			<show chara="ironBlueClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredSmileClose" position="left"/>
+ 			<speak chara="_Manfred">……Mong được cô giúp đỡ.</speak>
+ 			<show chara="manfredSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">(Khuấy khuấy)</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">"W".</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">A ha ha…… Cái này hình như là tôi rồi.</speak>
+ 			<show chara="wattInspiredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……Phù.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Thôi được. Cái cậu này nhìn thì chẳng khiến người ta yên tâm nổi, nhưng chắc cũng không gây ra được chuyện gì phiền phức đâu.</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Vậy nhờ cậu chỉ giáo nhé?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Ơ…… Cảm ơn? Dù, dù tôi không chắc đó có thật là lời khen không nữa……</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="right"/>
+ 			<speak chara="_Shakespeare">Haizz…… Cậu thợ máy à, tính cậu đúng là hiền quá mức rồi đấy.</speak>
+ 			<show chara="shakesSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="lallaSmileClose" position="left"/>
+ 			<speak chara="_Lalla">……Xem ra còn lại là tôi với cô Rita nhỉ?</speak>
+ 			<show chara="lallaSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17SquintClose" position="right"/>
+ 			<speak chara="_Rita">Đúng là vậy rồi. Có đặc sản địa phương nào chúng ta có thể mua về cho mọi người không?</speak>
+ 			<show chara="lallaSighClose" position="left"/>
+ 			<speak chara="_Lalla">Ưm…… “Đặc sản” à…… Hơi đau đầu đấy.</speak>
+ 			<show chara="lallaSmileClose" position="left"/>
+ 			<speak chara="_Lalla">Bởi vì phạm vi để lựa chọn thật sự là rất, rất rộng đó?</speak>
+ 			<goto goto="40" clockwise="1"/>	
+	  </scene>
+	  <scene id="40" background="alexandriaHarbor.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Thế nào? Có cảm tưởng gì về đường chân trời của “thành phố lớn nhất thế giới” không?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Hừ. Cái này gọi là “hoài cổ” thì đúng hơn là “phồn hoa” chứ nhỉ? Giống kiểu cảng Aden, hay Kolkata ấy?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ái chà. Toàn là những nơi mà —— dù ở thế giới nào tôi cũng chưa từng đặt chân đến.</speak>
+ 			<show chara="shakesSweatyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Vậy để tôi nghĩ xem…… Florence hay Istanbul thì sao? Hình dung được chưa?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Vẫn là những nơi tôi chưa đến bao giờ, nhưng tôi đại khái hiểu ý cô rồi.</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Shakespeare">A —— Thế kỷ 21, thời đại thông tin, chắc phải tuyệt lắm nhỉ? Mọi nền văn minh đã qua, đến khi ấy đều lắng lại thành lịch sử đẹp đẽ!</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ghen tị với các cô thật đấy! Bao giờ dẫn tôi đi chơi một chuyến được không?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">Ơ…… Cái này hình như hơi……</speak>
+ 			<show chara="biancaShyClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha, đừng tưởng thật chứ! Cứ để một người cổ đại như tôi được nghiêm túc ghen tị với các cô chút đi mà!</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Rồi rồi —— dù sao thì hôm nay cũng là ngày nghỉ trọn vẹn hiếm có của các vị đấy nhé?</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Giải tán giải tán! Giải tán tại chỗ! Ha ha ha ha!</speak>
+			<hide position="left"></hide>
+			<hide position="right"></hide> 
+ 			<text>Thuyền trưởng tàu Caledonia ngửa mặt cười vang mấy tiếng, rồi đẩy hết đám hành khách lẫn cấp dưới của mình, nhét cả vào chiếc xuồng đưa đò.</text>
+ 			<speak chara="_Shakespeare">Các nhóm nhất định phải tách ra đi riêng từng đôi đấy nhé? Ai không chấp nhận “hẹn hò cưỡng chế” thì chuẩn bị nhận “hình phạt đặt riêng” của thuyền trưởng đi! Ha ha ha ha!</speak>
+ 			<goto goto="60" clockwise="1"/>
+	  </scene>
+	  <scene id="60" background="alexandriaLighthouse.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Rồi, coi như đã lên bờ. Thành phố này quản lý cũng xuề xòa thật, đến một cái hải quan làm cảnh cũng không có.</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Ưm…… Cái, cái đó…… về cách quản lý của thành phố này thì ——</speak>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">—— A, đến rồi kìa.</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Cái gì đến? Cậu nói cho rõ ràng được khôn ——</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="mailboxFar" position="left"/>
+ 			<speak chara="_mechineRed">Ngài James Watt và quý cô chưa rõ danh tính —— Chào mừng đến với Alexandria.</speak>
+ 			<show chara="mailboxFar" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="mailboxClose" position="left"/>
+ 			<speak chara="_mechineRed">Thưa quý cô chưa rõ danh tính, bản máy là cảnh sát của thành phố này. Vì đây là lần đầu cô đến thành phố, bản máy cần cô đăng ký một số thông tin cơ bản.</speak>
+ 			<show chara="mailboxClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Ha. Vậy ra đây chính là “cách quản lý” mà cậu muốn nói hả, Jimmy?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Đúng, đúng vậy! Siêu lắm phải không!!</speak>
+ 			<show chara="mailboxClose" position="left"/>
+ 			<speak chara="_policeRed">Mời cô nhập thông tin cơ bản.</speak>
+ 			<show chara="mailboxClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Họ tên: Bianka Ataegina……</speak>
+ 			<speak chara="_Bianka">Giới tính: nữ……</speak>
+ 			<speak chara="_Bianka">Tuổi: 12……</speak>
+ 			<speak chara="_Bianka">Sinh nhật: ngày 1 tháng 1…… Mặc dù tôi không biết lịch pháp ở chỗ các người tính thế nào……</speak>
+ 			<speak chara="_Bianka">Tóm lại, cuối cùng lấy dấu vân tay nữa —— thế là được rồi chứ?</speak>
+ 			<show chara="biankaConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="mailboxClose" position="left"/>
+ 			<speak chara="_policeRed">Vâng. Cảm ơn cô đã hợp tác. Chúc cô có một chuyến đi vui vẻ!</speak>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Tuy, tuy là một năm có ba trăm sáu mươi lăm ngày…… nhưng đây, đây là lần đầu tôi gặp người có sinh nhật đúng vào mùng một Tết Dương lịch đấy……</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Chậc. Nhìn trộm thông tin riêng tư của người khác không phải hành vi của quý ông đâu nhé, nhóc!</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Á á á á á xin lỗi! Tôi, tôi không cố ý……</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Ờ……</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Thôi thôi, có phải chuyện gì to tát đâu. Xem cậu cuống cả lên kìa.</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Với lại, đó cũng chẳng phải sinh nhật thật…… chỉ là bác sĩ ở viện điều dưỡng tiện tay điền giúp tôi thôi.</speak>
+ 			<show chara="biankaConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="left"/>
+ 			<speak chara="_Watt">Tiện, tiện tay điền? Sinh, sinh nhật á?</speak>
+ 			<show chara="wattScaredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Ừ. Dù sao cũng chẳng biết rốt cuộc mình sinh ngày nào, chi bằng lấy luôn ngày đầu năm cho tiện. Cậu thấy đúng không?</speak>
+			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">……Hình, hình như cũng có lý phết.</speak>
+ 			<show chara="wattSighClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Vậy thì sao? Giờ chúng ta làm gì? Đi đâu?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Ưm…… Ừm……</speak>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">A, đúng rồi!</speak> 			
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Cái, cái đó, hay là mình thuê một robot hướng dẫn viên nhé? Đằng nào cũng được hoàn tiền mà.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Khoan. Không chỉ cảnh sát, đến cả hướng dẫn viên du lịch cũng do robot làm à?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Đúng, đúng vậy. Thế nên tôi mới bảo đây là một thành phố rất siêu mà.</speak>
+ 			<show chara="wattInspiredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Ưm…… Tôi thì hơi lo không biết đám robot này rốt cuộc chịu trách nhiệm trước ai…… Lỡ như……</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSmileClose" position="left"/>
+ 			<speak chara="_Watt">Là một cơ quan tên “Hiệp hội Quản lý Thành phố” —— vì nơi làm việc của họ nên cũng được gọi là “Tòa Thị chính” —— họ dùng robot để giữ gìn trị an và thu thuế.</speak>
+ 			<show chara="wattSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……Thế thành viên của cơ quan này là thần thánh phương nào?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Do người dân trực tiếp bầu ra, mỗi năm thay một lần.</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Thật ra vì hệ thống máy móc có thể tự bảo trì nên gần như ai cũng làm được việc ở cơ quan này —— những việc thực sự phải làm thì đại khái cũng giống “bồi thẩm đoàn” trong tòa án Anh vậy.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">Ưm…… Ra, ra là vậy…… Tiên tiến đến bất ngờ đấy.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Mà này, cậu cứ nói câu nào dài là lại hết nói lắp nhỉ?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Thế, thế à?</speak>
+ 			<show chara="wattShyClose" position="left"/>
+ 			<speak chara="_Watt">Tôi, tôi cũng không rõ nữa……</speak> 			
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">A, cô nhìn kìa! Đó, đó là robot hướng dẫn viên đấy!</speak>
+ 			<goto goto="70" change="#ffffff"/>	
+	  </scene>
+	  <scene id="70" background="alexandriaStreetCenter.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm> 			
+ 			<show chara="beaconFar" position="center"/>
+ 			<speak chara="_guideLighthouse">Chào mừng quý vị đến với Alexandria.</speak>
+ 			<show chara="beaconFar" position="center"/>
+ 			<speak chara="_guideLighthouse">Bản máy có thể cung cấp miễn phí thông tin chỉ dẫn cơ bản về thành phố; nếu cần đi kèm hướng dẫn tham quan, xin vui lòng bỏ vào ba đồng drachma và xác minh danh tính.</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Drachma? Là cái gì?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Là, là tiền đó. Đồng, đồng tiền phát hành ở đây gọi là “drachma”. Là tiếng Hy Lạp.</speak>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">Tuy trông không cầu kỳ lắm, nhưng 1 drachma thực ra tương đương 10 grain vàng —— hàm lượng vàng cũng khá cao đấy.</speak>
+ 			<show chara="wattInspiredClose" position="left" opacity="0.8"/>
+  		<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Chậc. Thế “10 grain” lại là bao nhiêu?</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>			
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_ThalesNoName">“Grain” là trọng lượng tính trung bình của “một hạt lúa mì”. Vàng rất quý giá nên người ta cần dùng đơn vị nhỏ li ti như vậy: đúng kiểu “so đo từng cắc từng ly”.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Mà nói đến so đo từng cắc từng ly…… bây giờ các bạn đang có một cơ hội tiết kiệm tiền đây!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Nghĩa là sao? Mà không, trước hết thì cô là ai vậy?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Tôi á? Tôi có thể đưa các bạn đi tham quan thành phố một cách thú vị hơn —— toàn những thứ mà đám máy móc này không bao giờ kể, lại chỉ lấy có hai drachma thôi!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……Tức là cô cũng là “hướng dẫn viên” à?</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Hướng dẫn viên? Không không không, tôi chẳng đời nào theo đuổi lâu dài thứ lao động lặp đi lặp lại đó đâu.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Sở dĩ lời thuyết minh của tôi khác về bản chất với lời thuyết minh của robot, đó là vì cách tư duy của tôi khác về bản chất với cách tư duy của robot.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Nói cách khác, tôi là triết gia, còn chúng thì không.</speak>
+ 			<show chara="thalesStoneClose" position="left" opacity="0.8"/> 			
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Ơ…… Rốt cuộc cô đang nói cái gì thế?</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Được rồi, xem ra giữa chúng ta tồn tại sự bất nhất rất lớn về tiền giả định ——</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Nói cách khác, tôi cần để các bạn hiểu thêm về mình thì mới thể hiện được là tôi vừa ngon vừa rẻ!</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Nói gì thì nói…… cái cô mà tôi còn chẳng biết phải xưng hô thế nào này —— cô làm ơn đừng nói chuyện bằng cái giọng khó hiểu đó nữa được không?!</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Không thành vấn đề! Dù thật ra là không thể nào!</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_ThalesNoName">Chào mọi người, tên tôi là Thales ho Milesios, nghề nghiệp là viện trưởng thống lĩnh ba quân của Viện Nghiên cứu Siêu hình học thuộc Đại Thư viện —— nói cách khác là một “triết gia” hàng thật giá thật, trăm phần trăm chính hiệu.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Đây, danh thiếp của tôi, xin nhận lấy.</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">……Oa! Đúng là nhân viên của “Đại Thư viện” đó thật này! Siêu quá!</speak>
+ 			<show chara="wattSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka" remark="next">……Đại Thư viện? Chẳng phải trong lịch sử nó đã bị đốt mấy lần ——</speak>
+			<remark post="U2FsdGVkX19gYEf0Fz9CByG4C5ci">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Trong lịch sử, Đại Thư viện từng hai lần bị thiêu hủy thảm khốc: khi Caesar chinh phục Ai Cập năm 47 TCN và trong thời kỳ nội chiến cuối thế kỷ 3. Theo Edward Gibbon, năm 391, chi nhánh của Đại Thư viện đặt tại đền Serapeum cũng bị tín đồ Cơ Đốc phá hủy, khiến cả sách lẫn công trình rốt cuộc không còn gì sót lại.</p>
+			</remark>	
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSchemingClose" position="right"/>
+ 			<speak chara="_Watt">Không, khác hoàn toàn! “Đại Thư viện” ở đây là cơ quan nghiên cứu siêu nhất thế giới đấy! Nghe nói đã truyền thừa suốt hai nghìn năm cơ!</speak>
+ 			<show chara="wattJihuatongClose" position="right"/>
+ 			<speak chara="_Watt">Hơn nữa, đủ loại robot trong thành phố này cũng đều do “Đại Thư viện” thiết kế và chế tạo đó!</speak>
+ 			<show chara="wattJihuatongClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Ái chà chà, tin đồn dạo này bay xa đến mức nào rồi không biết.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Bộ phận nghiên cứu của “Đại Thư viện” thật ra mới có lịch sử chưa đầy hai trăm năm thôi —— chẳng đáng ngưỡng mộ đến thế đâu, cậu em.</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="right"/>
+ 			<speak chara="_Watt">Dù, dù là vậy, được, được chuyên nghiên cứu “siêu hình học” ở Đại Thư viện thì cô, cô vẫn siêu lắm mà!</speak>
+ 			<show chara="wattScaredClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="left"/>
+ 			<speak chara="_Bianka">……Thế rốt cuộc “siêu hình học” là cái gì? Mà lại khiến cậu sùng bái đến mức này.</speak>
+ 			<show chara="biankaHesitateClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSmileClose" position="right"/>
+ 			<speak chara="_Watt">Ưm…… Nếu nói kỹ thuật công trình mà tôi nghiên cứu là môn học “xử lý vật liệu hữu hạn”……</speak>
+ 			<show chara="wattInspiredClose" position="right"/>
+ 			<speak chara="_Watt">……thì “siêu hình học” chính là môn học “tìm hiểu đối tượng vô hạn”! Có thể nói là triết học của triết học!</speak>
+ 			<show chara="wattInspiredClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">……Chẳng hiểu cậu đang nói gì hết.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Ý cậu ấy là, các môn học thông thường nghiên cứu sự vật và hành vi trong thế giới hiện thực; còn “siêu hình học” nghiên cứu các khái niệm trừu tượng và mối quan hệ giữa chúng.</speak>
+ 			<speak chara="_Thales">Vì hiện thực suy cho cùng là hữu hạn, còn cái trừu tượng xét về phạm vi tiềm năng lại là vô hạn, nên cậu ấy mới ví von như ban nãy.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Nhân tiện, tôi không tán thành chuyện “siêu hình học” là “triết học của triết học” gì đó đâu.</speak>
+ 			<speak chara="_Thales">Đó chỉ là thiên kiến của người xưa khi các ngành học còn quá kém phát triển: chính họ đã trộn vào triết học quá nhiều thứ vốn không thuộc về triết học.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">“Triết học là phần của siêu hình học không thể bàn luận trực tiếp bằng logic hình thức” —— đó là quan điểm của tôi.</speak>
+ 			<speak chara="_Thales">Xét về quan hệ bao hàm thì ngược hẳn với cách nói ban nãy của cậu ấy.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Khoa học càng phát triển sâu rộng, “trận địa” của “triết học” càng co hẹp lại. Đó là quy luật phát triển của bản thân khoa học, cũng là sự tiến bộ của loài người.</speak>
+ 			<show chara="thalesStoneClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Mớ “giải thích” này của cô thà đừng giải thích còn hơn! Làm tôi càng như lạc vào sương mù!</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Mà này, tôi để ý từ nãy rồi —— cái “viện trưởng thống lĩnh ba quân” của cô là sao? Là “triết gia” mà kiêm luôn chức vụ quân đội à?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">À, cái đó hả. Thật ra chỉ là nói đùa thôi.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Vì nhân viên chính thức của “Viện Nghiên cứu Siêu hình học”, tính cả tôi cũng chỉ có ba người: thế nên mới là “thống lĩnh ba quân”.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">—— Thuộc loại “hễ giải thích ra là thấy nhạt toẹt” đó! Hì hì hì hì!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Mà “chỉ có ba người” —— nghe cũng thê thảm thật. Nên cô mới phải đi làm hướng dẫn viên kiếm thêm à?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">……</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Cậu em, trông cậu có vẻ rành thành phố này hơn cô ấy ——</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">—— cậu nói cho cô ấy biết, 100 drachma mua được bao nhiêu thứ đi.</speak>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Ưm…… Một, một trăm drachma thì……</speak>
+ 			<show chara="wattInspiredClose" position="left"/>
+ 			<speak chara="_Watt">……Chắc, chắc là mua được nguyên một thùng dầu nhờn động cơ! Phải hai thủy thủ lực lưỡng mới khiêng nổi đấy!</speak> 
+ 			<show chara="wattInspiredClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Ví, ví dụ kiểu gì vậy trời……</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSighClose" position="left"/>
+ 			<speak chara="_Watt">Ưm, ừm…… Vậy, vậy nếu quy đổi ra giá thực phẩm thì……</speak>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">……Khoảng, khoảng nửa con bò đực chăng? Hoặc nguyên một con lợn?</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">(Vậy chắc là…… 2000 euro? Hay ít hơn một chút?)</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Hờ, thế thì đúng là cũng được coi như một chút “tài sản” rồi. Sao, cô định nói lương tuần của cô có những “100 drachma” à?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Lương tuần?</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Nửa ngày là tôi lĩnh được 100 drachma rồi mà.</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……？</speak>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Nửa ngày 100 drachma, vậy một ngày 200 drachma, xấp xỉ 4000 euro……</speak>
+ 			<speak chara="_Bianka">Thế một tháng là 120 nghìn euro…… Vậy một năm là……</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">1,44 triệu euro?? Thế, thế chẳng phải còn cao hơn cả lương của Valkyrie cấp A à?!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="left"/>
+ 			<speak chara="_Watt">Va, Valkyrie cấp A? Thì ra “Valkyrie” cũng chia cấp bậc à?</speak>
+ 			<show chara="wattSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">Ơ…… Xin lỗi, tôi thất thố rồi. Cấp bậc gì đó không quan trọng.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">E hèm. Tóm lại, cô Thales, cô khẳng định mình bắt chuyện với chúng tôi không phải vì tiền, đúng không?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Tất nhiên! Trông các bạn cực kỳ thú vị, nên tôi muốn trò chuyện với các bạn, kể chuyện về thành phố này!</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Thế nào? Cơ hội dạo phố cùng một “triết gia” không phải ngày nào cũng có đâu nhé?</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Hay thì chắc cũng hay đấy ——</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">—— nhưng cô đã giàu thế rồi, chi bằng miễn phí luôn cho chúng tôi đi?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">……</speak> 			
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Thales">Ha ha ha ha! Cái cô này, xem ra còn thú vị hơn tôi tưởng đấy!</speak>
+ 			<goto goto="80" change="#ffffff"/>	
+	  </scene>
+	  <scene id="80" background="CG5-1.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+ 			<speak chara="_guideLighthouse">Đã xác nhận dấu vân tay.</speak>
+ 			<speak chara="_guideLighthouse">Cô Thales, nghiên cứu viên đặc cấp của Đại Thư viện, chào mừng cô sử dụng hệ thống hướng dẫn “Hải Đăng”.</speak>
+ 			<speak chara="_Thales">Hai nhóc tinh nghịch này ——</speak>
+ 			<speak chara="_Thales">—— chuyến tham quan thành phố của các bạn cứ để tôi làm chủ nhà tiếp đãi nhé?</speak>
+ 			<goto goto="90" change="#ffffff"/>	
+	  </scene>
+	  <scene id="90" background="alexandriaStreetCenter.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Hả? Cô…… trả phí đi kèm của robot giúp chúng tôi à?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales" remark="next">“Tư duy với tư cách lý trí tất yếu sẽ rơi vào mâu thuẫn, tất yếu sẽ dẫn đến chỗ tự phủ định chính nó.”</speak>
+			<remark post="U2FsdGVkX1+1SGRcprmKJPs15qgC">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Trích từ phần “Khoa học Logic” trong “Bách khoa thư các khoa học triết học” của Hegel (G. W. F. Hegel). Vì thời trẻ tác giả từng xuất bản một cuốn sách khác trùng tên, nên cuốn này thường được gọi là “Tiểu Logic”.</p>
+			</remark>	
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Khi lâm vào thế tiến thoái lưỡng nan trong một việc, ta nên đảo ngược tư duy, xem xét lại nhu cầu thật sự của các bên liên quan rốt cuộc là gì.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Áp dụng vào chuyện vừa rồi —— các bạn cần hướng dẫn viên, nhưng trong tiềm thức lại không muốn bị lừa; tôi muốn trò chuyện với các bạn, nhưng các bạn lại chưa quen tôi.</speak>
+ 			<speak chara="_Thales">Vì toàn bộ chuyện này chẳng có quan hệ tất yếu nào với việc các bạn có thuê tôi hay không, nên tôi phải chủ động nhảy ra khỏi mâu thuẫn ấy.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Nói cách khác, tôi nên đảo ngược ý định “thu tiền”, chuyển sang chiến lược “bỏ tiền ra”. Như vậy, mục tiêu của tất cả chúng ta đều đạt được!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Chỉ cần cô cứ trả tiền giúp chúng tôi mãi thế này, chúng ta sẽ là bạn thân nhất.</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Phụt, không ngờ cái người nhìn đã biết là “thẳng ruột ngựa” như cô thỉnh thoảng cũng có khiếu hài hước đấy.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">……Này! Có phải cô vừa nói gì đó rất quá đáng không?</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/> 			
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Tóm lại, nghĩa vụ của “siêu hình học” là khảo sát chính tư duy, khảo sát năng lực và giới hạn của nó trong việc nắm bắt “cái thực”. Nếu nói kỹ điểm này thì các bạn phải nghe tôi giảng hết một học kỳ —— nên bây giờ thôi vậy.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">(Nhập lệnh cho robot)</speak>
+ 			<hide position="left"></hide>
+ 			<hide position="right"></hide>
+ 			<show chara="beaconClose" position="center"/>
+ 			<speak chara="_guideLighthouse">Đã nhận lệnh. Bây giờ bắt đầu hướng dẫn tham quan.</speak> 			
+ 			<show chara="beaconFar" position="center"/>
+ 			<speak chara="_guideLighthouse">Vị trí hiện tại của chúng ta là quảng trường trung tâm khu bến cảng: với quý vị đang trong chuyến du lịch, đây là nơi lý tưởng để chọn mua quà lưu niệm.</speak>
+ 			<speak chara="_guideLighthouse">Khu bến cảng không chỉ san sát đủ loại cửa hàng mà còn là khu miễn thuế theo luật định: quý vị có thể yên tâm mua sắm hàng cao cấp chất lượng tốt, giá phải chăng.</speak>
+ 			<speak chara="_guideLighthouse">Các sản phẩm được đề xuất hôm nay gồm: bánh chiffon bột gạo của “Vườn Trái Cây Sông Nile”, nhum biển đóng hộp của “Ký Ức Nicosia” và đồ thủy tinh mỹ nghệ của “Nàng Tiên Cá Copenhagen”! Kính mời quý vị chọn mua!</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Cái này…… sao nghe y hệt giọng nhân viên chào hàng thế……</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Ái chà, dù sao cũng là thành phố thương mại mà. Chuyện này mong các bạn thông cảm nhé?</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Có điều, nếu cần tôi bổ sung gì đó thì —— các bạn có biết thực phẩm, trang phục và công trình kiến trúc khác nhau thế nào về mô thức thẩm mỹ không?</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">……Không, không biết.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Này nhé —— “giáo chủ” mà tôi quen cũng vậy, cô cũng vậy —— có phải “triết gia” nào cũng thích dùng câu hỏi tu từ để tự sướng một hồi trước khi thao thao bất tuyệt không?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Phụt, cô đúng là một đứa trẻ có suy nghĩ khác thường. Tốt lắm tốt lắm!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Ai, ai là trẻ con hả! Tôi, tôi là Valkyrie tại ngũ đàng hoàng đấy, hiểu chưa?</speak>
+ 			<show chara="biankaChayaoClose" position="right"/>
+ 			<speak chara="_Bianka">Với, với lại, chính cô trông có giống người lớn đâu? Viện trưởng tí hon?!</speak> 			
+ 			<show chara="biankaChayaoClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">A, a, hiểu rồi hiểu rồi ——</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">—— vậy ta quay lại chủ đề ban nãy, nói về sự khác biệt giữa thực phẩm, trang phục và công trình kiến trúc nhé.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">E hèm. Thật ra điểm cốt lõi rất đơn giản: điều tôi muốn nhấn mạnh là “hạn sử dụng”.</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">……Hạn, hạn sử dụng?</speak>
+ 			<show chara="wattSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Đúng vậy. Thực phẩm có hạn sử dụng tệ nhất: vừa khó bảo quản, mà ăn xong là cũng hết luôn.</speak>
+ 			<speak chara="_Thales">Trang phục thì ở mức giữa: thường mặc được từ vài năm đến mười mấy năm; với những bộ lễ phục ít dùng, thậm chí có thứ như váy cưới còn truyền được từ đời bà sang đời cháu.</speak>
+ 			<speak chara="_Thales">Còn công trình kiến trúc dĩ nhiên có hạn sử dụng dài nhất: tuy chi phí đắt đỏ, nhưng một khi đã xây xong thì thường dùng được tới mấy thế kỷ.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Nói cách khác, tôi có thể ăn ba bữa ba món khác nhau, mỗi ngày mặc một bộ đồ khác nhau, nhưng đành phải bất lực “chịu đựng” việc tòa nhà mình ở trông không đủ thời thượng.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Ẩm thực và thời trang có những trào lưu muôn hình vạn trạng, chỉ trong thời gian tương đối ngắn đã phô bày được bức tranh toàn cảnh lặp đi lặp lại, tiến hóa theo hình xoắn ốc;</speak>
+ 			<speak chara="_Thales">còn công trình kiến trúc chỉ chậm rãi phản chiếu những đổi thay thẩm mỹ trong dòng chảy lịch sử, mọi sự “lật đổ” mang tính “cách mạng” đều phải trả giá bằng việc phá hủy hoàn toàn lịch sử trước đó.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Một khi đã hiểu điều này, bất cứ ai trân trọng lịch sử cũng đành phải tìm đủ mọi cách làm mới công năng bên trong, để giữ trọn giá trị độc đáo của công trình lịch sử về diện mạo và kết cấu.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Ví dụ như quảng trường trung tâm này —— hai trăm năm trước, đây đâu phải “khu miễn thuế” gì, mà là “chợ nô lệ”.</speak>
+ 			<show chara="thalesStoneClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……Chợ nô lệ?!</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Ừ. Nơi công khai mua bán người sống.</speak>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">Hơn nữa, có lẽ các bạn chưa biết: thành phố này, cho đến tận hôm nay, vẫn còn duy trì một dạng chế độ nô lệ về mặt nợ nần tiền bạc.</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">……Cô nói gì cơ?</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="wattScaredClose" position="right"/>
+ 			<speak chara="_Watt">Chuyện, chuyện này là thật —— bất cứ ai phá sản ở Alexandria đều sẽ trở thành “nô lệ khế ước công” có tên trong sổ của Tòa Thị chính.</speak>
+ 			<show chara="wattScaredClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Chà, đại khái là tù nhân nhưng vẫn được tự do thân thể ấy mà —— cho đến khi trả hết cả gốc lẫn lãi khoản chi công mà Tòa Thị chính phải bỏ thêm ra vì vụ phá sản của bạn mới thôi.</speak>
+ 			<speak chara="_Thales">—— Dù là bằng cách tịch thu thu nhập của bạn trong thời hạn khế ước, hay có người trả nợ thay bạn cũng được.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Nếu một đời không trả hết thì hai đời. Hai đời không xong thì ba đời. Tóm lại, đây là khoản nợ có tính kế thừa, mà lãi suất 7,5% cũng chẳng thấp chút nào.</speak> 			
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/> 			
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">……Thế thì dã man quá rồi còn gì?</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Dã man…… sao. Trong mắt cô thì có lẽ đúng là như vậy.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Mặc dù trên thực tế, thành phố này không có nhà tù, không có án tử hình, mà chỉ có “tịch thu tài sản” và “cách ly lưu đày”.</speak>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng dù sao đi nữa, xét theo lịch sử của thành phố này, chế độ nô lệ có tính tất yếu của nó —— hiện giờ hạn chế được đến mức chỉ còn mỗi loại “nô lệ khế ước công” thật ra đã là tiến bộ rất lớn rồi.</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……Tôi nghe không hiểu. Nhưng tôi dám chắc rằng, dù là chế độ nô lệ hay bắt cả nhà liên đới chịu tội thì đều là thứ luật lệ dã man không thể chấp nhận được.</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Ừm, tôi tin bất cứ ai đến từ một thời đại tiên tiến hơn đều sẽ không thật lòng chấp nhận nó.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng mục đích chính của các bạn hôm nay là tham quan đúng không? Vậy cứ tạm gác mấy chuyện này ra sau đầu đi đã!</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">—— Đợi đến khi hiểu biết có hệ thống về cả thành phố rồi, tự mình đưa ra phán đoán cũng chưa muộn.</speak>
+ 			<goto goto="100" clockwise="1"/>	
+	  </scene>
+	  <scene id="100" background="alexandriaCityHall.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+ 			<show chara="thalesSmileClose" position="right"/>
+ 			<speak chara="_Thales">Đây chính là “Tòa Thị chính” mà chúng ta vừa nhắc đến. Nghe xem robot giới thiệu thế nào nhé?</speak>
+ 			<show chara="thalesSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="beaconFar" position="left"/>
+ 			<speak chara="_guideLighthouse">Tòa Thị chính Alexandria được thành lập cách đây 165 năm, vào năm Cộng hòa thứ nhất, xây bằng tài sản của bạo chúa bị những người cách mạng tịch thu, sau đó được dùng làm nơi làm việc chung của cơ quan lập pháp “Hội đồng Công quyết” và cơ quan hành chính “Hiệp hội Quản lý Thành phố”.</speak>
+ 			<speak chara="_guideLighthouse">Tòa Thị chính được thiết kế theo phong cách Hy Lạp, hai bên cầu vòm đặt tượng các vĩ nhân của thế giới bên ngoài, lần lượt là Aristotle, Alexander Đại đế, Solon, Pericles, Leonidas I, cùng với Spartacus, Gracchus, Caesar, Cicero và Augustus.</speak>
+ 			<speak chara="_guideLighthouse">Nếu quý vị muốn tìm hiểu thêm về một vị nào đó, xin nhập số hiệu dưới bức tượng vào bản máy, bản máy có thể cung cấp phần thuyết minh chi tiết.</speak>
+ 			<show chara="beaconFar" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">So với mấy người cổ đại này, tôi lại muốn biết cái “Hội đồng Công quyết” kia là thế nào hơn —— tên nghe lạ ghê.</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Nói đơn giản thì đó là cơ quan tổ chức trưng cầu dân ý toàn dân, rồi thông qua cách ấy để sửa đổi hoặc ban hành luật pháp.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Có điều, để tôi tiêm phòng trước cho các bạn: “nô lệ” và “người ngoài” đều không có quyền công dân. Họ không được tham gia bất kỳ cuộc bỏ phiếu nào.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">“Bạo chúa” bị lật đổ hơn một trăm năm trước mà máy hướng dẫn nhắc đến chính là tập đoàn quân phiệt hải tặc kiểm soát cả thành phố thời bấy giờ.</speak>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng các bạn phải hiểu rằng, những người vùng lên khởi nghĩa khi ấy thật ra cũng là hải tặc cả. Đó là cuộc đấu tranh giữa “hải tặc bình dân” và “hải tặc quý tộc”.</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Cái này……</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Thành phố này phía bắc giáp vịnh biển sâu, phía nam dựa vào hồ nước ốc đảo, lại có nhánh sông Nile chảy vòng quanh từ đông sang tây —— dễ thủ khó công như thế, đương nhiên sẽ có đủ hạng người ngoài vòng pháp luật muốn chiếm làm của riêng.</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">Đã, đã vậy thì sao nó lại phát triển thành đô thị thương mại được? Đáng lẽ phải là pháo đài quân sự chứ?</speak>
+ 			<show chara="wattSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">He he, dĩ nhiên là vì nơi đây vốn đã là vị trí địa lý trọng yếu, cực kỳ thích hợp để làm trạm dừng thương mại rồi! Thương nhân đâu có sợ hải tặc —— chỉ cần đối phương chịu thu phí bảo kê là được!</speak>
+			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Suy cho cùng, cái gọi là “chính phủ” cũng vậy, “nhà nước” cũng thế, chẳng phải cũng chỉ là “bộ máy bạo lực để giai cấp này áp bức giai cấp khác” thôi sao?</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Nhìn chung, việc “xã hội dã man” tự phát “hòa bình hóa” là sự tự hồi phục của xã hội, là chuyện tốt; nhưng xét về mặt thay đổi phong tục tập quán, lịch sử ấy cũng khiến văn hóa thành phố mang theo một số tàn dư không lành mạnh.</speak>
+ 			<show chara="thalesStoneClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……Ý cô là “chế độ nô lệ” nhỉ.</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Tất nhiên. Nhưng mỉa mai ở chỗ, vì trình độ phát triển của thành phố này thật sự quá cao —— nên dù mang thân phận “nô lệ”, chất lượng sống của mỗi người vẫn vượt xa những vùng khác bên ngoài.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Nhà tắm công cộng, bồn cầu giật nước, bảo hiểm y tế cơ bản, trị an xã hội tốt, những thứ này ở nơi khác khó mà được hưởng lắm.</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">A. Nhắc mới nhớ, chếch đối diện con phố này là chỗ làm việc thường ngày của tôi đấy! Các bạn có muốn vào tham quan không? Đại Thư viện!</speak>
+ 			<goto goto="110" clockwise="1"/>	
+	  </scene>
+	  <scene id="110" background="alexandriaLibraryYard.jpg">
+	  	<bgm src="12_29_street.mp3" status="start"></bgm>
+ 			<show chara="beaconClose" position="center"/>
+ 			<speak chara="_guideLighthouse">“Đại Thư viện” trước kia là bảo tàng tư nhân của bạo chúa, xa nhất có thể truy về ngôi đền thành phố thời hoang sơ. Vào năm Cộng hòa thứ hai, nơi này được cải tạo thành cơ quan nghiên cứu và phổ biến khoa học.</speak>
+ 			<speak chara="_guideLighthouse">Người dân Alexandria hết sức coi trọng vị trí của đổi mới khoa học trong sự phát triển của toàn xã hội, họ trao cho “Đại Thư viện” địa vị chính quyền ngang hàng với “Hội đồng Công quyết” và “Hiệp hội Quản lý Thành phố”. Sau khi công chức robot trở nên phổ biến, “Đại Thư viện” còn sáp nhập chức năng của “Tòa Phán quyết”, trở thành một cực vô cùng quan trọng trong cơ cấu quyền lực của thành phố.</speak>
+ 			<speak chara="_guideLighthouse">Tuy vẻ ngoài của Đại Thư viện mang đậm nét châu Á, nội thất bên trong thật ra lại tương tự Tòa Thị chính, đều theo phong cách Hy Lạp được quy hoạch từ đầu kỷ Cộng hòa.</speak>
+ 			<speak chara="_guideLighthouse">Dù trong và ngoài cùng một công trình lại sử dụng hai trường phái nghệ thuật khác hẳn nhau, điều đáng kinh ngạc là sự nối tiếp giữa chúng vô cùng tự nhiên, là một ví dụ xuất sắc hiếm có trong cải tạo kiến trúc.</speak>
+ 			<speak chara="_guideLighthouse">Đại Thư viện mở cửa miễn phí cho người có hộ tịch của thành phố; người từ nơi khác đến cần được công dân thành phố bảo lãnh hoặc nộp trước tiền đặt cọc mới có thể vào.</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">—— Câu cuối cùng của robot ấy, các bạn có nghe ra điểm khác biệt nào không?</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="wattSurpriseClose" position="right"/>
+ 			<speak chara="_Watt">Có, có phải là “người có hộ tịch của thành phố” khác với “công dân thành phố” không?</speak>
+ 			<show chara="wattSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Chính xác. Vế trước bao gồm cả những nô lệ không có quyền công dân, còn vế sau thì chỉ gồm những “công dân” có quyền ấy.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng mà, trong điện đường tri thức thì không cần nghĩ đến những vấn đề xã hội phức tạp! Mọi người cứ vào mở mang tầm mắt trước đã nào!</speak>
+ 			<goto goto="120" clockwise="1"/>	
+	  </scene>
+	  <scene id="120" background="alexandriaLibraryInside.jpg">
+	  	<bgm src="12_29_street.mp3" status="continue"></bgm>
+ 			<show chara="wattSmileClose" position="left"/>
+ 			<speak chara="_Watt">Oa, oa hô……</speak>
+ 			<show chara="wattSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Quy, quy mô này kinh thật…… Đào xuống tận mười tầng hầm rồi ấy nhỉ?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Phần mở rộng xuống dưới là khu mới xây mấy năm gần đây; còn phần trên mặt đất là sách riêng của đám bạo chúa ngày trước —— hồi đó thật ra chỉ để ra vẻ tao nhã thôi.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Nói thì nói vậy, họ cũng thực sự cứu được rất nhiều tác phẩm suýt thất truyền: chẳng hạn như “Hiến pháp các thành bang Hy Lạp” và “Toàn tập hài kịch Aristophanes”.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Tất nhiên, nếu các bạn muốn đọc bản tiểu thuyết của “Homu Đại Mạo Hiểm” hay “Homu Tam Quốc Chí” —— thì thật ra ở đây cũng có luôn.</speak>
+ 			<show chara="thalesProudClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Cái gì, đến cả “Homu” cũng có á?!</speak>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">—— Khoan, “bản tiểu thuyết”??</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Vì chúng đều do “người từ bên ngoài” nhớ lại rồi kể lại mà. Thật ra tác phẩm của thế giới khác được lưu giữ ở đây, tuyệt đại đa số đều là “hồi ức” kiểu đó chứ không phải “nguyên bản”.</speak>
+ 			<show chara="thalesLaughClose" position="left"/>
+ 			<speak chara="_Thales">Nếu trong mấy cuốn này có chỗ nào không khớp với những gì các bạn biết thì nhất định phải đánh dấu lại nhé? May mắn là còn kiếm được tiền thưởng đấy!</speak>
+ 			<show chara="thalesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Chuyện này…… trên tàu bọn tôi có mấy vị văn hào tự xưng là Shakespeare với Cervantes đấy —— hôm nào bảo họ đến thử xem sao?</speak>
+ 			<goto goto="130" clockwise="1"/>	
+	  </scene>
+	  <scene id="130" background="alexandriaCityLandscape.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">A. Cảnh ở cửa sau này đẹp quá.</speak>
+ 			<show chara="biankaConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Ha ha, để thư giãn đầu óc và đôi mắt thì đây đúng là “đất lành phong thủy” hiếm có đấy.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Thế nào, có cảm nhận được chút gì về vẻ đẹp của chính “văn minh” không?</speak>
+ 			<show chara="thalesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">……Ý cô là “nghệ thuật kiến trúc” à?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">……Không, không chỉ có vậy.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Nếu không có con người đời đời nối tiếp để “sống” nên nội hàm, thì dù là kim tự tháp hay đền Parthenon cũng chỉ là một đống hình khối chồng chất vô nghĩa mà thôi.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Nói sâu hơn, thẩm mỹ suy cho cùng là một quá trình mà ý chí tự do nương nhờ giác quan để tự thăng hoa.</speak>
+ 			<show chara="thalesSmileClose" position="left"/>
+ 			<speak chara="_Thales">Ở nơi sâu thẳm của tâm hồn, nơi mọi thông tin bên ngoài hòa vào và nối liền nhau, ta vượt qua thời gian và không gian để đồng điệu với một “bước sóng tinh thần” nhất định, rồi tận hưởng niềm xúc động từ đó mà ra.</speak>
+ 			<show chara="thalesProudClose" position="left"/>
+ 			<speak chara="_Thales">Còn vẻ đẹp của “văn minh” nằm ở chỗ vô số niềm xúc động ấy lại có thể đan dệt thành những bức tranh lớn hơn, phức tạp hơn —— trong đó, mỗi ý chí tự do đều là một sợi tơ, một mảng màu làm nên bức tranh.</speak>
+ 			<show chara="thalesStoneClose" position="left"/>
+ 			<speak chara="_Thales">Từng phần thì xấu xí, mà toàn thể lại huy hoàng.</speak>
+ 			<show chara="thalesStoneClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Thôi được, tôi biết ngay là cô lại sắp nói mấy câu khó hiểu mà. Jimmy, chúng ta ——</speak>
+ 			<bgm src="noise.mp3" status="start"></bgm>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">—— Khoan đã, người đâu rồi?! Thằng nhóc đó chạy đi đâu mất rồi??</speak>
+ 			<end post="U2FsdGVkX1+HS4JRVLrlm+kkEYhn"/>	
+	  </scene>
+	</story>
+</data>

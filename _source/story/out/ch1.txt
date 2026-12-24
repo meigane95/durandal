@@ -1,0 +1,180 @@
+1:0000|Năm giờ sáng.
+1:0001|Trong một cỗ máy cồng kềnh còn lớn hơn cả buồng lái xe tải, cô gái đã thắt xong dây an toàn và bật nguồn điện.
+1:0002|Phía trên nút nguồn là một huy hiệu sơn đã bong tróc từ lâu: một dãy chữ cái tiếng Nga khó đọc bao quanh một chiếc tên lửa cách điệu.
+1:0005|Gần nửa thế kỷ trước, với sự trợ giúp của tổ chức “Schicksal”, nhân loại từng đưa thành công nhiều phi hành gia từ các quốc gia khác nhau lên Mặt Trăng.
+1:0006|Và cỗ máy này chính là một trong những di sản còn sót lại của thời đại huy hoàng ấy.
+1:0007|Khởi động máy hoàn tất.
+1:0008|Hệ số mô phỏng hiện tại: 0.2.
+1:0009|Bắt đầu vận hành.
+1:0010|Giữa tiếng ồn sặc mùi dầu máy của cỗ máy cổ lỗ, từ thắt lưng cô gái trở xuống, hệ thống tăng áp không khí bắt đầu bù lại trọng lực Trái Đất cho cô.
+1:0011|Giờ đây, mắt cá chân và đầu gối của cô chỉ còn phải chịu 20% trọng lượng cơ thể ——
+1:0012|Nhờ vậy, cô gái có thể chạy liên tục hàng chục cây số mà không sợ khớp bị mài mòn quá mức.
+1:0013|Mặt trời vừa ló dạng.
+1:0014|Valkyrie Durandal bắt đầu một ngày tập luyện mới.
+1:0015|Nhịp tim trung bình 125…… Tốt lắm, tập khá hiệu quả.
+1:0016|Vậy thưa 【Bianka】 đại nhân, tôi dọn bữa sáng lên cho ngài được chưa ạ?
+1:0017|Món ngọt hôm nay là bánh Napoleon phô mai mới ra lò đấy ạ.
+1:0018|Chú thích:
+1:0019|Bánh ngàn lớp kiểu Pháp (mille-feuille) là loại bánh gồm ba lớp vỏ xốp kẹp hai lớp kem hoặc mứt, có thể được lấy cảm hứng từ món pizza của Naples.
+1:0020|Vì “Napolitain” (tính từ của “Naples”) có cách viết gần giống "Napoleon", món bánh này được gọi đùa là "Napoleon" trong tiếng Anh; tiếng Trung cũng theo đó mà dịch thành “bánh Napoleon”.
+1:0021|p.s. Do cuộc chiến tranh Pháp - Nga năm 1812, “Napoleon” là một trong những loại bánh được ưa chuộng nhất ở Nga.
+1:0022|Ơ? Rita? Sao hôm nay cô lại nổi hứng làm món nhiều calo thế ——
+1:0023|—— Khoan đã.
+1:0024|Vừa rồi, cô gọi tôi là…… “Bianka”?
+1:0025|Hì hì. Đúng vậy ạ.
+1:0026|Vì hôm nay là một ngày đặc biệt, đáng được kỷ niệm bằng bánh ngọt mà.
+1:0027|Hôm nay? 28 tháng 2…… không đúng, 29?
+1:0028|A.
+1:0030|Đã bốn năm rồi sao.
+1:0031|Từ khi quen cô…… và cả khi quen bọn họ nữa.
+1:0032|…… Đến chính tôi cũng đã quen với cái tên “Durandal” mất rồi.
+1:0034|Ngài Giáo chủ sẽ chọn thời điểm để thực hiện kế hoạch của ngài ấy.
+1:0035|Và chúng ta, rồi cũng sẽ có cơ hội thực hiện lời hứa của mình.
+1:0036|…… Tất nhiên.
+1:0037|Đó là chuyện trọng đại số một của cô bé Bianka mà.
+1:0038|Trong phòng lưu trữ hồ sơ Valkyrie của tổ chức Schicksal, có một xấp giấy đã hơi ố vàng nằm lặng lẽ.
+1:0039|Tập tài liệu đã qua xử lý giải mật này mở đầu như sau ——
+1:0040|Chiến dịch tuyệt mật: "LONELY PANTHALASSA"
+1:0041|Thời gian bắt đầu: 29 tháng 2 năm 2012
+1:0042|Địa điểm: ██████████·“Biển Lượng Tử”
+1:0043|Mục tiêu: ████████████
+1:0044|Người thực hiện: Bianka “Durandal” Ataegina (12), Rita Rossweisse (16)
+1:0045|Trạng thái: Đã kết thúc
+1:0046|Phê duyệt giải mật: Otto Apocalypse
+1:0047|Đúng vậy.
+1:0048|Câu chuyện tiếp theo đây sẽ lùi lại 1461 ngày kể từ ngày 29 tháng 2 năm 2016 ——
+1:0049|Và chính thức bắt đầu từ ngày đầu tiên Bianka và Rita đặt chân đến “Biển Lượng Tử”.
+1:0050|Đáng ghét, đám người tị nạn này toàn là lũ hèn nhát!
+1:0051|Bất kể đến từ thời đại nào, tất cả đều như nhau!
+1:0052|Thà sống cảnh bữa đói bữa no thế này, chứ không chịu giúp chúng ta ra khơi?!
+1:0053|Còn có thể hèn hơn được nữa không hả?!
+1:0054|Trước khi trôi dạt đến đây, họ đâu phải là thủy thủ chuyên nghiệp……
+1:0055|…… Nên việc họ sợ con hải quái “Leviathan” trong thần thoại cũng là lẽ đương nhiên thôi, phải không ạ?
+1:0056|Nhưng mà —— họ cam lòng bị nhốt trên đảo thế này sao? Cam lòng sống kiểu chỉ biết nhặt vỏ sò, bắt cua qua ngày?
+1:0057|Có câu tục ngữ thế này: “Thuyền nhỏ thì nên đi sát bờ.”
+1:0058|…… Hả?
+1:0059|Bianka đại nhân, cái gọi là “người bình thường” chính là những người thực tế bi quan: trước khi nghĩ đến phần thưởng của thành công, họ sẽ để tâm đến cái giá của thất bại đã.
+1:0060|Huống hồ đây lại là biển cả khó lường, là dị giới hoàn toàn xa lạ —— chỉ cần có chút sự thật làm chỗ dựa, những lời đồn đáng sợ sẽ lan ra khắp nơi.
+1:0061|Như chính cái tên “Leviathan” đã ngầm gợi ý……
+1:0062|Trong tiềm thức của họ, ra khơi tức là chống lại tự nhiên ——
+1:0063|—— tức là một kiểu tự sát.
+1:0064|Thế nên trong mắt họ, ngài và tôi mới là những “kẻ mạo hiểm điên rồ” không biết trời cao đất dày đấy ạ.
+1:0065|Chậc. Chị cũng thông cảm cho mấy kẻ yếu đuối này quá nhỉ.
+1:0066|Với lại ——
+1:0067|—— Rita này, hôm nay tôi đã nói rất nhiều lần rồi đúng không?
+1:0068|Xin đừng có mở miệng ra là “đại nhân”, ngậm miệng lại cũng “đại nhân”…… Chị không tự thấy như thế là sến lắm à?
+1:0069|Tôi chỉ là một Valkyrie bình thường, vừa mới quen chị ngay trước khi nhiệm vụ bắt đầu, còn chị cũng chỉ là phụ tá tạm thời bị ai đó nhét vào cho tôi ——
+1:0070|—— Xin đừng đem cái kiểu hầu hạ Giáo chủ ra mà dùng với tôi!
+1:0071|…… Vâng, thưa Bianka đại nhân.
+1:0073|Xin làm phiền một chút.
+1:0074|Hai tiểu thư đây…… là người mới lên đảo hôm nay phải không?
+1:0075|…… Đúng vậy.
+1:0076|Là người mới của 38 phút 25 giây —— không, 26 giây —— trước.
+1:0077|Nhưng bọn cháu không phải “gặp nạn” như mọi người, mà là “phụng mệnh thám hiểm”.
+1:0078|Dĩ nhiên, trước khi hoàn thành nhiệm vụ được giao —— bọn cháu sẽ ở lại thế giới này, đồng cam cộng khổ với mọi người.
+1:0079|Cháu là Bianka Ataegina, chị ấy là phụ tá Rita Rossweisse —— ông có vấn đề gì không ạ?
+1:0080|Ha ha ha ha!
+1:0081|Ha ha ha ha ha ha ha ha!
+1:0082|…… Có gì đáng cười chứ?
+1:0083|Xin lỗi, xin lỗi! Có tuổi rồi, rảnh rỗi là lại thích cười thôi. Nhà thám hiểm đừng để bụng nhé.
+1:0085|Vào chuyện chính nào ——
+1:0086|Ta nghe nói cháu đang tìm cách vận động mọi người cùng đi tiêu diệt “Leviathan” để mở đường ra biển.
+1:0087|Đúng vậy.
+1:0088|Nhưng chẳng có ai chịu cùng đi mạo hiểm cả!
+1:0089|Ha ha…… Chuyện đó là đương nhiên. Dù sao thì họ cũng đâu phải chiến sĩ ——
+1:0090|—— không thể nào đem so với những nữ anh hùng từng tận mắt nhìn thấy cảnh địa ngục được.
+1:0091|Ông…… làm sao mà……
+1:0092|Ha ha ha ha. Đợi đến khi các cháu bằng tuổi ta, các cháu cũng sẽ chỉ cần nhìn ánh mắt người khác là hiểu ngay thôi!
+1:0093|Tên ta là Miguel. Nói thẳng luôn nhé ——
+1:0094|Hai chiến sĩ dũng cảm…… các cháu có bằng lòng giúp lão thủy binh đã tàn phế tay trái này hoàn thành một cuộc đi săn vĩ đại không?
+1:0095|Ơ?
+1:0096|Ý ông là……
+1:0097|Ý ta là, ta có thể cung cấp thuyền cho các cháu, kiêm luôn việc cầm lái.
+1:0098|—— Miễn là các cháu không chê nó chỉ là một chiếc thuyền sậy. Ha ha!
+1:0099|Ôi, biển cả, người bạn cũ của ta!
+1:0100|Đa tạ ngươi đã nương tay, để con thuyền nát mốc meo này của ta đến hôm nay vẫn chưa rã ra!
+1:0101|…… Sao thế, tự dưng lại nổi hứng làm thơ vậy.
+1:0102|Ha ha ha…… Nhìn này, chiếc thuyền sậy này phủ bụi suốt ba năm mà vẫn còn chắc chắn thế đấy!
+1:0103|…… “Leviathan” đã vây hãm hòn đảo lâu đến vậy rồi sao?
+1:0104|Ưm, có khi còn lâu hơn nữa. Tóm lại, hình như nó đã làm tổ quanh đây, không chịu đi nữa.
+1:0105|Haiz. Năm đầu tiên tới đây, bọn ta còn đánh được khối cá ngon ấy chứ!
+1:0106|…… Hồi đó, ông có phát hiện hòn đảo nào khác ở xung quanh không ạ?
+1:0107|Ưm, chuyện đó thì không.
+1:0108|Quanh đây không nhìn thấy vùng đất nào khác —— nếu không chuẩn bị đầy đủ, đến Columbus cũng chẳng dám liều mà nhổ neo.
+1:0109|…… Ý ông là nước ngọt và lương khô ạ?
+1:0110|Ưm, những thứ đó dĩ nhiên cũng không thể thiếu ——
+1:0111|—— nhưng mấu chốt là, cháu cần một con tàu “khỏe”.
+1:0112|Sống tàu! Buồm tam giác và buồm vuông! Đó mới là những thứ quan trọng nhất.
+1:0113|Dựa vào cái thứ chẳng khác gì thuyền độc mộc trước mặt này ư? Đừng hòng. Đây có phải Thái Bình Dương sóng yên biển lặng đâu.
+1:0115|Nhưng nếu chúng ta hạ được “Leviathan”, chắc chắn sẽ có đủ người chịu nghe chúng ta điều động để đóng tàu lớn.
+1:0116|Thật không đấy ạ?
+1:0117|Ha ha. Con người ấy mà, chẳng phải là giống loài sống nhờ vào niềm tin hay sao?
+1:0118|Ví dụ nhé, lính Tây Ban Nha khi đối mặt với đám người man rợ, tại sao thường có thể lấy ít thắng nhiều?
+1:0119|Không phải vì bọn ta thực sự mạnh đến mức bất khả chiến bại —— mà vì bọn ta khiến kẻ địch không cảm thấy có hy vọng chiến thắng.
+1:0120|Nếu không, chỉ với một hai trăm kẻ mạo hiểm, làm sao chinh phục nổi xứ Peru có đến mấy triệu dân?
+1:0121|Trận hải chiến Lepanto lấy ít thắng nhiều cũng là vì mọi người đã giẫm bẹp kẻ địch về khí thế —— chứ chẳng phải nhờ mấy con thuyền chiến Venice nước đến chân mới nhảy đâu.
+1:0122|Ông…… đến từ Tây Ban Nha thời đế quốc sao ạ?
+1:0123|Ồ, tiểu thư tinh mắt đấy.
+1:0124|Không phải khoác lác đâu —— trước khi đi lạc vào dị giới này, ta không chỉ là cựu chiến binh, mà còn là một người có chữ nghĩa, từng ra mấy cuốn sách liền đấy nhé!
+1:0125|Hừ, nghe giọng ông thì chắc cũng toàn mấy tác phẩm tự viết tự khen, bán chẳng ai mua chứ gì?
+1:0126|Ưm…… Đúng là ta không biết ở cái thời đại bốn trăm năm sau của các cháu thì chúng còn được ưa chuộng không.
+1:0127|“La Galatea”, “Persiles và Sigismunda” ——
+1:0128|—— và cả “Don Quixote xứ La Mancha” nữa.
+1:0129|Ông……
+1:0130|Ông là…… Cervantes?
+1:0131|Chú thích:
+1:0132|Miguel de Cervantes Saavedra (1547 ~ 1616) là nhà văn vĩ đại nhất của văn học Tây Ban Nha, đến mức tiếng Tây Ban Nha còn được gọi là “ngôn ngữ của Cervantes”. Tác phẩm “Don Quixote” của ông được coi là “tiểu thuyết hiện đại” đầu tiên trong lịch sử văn học.
+1:0133|Cervantes từng tham gia trận Lepanto ngày 7 tháng 10 năm 1571 với tư cách một người lính bình thường. Một báo cáo chính thức viết tám năm sau đó có đoạn: “…… Trong trận hải chiến này, Cervantes bị sốt cao, tình trạng rất tệ, đại đội trưởng và đồng đội bảo ông: tình hình của anh nguy lắm, nên nằm nghỉ trong khoang thuyền buồm đi. Cervantes trách lại: các anh nói gì vậy, tôi còn chưa làm tròn nghĩa vụ của mình, thà chết trận vì Chúa và nhà vua còn hơn làm kẻ sợ chết…… Thế là ông cùng các đồng đội, đúng như lệnh của đại đội trưởng, đã giao chiến với quân Thổ Nhĩ Kỳ trong trận này. Trận đánh kết thúc, tướng Don Juan biết được hành động anh dũng ấy đã thưởng thêm cho ông bốn đồng tiền vàng…… Trong trận chiến này, ông bị thương ở ngực và tay, bàn tay trái của ông tàn phế từ đó.”
+1:0134|Ra là vậy, hóa ra hậu thế biết đến ta nhiều thế cơ à!
+1:0135|Đại —— văn —— hào! Ha ha ha, ta thích cách gọi này!
+1:0136|Chậc. Cứ tưởng ông là lão kỵ sĩ dày dạn trận mạc…… không ngờ lại dễ đắc chí đến thế.
+1:0137|Ha ha ha ha! Bianka này, đã nghe được chuyện đáng mừng thì sao không nhân tiện vui một phen cho đã?
+1:0138|Như thế, lát nữa ra khơi, mọi người cũng sẽ làm việc nghiêm túc hơn mà.
+1:0139|Hừ. Ông lo thừa rồi. Từ khi trở thành Valkyrie năm mười tuổi, chưa có ngày nào, việc nào mà cháu không nghiêm túc cả.
+1:0140|Chỉ cần ông chịu dạy, thì dù là đánh cá hay lái thuyền, cháu đều tự tin mình sẽ làm tốt nhất!
+1:0141|A. Nói mới nhớ……
+1:0142|…… Ông Cervantes, sau khi ra khơi, chúng ta nên phân công thế nào ạ?
+1:0143|Ha, Rita không cần khách sáo. Các cháu cứ gọi ta là “Miguel” như trước là được.
+1:0144|Còn phân công thì cũng đơn giản thôi.
+1:0145|Ta làm thuyền trưởng, phụ trách cầm lái, kiêm luôn việc phán đoán lúc nào nên tiến, lúc nào nên lui. Còn hai cháu ——
+1:0146|Bianka, cháu đã nói mình quen dùng lao và thương, vậy việc ném lao móc nhờ cả vào cháu;
+1:0147|Rita, cháu tính tình tỉ mỉ, rất hợp để lo thu thả dây buộc lao, tránh cho chúng rối vào nhau.
+1:0148|Dây à? Dùng thứ đó làm gì ạ?
+1:0149|Tất nhiên là để kéo thuyền lại đủ gần con hải quái rồi.
+1:0150|Không thì chúng ta giết nó kiểu gì? Vả lại, đằng nào chúng ta cũng phải kéo xác nó về để chứng minh cho mọi người thấy.
+1:0151|…… Vậy nếu “Leviathan” chủ động tấn công chúng ta thì sao ạ? Chiếc thuyền sậy này…… trông có vẻ hơi……
+1:0152|Chỉ cần thuyền trưởng biết tận dụng hải lưu, không cho nó cơ hội đánh lén từ ngay bên dưới là ổn!
+1:0153|Chẳng phải trước đó các cháu đã biểu diễn cho dân đảo xem rồi sao? Cái khẩu “súng hỏa mai” bắn một phát vỡ tan tảng đá ấy —— các cháu gọi nó là gì nhỉ?
+1:0154|…… Vũ khí tác chiến nạp sẵn đa dụng của kỷ nguyên văn minh trước, “Thánh di vật số hai”. —— Tên này đâu có khó nhớ, đúng không ạ?
+1:0155|Ha ha ha ha! Già rồi, mấy từ dài thế này thật sự không nhớ nổi.
+1:0156|Tóm lại, một khi chúng ta đã có thứ vũ khí còn mạnh hơn cả đại bác của Hạm đội Vô địch ——
+1:0157|—— thì thứ chúng ta cưỡi không còn là chiếc thuyền sậy mong manh nữa, mà là chiến hạm săn quỷ vô địch!
+1:0158|Các cháu nhớ lấy ——
+1:0159|“Leviathan” cũng được, hải quái cũng thế, rốt cuộc cũng chỉ là động vật bình thường mà thôi. Chẳng qua to xác hơn một chút.
+1:0160|—— Còn thợ săn dũng mãnh thì không sợ con mồi đến gần mình.
+1:0161|—— Đúng! Chính là thế!
+1:0162|Nào! Chúng ta hãy đánh cho nó máu me lênh láng, vây rụng tơi bời!
+1:0163|Ông cứ chờ mà xem: Valkyrie của “Schicksal” rốt cuộc chiến đấu thế nào!
+1:0165|(Tại sao ông ấy lại chắc chắn đó là “động vật bình thường” đến thế?)
+1:0166|<p class="article-text">Dù trước đó đã đi bộ đo hết chu vi hòn đảo nhỏ, cũng từng đứng trên điểm cao nhất của ngọn núi đá mà quan sát bên dưới; nhưng phải đến khi lọt thỏm giữa biển nước mênh mông, hai Valkyrie mới thật sự cảm nhận được “bãi đổ bộ” của mình nhỏ bé đến nhường nào.</p>
+1:0167|<p class="article-text">Chiếc thuyền sậy mới rời bến chừng một khắc, mà “nơi trú ẩn” của mấy chục con người phía sau đã thu lại thành một mỏm đá ngầm màu xanh khó nhận ra, tưởng như chỉ cần đưa tay là có thể xóa nó khỏi chân trời.</p>
+1:0168|Nắng trưa trải trên mặt biển, ánh phản chiếu lấp loáng chói đến mức khó mở nổi mắt.
+1:0169|Ông lão khẽ lay mái chèo dài, giữ con thuyền nhỏ đứng vững giữa những con sóng cuộn trào.
+1:0170|Cẩn thận. Con đó sắp tới rồi.
+1:0171|…… Nhưng xung quanh có gì đâu ạ?
+1:0172|Nhưng thời gian thì cũng sắp đến rồi.
+1:0173|…… Thời gian?
+1:0174|Từ lúc đánh hơi thấy người ra khơi đến lúc đuổi kịp thuyền của họ, “Leviathan” mất khoảng mười lăm phút.
+1:0175|Khoan đã ——
+1:0176|—— Ra là thế! Vì vậy ông mới dừng thuyền ở đây!
+1:0177|Chính xác. Bãi đá ngầm vuông vức năm mét dưới chân chúng ta sẽ che chắn, không để ta bị đánh lén từ bên dưới.
+1:0178|Nhưng dù sao chúng ta cũng đang lấy chính mình làm mồi nhử —— lơ là hay do dự đều sẽ mất mạng.
+1:0179|Mà cơ hội thật sự thì thường chỉ thoáng qua trong ——
+1:0180|—— Khoan, tiếng gì thế này?!
+1:0181|Tiếng ồn của máy móc?!
+1:0182|Nhìn kìa! Dưới nước có thứ gì sẫm màu đang chảy ra!
+1:0183|Đó là…… máu?
+1:0184|Có thứ gì đó đang vật lộn với “Leviathan”! Ngay dưới nước!
+1:0185|—— Nó sắp nổi lên rồi!
+1:0186|Đây là……
+1:0187|…… Tàu ngầm?!

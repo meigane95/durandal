@@ -1,0 +1,149 @@
+25:0000|Bảy năm trước ——
+25:0001|Cô thứ trưởng, phiền cô trình bày với mọi người về tình hình hiện tại.
+25:0002|Vâng.
+25:0003|Trong đợt giám sát tự động định kỳ vào rạng sáng nay, chúng tôi phát hiện năng lượng Honkai tụ lại bất thường ở vị trí đảo Rapa Nui.
+25:0004|Cùng lúc đó, tại trung tâm Mỏ Neo nơi chúng ta đang đứng cũng xuất hiện hiện tượng năng lượng Honkai cạn kiệt bất thường —— từ đó chúng tôi suy đoán đây là một ca “tắc mao mạch Mỏ Neo” cực kỳ hiếm gặp.
+25:0006|YUKI, cô thấy thế nào?
+25:0007|Bản thân hòn đảo chỉ là một khu nghỉ dưỡng bỏ hoang, năng lượng Honkai tụ lại ở đó không đến mức trực tiếp gây thương vong.
+25:0008|Nhưng trung tâm Mỏ Neo lại đồng thời bị cạn kiệt năng lượng Honkai…… Nghĩa là rất có thể tồn tại một nhóm mao mạch nối liền hòn đảo này với trung tâm Mỏ Neo.
+25:0009|Nếu cứ bỏ mặc, một khi năng lượng Honkai tích tụ quá nhiều trên đảo rồi đột ngột “vỡ đê”, nó sẽ gây tổn hại mang tính hủy diệt cho trung tâm Mỏ Neo.
+25:0010|Xét theo hướng xấu nhất, chuyện này có thể nguy hiểm chẳng kém gì sóng thần —— tất nhiên, thời gian chưa gấp tới mức phải tính bằng phút hay bằng giờ.
+25:0011|…… Vậy thì, theo đề xuất của tham mưu trưởng Sanada, chúng ta cử một tổ công binh ba trăm người đến giải quyết việc này, được không ạ?
+25:0012|Ba trăm người? Có cần nhiều đến thế không?
+25:0013|Xuất phát từ cảng Caldera bằng tàu hơi nước công trình, nhanh nhất cũng phải mất năm ngày mới đến được đảo Rapa Nui.
+25:0014|Lượng năng lượng Honkai tích tụ mà hôm nay ba người xử lý được, năm ngày sau phải cần ba mươi người, mười ngày sau thì cần đến ba trăm người —— điều đó đâu có gì lạ?
+25:0015|Tính cả thời gian điều động lẫn ảnh hưởng có thể có của thời tiết xấu, tôi cho rằng chuẩn bị một đội quy mô ba trăm người là chắc chắn nhất.
+25:0016|…… Biết đâu hành động lần này sẽ gặp phải những khó khăn không lường trước được.
+25:0017|Về điểm này —— thưa các vị, việc này xin nhất định hãy để tôi dẫn đội phụ trách.
+25:0018|…… Tại sao?
+25:0019|Cô là một trong những người thiết kế hệ thống phòng thủ Mỏ Neo, về nguyên tắc chúng tôi không thể để cô đích thân dấn thân vào chỗ nguy hiểm.
+25:0020|Chính vì hiểu rõ cấu trúc và tính năng của hệ thống phòng thủ, tôi mới có đủ khả năng phán đoán để tùy cơ ứng biến, chọn đúng sách lược.
+25:0021|Hơn nữa, trên đời này chưa một ai có kinh nghiệm xử lý mao mạch Mỏ Neo bị tắc —— để tránh thảm họa lan rộng, ngài cũng nên cử một Tinh Ngữ Giả vừa am hiểu Mỏ Neo, vừa dày dạn kinh nghiệm đặc nhiệm và công binh đi dẫn đội trấn giữ.
+25:0022|…… Vả lại, đây cũng là cơ hội tốt để tôi đền đáp sự quan tâm của các vị bấy lâu nay mà.
+25:0024|Để cho chắc, thưa tư lệnh, tôi còn cần ngài mượn giúp một thứ.
+25:0026|Sanada đã mượn từ Bộ Trang bị viên “Tinh thể Phồn Thịnh” duy nhất chúng tôi có lúc bấy giờ —— sau này nghĩ lại, có lẽ ngay từ đầu cô ấy đã chuẩn bị cho tình huống xấu nhất.
+25:0027|…… Vậy rốt cuộc vì sao cô ấy lại thành ra thế này?
+25:0028|Không rõ. Hiện trường nơi đây khi đó có nồng độ năng lượng Honkai cao hơn nhiều so với mức chúng tôi có thể tưởng tượng.
+25:0029|Tôi không biết cụ thể cô ấy đã dùng biện pháp gì…… nhưng khi mọi người định thần lại, nồng độ năng lượng Honkai đã giảm mạnh từ lâu, đường mao mạch dẫn vào sâu trong Mỏ Neo cũng đã được nối thông thành công.
+25:0030|Còn cô ấy…… cứ thế bị đóng khung tại hiện trường —— lúc đó hơn nửa cơ thể đã kết tinh rồi.
+25:0031|Nói thật, nếu không có phần sinh mệnh lực mà “Tinh thể Phồn Thịnh” cấp thêm, thì ai xông lên e cũng chỉ là đi nộp mạng thôi.
+25:0032|…… Các cô thấy mưa băng bao giờ chưa? Có khi nguyên cả cái cây bị đóng cứng trong khối băng.
+25:0033|Lúc năng lượng Honkai xâm nhập vào người cô ấy không ngừng kết tinh, thứ tôi nghĩ đến chính là kiểu thời tiết đó.
+25:0034|Theo cách nói của họ, cơ thể Tinh Ngữ Giả vốn dĩ là chiếc lồng giam năng lượng Honkai.
+25:0035|Năng lượng Honkai đã kết tinh thì rất khó thất thoát, ổn định hệt như thuốc nổ đất tảo cát so với nitroglycerin nguyên chất vậy.
+25:0036|Chú thích:
+25:0037|Nitroglycerin (CHNO3(CH2NO3)2) là loại thuốc nổ có sức công phá cực mạnh, do nhà hóa học Ascanio Sobrero của Đại học Torino phát minh năm 1847.
+25:0038|Nitroglycerin độ tinh khiết cao tuy có uy lực khổng lồ nhưng lại quá dễ nổ (chỉ cần xóc nảy khi vận chuyển cũng có thể khiến nó đột ngột phát nổ), điều này hạn chế rất nhiều việc ứng dụng nó trong sản xuất và quân sự —— mãi đến năm 1866, khi Nobel, học trò của Sobrero, phát minh ra “thuốc nổ an toàn” (Dynamite) dùng đất tảo cát để ổn định nitroglycerin.
+25:0039|Nói thì nói vậy…… nhưng các cô cứ để cô ấy ở mãi một nơi thế này sao?
+25:0040|Thế cô bảo phải làm sao? Dù toàn thân đã kết tinh, chẳng khác người thực vật là mấy —— nhưng dẫu gì cô ấy vẫn là người còn sống, đúng không?
+25:0041|Lỡ bị ai chạm phải, va phải một cái, rồi loảng xoảng vỡ thành một đống đá vụn, thế chẳng phải lợi bất cập hại à?
+25:0043|Có điều bảy năm trôi qua rồi…… Đến giờ thì vấn đề đó chẳng còn quan trọng nữa. Mấu chốt là ——
+25:0044|Các cô cũng vậy, đất nước này cũng vậy, thế giới này cũng vậy —— đều cần viên tinh thể trong người cô ta, phải không?
+25:0045|Nói thì đúng là thế…… nhưng mà ——
+25:0046|Valkyrie còn chưa nói hết câu, người họa sĩ sơn dầu ăn vận như thổ dân đã bước đến trước mặt nữ võ sĩ bị kết tinh.
+25:0047|Cô lặng lẽ giơ cây chùy lớn trong tay lên.
+25:0048|Này…… Này!! Cô định làm gì?!
+25:0049|Người họa sĩ đang giơ cao cây chùy không hề có phản ứng.
+25:0050|Cô như thể chẳng nghe thấy bất cứ ai nói gì, dốc toàn lực vung chùy xuống.
+25:0051|Dừng tay!
+25:0052|Cô điên rồi à?!
+25:0053|Chẳng phải người này vẫn còn sống sao?!
+25:0054|Chậc.
+25:0055|Tôi thật chẳng hiểu nổi mấy người các cô.
+25:0056|…… Hả??
+25:0057|Chẳng phải các cô đến đây vì viên đá quý này sao?
+25:0058|Giờ viên đá nằm trong người cô ta, đập vỡ lớp tinh thể chẳng phải là cách duy nhất để lấy nó ra à?
+25:0059|Không phải!!
+25:0060|Được thôi, có cách nào hay hơn thì cô nói tôi nghe xem?!
+25:0062|Không có thì tránh ra!!
+25:0063|…… Khoan đã.
+25:0065|C-Có cách gì đó đúng không, tiến sĩ Schrödinger!
+25:0066|Có…… Nhưng cách làm đó cũng có cái giá của nó.
+25:0067|Không sao hết! Miễn là không trực tiếp giết chết người này là được!
+25:0068|…… Cô bình tĩnh lại đã.
+25:0069|Về lý thuyết, chúng ta có thể điều khiển năng lượng Honkai, khiến nó hoạt hóa trở lại và rời khỏi cơ thể vị “Tinh Ngữ Giả” này.
+25:0070|—— Giờ chúng ta đã có Tinh thể Chi Phối, việc đó quả thực làm được.
+25:0071|…… Vậy còn chờ gì nữa?
+25:0072|Năng lượng Honkai không thể tự dưng biến mất. Một khi nó hoạt hóa trở lại —— vì an toàn của tất cả mọi người, chúng ta không thể để chỗ năng lượng ấy mặc sức lan ra.
+25:0073|Chẳng lẽ ý cô là……
+25:0074|Ừm. Xét đến giới hạn tính năng của thanh kiếm “Durandal”, e là chúng ta chỉ còn cách chuyển số năng lượng này vào cơ thể người cầm kiếm.
+25:0075|Vì vậy, nếu sức kháng năng lượng Honkai của người cầm kiếm không vượt qua được “Tinh Ngữ Giả” Sanada Yukimura —— mọi việc người đó làm sẽ trở nên vô nghĩa.
+25:0076|Tôi tự biết mình không làm được…… Nhưng các cô là Valkyrie. Sức kháng năng lượng Honkai của các cô mạnh đến đâu, chỉ có chính các cô mới rõ nhất.
+25:0080|Tiến sĩ Schrödinger, tôi nghĩ mình không có vấn đề gì.
+25:0081|…… Đây không phải là lời mạnh miệng trong lúc bốc đồng đấy chứ, cô Bianka?
+25:0082|Không phải.
+25:0083|Ngày trước có một bác sĩ từng nói với tôi thế này ——
+25:0084|“Bianka, sức kháng năng lượng Honkai của con sẽ tăng lên theo liều lượng năng lượng Honkai mà con tiếp xúc.”
+25:0085|“Nếu một ngày nào đó con chọn con đường trở thành Valkyrie, vậy hãy nhớ kỹ:”
+25:0086|“Những gì không giết được con, đều sẽ khiến con mạnh mẽ hơn.”
+25:0087|Tin tôi đi, tiến sĩ. Chút năng lượng Honkai này không giết được tôi đâu.
+25:0089|Bianka đại nhân……
+25:0090|Không sao đâu, Rita.
+25:0091|Ở pháo đài Agra tôi từng chịu bức xạ năng lượng Honkai cỡ này rồi. Suốt cả một đêm.
+25:0092|Hồi đó, xong việc tôi ngủ mê man hơn một tuần……
+25:0093|Nhưng lần này chắc chắn tôi không cần nghỉ dưỡng lâu đến thế nữa.
+25:0094|Nào, Dudu. Chúng ta lên thôi.
+25:0095|Thiếu nữ cắm phập thanh đại kiếm hai tay xuống nền đất cát.
+25:0096|Tinh thể năng lượng Honkai trên người nữ võ sĩ dần tan ra, tiêu biến, nhưng lại hình thành từng đợt sóng xung kích đáng sợ quanh thiếu nữ.
+25:0097|Ý chí của thiếu nữ không hề vì thế mà lay chuyển.
+25:0098|Valkyrie, dù là bẩm sinh hay được cải tạo về sau —— đều là những chiến binh được tuyển chọn để thích ứng với năng lượng Honkai và điều khiển nó.
+25:0099|Dẫu máu gần như sôi lên, dẫu ý thức dần trở nên mơ hồ ——
+25:0100|Bianka Ataegina vẫn nắm chặt chuôi kiếm “Durandal”, dùng chính thân thể máu thịt của mình hóa giải những con sóng dữ của Honkai.
+25:0101|Và nơi tận cùng những con sóng dữ ấy……
+25:0102|Ký ức xa xăm tràn vào thực tại như một giấc mơ.
+25:0103|Chào buổi sáng.
+25:0104|Chào…… Chào buổi sáng.
+25:0105|Thế nào? Cuộc sống trong bệnh viện, con đã quen chưa?
+25:0106|…… Nằm viện thì chắc là thế này thôi. Cũng chẳng có gì mà quen với không quen.
+25:0107|À, đúng rồi. Tên và họ cháu chọn xong rồi. Ghi trên tờ đơn ở đầu giường ấy.
+25:0108|“Bianka Ataegina”……
+25:0109|Chúc mừng con, từ hôm nay con đã có tên của riêng mình.
+25:0110|…… Mới sáng sớm bác sĩ đã đến đây, là định làm kiểm tra gì ạ?
+25:0111|À, không có, không có. Ta chỉ ghé qua thăm con thôi.
+25:0112|…… Bác sĩ rảnh thật đấy. Người ta bảo bác sĩ ngoại khoa dễ chết vì làm việc quá sức lắm cơ mà?
+25:0113|Ha ha. Chắc tại các khoa của bệnh viện này chia khá là nhỏ đấy.
+25:0114|Ngoại thần kinh nhi —— nghe tên thôi là biết bệnh nhân của ta chẳng có mấy rồi, đúng không?
+25:0115|…… Cháu không rành chuyện của các bác sĩ lắm.
+25:0116|Mà này —— khi nào cháu mới được xuống giường đi lại cả ngày vậy?
+25:0117|Cháu thấy người mình chẳng còn chỗ nào bất tiện nữa rồi.
+25:0118|…… Ừm, cũng vừa đúng lúc.
+25:0119|Hôm nay con đi dạo với ta một lát trước đã nhé? Nếu không có vấn đề gì, mai ta sẽ cho con đi lại tự do.
+25:0120|Thật ạ?
+25:0121|Tất nhiên là thật.
+25:0122|Nào —— “Mỗi ngày một quả táo, bác sĩ tránh xa tôi.”
+25:0123|Ăn hết quả táo này rồi mình ra ngoài, chịu không?
+25:0124|Vùng đất chúng ta đang ở thời xưa gọi là “Colchis” —— đúng thế, chính là đích đến của con tàu “Argo” trong thần thoại, nơi công chúa Medea giúp hoàng tử Jason lấy trộm bộ lông cừu vàng.
+25:0125|Chú thích:
+25:0126|Colchis (Κολχίς) nằm ở ven Biển Đen thuộc vùng Kavkaz (nay chia ra thuộc Nga, Gruzia, Thổ Nhĩ Kỳ và một số nước khác); người ta thường cho rằng dải đất hẹp ven biển này chính là nơi khởi nguồn của nền văn hóa cổ Gruzia.
+25:0128|Ừm, xem ra con không rành câu chuyện này lắm.
+25:0129|Nói đơn giản thì có một nàng công chúa biết phép thuật đem lòng yêu chàng hoàng tử thuyền trưởng từ phương xa tới, nên giúp chàng đánh cắp “bộ lông cừu vàng”, báu vật thần ban của chính đất nước mình. Hai người kết thành vợ chồng ngay trên tàu ——
+25:0130|—— Nhưng câu chuyện thật sự đến đây mới chính thức bắt đầu.
+25:0131|Trên đường tàu “Argo” trở về, em trai của công chúa đuổi theo để đoạt lại quốc bảo.
+25:0132|Vì hoàng tử, công chúa đã giết chết em ruột của mình mà không hề nương tay.
+25:0133|Hoàng tử mang bộ lông cừu vàng vinh quy cố hương, nhưng kẻ soán ngôi từng hứa “thành công sẽ trả lại ngai vàng” lại không chịu thoái vị.
+25:0134|Thế là công chúa trổ tài phép thuật, lừa được kẻ soán ngôi chui vào “chiếc vạc thần cải lão hoàn đồng”, để hắn bị nước sôi luộc chết tươi.
+25:0135|Vậy mà, dù công chúa đã làm cho hoàng tử biết bao điều không ai khác làm nổi, hoàng tử lại mang lòng sợ hãi mà rời bỏ nàng.
+25:0136|Bởi trong mắt hoàng tử, đôi tay công chúa từ lâu đã nhuốm đầy máu tanh, càng ngày càng giống một ác quỷ giết người không chớp mắt.
+25:0137|Thật ra hoàng tử vốn chẳng mong chuyến phiêu lưu của mình thành công thật —— khi công chúa bất chấp mọi giá để biến tất cả thành hiện thực, thứ chàng cảm thấy là kinh hoàng, là rùng mình, thậm chí là ghê tởm.
+25:0138|Nhưng công chúa thì có lỗi gì đâu?
+25:0139|Thứ độc dược mang tên “tình yêu” đã cướp mất linh hồn nàng từ lâu, lựa chọn duy nhất của nàng là ủng hộ người mình yêu bằng mọi giá ——
+25:0140|—— Dù vì thế mà phải vấy bẩn đôi tay, dù vì thế mà trở thành kẻ thù của cả thế giới.
+25:0141|Ngay giây phút tình yêu cướp đi linh hồn nàng…… cả cuộc đời nàng đã định sẵn là một bi kịch.
+25:0142|…… Tất nhiên, so với những kẻ đáng thương cả đời chỉ biết yêu đơn phương, ít ra nàng cũng từng hạnh phúc.
+25:0143|Nhưng rốt cuộc nàng vẫn tự tay bóp chết minh chứng cuối cùng còn sót lại của hạnh phúc ấy —— hai đứa con của nàng và hoàng tử.
+25:0145|Truyện thần thoại đáng sợ thật đấy. Nhưng sao bác sĩ lại cố ý kể cho cháu nghe một câu chuyện như thế?
+25:0146|Vì con…… rồi sẽ có một ngày, con sẽ chứng kiến chuyện tương tự ngoài đời thật.
+25:0147|Khi thời khắc ấy đến……
+25:0148|…… Ta mong con đừng thương hại nàng công chúa đó.
+25:0149|Đôi chân nàng đã lún quá sâu trong đầm lầy máu tanh —— cho dù chính nàng muốn quay đầu trở lại, con đường ấy cũng khiến người ta chán ngán chẳng kém gì.
+25:0150|Chẳng lẽ bác sĩ…… bên cạnh bác sĩ có người như vậy sao?
+25:0151|Ôi chao, nếu thật như thế thì thế giới này đáng sợ quá rồi.
+25:0152|…… Bianka.
+25:0153|Trên đời này có đủ mọi loại người, vì đủ mọi loại lý do, mà làm ra đủ mọi loại chuyện xấu.
+25:0154|Nhưng ta mong con tin một điều —— người tốt bụng, rốt cuộc vẫn nhiều hơn những kẻ nhẫn tâm một chút.
+25:0155|Bởi nếu không phải vậy…… thì từ mấy trăm, mấy nghìn, mấy vạn năm trước, loài người hẳn đã tự diệt sạch chính mình rồi.
+25:0157|Vị bác sĩ tóc vàng quay người hướng ra biển.
+25:0158|Ông khẽ ngâm những vần thơ mà cô bé không sao hiểu được.
+25:0159|“Kia là hòn đảo của những nấm mồ, hòn đảo của lặng im; nơi ấy cũng có những nấm mồ của tuổi trẻ ta. Ta muốn mang đến đó một vòng hoa thường xanh của sự sống.”
+25:0160|“Lòng đã quyết như thế, ta liền vượt biển ra đi.”
+25:0161|“Với ta, ngươi vẫn là kẻ phá tan mọi nấm mồ: chỉ nơi nào có những nấm mồ, nơi ấy mới có phục sinh.”

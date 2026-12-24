@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="CG4-1.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+ 			<text>Người đàn ông trôi dạt trong vịnh biển.</text>
+ 			<text>Anh ta vốn có thể tháo chiếc cánh quạt gãy nát ra, gắng sức chèo về phía đất liền bên kia.</text>
+ 			<text>Nhưng anh ta chẳng còn thể lực, cũng chẳng còn động lực để làm thế.</text>
+ 			<goto goto="20" change="#ffffff"/>	
+	  </scene>
+	  <scene id="20" background="12_12_cloudSky.jpg">	  	
+	  	<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<text>Người đàn ông từng là một phi công. Một phi công át chủ bài.</text>
+ 			<text>Trong quá khứ chưa xa ấy, anh ta là chim ưng giữa cuồng phong, là hải âu lớn trên mây trắng, là đứa con cưng của bầu trời từng bắn rơi 80 máy bay địch.</text>
+ 			<goto goto="30" change="#000000"/>	
+	  </scene>
+	  <scene id="30" background="12_12_blackCloud.jpg">
+	  	<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<text>……</text>
+ 			<text>Cảm giác tự do ấy, ngỡ như đã cách cả một đời.</text>
+ 			<text>Trớ trêu thay, theo một nghĩa nào đó, anh ta của hiện tại đang “tận hưởng” sự “tự do” tuyệt đối.</text>
+ 			<text>Không ước mơ. Không dục vọng. Không chút ý nghĩa nào, một thứ “tự do” như cái xác không hồn.</text>
+ 			<text>Tiếng nói của lý trí cứ cảnh báo mãi trong đầu ——</text>
+ 			<text>—— Mọi cảm giác hoang đường này đều là ảo giác do cơ thể cận kề cái chết sinh ra khi mất cân bằng dịch thể.</text>
+ 			<text>Chỉ cần được cứu là sẽ khá lên.</text>
+ 			<text>Chỉ cần được cứu là sẽ được giải thoát.</text>
+ 			<goto goto="40" change="#ffffff"/>	
+	  </scene>
+	  <scene id="40" background="wallGibraltar.jpg">	  	
+	  	<bgm src="seaAndSky.mp3" status="continue"></bgm>
+ 			<text>Thế nhưng ——</text>
+ 			<text>—— “thứ dị chất” đủ sức khiến người ta phát điên ấy vẫn không lúc nào ngừng nhắc nhở anh ta:</text>
+ 			<text>Đồng đội đã sớm lìa đời.</text>
+ 			<text>Tổ quốc nằm lại ở bờ bên kia của ảo cảnh.</text>
+ 			<text remark="next">Anh ta không thể như một triết gia, “đắc thắng giữa vòng vây của những kẻ hy vọng và nguyện ước” mà bước vào niết bàn;</text>
+ 			<text remark="next">Cũng không thể như một chiến sĩ, “chết trong chiến đấu và hào phóng hiến dâng một linh hồn vĩ đại”;</text>
+			<remark post="U2FsdGVkX19tpsRgT2jPYlGdBeBn">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Phần trong ngoặc kép trích từ “Zarathustra đã nói như thế” của Nietzsche.</p>
+			</remark>	
+ 			<text>Anh ta chỉ có thể đón nhận thất bại hoàn toàn, suy kiệt mà chết như một con sư tử già rụng hết răng.</text>
+ 			<text>……Ở tận cùng của cuộc trôi dạt, “cái chết” cũng nhạt nhẽo chẳng kém gì “sự sống”.</text>
+ 			<goto goto="50" clockwise="1"/>	
+	  </scene>
+	  <scene id="50" background="submarineCabinBlurSunset.jpg">	  	
+    	<bgm src="11_29_lab.mp3" status="start"></bgm>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Sao rồi? Người sống sót trôi dạt lần này là người thế nào?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="right"/>
+ 			<speak chara="_Ironface">“Phi công”. Một nghề điều khiển máy móc bay lượn trên trời xanh.</speak>
+ 			<show chara="ironWhiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Oa! Vậy chẳng phải chúng ta có thể bay vòng qua bức tường chết tiệt đó sao?</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSighClose" position="right"/>
+ 			<speak chara="_Lalla">Chuyện này…… tốt nhất ngài đừng hy vọng nhiều quá.</speak>
+ 			<show chara="lallaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Sao lại thế?</speak>
+ 			<show chara="shakesQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="right"/>
+ 			<speak chara="_Ironface">Phi cơ của anh ta khi thử bay qua “Bức Tường Asgard” đã bị một “thế lực thần bí” tác động, lệch hẳn khỏi đường bay định sẵn với góc rất lớn.</speak>
+ 			<speak chara="_Ironface">Kết hợp với các quan sát chim chóc từng làm trước đây, có thể cho rằng phía trên “bức tường” quả thật tồn tại đứt gãy độ cong không gian.</speak>
+ 			<show chara="ironWhiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Tuy đúng là tôi chẳng hiểu cô đang nói gì ——</speak>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng kết luận là, ý cô “bay” không thể dùng làm cách vượt “tường”, đúng không?</speak>
+ 			<show chara="shakesSweatyClose" position="left" opacity="0.8"/>
+ 			<show chara="ironWhiteClose" position="right"/>
+ 			<speak chara="_Ironface">Đúng. Có điều, nếu sử dụng được phi cơ trong các trận chiến thông thường thì chắc chắn vẫn rất có lợi.</speak>
+ 			<show chara="ironWhiteClose" position="right" opacity="0.8"/>
+ 			<show chara="wattRelievedClose" position="left"/>
+ 			<speak chara="_Watt">Việc kỹ thuật đảo ngược cứ giao cho tôi.</speak>
+ 			<show chara="wattRelievedClose" position="left" opacity="0.8"/>
+ 			<show chara="ironBlueClose" position="right"/>
+ 			<speak chara="_Ironface">Vất vả cho cậu rồi. Nếu cần tính toán phức tạp thì cứ tìm tôi.</speak>
+ 			<show chara="ironBlueClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha, mấy chuyện chi tiết đó lát nữa các cậu từ từ bàn với nhau.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Việc cấp bách bây giờ là —— ai có thể đi thuyết phục anh phi công gia nhập với chúng ta đây?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSighClose" position="right"/>
+ 			<speak chara="_Lalla">Đúng vậy. Trông anh ta thế kia…… bảo là “hợp tác” thì chẳng bằng nói là “suy sụp tinh thần”.</speak>
+ 			<show chara="ironRedClose" position="right"/>
+ 			<speak chara="_Ironface">……Nói trước nhé, tôi không có hứng đi động viên một thằng nhóc mất hồn mất vía đâu.</speak>
+ 			<show chara="wattScaredClose" position="right"/>
+ 			<speak chara="_Watt">Đ-đừng nhìn em chứ…… Ch-chuyện này em chắc chắn không làm được đâu……</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">—— Vậy giao cho tôi nhé?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Oa.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Chẳng phải vừa nãy cô còn đầy bụng nghi ngờ tôi, thậm chí không chịu nhận thanh bảo kiếm “Durandal” sao?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/> 			
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">……Chuyện này thì có sao đâu! Với lại, mấy chuyện đó tôi cũng có thừa nhận là “cô đúng” đâu, hiểu chưa?</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ồ?</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Chuyện nào ra chuyện nấy.</speak>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">D-dù sao cũng đang đi nhờ tàu của các cô ——</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">—— trả lại được chút ân tình thì chẳng phải cũng tốt sao?</speak> 			
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Hơn nữa, người đó tự nhận là quân nhân đúng không? Lại còn là một tiểu quý tộc đầu óc cứng nhắc từ cuối Thế chiến thứ nhất, “phi công át chủ bài” gì đó.</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Người như vậy chắc chắn sẽ thích nói chuyện với một “Valkyrie át chủ bài” như tôi hơn là với đám “hải tặc” các cô, đúng không?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha!</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Vui đấy! Thú vị thật!</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha!</speak> 			
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Hừ, cô đừng có coi thường tôi.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Ít nhất về khoản đã tiêu diệt bao nhiêu kẻ địch —— tôi nghĩ mình với anh ta vẫn có chút tiếng nói chung.</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Tóm lại……</speak>
+ 			<speak chara="_Bianka">Rita, chị đi chuẩn bị món gì ngon ngon cho người này trước đi! Loại nhiều calo, nhìn thôi đã chảy nước miếng ấy!</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Tuân lệnh, thưa Bianka đại nhân.</speak> 			
+ 			<goto goto="60" clockwise="1"/>	
+	  </scene>
+	  <scene id="60" background="submarineCabinBlurDeep.jpg">	  	
+    	<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+			<show chara="manfredQuestionClose" position="left"/>
+ 			<text>Người đàn ông đã được tắm rửa sạch sẽ, gọn gàng như mới, đang lặng lẽ nhìn chằm chằm vào món thịt đỏ sẫm trước mặt mà rầu rĩ.</text>
+ 			<show chara="manfredQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Đây là “bít tết cá voi”.</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Không ăn lúc còn nóng là sẽ ngấy đấy.</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredColdClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……</speak>
+ 			<show chara="manfredColdClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Dù chính xác ra thì giống này không phải mấy loại nhiều người biết như cá nhà táng, cá voi đầu bò hay cá voi vây.</speak>
+ 			<show chara="biankaConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……</speak>
+ 			<show chara="manfredQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Không có mùi tanh như các loại hải sản khác, mềm mà không bở, béo mà không ngấy, còn ngon hơn cả thịt bê —— “bít tết cá voi”!</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredColdClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……Không.</speak>
+ 			<show chara="manfredColdClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">……Hả? Anh còn chưa nếm ——</speak>
+ 			<show chara="manfredSeriousClose" position="left"/>
+ 			<speak chara="_ManfredNoName">Ý tôi là!…… Chỉ là tôi không muốn ăn thôi.</speak>
+ 			<show chara="manfredSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Hả?</speak>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Được bọn tôi cứu ra từ tình trạng như thế —— mà lại không muốn ăn?</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……Chẳng lẽ một người đàn ông trưởng thành như anh lại no được nhờ bình nước mật ong lúc nãy?</speak>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Chuyện hoang đường như thế, chính anh có tin không?!</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>				
+ 			<show chara="manfredSeriousClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……Cô thì biết cái gì. Cô bé con.</speak>
+ 			<show chara="manfredSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<speak chara="_Bianka">Hờ, anh phi công này còn chưa tự giới thiệu mà đã phân biệt tuổi tác người khác rồi à?</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Xem ra rửa mặt mũi sạch sẽ thế kia cũng phí công.</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredAngryClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……</speak>
+ 			<show chara="manfredAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Đang trôi dạt mà vẫn còn tâm trí gấp quân phục cất cẩn thận, chẳng lẽ chỉ để làm một kẻ vô danh tự say mê mình trước mặt bọn tôi sao?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredAngryClose" position="left"/>
+ 			<speak chara="_ManfredNoName">……</speak>
+ 			<show chara="manfredColdClose" position="left"/>
+ 			<speak chara="_ManfredNoName">Manfred Albrecht von Richthofen, phi công, chỉ huy Phi đoàn Tiêm kích số 1 của Đế quốc Đức.</speak>
+ 			<show chara="manfredColdClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Bianka Ataegina, Valkyrie, đội trưởng đội thám hiểm đặc biệt "LONELY PANTHALASSA" của Schicksal.</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_Manfred">…… “Schicksal”, rồi cả “Valkyrie” sao.</speak>
+ 			<show chara="manfredColdClose" position="left"/>
+ 			<speak chara="_Manfred">……Quả nhiên là một thế giới chẳng liên quan gì đến tôi.</speak>
+ 			<show chara="manfredColdClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">"Wenn schon, denn schon." (Đã đến thì cứ yên lòng ở lại.)</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Tôi cũng không phải người sinh ra và lớn lên ở thế giới này. Nhưng mà ——</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Ăn cơm trước đi, không là nguội thật đấy.</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_Manfred">……</speak>
+ 			<show chara="manfredSeriousClose" position="left"/>
+ 			<speak chara="_Manfred">Các chiến hữu của tôi, suốt 53 ngày qua, không có nước uống, không bắt được cá, chỉ dựa vào ăn sống rong biển với mấy con tôm con bọ tí xíu mà cầm cự.</speak>
+ 			<speak chara="_Manfred">Lúc thê thảm nhất, chỉ có thể……</speak>
+ 			<speak chara="_Manfred">……</speak>
+ 			<show chara="manfredAngryClose" position="left"/>
+ 			<speak chara="_Manfred">Không một ai trong số họ bỏ cuộc, nhưng mà……</speak>
+ 			<show chara="manfredSadClose" position="left"/>
+ 			<speak chara="_Manfred">……vậy mà chỉ có tôi, chỉ có mỗi kẻ làm chỉ huy như tôi là còn sống đến được đây.</speak>
+ 			<speak chara="_Manfred">Tôi biết…… ai gặp tai nạn, ai đổ bệnh, tất cả chỉ là “vận may” thuần túy và lạnh lùng mà thôi.</speak>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_Manfred">Nhưng chính vì thế……</speak>
+ 			<speak chara="_Manfred">……</speak>
+			<show chara="manfredQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Chậc.</speak>
+ 			<speak chara="_Bianka">Đúng là một gã đàn ông phiền phức. Anh ấy.</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredAngryClose" position="left"/>
+ 			<speak chara="_Manfred">……？</speak>
+ 			<show chara="manfredAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Để tôi đổi cách nói khác vậy:</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Thứ bày trước mặt anh chẳng qua là xác của kẻ địch vừa rồi của bọn tôi.</speak>
+ 			<speak chara="_Bianka">Một con hải quái khổng lồ như thế, giết nó xong lại chỉ được mấy thứ tầm thường như thịt với xương. Vừa không ăn hết ngay được, vừa khó cất trữ.</speak>
+ 			<speak chara="_Bianka">Cho nên, thứ đang ở trước mặt anh chẳng qua chỉ là đồ bếp núc bỏ đi thôi. Chẳng khác gì “rong biển” hay “tôm con bọ tí xíu” cả.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">—— Tôi nói thế, anh vừa lòng chưa?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredAngryClose" position="left"/>
+ 			<speak chara="_Manfred">……Cô!</speak>
+ 			<show chara="manfredSadClose" position="left"/>
+ 			<speak chara="_Manfred">(Ọt ọt ọt ọt ọt……)</speak>
+ 			<show chara="manfredSadClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Thấy chưa, miệng thì chống cự nhưng cơ thể thành thật lắm.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Sao, anh định quay lại sống cảnh trôi dạt đó thật à?</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Những đồng đội không may hy sinh của anh, chẳng lẽ họ muốn nhìn thấy anh —— tự giày vò mình như thế này sao?!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredSadClose" position="left"/>
+ 			<speak chara="_Manfred">……</speak>
+ 			<show chara="manfredSadClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Ăn trước đi.</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Tôi ít nhiều…… cũng từng trải qua chuyện sinh ly tử biệt.</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Anh vừa ăn vừa nghe, được không?</speak>
+ 			<goto goto="70" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="70" background="warGrassland.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">Anh đến từ một thế giới đang có “chiến tranh thế giới”.</speak>
+ 			<speak chara="_Bianka">Nhưng ở một vũ trụ khác, có thứ còn đáng sợ hơn nhiều so với kiểu tàn sát lẫn nhau ấy.</speak>
+ 			<goto goto="80" change="0"/>	
+	  </scene>
+	  <scene id="80" background="benghuai0.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Honkai. Một thiên tai tạo ra sự giết chóc tuyệt đối.</speak>
+ 			<goto goto="90" change="0"/>	
+	  </scene>
+	  <scene id="90" background="benghuai1.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Anh không thể mặc cả với nó.</speak>
+ 			<goto goto="100" change="0"/>	
+	  </scene>	  
+	  <scene id="100" background="benghuai2.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Anh không thể nói lý lẽ với nó.</speak>
+ 			<goto goto="110" change="0"/>	
+	  </scene>	  
+	  <scene id="110" background="benghuai3.jpg">
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Nó chính là tự nhiên vô cảm, vĩnh viễn không biết thỏa mãn hay thương xót.</speak>
+ 			<goto goto="120" change="0"/>
+	  </scene>
+	  <scene id="120" background="benghuai4.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Nó tuyệt đối không thể tự dừng lại, trừ khi nền văn minh của chúng ta diệt vong hoàn toàn.</speak>
+ 			<goto goto="130" change="#000000"/>	
+	  </scene>	  
+	  <scene id="130" background="12_12_blackCloud.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Nghe nói…… chính tôi là người sống sót sau một trận Đại Honkai.</speak>
+ 			<speak chara="_Bianka">—— Là một trong số cực ít kẻ may mắn, bên ngoài hàng trăm triệu người đã chết.</speak>
+ 			<speak chara="_Bianka">Có điều, tôi thật ra chẳng cảm nhận được bao nhiêu về chuyện này. Vì tôi có chút ký ức nào đâu.</speak>
+ 			<speak chara="_Bianka">Từ khi bắt đầu biết nhớ, “Bianka” đã chỉ có một thân một mình rồi.</speak>
+ 			<speak chara="_Bianka">Không biết mình từ đâu đến, càng không thể biết bố mẹ là ai.</speak>
+ 			<speak chara="_Bianka">Từ viện điều dưỡng ở Nga đến cô nhi viện ở Pháp, tôi đã gặp rất nhiều đứa giống mình.</speak>
+ 			<speak chara="_Bianka">Có người bi quan trống rỗng như anh bây giờ, cũng có người đầy thù hận như ác quỷ đòi nợ máu —— tất nhiên, người bình thường cũng có.</speak>
+ 			<goto goto="140" change="0"/>	
+	  </scene>
+	  <scene id="140" background="CG4-2.jpg">	  	
+			<bgm src="peerGynt.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">Trong những ngày tháng vốn “không tốt cũng chẳng xấu” ấy…… tôi đã gặp một người.</speak>
+ 			<speak chara="_Bianka">Cô ấy là tình nguyện viên đến cô nhi viện làm phụ đạo không công ——</speak>
+ 			<speak chara="_Bianka">—— công việc chính là huấn luyện viên cận chiến trực thuộc Tổng bộ. Kiêm luôn đội trưởng Đội Xung Phong Valkyrie.</speak>
+ 			<speak chara="_Bianka">Cái gọi là “Đội Xung Phong” thật ra là lực lượng đặc nhiệm trong giới Valkyrie, có chuyện mới tập hợp, chuyên đảm nhận những nhiệm vụ đặc biệt có điều kiện tác chiến khắc nghiệt nhất.</speak>
+ 			<speak chara="_Bianka">Vì thế, bọn tôi đều nghĩ cô ấy cũng là một quân nhân đáng sợ, chỉ biết nhấn mạnh kỷ luật với huấn luyện ——</speak>
+ 			<speak chara="_Bianka">—— nhưng thật bất ngờ, môn phụ đạo mà vị đội trưởng Đội Xung Phong này mang đến…… lại là lớp làm vườn, vô cùng yên bình và nhàn nhã.</speak>
+ 			<goto goto="150" change="#ffffff"/>	
+	  </scene> 
+	  <scene id="150" background="CG4-3.jpg">
+			<bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+ 			<speak chara="_Ragna">Bách hợp là loài hoa rất dễ trồng.</speak>
+ 			<speak chara="_Ragna">Thân củ, những vảy nhỏ bên ngoài củ, mầm củ ở nách lá của nó đều có thể dùng để nhân giống…… tất nhiên, các em cũng có thể ngoan ngoãn gieo bằng hạt.</speak>
+ 			<speak chara="_Ragna">Hoa bách hợp rất to, hương cũng rất thơm —— nhưng chúng chẳng đỏng đảnh chút nào đâu.</speak>
+ 			<speak chara="_Ragna">Nếu trồng ngoài đồng ruộng tự nhiên, chẳng cần con người chăm sóc mấy, chúng vẫn lớn rất tốt.</speak>
+ 			<goto goto="155" change="#ffffff"/>	
+	  </scene>
+	  <scene id="155" background="12_12_cloudSky.jpg">	  	
+			<bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Đó là quãng thời gian khó quên.</speak>
+			<speak chara="_Bianka">Nếu nhất định phải dùng ngôn từ để diễn tả……</speak>
+			<speak chara="_Bianka">Có lẽ bài thơ mà cô ấy dạy cho bọn tôi là phù hợp nhất.</speak>
+ 			<goto goto="160" change="#ffffff"/>	
+	  </scene>	  
+	  <scene id="160" background="CG4-4-1.jpg">	  	
+			<bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+ 			<text>Shall I compare thee to a summer's day? (Ta có thể ví người với một ngày hạ chăng?)</text>
+ 			<text>Thou art more lovely and more temperate: (Người còn đáng yêu hơn, dịu dàng hơn thế:)</text>
+ 			<text>Rough winds do shake the darling buds of May, (Gió dữ vẫn vùi dập những nụ hoa tháng Năm,)</text>
+ 			<text>And summer's lease hath all too short a date: (Và lời hẹn mùa hạ bao giờ cũng thoảng qua mau:)</text>
+ 			<goto goto="170" change="0"/>	
+	  </scene>
+	  <scene id="170" background="CG4-4-2.jpg">	  	
+			<bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+ 			<text>Sometime too hot the eye of heaven shines, (Có khi con mắt của trời nhìn xuống quá nồng gay,)</text>
+ 			<text>And often is his gold complexion dimmed; (Có khi gương mặt vàng kia lại mờ phai ảm đạm;)</text>
+ 			<text>And every fair from fair sometime declines, (Mọi vẻ đẹp sinh từ nắng xuân rồi cũng có ngày tàn,)</text>
+ 			<text>By chance, or nature's changing course, untrimmed: (Không sao cưỡng nổi, bởi vận rủi, hay bởi đất trời xoay chuyển:)</text>
+ 			<goto goto="180" change="0"/>	
+	  </scene>
+	  <scene id="180" background="CG4-5.jpg">	  	
+			<bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+ 			<text>But thy eternal summer shall not fade, (Nhưng mùa hạ vĩnh hằng của người sẽ chẳng phai màu,)</text>
+ 			<text>Nor lose possession of that fair thou ow'st; (Nắng xuân của người, không ai có thể đoạt đi;)</text>
+ 			<text>Nor shall Death brag thou wander'st in his shade (Thần Chết cũng chẳng thể khoe người lang thang trong bóng tối của hắn)</text>
+ 			<text>When in eternal lines to time thou grow'st: (Khi truyền thuyết của người sống mãi trong những vần thơ bất hủ:)</text>
+ 			<goto goto="190" change="0"/>	
+	  </scene>	  	  	  	  	  	  
+	  <scene id="190" background="CG4-2.jpg">	  	
+			<bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+ 			<text remark="next">So long as men can breathe or eyes can see, (Chừng nào còn người thở, còn đôi mắt chứng kiến,)</text>
+ 			<text remark="next">So long lives this, and this gives life to thee. (Khúc ca này sẽ còn lưu truyền, và ban cho người sự sống.)</text> 
+			<remark post="U2FsdGVkX19+vvrn8gcEnkSUJ6y+">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Bài thơ tiếng Anh này là “Sonnet số 18” của Shakespeare. (Do khác biệt ngôn ngữ và năng lực người dịch có hạn, phần dịch trong ngoặc chỉ diễn đạt được đại ý của bài thơ.)</p>
+			</remark>
+ 			<goto goto="200" change="#ffffff"/>	
+	  </scene>
+	  <scene id="200" background="lily.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">Mùa hè năm thứ hai, những khóm bách hợp bọn tôi trồng đua nhau nở hoa.</speak>
+ 			<speak chara="_Bianka">Cánh hoa trắng, nhụy hoa vàng, suốt cả mùa hè hương thơm ngào ngạt.</speak>
+ 			<speak chara="_Bianka">Chỉ là, người đã dạy bọn tôi cách trồng hoa……</speak>
+ 			<speak chara="_Bianka">……đã vĩnh viễn rời khỏi thế giới này từ mùa đông trước đó.</speak>
+ 			<speak chara="_Bianka">Đó là một trận chiến vô cùng thảm khốc…… Cả Đội Xung Phong chỉ có một người sống sót trở về Tổng bộ.</speak>
+ 			<speak chara="_Bianka">……Đến biên chế “Đội Xung Phong” cũng bị xóa bỏ theo.</speak>
+ 			<goto goto="210" change="#000000"/>	
+	  </scene>
+	  <scene id="210" background="12_12_cloudSky.jpg">	  	
+			<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+ 			<speak chara="_Bianka">Thật ra, ngay mùa xuân năm thứ hai ấy, người sống sót kia đã có dịp ghé thăm cô nhi viện của bọn tôi.</speak>
+ 			<speak chara="_Bianka">Bất ngờ là cô ấy chẳng nhắc lại mấy chuyện về “Đội Xung Phong”, mà chỉ giới thiệu, quảng bá về một “học viện” nơi mình đang dạy.</speak>
+ 			<speak chara="_Bianka">……Đúng vậy, lúc đó tôi thấy cô ấy chỉ đang lợi dụng thân phận của mình để “quảng cáo tuyển sinh”.</speak>
+ 			<speak chara="_Bianka">Trước hành vi “bạc tình bạc nghĩa” như thế, đương nhiên tôi vô cùng phẫn nộ.</speak>
+ 			<speak chara="_Bianka">Nhưng khi bị tôi chất vấn, người đó đã trả lời thế này ——</speak>
+ 			<goto goto="220" change="0"/>	
+	  </scene>
+	  <scene id="220" background="CG4-6-1.jpg">	  	
+			<bgm src="12_14_Hero.mp3" status="start"></bgm>
+ 			<speak chara="_Hemiko">Đừng hiểu lầm.</speak>
+ 			<speak chara="_Hemiko">Cái chết của người đó…… là chiến hữu của cô ấy, chị dù đến bao giờ cũng không thể chấp nhận được.</speak>
+ 			<speak chara="_Hemiko">Nhưng để các em phải trải qua thêm lần nữa nỗi đau và nỗi buồn ấy thì chẳng có ích gì cả.</speak>
+ 			<goto goto="230" change="0"/>	
+	  </scene>
+	  <scene id="230" background="CG4-6-2.jpg">	  	
+			<bgm src="12_14_Hero.mp3" status="continue"></bgm>
+ 			<speak chara="_Hemiko">Nếu em thật sự để người ấy trong tim, đồng tình với suy nghĩ của cô ấy, tôn trọng giá trị của cô ấy……</speak>
+ 			<speak chara="_Hemiko">thì em nên đi thực hiện ước mơ của cô ấy.</speak>
+ 			<speak chara="_Hemiko">Suy cho cùng, thứ mà thế giới này công nhận ——</speak>
+ 			<speak chara="_Hemiko">—— không phải là lời nói suông, mà là sự phấn đấu thật sự.</speak>
+ 			<goto goto="240" clockwise="1"/>	
+	  </scene>
+	  <scene id="240" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	  	<show chara="manfredSadClose" position="left" opacity="0.8"/>	
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Không lâu sau đó, tôi đăng ký tham gia khóa đặc huấn Valkyrie của Tổng bộ.</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Tôi cũng từng do dự, không biết có nên vào thẳng “học viện” nơi người đó dạy không ——</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Nhưng chương trình học của họ thong thả quá, tôi sẽ phí mất mấy năm trời trước khi trở thành một Valkyrie thực thụ, tự mình gánh vác được.</speak>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……Có thể anh nghĩ tôi chẳng qua là “lính con nít”; nhưng tôi cũng có quyền nghĩ rằng: khóa huấn luyện phi công của anh chẳng có gì ghê gớm.</speak>
+ 			<speak chara="_Bianka">Tôi là Valkyrie cấp A đang tại ngũ, là một quân nhân đã chứng kiến núi thây biển máu như địa ngục, giống hệt anh.</speak>
+ 			<speak chara="_Bianka">—— Huống hồ, anh đã bị “cái chết của đồng đội” giày vò thành một kẻ vô dụng rồi.</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="manfredQuestionClose" position="left"/>
+ 			<speak chara="_Manfred">……</speak>
+ 			<show chara="manfredQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Hãy dùng đầu óc cho những suy nghĩ hướng “về phía trước” đi, chàng chiến binh bảnh bao.</speak>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">Nghĩ xem, ở vùng trời đất mới này, anh phải làm thế nào mới thực hiện được ước mơ của các chiến hữu.</speak>
+ 			<goto goto="250" clockwise="1"/>	
+	  </scene>
+	  <scene id="250" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>	  	
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Yo. Xong chuyện rồi chứ?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">Không biết.</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">Những gì cần nói thì tôi cũng nói rồi…… Có phải là kẻ nhu nhược chẳng nên trò trống gì hay không thì tùy anh ta thôi.</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha!</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Hiểu rồi, hiểu rồi, đây chính là cái gọi là “cuộc nói chuyện giữa những người đàn ông” phải không?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……Giữa những người đàn ông?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ờ, đừng để ý từ ngữ cụ thể —— chỉ là kiểu nói “tính cách kỵ sĩ đầy phô trương sức mạnh và sĩ diện ngượng nghịu” thì dài dòng quá, nên cô tha cho tôi cái tội dùng “đàn ông” để thay thế nhé.</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tóm lại, nếu anh ta đúng là một “trang nam tử” như cô mong đợi, thì ngày mai Jimmy có thể bắt tay vào giúp anh ta chế tạo lại một chiếc phi cơ.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">A. Nhắc mới nhớ…… Trong hiểu biết của cô, điểm đến ngày mai của chúng ta là nơi thế nào?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka" remark="next">……Cô nói “Alexandria” à?</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+			<remark post="U2FsdGVkX1+eKLKx5fPAhMd10Pz0">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Alexandria” là cách phiên âm thuần túy của “cảng Alexandria” (Αλεξάνδρεια). Thành phố Ai Cập này là một trong hàng chục “Alexandria” mà Alexandros Đại đế lập nên và đặt theo tên mình trên những vùng đất ông chinh phục —— cũng là thành phố phồn vinh nhất trong số đó. Sau khi Đại đế qua đời, bộ tướng Ptolemaios của ông chọn hải cảng này làm thủ đô để cát cứ Ai Cập; lợi thế địa lý cùng công xây dựng tận tâm của vương triều Ptolemaios cuối cùng đã biến nơi đây thành đô thị rực rỡ nhất trong toàn bộ lịch sử văn minh Hy Lạp cổ đại. Cho đến ngày nay, Alexandria vẫn là cảng biển cực kỳ quan trọng ở đông Địa Trung Hải, với khoảng 3,34 triệu cư dân sinh sống và làm việc.</p>
+			</remark>	
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đúng vậy.</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Ưm, tòa thành cổ đó thì…… Ngọn hải đăng lớn? Đại Thư viện? Nhưng mấy thứ này đều không còn nữa rồi mà?</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">A, phải rồi. Trước đó cô cũng nói, nơi đó có thể tiếp nhận tất cả người tị nạn trên hòn đảo nhỏ của bọn tôi ——</speak>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">—— Vậy cái gọi là “Alexandria” này, thật ra quả nhiên chỉ là trại tị nạn thôi đúng không?</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha ha ha! Đều đúng, mà cũng đều không đúng! Tóm lại, cô phải vứt bỏ hết mọi định kiến đi mới được!</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……Ý cô là sao?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Kinh đô phồn hoa của vương triều? Tàn tích cô độc của văn minh?</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đều phải. Mà cũng đều không phải.</speak> 			
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Alexandria là một đô thị sống —— đầy rẫy bẩn thỉu, và cũng đầy ắp vẻ đẹp.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Vừa rồi cô có dùng nhầm từ nào không đấy?</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Không không. Tuyệt đối không.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nếu cô cho rằng “bẩn thỉu” không thể tồn tại cùng “vẻ đẹp” ——</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">thì tôi chỉ có thể nói là cô chưa đủ hiểu khái niệm “thành phố”.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Mọi thành phố đẹp đẽ đều chắc chắn có phần “bẩn thỉu” ngang ngửa với “vẻ đẹp” ấy.</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Hãy nhớ câu này ——</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— rồi ngày mai, hãy dùng cả trái tim mà cảm nhận nhé.</speak>
+ 			<end post="U2FsdGVkX1+b2+EXcuUJtsN1w15+"/>	
+	  </scene>
+	</story>
+</data>

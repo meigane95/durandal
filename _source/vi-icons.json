@@ -1,0 +1,116 @@
+{
+ "chapter": {
+  "1": "bianka",
+  "2": "watt",
+  "3": "rita",
+  "4": "cervantes",
+  "5": "thales",
+  "6": "rita",
+  "7": "watt",
+  "8": "schro",
+  "9": "schro",
+  "10": "durandal",
+  "11": "durandal",
+  "12": "rita",
+  "13": "bianka",
+  "14": "zarathustra",
+  "15": "zarathustra",
+  "16": "bertrand",
+  "17": "bertrand",
+  "18": "rita",
+  "19": "durandal",
+  "20": "roland",
+  "21": "darwin",
+  "22": "roland",
+  "23": "thoreau",
+  "24": "caravaggio",
+  "25": "caravaggio",
+  "26": "otto",
+  "27": "thoreau",
+  "28": "schro",
+  "29": "darwin",
+  "30": "bianka",
+  "31": "bianka"
+ },
+ "portraits": [
+  {
+   "name": "bianka",
+   "index": 300
+  },
+  {
+   "name": "rita",
+   "index": 290,
+   "need": 10010
+  },
+  {
+   "name": "cervantes",
+   "index": 320,
+   "need": 10010
+  },
+  {
+   "name": "watt",
+   "index": 280,
+   "need": 10020
+  },
+  {
+   "name": "shakespeare",
+   "index": 310,
+   "need": 10020
+  },
+  {
+   "name": "thales",
+   "index": 150,
+   "need": 10050
+  },
+  {
+   "name": "alice",
+   "index": 315,
+   "need": 10070
+  },
+  {
+   "name": "schro",
+   "index": 100,
+   "need": 10080
+  },
+  {
+   "name": "shelley",
+   "index": 140,
+   "need": 10080
+  },
+  {
+   "name": "durandal",
+   "index": 285,
+   "need": 10110
+  },
+  {
+   "name": "bertrand",
+   "index": 50,
+   "need": 10170
+  },
+  {
+   "name": "roland",
+   "index": 110,
+   "need": 10200
+  },
+  {
+   "name": "darwin",
+   "index": 200,
+   "need": 10210
+  },
+  {
+   "name": "dracula",
+   "index": 120,
+   "need": 10210
+  },
+  {
+   "name": "kira",
+   "index": 305,
+   "need": 10220
+  },
+  {
+   "name": "thoreau",
+   "index": 130,
+   "need": 10230
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+14:0000|Đầu óc Valkyrie lúc này hoàn toàn trống rỗng.
+14:0001|Đó không phải vì những cảm xúc như phẫn nộ hay bàng hoàng đã chi phối suy nghĩ của cô——
+14:0002|——mà là tiềm thức hình thành qua những năm tháng huấn luyện đang điều khiển đôi tay cô, cố giành thêm thời gian cho sinh mạng trước mắt.
+14:0003|Đối tượng vẫn còn mạch đập yếu ớt.
+14:0004|Có lẽ vẫn còn khả năng cứu được.
+14:0005|Bình oxy và thuốc mê dùng cho chiến thuật vừa hay có đất dụng võ.
+14:0006|Tiếp theo là truyền máu, trước khi mở vết thương phải tìm được nhóm máu tương thích đã——
+14:0007|——Bất chấp mọi thứ xung quanh, Valkyrie điên cuồng chạy dưới bầu trời đêm.
+14:0008|(Mau ra kết quả đi, giấy thử máu!)
+14:0009|(Mau nói cho tôi biết là tôi hoặc Rita có thể truyền máu cho người ấy đi!)
+14:0010|(Ngoài hai chúng tôi ra, chẳng ai chịu nổi lượng máu phải truyền cho một ca mổ tim——)
+14:0011|(——Xin mày đấy, giấy thử! Nói cho tôi biết chúng tôi vẫn còn cách cứu cô ấy đi! Dù hy vọng chỉ là một phần vạn!)
+14:0012|(Xin mày đấy, giấy thử, ít nhất cũng hiện cho tôi một màu xanh lam đi chứ!)
+14:0014|Valkyrie thở hồng hộc, rũ rượi ngồi sụp xuống sàn khoang trong của tàu ngầm.
+14:0015|Hai ô quan sát trên giấy thử máu, không ô nào ngoại lệ, vẫn giữ nguyên màu nâu đỏ của mẫu máu.
+14:0016|Lúc này đã ba phút trôi qua kể từ khi lấy mẫu: gấp sáu lần thời gian phản ứng của giấy thử. Kết quả như vậy nghĩa là mẫu máu này, không còn nghi ngờ gì nữa, là——
+14:0017|——nhóm máu O.
+14:0018|Huyết thanh của nhóm máu này vừa làm ngưng kết hồng cầu nhóm A, vừa làm ngưng kết hồng cầu nhóm B.
+14:0019|Nói cách khác, người nhóm máu O chỉ có thể nhận máu nhóm O từ bên ngoài.
+14:0020|……Mà không may thay, dù là cô hay Rita, chẳng ai thuộc nhóm máu mà cứ mười người thì có ít nhất ba, bốn người mang này.
+14:0021|……Tờ giấy thử nhỏ bé ấy, về mặt lý thuyết, đã bật thẳng đèn đỏ cho mọi ca phẫu thuật có thể nghĩ tới.
+14:0022|Valkyrie nhận ra rằng, ngoài thanh Thần Chi Khóa đang ngủ say ở tổng bộ Schicksal nơi chân trời xa xôi kia, Hắc Uyên Bạch Hoa——
+14:0023|——thì đã không còn bất cứ phương pháp nào mà cô hay những người khác trên tàu biết tới có thể cứu được mạng sống của cô gái này nữa.
+14:0024|Điều duy nhất Valkyrie có thể làm chỉ là…… lo liệu tang lễ cho cô gái ấy.
+14:0025|……Tiếp theo đây, theo lời nhờ cậy của Tazumal đại nhân, tôi sẽ đọc cho mọi người nghe “thần dụ cuối cùng” mà Eikenal đại nhân để lại.
+14:0026|“Thần nói, baktun thứ mười ba là khởi đầu của một kỷ nguyên hoàn toàn mới.”
+14:0027|“Vào ngày cuối cùng của baktun thứ mười hai, thế giới của thần sẽ hoàn toàn tách rời khỏi thế giới của con người.”
+14:0028|“Thần sẽ không còn ban phúc cho chúng ta, nhưng cũng sẽ không nguyền rủa chúng ta nữa. Mọi điều trong tương lai đều sẽ là vòng tuần hoàn thật sự, đích thực của tự nhiên.”
+14:0029|“Và trước lúc đó, thần muốn đưa những hóa thân chân chính, thuần khiết, có thể sống yên bình trong lãnh địa của thần, đến thiên giới rực rỡ hoàn toàn khác với nơi này.”
+14:0030|“Hỡi các vị, hỡi tất cả những người tôi yêu thương từ tận đáy lòng, mọi người không cần phẫn nộ, không cần ghen tị, không cần đau buồn——”
+14:0031|“Bởi ngài Ix Tab đã nói cho tôi biết: sau khi thiên giới tách khỏi nhân giới, thế giới loài người chúng ta cũng có thể trở nên rực rỡ, huy hoàng như thiên giới của thần linh.”
+14:0032|“Trong thời đại sắp đến ấy, phàm nhân cũng có thể nhờ nỗ lực, dùng chính đôi tay mình tạo nên muôn vàn kỳ tích sánh ngang với thần linh.”
+14:0034|Hóa thân thuần khiết nhất của thần linh đã đến được bến bờ bên kia của mình. Các vị, chúng ta đi thôi.
+14:0035|Có hơi…… thảm hại nhỉ.
+14:0036|……Bản thân chúng ta có thảm hại hay không, chắc cũng chẳng quan trọng.
+14:0037|……Dù thế nào đi nữa, ít nhất trông những người dân làng kia sẽ thành kính tuân theo “thần dụ” mà cô ấy để lại.
+14:0038|Chắc chắn có cách tốt hơn để làm được tất cả những điều này…… Nhưng thời gian thì mãi mãi không thể quay ngược.
+14:0040|Phải. Vậy nên đi thôi.
+14:0041|Đi về phía nam, đến địa bàn của cái “Liên bang” kia.
+14:0042|……Chúng ta nên làm gì đó cho người ấy, cho ngôi làng này.
+14:0043|……N-ngài “Nacom” tới rồi!
+14:0044|M-mau, mau đi báo với chỉ huy, ngài “Nacom” tới rồi!
+14:0045|……Chuyện gì vậy? Đây chẳng phải là doanh trại sao? Sao bọn họ chạy sạch rồi?
+14:0046|……Có lẽ là vì hôm qua đã bị dọa cho vỡ mật rồi.
+14:0047|Nhưng thật ra đây là chuyện không thể tốt hơn.
+14:0048|Trong ngôn ngữ cơ thể của mấy người lính ấy chỉ có sợ hãi, không có lấy một chút ý muốn chống đối nào.
+14:0049|Có lẽ đã đến lúc để cô đóng vai một hải tặc thực thụ rồi, cô Valkyrie ạ.
+14:0051|Đừng lo, chỉ là tận dụng thái độ của họ một chút thôi mà, đơn giản lắm.
+14:0052|Huống hồ, với mức độ họ sợ cô như vừa rồi thì cứ “có gì nói thẳng” chắc cũng đủ giải quyết hết mọi vấn đề.
+14:0053|Để ngài phải đợi lâu, thưa ngài “Nacom”. Đây là pháo đài Tulum, tôi là sĩ quan phụ trách phòng vệ nơi này, tên là Cauac.
+14:0054|Hôm qua quân nhân “Liên bang” chúng tôi có mắt như mù, đã mạo phạm uy nghiêm của ngài, mong ngài thứ tội.
+14:0055|Khoan khoan khoan? Mấy lời này của anh…… nói lại lần nữa đi, tôi tiêu hóa hơi không kịp.
+14:0056|Hôm qua quân nhân “Liên bang” chúng tôi có mắt như mù, đã mạo phạm uy nghiêm của ngài, mong ngài thứ tội.
+14:0058|Này các anh, trở mặt thế này cũng nhanh quá rồi đấy? Cái bộ dạng vênh váo hống hách hồi ở “El Rey” biến đi đâu rồi?
+14:0059|Xin ngài thứ tội. Ngài là ngài “Nacom”, mọi quân nhân Liên bang đều không được phép vô lễ với ngài “Nacom”.
+14:0060|……“Nacom” là cái gì? Sao tôi lại thành “Nacom” rồi?
+14:0061|“Nacom” là “Siêu Nhân”. Là người anh hùng vượt lên trên chúng sinh, trung thành với mặt đất chứ không phải với trời cao.
+14:0062|Đại tư tế dạy chúng tôi rằng: “Ta dạy mỗi người các ngươi làm Siêu Nhân. Khi các ngươi còn chưa trở thành Siêu Nhân, các ngươi phải dành sự tôn kính lớn nhất cho những Siêu Nhân đích thực.”
+14:0063|“Họ là biển cả, còn các ngươi chỉ là hạt cát: sự khinh miệt lớn nhất của các ngươi rồi cũng chỉ chìm nghỉm dưới chân họ mà thôi.”
+14:0064|Xin ngài hiểu cho, chúng tôi đang tuân theo lời dạy của đại tư tế chứ không phải trước thì ngạo mạn, sau lại khúm núm với ngài. Dĩ nhiên, nếu có chỗ nào khiến ngài khó xử thì cũng mong ngài thứ tội.
+14:0066|Vậy nếu tôi cấm các anh tuyên bố chủ quyền với “El Rey” thì các anh sẽ buông tha cho ngôi làng đó chứ?
+14:0067|Vâng. Chỉ cần chính đại tư tế không bác bỏ ý của ngài, chúng tôi sẽ tuân theo nó như tuân theo pháp luật.
+14:0068|Chúng tôi sẽ đối xử với “El Rey” như một quốc gia độc lập và bất khả can thiệp—— nếu đó là điều ngài mong muốn.
+14:0070|Được thôi, đã vậy thì tôi cứ coi như mình là cái vị “Nacom” này vậy.
+14:0071|Có điều, đồng đội của tôi, thuyền trưởng của tôi, họ cũng đều là “Nacom” cả, không có vấn đề gì chứ?
+14:0072|Vâng. Tôi nhìn ra được họ đều có thực lực chiến đấu và phẩm cách tinh thần mạnh mẽ.
+14:0073|Vậy thì dễ rồi.
+14:0074|“Nacom” ta đây muốn các anh sắp xếp một cuộc gặp—— giữa tôi cùng đồng đội của tôi với “đại tư tế” của các anh.
+14:0075|Làm được không?
+14:0076|Rõ. Tôi sẽ lập tức cử người đi hết tốc lực tới thành Chichén Itzá, báo trước cho ngài đại tư tế.
+14:0077|Người đưa tin kiểu này phải mất bao lâu trên đường?
+14:0078|Chạy bộ tiếp sức qua các trạm dịch, mất khoảng một ngày rưỡi là đưa được tin tới nơi.
+14:0079|Chạy bộ? Các anh cũng nguyên thủy thật đấy.
+14:0080|Nhưng đã có trạm dịch thì…… chắc đường sá của các anh cũng tạm ổn nhỉ?
+14:0081|Hằng năm quân nhân Liên bang đều dành riêng một khoảng thời gian để san sửa đường.
+14:0082|Vậy thì tốt quá. Thế này đi, anh chọn ra một người dẫn đường lanh lợi một chút. Chúng tôi có thể dạy cho cậu ta một cách hay, vừa nhanh hơn vừa đỡ tốn sức hơn chạy bộ.
+14:0084|Oa! Kích thích quá đi! Đã quá, đã quá! Ngài Nacom muôn năm!
+14:0085|……Này, Rita.
+14:0086|Đi xe đạp là chuyện khiến người ta vui đến vậy sao?
+14:0087|Đúng vậy đấy ạ, Bianka đại nhân.
+14:0088|Đây là lần đầu tiên trong đời, anh dẫn đường này được đích thân trải nghiệm một tốc độ nhanh hơn cả chạy bộ mà, phải không ạ?
+14:0089|……Ừ nhỉ, ở đây làm gì có ngựa.
+14:0090|Thế nên với anh ấy, niềm phấn khích lúc này chắc chắn không thua gì mấy cậu choai choai mê xe rú ga ầm ĩ lúc nửa đêm đâu ạ.
+14:0091|……Mấy cậu choai choai mê xe? Là gì vậy?
+14:0092|Là những cậu con trai thích phóng mô tô thật nhanh ấy ạ. Thỉnh thoảng cũng có cả con gái nữa.
+14:0093|……À, cái loại du côn đó hả.
+14:0094|Phụt. Bianka đại nhân, tuy đúng là có nhiều kẻ du côn thích đua xe, nhưng không có nghĩa thiếu niên thiếu nữ nào mê nó cũng là du côn đâu ạ?
+14:0095|Lần tới nếu có dịp, ngài có muốn để tôi đưa đi hóng gió một vòng Naples lúc đêm khuya không?
+14:0096|Ưm…… nếu có dịp……
+14:0097|Xin lỗi, hôm nay tôi không có hứng cho lắm.
+14:0099|Chúng ta…… thật sự vô dụng quá.
+14:0100|Để người ấy làm một chuyện quá đáng như thế với chính mình.
+14:0101|Rồi chỉ biết trơ mắt nhìn cô ấy mất máu đến chết.
+14:0102|Chuyện như vậy…… rõ ràng chắc chắn phải có…… cách giải quyết tốt hơn……
+14:0104|Có lẽ…… đời người là thế, Bianka đại nhân.
+14:0105|Có thể ngài đã từng nghe nói, ở ngoại ô Naples có một di tích bị chôn vùi dưới lớp tro núi lửa dày đặc, nơi thời gian mãi mãi dừng lại ở “năm 79 sau Công nguyên”—— Pompeii.
+14:0106|Khi núi lửa bắt đầu phun trào, những nạn nhân ở Pompeii thật ra cũng từng có cơ hội chạy thoát.
+14:0107|Nhưng khi trận động đất ban đầu ngừng lại, không nhận ra tro núi lửa đang ập tới, họ đã chọn quay về nhà để bảo vệ tài sản của mình.
+14:0108|——Phải, xem ra phần lớn bọn họ không hề thừa cơ hỗn loạn đi cướp vàng bạc châu báu của người khác.
+14:0109|Họ chẳng qua chỉ định mau chóng sửa lại nhà cửa đổ nát, dọn đi những vật dụng chưa hư hỏng, chỉ vậy mà thôi.
+14:0110|Thế nhưng thời gian vô tình cũng đã bị lãng phí như thế. Cuối cùng, những con người bất hạnh ấy bị tro núi lửa nóng hàng trăm độ cuồn cuộn đổ xuống chôn vùi hết lớp này đến lớp khác…… chẳng bao giờ còn cơ hội dùng đến của cải của mình nữa.
+14:0111|——Nhưng họ có lỗi gì đâu?
+14:0112|Ở thời đại đó, họ có cơ hội nào để hiểu được quy luật hoạt động của núi lửa, để vạch sẵn kế hoạch thoát thân cho mình không?
+14:0113|……Dĩ nhiên là không thể. Chẳng ai toàn tri toàn năng cả.
+14:0114|Lấy hiện tại để phê phán quá khứ là chuyện ai cũng làm được; từ hiện tại mà đoán trước tương lai lại là chuyện ai cũng khó lòng làm nổi.
+14:0116|Chị nói…… không sai. Nhưng mà…… tôi…… thật sự không thể……
+14:0117|Không sao đâu, ngài không cần nói tiếp nữa. Tôi hiểu mà, Bianka đại nhân.
+14:0118|Bởi vì, ngài…… có một trái tim thuần khiết và nhân hậu.
+14:0120|Này!!! Nói lời ngốc nghếch gì vậy hả! Mau lau nước mắt đi, chị là đồ ngốc!!
+14:0121|Phụt. Quả nhiên là Bianka đại nhân, đáng yêu thật.
+14:0122|Này!!! Cái chị này cũng sến súa phát gớm lên được!?
+14:0123|Thưa các vị đại nhân, chúng ta đã đi qua trạm dịch Xcalacoop, phía sau cánh rừng rậm trước mặt chính là thành Chichén Itzá.
+14:0124|Đó là một thành phố rất lớn sao?
+14:0125|So với những “đô thị lớn” mà các vị đại nhân nhắc tới lúc nãy thì Chichén Itzá phải nói là “rất nhỏ”. Từ một góc thành đi đến góc đối diện, khoảng cách chừng ba nghìn bước.
+14:0126|Ưm, vậy chắc diện tích cũng xêm xêm Ajaccio (AJACCIO) nhỉ.
+14:0127|Ha ha, tiến sĩ khảo cổ ơi, ví von kiểu cô thì có mấy ai hiểu nổi. AJACCIO? Là thị trấn nhỏ nào ở Ý à?
+14:0128|Không, là thủ phủ của Corse. Thuộc về Pháp.
+14:0129|A, vậy sao. Corse thuộc về Pháp rồi à? Lịch sử đúng là thú vị thật.
+14:0130|Nhưng với thuyền trưởng thì cái đó phải tính là “tương lai” mới đúng chứ?
+14:0131|Ha ha ha ha, nói thì nói vậy, nhưng một khi tôi đã biết “tương lai” sẽ ra sao thì tôi phải tìm đủ mọi cách để “nhảy qua” nó thôi!
+14:0132|……Vì cô ghét “thuyết định mệnh” à?
+14:0133|Ưm, đúng là cũng có phần đó. Nhưng quan trọng nhất vẫn là “độ thoải mái kỳ vọng” ấy!
+14:0134|Lấy ví dụ thì…… một người đã quen dùng bồn cầu xả nước sẽ rất khó cam tâm tình nguyện ngày ngày ngồi xổm hố xí—— đại khái là đạo lý như vậy.
+14:0135|Này, cô đổi ví dụ khác được không…… Nghe tởm quá đi.
+14:0136|Ha ha ha ha, chính câu vừa rồi của cô là một đặc trưng tiêu biểu của “thế giới phát triển” đấy nhé? Nó đủ sức nuôi dạy mỗi người thành kẻ “cuồng sạch sẽ” trong mắt “thế giới kém phát triển”.
+14:0137|Cô có tưởng tượng nổi không? Ở châu Âu thế kỷ 13, 14, đến quý tộc cũng hiếm khi tắm. Ngay cả thời đại tôi từng sống cũng chẳng có bác sĩ nào biết rằng lúc phẫu thuật phải khử trùng cho cả mình lẫn bệnh nhân.
+14:0138|Có người bảo những thời đại ấy đậm chất nhân văn ư? Hoang đường hết chỗ nói, toàn bộ đầu sách trên thế giới hồi đó còn chẳng đủ cho Đại Thư viện bây giờ dính răng nữa là.
+14:0139|Hơn nữa, nếu không may mắn được “gặp” tương lai ở đây, làm sao tôi nghe được những bản nhạc tuyệt vời của Mozart hay Beethoven?
+14:0140|Về bản chất, con người là loài động vật tham lam vô độ. Thành thật đối diện với thứ ham muốn ấy thì ngày mai mới có thể tốt đẹp hơn.
+14:0141|——Có phải không nào, anh dẫn đường đằng kia? Có khi anh phải mất nhiều năm mới dùng vật liệu quanh mình chế ra được một chiếc xe đạp “cây nhà lá vườn”: nhưng dù vậy, anh vẫn sẵn lòng cố gắng vì nó, đúng không?
+14:0142|……Đại nhân, ngài có gì căn dặn ạ?
+14:0143|A. Tôi quên mất là phải có người dịch thì anh ta mới hiểu chúng ta đang tán gẫu cái gì.
+14:0144|Oa! Ngôi đền cao quá!
+14:0145|Xem ra nó có lịch sử lâu đời lắm rồi, phải không anh dẫn đường?
+14:0146|Vâng, nghe nói đây là công trình từ gần một nghìn năm trước.
+14:0147|M-một nghìn năm?
+14:0148|Vâng, thưa ngài Nacom. Đại tư tế nói chúng tôi phải dốc hết sức bảo vệ những dấu tích mà lịch sử để lại.
+14:0149|Để bảo vệ những ngôi đền cổ xưa này, đồng thời giúp chúng có được công năng thực tế của một công trình, đại tư tế đã quy hoạch rất nhiều dự án cải tạo từ bên trong.
+14:0150|Nếu ngài ấy mời ngài vào trong đó làm khách thì ngài nhìn là hiểu ngay.
+14:0151|……Còn nói đến công trình hùng vĩ nhất Chichén Itzá, thưa các vị đại nhân, thì chính là ngôi đền Kukulkan này đây!
+14:0152|Kukulkan là tên của một vị cựu thần, có nghĩa là “con rắn mang lông vũ”——
+14:0153|Được rồi được rồi, tôi biết ngôi đền này rất hùng vĩ; nhưng cái ở phía sau ngôi đền kia…… là gì vậy? Quả cầu sắt lớn à?
+14:0154|……“Quả cầu sắt lớn”?
+14:0155|A! Đại nhân nói “Trái Tim Kukulkan” phải không ạ! Khối thiên thạch ở đằng xa kia?
+14:0156|Ồ? Hóa ra cái đó là thiên thạch sao?
+14:0157|Trông cũng hơi giống khối đá khổng lồ Uluru ở Úc……
+14:0158|Ha ha, hỡi những vị khách tham quan từ phương xa, đó là lõi sao được đặc biệt đào lên từ Chicxulub, khách ngoài trời hàng thật giá thật đấy nhé?
+14:0159|Chú thích:
+14:0160|Hố thiên thạch Chicxulub (tiếng Maya nghĩa là “đuôi của ác quỷ”) nằm ở tây bắc bán đảo Yucatán, là một hố va chạm thiên thạch vùi dưới mặt đất, có đường kính khoảng 150~180 km. Đây cũng là một trong những địa hình va chạm lớn nhất trên bề mặt Trái Đất.
+14:0161|Ngày 5 tháng 3 năm 2010, một báo cáo nghiên cứu trên tạp chí “Science” xác nhận rằng vụ va chạm tiểu hành tinh tạo nên hố Chicxulub 65 triệu năm trước là nguyên nhân hàng đầu gây ra cuộc đại tuyệt chủng của khủng long.
+14:0162|Tái bút: Vụ nổ sinh ra khi thiên thạch này va chạm tương đương với việc kích nổ cùng lúc một triệu quả “Tsar Bomba”—— quả bom khinh khí mạnh nhất lịch sử loài người; vì vậy trên thực tế, tiểu hành tinh có đường kính hơn 10 km này đã hóa hơi hoàn toàn ngay khoảnh khắc va chạm.
+14:0163|A! Đại tư tế bệ hạ! Tiểu dân thất kính!
+14:0164|Được rồi được rồi, ngươi đứng lên đi.
+14:0165|Các vị khách từ phương xa—— các vì sao và chim trời đã báo trước việc các vị tới đây.
+14:0166|Ta là đại tư tế của “Liên bang Bán đảo”, Esther Zarathustra. Ta cho phép các vị gọi ta bằng cái tên “Esther”.
+14:0167|Các vị khách, hẳn các vị đã qua nhiều nguồn khác nhau mà biết được đôi điều cơ bản về Liên bang chúng ta.
+14:0168|Nhưng để cho trang trọng, ta vẫn muốn giới thiệu sơ lược với các vị về đất nước do một tay ta dựng nên này.
+14:0169|Chắc các vị đã nghe nói, lịch Đếm Dài trên bán đảo Yucatán sắp bước sang “baktun” thứ 13.
+14:0170|Nếu cho rằng bộ “lịch Đếm Dài” này được phát minh để kỷ niệm một ngày đặc biệt nào đó, thì điều này có nghĩa là xã hội văn minh của người Maya đã tồn tại trên mảnh đất này gần năm nghìn năm.
+14:0171|Thế nhưng, như các vị thấy, công cụ họ dùng vẫn hết sức nguyên thủy. Thậm chí đến gia súc để cày ruộng cũng không có.
+14:0172|Khi mới đặt chân đến đây, ta cũng như nhiều “người trôi dạt” khác, không hiểu nổi vì sao trên đời lại có thể tồn tại một nền văn minh dị dạng đến vậy.
+14:0173|Nhưng ta có thể nói rõ với các vị: đây không phải là vấn đề ở “con người”. Bán đảo Yucatán này, xét về địa lý, vốn đã là một nơi “khỉ ho cò gáy”.
+14:0174|Không có gia súc cày ruộng? Vì vốn chẳng có loài vật nào phù hợp để thuần hóa. Không biết luyện kim loại? Vì trên bán đảo vốn chẳng có mỏ nào ra hồn, mạch khoáng gần nhất cũng nằm tận sâu trong cao nguyên Mexico xa xôi.
+14:0175|Con người đời đời kiếp kiếp cần cù lao động trên mảnh đất này, vậy mà cuộc sống của họ hầu như chẳng khá hơn được bao nhiêu. Nếu không biết lịch pháp nơi đây lâu đời thế nào, có khi ta còn tưởng mình đã trôi dạt “về phía trước”, tới tận thời thượng cổ.
+14:0176|Các vị khách, ta vốn sống ở thời đại của Cyrus Đại đế, “Vua của các vị vua”—— theo lời những người trôi dạt khác thì đó là “thời thượng cổ” cách nay hai nghìn năm trăm năm.
+14:0177|……Hả?
+14:0178|Sao, cô ngạc nhiên lắm à, cô gái?
+14:0179|Đương nhiên rồi! Đã vậy thì s-sao cô lại nói tiếng Tây Ban Nha thành thạo thế được?
+14:0180|Về ngôn ngữ thì chẳng phải nên nhập gia tùy tục sao? Khi phần lớn người trôi dạt ở đây đều nói cùng một thứ tiếng, việc gì cô phải khăng khăng nói thứ tiếng quê nhà chẳng ai hiểu của mình?
+14:0181|Nh-nhưng người bản địa thật sự vốn dùng loại chữ tượng hình kia mà? Sao các cô không “nhập gia tùy tục”?
+14:0182|Ngôn ngữ đó thiếu từ vựng để mô tả kỹ thuật tiên tiến. Thay vì bắt những người trôi dạt vất vả phiên dịch, chi bằng ngược lại, dạy những người khác nói tiếng Tây Ban Nha cho tiện.
+14:0183|……H-hóa ra chỉ vì lý do như vậy?
+14:0184|Có gì lạ đâu? Thứ gì thiếu giá trị thì nên chủ động đào thải, đó là đạo lý ta đã học được từ cha từ năm mười tuổi.
+14:0185|“Zarathustra”……
+14:0186|Ừ, đó là tên của cha ta. Và “Liên bang” mà ta dốc hết tâm huyết dựng nên này cũng vận hành theo đúng lý tưởng của người.
+14:0187|……Thế này đi. Để giải đáp thêm thắc mắc của các vị, chúng ta có thể vào trong “Trái Tim Kukulkan” kia, ngồi xuống từ từ nói chuyện.
+14:0188|……Cái gì? Vào trong thiên thạch?
+14:0189|Cái này…… Sao lại xây một công trình xa hoa thế này ở bên trong thiên thạch chứ?
+14:0190|Ha ha, chẳng qua là tận dụng lại mấy đường hầm khai khoáng bỏ đi thôi.
+14:0191|Rất có cảm giác thần bí, vô cùng hợp để làm nơi ở của Esther đại nhân.
+14:0192|Cảm ơn. Có điều, nói đây là “nơi ở của đại tư tế” thì chi bằng nói là “phòng thí nghiệm của đại tư tế” thì đúng hơn.
+14:0193|Ồ? Đại tư tế bệ hạ hứng thú với những loại thí nghiệm nào vậy?
+14:0194|Trước khi nói rõ những chuyện đó…… Các vị khách, xin cho phép ta hỏi trước một câu mà sau này không thể nào né tránh.
+14:0195|Các vị đã từng nghe chuyện về cha ta chưa?
+14:0196|“Zarathustra”? Là nhà tiên tri Ba Tư mà người Hy Lạp gọi là “Zoroaster” phải không?
+14:0197|Đúng vậy, người cũng là một đại tư tế.
+14:0198|Và ta buộc phải đính chính với cô—— “Ba Tư” là cách gọi sai của người Hy Lạp dành cho chúng ta, tên đúng phải là “Iran”.
+14:0199|Nhưng dù sao đi nữa, cha của ngài đã sáng lập Bái Hỏa giáo, giúp các dân tộc Iran hình thành một hệ giá trị thống nhất. Nhờ đó mà ông có được không ít người sùng bái trong lịch sử về sau.
+14:0200|……Quả có những người trôi dạt đánh giá người như vậy. Dù trong đó chứa đủ thứ hiểu lầm.
+14:0201|——Các vị còn biết gì nữa không?
+14:0202|Lão chỉ biết bộ “Avesta” do ông ấy biên soạn rất giàu tính gợi mở về mặt văn chương huyền bí……
+14:0203|Nhưng tiếc quá, hai phần ba nội dung bộ sách ấy về sau đã bị Alexander Đại đế đốt mất.
+14:0204|Ha ha, đứng ở góc độ của cha ta thì chắc người chẳng thấy có gì đáng tiếc đâu.
+14:0205|……Cái gì?
+14:0206|Đơn giản thôi, vì cha ta lúc sinh thời chưa bao giờ biên soạn một cuốn kinh điển tôn giáo nào như vậy.
+14:0207|Huống hồ, xét theo phiên bản mà ta từng nghe—— cái gọi là “Hỏa giáo Zoroaster” cũng đã bị những kẻ đến sau sửa đổi đến mức chẳng còn nhận ra nổi từ lâu rồi.
+14:0208|……Đoạn lịch sử này hẳn là có liên quan tới “thí nghiệm” mà ban nãy ngài không muốn nói thẳng, phải không?
+14:0209|Dĩ nhiên, cô thuyền trưởng.
+14:0210|Và tất cả những điều này…… lại đều có trăm mối ràng buộc với vị “Xà Vương” trong truyền thuyết kia.
+14:0211|Nào, chúng ta ngồi xuống rồi từ từ nói.

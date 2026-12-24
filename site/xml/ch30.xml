@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#ffffff"/>
+    </scene>
+    <scene id="10" background="white.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="start"></bgm>
+	    <text>Sâu trong lòng đất, thiếu nữ đang mơ những giấc mơ vụn vặt.</text>
+	    <text>Trong khe hở giữa giấc mơ này và giấc mơ khác, những vần thơ vô thường rải rác giữa thung lũng u tịch.</text>
+	    <goto goto="20" change="#ffffff"/>
+    </scene>
+    <scene id="20" background="CG3-1.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text article="1">&lt;p class="article-text">The flower that smiles today&lt;/p> &lt;p class="article-text">(Đóa hoa hôm nay còn cười)&lt;/p> <br /> &lt;p class="article-text">Tomorrow dies;&lt;/p> &lt;p class="article-text">(Ngày mai đã tàn phai;)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">All that we wish to stay,&lt;/p> &lt;p class="article-text">(Bao điều ta muốn giữ hoài,)&lt;/p> <br /> &lt;p class="article-text">Tempts and then flies.&lt;/p> &lt;p class="article-text">(Mời gọi ta, rồi vụt bay.)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">What is this world's delight? Lightning that mocks the night,&lt;/p> &lt;p class="article-text">(Niềm vui trần thế là chi? Là tia chớp trêu ngươi đêm tối,)&lt;/p> <br /> &lt;p class="article-text">Brief even as bright.&lt;/p> &lt;p class="article-text">(Rạng ngời, mà cũng ngắn ngủi thay.)&lt;/p></text>
+	    <goto goto="30" change="#ffffff"/>
+    </scene>
+    <scene id="30" background="CG14-1.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text article="1">&lt;p class="article-text">Virtue, how frail it is!&lt;/p> &lt;p class="article-text">(Đức hạnh, ôi mong manh biết mấy!)&lt;/p> <br /> &lt;p class="article-text">Friendship how rare!&lt;/p> &lt;p class="article-text">(Tình bạn, hiếm hoi dường nào!)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Love, how it sells poor bliss&lt;/p> &lt;p class="article-text">(Tình yêu, nỡ bán chút hạnh phúc nghèo)&lt;/p> <br /> &lt;p class="article-text">For proud despair!&lt;/p> &lt;p class="article-text">(Đổi lấy nỗi tuyệt vọng kiêu sa!)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">But we, though soon they fall, Survive their joy and all&lt;/p> &lt;p class="article-text">(Nhưng ta vẫn sống, dẫu niềm vui chóng qua)&lt;/p> <br /> &lt;p class="article-text">Which ours we call.&lt;/p> &lt;p class="article-text">(Cùng tất thảy những gì từng gọi là “của ta”.)&lt;/p></text>
+	    <goto goto="40" change="#ffffff"/>
+    </scene>
+    <scene id="40" background="CG4-4-2.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text article="1">&lt;p class="article-text">Whilst skies are blue and bright,&lt;/p> &lt;p class="article-text">(Khi bầu trời còn xanh trong,)&lt;/p> <br /> &lt;p class="article-text">Whilst flowers are gay,&lt;/p> &lt;p class="article-text">(Khi ngàn hoa còn tươi thắm,)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Whilst eyes that change ere night&lt;/p> &lt;p class="article-text">(Khi đêm chưa về, ánh mắt chưa đổi thay)&lt;/p> <br /> &lt;p class="article-text">Make glad the day,&lt;/p> &lt;p class="article-text">(Còn lưu lại giữa niềm vui của ban ngày)&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Whilst yet the calm hours creep, Dream thou – and from thy sleep&lt;/p> &lt;p class="article-text">(Khi giờ khắc êm đềm còn lững lờ trôi, hãy mơ đi —— hãy ngủ cho say)&lt;/p> <br /> &lt;p class="article-text">Then wake to weep.&lt;/p> &lt;p class="article-text">(Để rồi tỉnh giấc hẵng khóc than.)&lt;/p></text>
+	    <goto goto="50" change="#000000"/>
+    </scene>
+    <scene id="50" background="black.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="continue"></bgm>
+	    <text>Giấc mơ dần tan biến như bọt nước lúc bình minh.</text>
+	    <text>Thiếu nữ cảm thấy một luồng khí mát lành nào đó đang tràn vào phổi mình.</text>
+	    <text>Mí mắt nặng trĩu lạ thường. Ngón tay và ngón chân dường như cũng chưa tỉnh.</text>
+	    <text>Cô cố xua cơn buồn ngủ trong đầu, cứ thế vật lộn với cơ thể không chịu nghe lời suốt ba phút —— hoặc nửa tiếng.</text>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="CG30-1.jpg">
+	    <bgm src="theme.mp3" status="start"></bgm>
+<show chara="eyeOpening" position="center" opacity="1.0"/>
+	    <speak chara="_Rita">A……</speak>
+	    <speak chara="_Rita">Xin ngài khoan cử động đã, Bianka đại nhân.</speak>
+<hide position="center"></hide>
+	    <speak chara="_Rita">Ngài đã hôn mê khoảng 3 giờ 45 phút —— và đây là mũi tiêm cuối cùng của đợt điều trị.</speak>
+	    <speak chara="_Rita">Vì vậy, trước khi tiêm xong, xin ngài cứ tiếp tục nằm yên.</speak>
+	    <speak chara="_Bianka">Ưm…… Là loại thuốc mà Giáo chủ bảo chị mang theo trước khi lên đường, đúng không……</speak>
+	    <speak chara="_Bianka">Tôi nhớ nguyên lý của nó là…… dùng thánh huyết pha loãng tới nồng độ cực thấp ——</speak>
+	    <speak chara="_Rita">……Suỵt. Bây giờ tôi sẽ tiêm tĩnh mạch cho ngài, ngài cần giữ yên lặng và thả lỏng hết mức có thể.</speak>
+	    <speak chara="_Bianka">A…… Xin lỗi.</speak>
+	    <speak chara="_Bianka">Vậy…… tôi chỉ hỏi đúng một câu thôi……</speak>
+	    <speak chara="_Bianka">Hành động cắt rời bong bóng thế giới…… có thành công không?</speak>
+	    <speak chara="_Rita">……Việc cắt rời bong bóng thế giới có thể nói là vô cùng thành công. Chỉ có điều ——</speak>
+	    <speak chara="_Rita">—— có lẽ vẫn còn vài vấn đề sót lại cần chúng ta giải quyết. Vì vậy, trước mắt xin ngài hãy phối hợp điều trị.</speak>
+	    <speak chara="_Rita">Không sao đâu. Sắp xong rồi.</speak>
+	    <goto goto="70" clockwise="1"/>
+    </scene>
+    <scene id="70" background="fortHospital.jpg">
+	    <bgm src="x_3_6_Talkbgm3.mp3" status="start"></bgm>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">……Thuốc này lợi hại thật đấy. Tôi thấy mình còn khỏe hơn cả trước lúc gục xuống.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Vậy sao rồi? Tình hình bây giờ thế nào? Còn nữa…… chúng ta đang ở đâu đây?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Đây là phòng y tế trực thuộc “Trung tâm chỉ huy pháo đài”, sâu dưới lòng đất. Hiện chúng ta đang ở nơi gần “Mỏ Neo” nhất.</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">“Chiến dịch Pachacuti” cắt rời bong bóng thế giới mà ngài tham gia đã kết thúc. Theo thống kê sơ bộ từ phía nghị trưởng, có 378 người tử trận hoặc mất tích……</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……Trong đó có đại phó tàu “Caledonia”, cô “Jeanne-François Champollion”.</speak>
+	    <show chara="ritaVestHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">—— Cái gì?</speak>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Cô ấy…… Sao lại……</speak>
+	    <show chara="biankaDressSorrowClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">“Champollion” là tên giả của cô ấy. Theo lời tiến sĩ Schrödinger, “nhà khảo cổ học” này thật ra là một “Tinh Ngữ Giả” được hình thành thêm từ những mảnh thông tin của “Napoleon” ở trạng thái tụ hợp.</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Nói nôm na, cô ấy là một Napoleon khác tồn tại thêm trên thế giới này —— mà thật ra, xét về tính cách, cô ấy còn giống với vị Napoleon chúng ta học trong sách lịch sử hơn.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Sau khi bong bóng thế giới bị cắt rời, đám quái thú Honkai còn sót trên các mảnh vỡ châu Âu đã dựa vào ý chí của Napoleon mà tạo thành một thể tụ hợp, đánh chiếm đường thông Mỏ Neo quan trọng nhất trên hòn đảo đó, cắt đứt đường đi lại của chúng ta.</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Để hơn ba nghìn người trên đảo không bị tiêu diệt toàn bộ, “Champollion” đã chọn chết chung với “Napoleon” —— cô ấy dùng Mỏ Neo biến chính mình thành vũ khí đặc công, triệt tiêu thành phần “Napoleon” trong thể tụ hợp quái thú Honkai.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Cô ấy lấy sự hy sinh của mình để cứu hơn hai nghìn người còn lại, cứu tướng quân Dracula, tướng quân Sanada Yukimura và cô Caravaggio đang bị trọng thương……</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……Và cũng nhờ vậy, tôi không phải khởi động Genius để cưỡng ép đưa ngài về thế giới ban đầu.</speak>
+	    <show chara="ritaVestHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Có điều, tuy thể tụ hợp quái thú Honkai không còn nữa, năng lượng Honkai mà nó tích tụ vẫn chưa biến mất hoàn toàn.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Cách nơi nó bị triệt tiêu không xa, tiến sĩ Schrödinger đã phát hiện một số tinh thể khổng lồ mới xuất hiện.</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Vì thế, đích thân tiến sĩ, tiền bối Shigure Kira và cô Roland hiện vẫn đang ở lại hòn đảo đó để giám sát.</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">……Đó cũng chính là “vấn đề sót lại” mà tôi vừa nhắc, thứ có lẽ phải nhờ đến chúng ta mới giải quyết được.</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Chị định làm thế nào?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Dùng đòn tấn công bằng năng lượng Honkai để kiểm tra độ ổn định của loại tinh thể này.</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Nếu chúng đủ ổn định thì dù chôn sâu dưới lòng đất hay phóng lên vũ trụ đều là lựa chọn không tồi.</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Nhưng lỡ như loại tinh thể này khá mong manh, dễ rò rỉ thì sao?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Vậy thì chúng ta cho nổ hết.</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Cái…… cái đó phải làm thế nào?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="eyeSwordNormal" position="right"/>
+	    <speak chara="_eyeDurandalQNoName">Hì hì…… Đương nhiên là nhờ tôi rồi.</speak>
+	    <show chara="eyeSwordNormal" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Cậu là…… Dudu à?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="eyeSwordSmile" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">Đúng thế, đương nhiên là tôi rồi!</speak>
+	    <speak chara="_eyeDurandalQDurandal">Chủng tộc máy móc duy nhất trên tàu “Caledonia”, Matteo Maria Boiardo Ludovico Ariosto Đệ Thập Nhị!</speak>
+	    <speak chara="_eyeDurandalQDurandal">À, tên đó tôi bịa bừa ra đấy, đừng để ý.</speak>
+	    <show chara="eyeSwordNormal" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">Tóm lại, đây là hình dạng búp bê mà tôi dùng được sau khi khôi phục đầy đủ chức năng. Trông oai hơn hồi trước nhiều đúng không?</speak>
+	    <show chara="eyeSwordNormal" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Chắc, chắc vậy.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="eyeSwordNormal" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">Tôi tỉnh lại sớm hơn chủ nhân 35 phút 28 giây, nên đã cài sẵn giúp mọi người chương trình thanh tẩy đám tinh thể đó rồi.</speak>
+	    <show chara="eyeSwordSmile" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">Việc gấp không nên chậm trễ, ta lên đường luôn nhé?</speak>
+	    <goto goto="80" clockwise="1"/>
+    </scene>
+    <scene id="80" background="commandCenterHuaca.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Ồ. Cô khỏe lại rồi à?</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Thuyền trưởng! Ông! Mọi người đều không sao chứ?</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="cervantesSmileClose" position="left"/>
+	    <speak chara="_Miguel">Ừ, chúng ta đều được bảo vệ rất tốt…… Nhờ ơn những anh hùng đã đổ máu hy sinh.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">……Vậy giờ các cô định mang “thánh kiếm” quay lại chiến trường sao?</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Ừ. Dudu bảo nó có thể xử lý phần năng lượng Honkai còn sót lại.</speak>
+	    <show chara="biankaDressSmileClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Cố lên. Đúng là việc đó chỉ có các cô mới làm tốt nhất được.</speak>
+	    <show chara="cervantesNormalClose" position="left"/>
+	    <speak chara="_Miguel">……</speak>
+	    <show chara="cervantesSmileClose" position="left"/>
+	    <speak chara="_Miguel">Ta nghe nói trong triết học phương Đông có quan niệm rằng mỗi người đều mang theo “số mệnh” khi sinh ra trên đời.</speak>
+	    <show chara="cervantesNormalClose" position="left"/>
+	    <speak chara="_Miguel">Có điều, khác với thứ “số mệnh” trên miệng các nhà tiên tri, thứ “số mệnh” ai cũng có này phần lớn đều bị vùi lấp giữa cuộc đời vụn vặt.</speak>
+	    <show chara="cervantesGazeClose" position="left"/>
+	    <speak chara="_Miguel">Chỉ người có trí tuệ và lòng dũng cảm thật sự mới nhận ra được “số mệnh” của mình trong cuộc đời chỉ có một lần ——</speak>
+	    <show chara="cervantesSmileClose" position="left"/>
+	    <speak chara="_Miguel">—— và dùng nó để tạo nên những thứ mà người ngoài cuộc gọi là “kỳ tích”, là “bất khả thi”.</speak>
+	    <show chara="cervantesSeriousClose" position="left"/>
+	    <speak chara="_Miguel">Có lẽ đôi khi “kỳ tích” khiến người ta phải trả giá đắt;</speak>
+	    <show chara="cervantesSeriousClose" position="left"/>
+	    <speak chara="_Miguel">có lẽ đôi khi cách “số mệnh” thành hiện thực khiến ta phải xót xa tiếc nuối ——</speak>
+	    <show chara="cervantesGazeClose" position="left"/>
+	    <speak chara="_Miguel">nhưng chúng đều là lịch sử được thế giới này lựa chọn, là “vận mệnh” mà giữa vô vàn khả năng, nhờ bao cơ duyên trùng hợp, cuối cùng đã đến bên chúng ta.</speak>
+	    <show chara="cervantesNormalClose" position="left"/>
+	    <speak chara="_Miguel">Các cháu à, điều ta thật sự muốn nói là……</speak>
+	    <show chara="cervantesSmileClose" position="left"/>
+	    <speak chara="_Miguel">Dù trong nền triết học nào, “thay đổi vận mệnh” vẫn luôn quan trọng hơn, có ý nghĩa hơn nhiều so với “cầu xin vận mệnh” hay “nguyền rủa vận mệnh”.</speak>
+	    <show chara="cervantesNormalClose" position="left"/>
+	    <speak chara="_Miguel">Thời gian không thể quay ngược. Thế giới không thể khởi động lại. Thay vì kể lể lý do để đau buồn, chi bằng đếm xem mình còn làm được những gì.</speak>
+	    <show chara="cervantesGazeClose" position="left"/>
+	    <speak chara="_Miguel">Các cháu, hành trình của các cháu chỉ mới bắt đầu…… Có lẽ còn vô số thế giới, vô số hiểm trở đang chờ các cháu ở phía trước.</speak>
+	    <show chara="cervantesSmileClose" position="left"/>
+	    <speak chara="_Miguel">Vì vậy, cố lên nhé. Cách tưởng nhớ người đã khuất tốt nhất chính là tiếp tục tiến bước trên con đường họ đã mở ra.</speak>
+	    <show chara="cervantesSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">……Vâng!</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Vô cùng cảm ơn ngài, ngài Cervantes.</speak>
+	    <goto goto="90" clockwise="1"/>
+    </scene>
+    <scene id="90" background="fortTunnel.jpg">
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <show chara="biankaDressSighClose" position="center"/>
+	    <speak chara="_Bianka">Tuy trước đây đã đến một lần rồi…… nhưng cái pháo đài trung tâm bảo vệ “Mỏ Neo” này đúng là to thật đấy.</speak>
+<hide position="center"></hide>
+	    <show chara="rolandLNEmbarrassClose" position="left"/>
+	    <speak chara="_RolandNoName">A, tốt quá, kịp rồi!</speak>
+	    <show chara="rolandLNEmbarrassClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Roland? Cô từ chỗ tinh thể Honkai về đấy à?</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Ngài Roland, lẽ nào —— đã xảy ra chuyện gì ngoài ý muốn sao?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNEmbarrassClose" position="left"/>
+	    <speak chara="_Roland">À, không…… Cũng chưa đến mức gọi là “ngoài ý muốn” đâu.</speak>
+	    <show chara="rolandLNSmileClose" position="left"/>
+	    <speak chara="_Roland">Là do tiến sĩ Schrödinger đo được năng lượng Honkai trong tinh thể dao động bất thường, nên cử tôi về tìm nghị trưởng bàn cách đối phó.</speak>
+	    <show chara="rolandLNEmbarrassClose" position="left"/>
+	    <speak chara="_Roland">Sau chiến dịch cắt rời, bản thân thế giới vẫn chưa ổn định, liên lạc trên đảo cũng chưa khôi phục —— nên tôi đành phải chạy bộ truyền tin thế này thôi.</speak>
+	    <show chara="rolandLNNormalClose" position="left"/>
+	    <speak chara="_Roland">……A. Giờ hai cô định sang chi viện bên Biển Bắc sao?</speak>
+	    <show chara="rolandLNNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Đương nhiên. Chúng tôi vốn định thế mà.</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNSmileClose" position="left"/>
+	    <speak chara="_Roland">Vậy thì tốt quá. Nếu có cô Bianka ở đó thì cô Shigure Kira cũng……</speak>
+	    <show chara="rolandLNShockClose" position="left"/>
+	    <speak chara="_Roland">À, không, không có gì. Chắc là tôi lo xa thôi.</speak>
+	    <show chara="rolandLNShockClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNSeriousClose" position="left"/>
+	    <speak chara="_Roland">Lúc điều tra tinh thể, cô ấy vô ý bị “bỏng”. Cánh tay và mắt hình như đều có dấu hiệu bị năng lượng Honkai xâm thực.</speak>
+	    <show chara="rolandLNEmbarrassClose" position="left"/>
+	    <speak chara="_Roland">Tuy bản thân cô ấy bảo là không sao……</speak>
+	    <show chara="rolandLNEmbarrassClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Chậc. Mong là đừng có rắc rối gì đấy.</speak>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Roland, phiền cô báo lại tình hình cụ thể cho nghị trưởng và mọi người nhé. Tôi với Rita sẽ sang thẳng chỗ Shigure Kira ngay!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNShockClose" position="left"/>
+	    <speak chara="_Roland">Tình hình có thể sẽ rất nghiêm trọng sao?</speak>
+	    <show chara="rolandLNSeriousClose" position="left"/>
+	    <speak chara="_Roland">……Vậy sau khi báo cáo với nghị trưởng, tôi sẽ cố gọi hết những người giúp được việc sang bên đó. Như thế được không?</speak>
+	    <show chara="rolandLNSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Được, nhờ cô cả đấy!</speak>
+	    <goto goto="100" clockwise="1"/>
+    </scene>
+    <scene id="100" background="fireGroundNorth.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="start"></bgm>
+	    <text>Phương Đông có một cụm từ để tả hạn hán, gọi là “đất đỏ ngàn dặm”.</text>
+	    <text>Còn giờ đây, vì chiến dịch cắt rời bong bóng thế giới và trận hỗn chiến sau đó, hòn đảo nhỏ giữa Biển Bắc này đã hóa thành luyện ngục ——</text>
+	    <text>—— Dung nham chưa kịp đông lại trông hệt như cái nghĩa đen mà người ta vẫn hay hiểu lầm từ thành ngữ ấy.</text>
+	    <show chara="ShigureKiraVNShockClose" position="center"/>
+	    <speak chara="_ShigureKiraNoName">……</speak>
+	    <speak chara="_Rita">Kia, kia là ——</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="swordTrail.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">Cố lên! Shigure Kira! Đừng để Honkai xâm thực ý chí của chị!</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="CG30-2.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_ShigureKira">Bình tĩnh! Bianka!</speak>
+	    <speak chara="_ShigureKira">Cô nhầm mục tiêu rồi! Tôi đâu có bị Honkai xâm thực!</speak>
+	    <speak chara="_Bianka">Tiền bối Kira!</speak>
+	    <speak chara="_Bianka">Cơ thể chị bị xâm thực nặng lắm rồi! Chẳng lẽ chị không tự thấy sao?!</speak>
+	    <speak chara="_ShigureKira">Tôi bị xâm thực chỗ nào? Trên người tôi làm gì có ——</speak>
+	    <goto goto="130" change="0"/>
+    </scene>
+    <scene id="130" background="CG30-2B.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>	    
+	    <speak chara="_ShigureKira">(……Chậc. Ra là vậy à.)</speak>
+	    <speak chara="_ShigureKira">(Tuy chỉ tổ mất thêm thời gian…… nhưng đành chịu, cái gì cần giải thích thì vẫn phải giải thích thôi.)</speak>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="CG30-2.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_ShigureKira">Nghe cho kỹ đây, cô hậu bối cứ tự cho là mình đúng!</speak>
+	    <speak chara="_ShigureKira">Những dấu ấn khắp người tôi không phải do Honkai mà ra!</speak>
+	    <speak chara="_ShigureKira">Đó là một sinh vật ngoài hành tinh đang sống sờ sờ, tôi lấy một nửa tên của chiến hữu mình để gọi nó ——</speak>
+	    <speak chara="_ShigureKira">—— “Niggurath”!</speak>
+	    <goto goto="150" change="0"/>
+    </scene>
+    <scene id="150" background="fireBoomNorth.jpg">
+	    <bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_Bianka">……？！</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">“Niggurath”…… Cái tên này lấy từ “Shub-Niggurath”, người cùng thuộc tiểu đội Sói Tuyết với ngài sao?</speak>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">—— Nữ Valkyrie trong truyền thuyết từng nhiều lần “sống lại” ấy?</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNNormalClose" position="left"/>
+	    <speak chara="_ShigureKira">……Đúng vậy.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Đứa nhỏ này có thể dùng tế bào của mình để sửa chữa, thay thế các cơ quan và mô bị tổn thương của vật chủ —— đó chính là bí mật giúp “Shub-Niggurath” nhiều lần sống lại.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Chị nói gì cơ?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNNormalClose" position="left"/>
+	    <speak chara="_ShigureKira">Khoan hãy ngạc nhiên…… Nghe tôi nói hết đã.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Tuy Niggurath có thể tăng cường sinh lực cho những người tương thích nhất định, nhưng muốn sống thì chính nó cũng phải dựa vào vật chủ.</speak>
+	    <show chara="ShigureKiraVNThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">Trên chiến trường của đợt Honkai thứ hai, sau khi cơ thể “Shub-Niggurath” hoàn toàn sụp đổ…… nó đã chọn tôi.</speak>
+	    <show chara="ShigureKiraVNSadClose" position="left"/>
+	    <speak chara="_ShigureKira">Lúc đó tôi đã bất tỉnh, nên chính tôi cũng không rõ rốt cuộc đã xảy ra chuyện gì.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Chỉ biết khi tỉnh lại, tôi đã ở một thế giới khác.</speak>
+	    <speak chara="_ShigureKira">Còn “ý thức”…… hay đúng hơn là “cảm xúc” của Niggurath…… thì bắt đầu cộng hưởng trong đầu tôi.</speak>
+	    <show chara="ShigureKiraVNSadClose" position="left"/>
+	    <speak chara="_ShigureKira">Cảm giác đó rất khó tả, vì Niggurath không phải sinh vật có tư duy phức tạp. Nó chỉ phóng chiếu đủ loại bản năng của mình vào ý thức con người mà thôi.</speak>
+	    <show chara="ShigureKiraVNThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">Tôi chỉ có thể nói…… tôi biết nó đưa tôi đến thế giới này là để tránh nguy hiểm, tôi biết mức độ kết hợp giữa nó và cơ thể tôi tốt đến bất ngờ.</speak>
+	    <show chara="ShigureKiraVNNormalClose" position="left"/>
+	    <speak chara="_ShigureKira">Người ở thế giới này tưởng tôi là “Tinh Ngữ Giả” được “Mỏ Neo” sao chép ra, thế là tôi cũng thuận nước đẩy thuyền, nhận luôn thân phận mới đó.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Dù sao thì…… sau khi trải qua một cuộc chiến tàn khốc đến thế……</speak>
+	    <show chara="ShigureKiraVNThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">……nói thật, chính tôi cũng không còn muốn quay về thế giới cũ cho lắm.</speak>
+	    <show chara="ShigureKiraVNThinkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Vậy là…… từ lúc đó, chị vẫn luôn……</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <speak chara="_ShigureKira">……Hỏng rồi, giờ không phải lúc ôn lại mấy chuyện này.</speak>
+	    <show chara="ShigureKiraVNSeriousClose" position="left"/>
+	    <speak chara="_ShigureKira">Nãy giờ tôi giải thích nhiều như vậy chỉ để nói rõ là tôi không hề bị năng lượng Honkai xâm thực ——</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Chẳng qua có một luồng sóng xung kích bất ngờ khiến tôi ngất đi, làm Niggurath trong người tôi sinh ra phản ứng căng thẳng thôi.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Sóng xung kích bất ngờ?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNSadClose" position="left"/>
+	    <speak chara="_ShigureKira">Ừ. Nói ra thì mất mặt, tôi còn chưa hề lại gần đám tinh thể đó, thậm chí chưa biết có chuyện gì thì đã ngất lịm đi……</speak>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <speak chara="_ShigureKira">……Đến lúc tỉnh lại thì thấy mình đang trôi nổi giữa dung nham, được Niggurath bảo vệ.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Cô Roland và tiến sĩ Schrödinger cũng chẳng thấy đâu. Tôi còn lo không biết có phải họ đã ——</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">—— Không ổn!</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Sao thế, Rita?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Bianka đại nhân, ngài quên rồi sao, chúng ta vừa mới gặp ngài Roland mà……</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">A!</speak>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">Sao lại thế được? Roland nói là ——</speak>
+	    <goto goto="160" change="0"/>
+    </scene>
+    <scene id="160" background="fortTunnel.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+<show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <show chara="rolandLNSeriousClose" position="back"/>
+	    <speak chara="_Roland">Lúc điều tra tinh thể, cô ấy vô ý bị bỏng. Cánh tay và mắt hình như đều có dấu hiệu bị năng lượng Honkai xâm thực.</speak>
+	    <show chara="rolandLNEmbarrassClose" position="back"/>
+	    <speak chara="_Roland">Tuy bản thân cô ấy bảo là không sao……</speak>
+	    <goto goto="170" change="0"/>
+    </scene>
+    <scene id="170" background="fireGroundNorth.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="start"></bgm>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……E rằng người không may bị Honkai xâm thực ý chí lại chính là Roland.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Tiến sĩ! Cô không sao chứ?</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">Tôi không sao.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Cơ thể này tuy dễ mất tính unita khi bị năng lượng va đập, nhưng cũng không dễ gì bị tổn thương đến mức không thể đảo ngược.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……Chỉ là cần chút thời gian để ngưng tụ lại thành hình người thôi.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Tôi đã nghe hết cuộc nói chuyện vừa rồi. Để tôi bổ sung một lời chứng nhé ——</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Luồng sóng xung kích tấn công tôi và Shigure Kira chính là do Roland phóng ra.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Cô ta áp sát ngay người tôi, nổ tôi tan thành từng mảnh.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Không, không thể nào……</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Roland chẳng có lý do gì để làm những chuyện đó…… trừ khi ——</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="right"/>
+	    <speak chara="_Schrodinger">—— Trừ khi cô ấy đã bị Honkai xâm thực.</speak>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Trong lúc ngưng tụ cơ thể, tôi đã lục soát cả hòn đảo. Không đâu còn những tinh thể Honkai mà chúng tôi giám sát trước đó.</speak>
+	    <show chara="schroNoSwordTalkClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Vậy…… chẳng lẽ……</speak>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Roland…… cô ấy……</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="eyeSwordShock" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">……Trời đất ơi.</speak>
+	    <show chara="eyeSwordShock" position="right"/>
+	    <speak chara="_eyeDurandalQDurandal">Thế mà tụi mình cứ vô tư để cô ta vào pháo đài!</speak>
+	    <goto goto="180" clockwise="1"/>
+    </scene>
+    <scene id="180" background="fortTunnelRed.jpg">
+	    <bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+	    <text>Vài phút trước.</text>
+	    <text>“Cô gái” thong thả bước đi trong dãy hành lang vắng lặng của pháo đài.</text>
+	    <text>Mục tiêu của cô rất rõ ràng, trong lòng không một chút hoang mang.</text>
+	    <text>Cô biết, giữa bong bóng thế giới lỗ chỗ vết thương này, mình là một tồn tại cao quý có một không hai.</text>
+	    <text>Phải, cô khởi nguồn từ loài người ——</text>
+	    <text>nhưng cũng như con người không coi khỉ là đồng loại, cô chẳng thấy “vượn trần trụi” với “sâu kiến” khác nhau được bao nhiêu.</text>
+	    <text>Với cô, ngay cả vị Napoleon kia cũng chỉ là một ông bố già cổ hủ và cố chấp.</text>
+	    <text>……Thân này là kết tinh do hàng vạn ý chí cùng nhau tiến hóa mà thành.</text>
+	    <text>Thoát khỏi “bộ não chủ” trói buộc tự do, thoát khỏi hình hài quái thú xấu xí ——</text>
+	    <text>—— Con của Thần, thông qua một “Tinh Ngữ Giả” khiếm khuyết bẩm sinh, cuối cùng đã giáng xuống nhân gian.</text>
+	    <text>……Phải, hiện giờ cô vẫn cho rằng mình chỉ là “Con của Thần”.</text>
+	    <text>Cô chưa đủ mạnh, nên buộc phải dùng một chút mánh khóe.</text>
+	    <text>Đến khi chắc chắn mình sẽ thành công, những lớp ngụy trang này cũng chẳng còn cần thiết nữa.</text>
+	    <text>……Ý chí của “Roland” vẫn còn sống trong cơ thể cô. Nhưng đó chỉ là một tế bào thần kinh nhỏ nhoi trong toàn bộ ý thức của cô, một tấm da vẽ không đại diện cho linh hồn.</text>
+	    <text>Người thức khuya chẳng bận tâm mắt mình khô rát, người chạy đường dài chẳng bận tâm cơ bắp nhức mỏi ——</text>
+	    <text>Bọ ngựa có vung đôi càng thế nào thì hướng lăn của bánh xe cũng chẳng thay đổi mảy may.</text>
+	    <text>……Con của Thần tận hưởng sự giãy giụa nhỏ nhoi ấy trong cơ thể mình, thong thả bước đi trong dãy hành lang vắng lặng của pháo đài.</text>
+	    <goto goto="190" change="#000000"/>
+    </scene>
+    <scene id="190" background="fortControlRoom.jpg">
+	    <bgm src="x_ruin.mp3" status="start"></bgm>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Ủa? Roland?</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Có chuyện gì rồi sao?</speak>
+	    <show chara="thorSighClose" position="left" opacity="0.8"/>
+	    <show chara="rolandLNEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">Không, mọi thứ vẫn bình thường, thưa nghị trưởng.</speak>
+	    <show chara="rolandLNSmileClose" position="right"/>
+	    <speak chara="_Roland">Chỉ là bên đó đã có hai Valkyrie đến tăng viện, nên tiến sĩ Schrödinger cho tôi về nghỉ thay ca thôi.</speak>
+	    <show chara="rolandLNSmileClose" position="right" opacity="0.8"/>
+	    <show chara="thorNormalClose" position="left"/>
+	    <speak chara="_Thoreau">Ừm, vậy cũng tốt. Dù sao cô cũng là một “Tinh Ngữ Giả” không hoàn chỉnh, sức kháng Honkai đúng là không bằng mấy người họ.</speak>
+	    <show chara="thorSighClose" position="left"/>
+	    <speak chara="_Thoreau">Haiz…… Chúng ta tự làm mọi thứ rối tung lên, rốt cuộc lại cần người khác đến dọn dẹp hậu quả.</speak>
+	    <show chara="thorSighClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="right"/>
+	    <speak chara="_Darwin">Chuyện này…… dù sao cũng có nhiều việc xảy ra mà không ai lường trước được……</speak>
+	    <show chara="DarwinEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNNormalClose" position="left"/>
+	    <speak chara="_Roland">Nhưng tôi thấy hai vị hoàn toàn có thể vui lên một chút mà, nghị trưởng, tư lệnh.</speak>
+	    <show chara="rolandLNNormalClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinSeriousClose" position="right"/>
+	    <speak chara="_Darwin">……？</speak>
+	    <show chara="DarwinSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="rolandLNSmileClose" position="left"/>
+	    <speak chara="_RolandNina">Chúng ta đâu có cho rằng đó là một kết quả tồi tệ.</speak>
+	    <show chara="rolandLNLaughClose" position="left"/>
+	    <speak chara="_RolandNina">Bởi vì —— sinh mệnh tuyệt diệu nhất trên thế giới này, thật ra đã ra đời ngay trước mặt hai người rồi đấy?</speak>
+	    <goto goto="200" change="0"/>
+    </scene>
+    <scene id="200" background="CG30-3.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+ 			<sound src="01_19_claw.mp3"/>
+ 			<cg src="01_19_bloodWhite.jpg" bg="CG30-3.jpg" fadeIn="0" fadeOut="1"></cg> 
+ 			<bgm src="x_Night.mp3" status="start"></bgm>
+	    <speak chara="_Darwin">Khục…… ư……</speak>
+	    <speak chara="_RolandNina">A. Cảm giác bị người ta bóp cổ chắc là đau đớn lắm nhỉ.</speak>
+	    <speak chara="_RolandNina">Nhưng xin lỗi nhé? Vì có lẽ cô là người hiểu được chúng ta nhất trên thế giới này……</speak>
+	    <speak chara="_RolandNina">……nên chúng ta không muốn để cô chết một cách mù mờ như nghị trưởng đâu.</speak>
+	    <speak chara="_Darwin">Khặc……</speak>
+	    <speak chara="_RolandNina">Hơ hơ hơ hơ. Đúng rồi, cho chúng ta xem thêm nhiều vẻ mặt đau đớn, bất lực, tuyệt vọng, sững sờ mà lại phẫn nộ nữa đi.</speak>
+	    <speak chara="_RolandNina">Không thì chúng ta cũng chẳng biết nên bắt đầu kể từ đâu đấy?</speak>
+	    <speak chara="_RolandNina">Tự giới thiệu chăng?</speak>
+	    <speak chara="_RolandNina">Đúng đúng đúng, phép lịch sự khi gặp nhau lần đầu, đương nhiên phải bắt đầu bằng màn tự giới thiệu.</speak>
+	    <speak chara="_RolandNina">Ừm…… Nhưng thế thì chúng ta phải tự đặt cho mình một cái tên mới được nhỉ?</speak>
+	    <speak chara="_RolandNina">Vậy…… chị tư lệnh thấy…… có cái tên nào hợp với “Con của Thần” để đặt cho chúng ta không?</speak>
+	    <goto goto="210" clockwise="1"/>
+    </scene>
+    <scene id="210" background="fireBoomNorth.jpg">
+	    <bgm src="noise.mp3" status="start"></bgm>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_ShigureKira">Đừng ngẩn ra đó nữa, Valkyrie!</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">Mau về tổng bộ! Tôi sợ là sắp không kịp nữa rồi!</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="left" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">！</speak>
+	    <show chara="schroNoSwordSeriousClose" position="right"/>
+	    <speak chara="_Schrodinger">Shigure Kira! Cẩn thận dưới chân!</speak>
+	    <show chara="schroNoSwordSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_ShigureKira">？！</speak>
+	    <goto goto="220" change="0"/>
+    </scene>
+    <scene id="220" background="lavaBreak.jpg">
+	    <bgm src="x_REV.mp3" status="start"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_ShigureKira">Đây…… đây là……</speak>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">……Động đất? Hay núi lửa phun trào?</speak>
+	    <goto goto="230" change="0"/>
+    </scene>
+    <scene id="230" background="fireGroundNorth.jpg">
+	    <bgm src="x_REV.mp3" status="continue"></bgm>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……Hỏng rồi, mọi chuyện hình như càng lúc càng mất kiểm soát.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Cô có biết rốt cuộc đã xảy ra chuyện gì không, tiến sĩ Schrödinger?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Không biết. Nhưng dù bắt nguồn từ đâu……</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">……thì ngay lúc này, dường như có một thứ sức mạnh đang xâm thực chính “Mỏ Neo”.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Với bong bóng thế giới này —— có lẽ đây chính là “ngày tận thế”.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="right"/>
+	    <speak chara="_ShigureKira">Ý cô là…… bong bóng thế giới này sắp biến thành biển lửa? Giống như nơi đây sao?</speak>
+	    <show chara="ShigureKiraVNShockClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Chưa chắc. Hay nói đúng hơn, phần lớn các khu vực sẽ không thảm đến thế.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Nhưng dù thế nào, nếu hệ thống “Mỏ Neo” đặc biệt này sụp đổ…… bong bóng thế giới sẽ rất dễ cuộn vào trong thành các mảnh vỡ không-thời gian, rồi cuối cùng phân rã, biến mất.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Dưới đáy Biển Lượng Tử có rất nhiều tàn tích thế giới như vậy.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Ví dụ như…… có những người phải sống như tù nhân trong một mảnh vỡ của tòa cao ốc, lặp đi lặp lại mãi không thôi quãng thời gian của cùng một ngày.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNSadClose" position="right"/>
+	    <speak chara="_ShigureKira">Chuyện này……</speak>
+	    <show chara="ShigureKiraVNSadClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Này! Tôi bảo hai người, giờ đâu phải lúc chia sẻ mấy kiến thức đó? Vừa nãy còn bảo tôi đừng ngẩn ra cơ mà!</speak>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Tiến sĩ, cô đã nói thứ xâm thực “Mỏ Neo” là một luồng “sức mạnh”, vậy chúng ta chặn nó lại là được chứ gì?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="right"/>
+	    <speak chara="_Schrodinger">……Trên lý thuyết là vậy. Nhưng đường thông “Mỏ Neo” giờ đã chao đảo bất định, chúng ta thậm chí khó mà về đúng chỗ để giải quyết vấn đề.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Chẳng phải lúc trước tôi cứ thế nhảy thẳng từ đây xuống sao?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Đó là khi Mỏ Neo còn rất ổn định!</speak>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Giờ năng lượng dao động dữ dội thế này, cô định điều chỉnh linh hoạt giữa không trung kiểu gì để khỏi bị các khe nứt không-thời gian xé cho tan xác?</speak>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Cho dù ——</speak>
+	    <show chara="schroNoSwordTalkClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="left"/>
+	    <speak chara="_Rita">Mọi người! Nhìn kìa! Hình như có thứ gì đang bay tới!</speak>
+	    <goto goto="240" change="0"/>
+    </scene>
+    <scene id="240" background="lavaBreak.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_bertrandYNoName">Gràoooooooo ——</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrandY">Các Valkyrie, các lữ khách! Mọi người gặp nguy hiểm gì sao? Có cần cứu viện đặc biệt không?</speak>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrandY">Chuẩn tướng Bertrand hóa thân thành rồng, xin có mặt trình diện! Ta thấy mỗi ngày mình lại trẻ ra hai mươi tuổi!</speak>
+	    <show chara="BertrandSmile" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="center"/>
+	    <speak chara="_Bianka">Tướng quân Rồng? Tốt quá, ông đến đúng lúc lắm!</speak>
+	    <show chara="biankaDressHesitateClose" position="center"/>
+	    <speak chara="_Bianka">Nhưng mà…… sao, sao ông lại vừa khéo xuất hiện ở đây?</speak>
+	    <show chara="biankaDressHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrandY">Ở Yucatán, ta cảm nhận được năng lượng Honkai dao động bất thường, lo rằng các cô đã khai chiến với Hoàng đế ——</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrandY">—— Không ngờ đang bay giữa đường thì ta lạc vào khe nứt của thế giới! Đến lúc lao ra được thì trước mắt đã là cảnh luyện ngục này!</speak>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrandY">—— Quả nhiên các cô đang gặp chuyện nan giải phải không?</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="center"/>
+	    <speak chara="_Bianka">……Nói ngắn gọn thôi, Tướng quân Rồng! Giờ chúng tôi phải xông vào một pháo đài để cứu thế giới, nhưng đường hầm không gian rất bất ổn, chúng tôi không thể cứ thế nhảy vào được!</speak>
+	    <show chara="biankaDressShoutClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrandY">Ừm…… Tuy ta không rõ cụ thể phải làm thế nào……</speak>
+	    <show chara="BertrandAnger" position="center"/>
+	    <speak chara="_bertrandY">……nhưng để đền đáp ơn nghĩa của các cô, chở vài người băng qua một hai cái “đường hầm không gian”, ta nghĩ chắc không thành vấn đề!</speak>
+	    <show chara="BertrandAnger" position="center" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="center"/>
+	    <speak chara="_Bianka">Tuyệt quá! Chúng tôi lên ngay đây!</speak>
+	    <show chara="biankaDressSneerClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandNormal" position="center"/>
+	    <speak chara="_bertrandY">À, khoan đã ——</speak>
+	    <show chara="BertrandNormal" position="center" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="center"/>
+	    <speak chara="_Bianka">—— Hửm?</speak>
+	    <show chara="biankaDressHesitateClose" position="center" opacity="0.8"/>
+	    <show chara="BertrandSmile" position="center"/>
+	    <speak chara="_bertrandY">—— Hình như các cô còn có những người giúp sức khác, cũng đang trên đường tới đây.</speak>
+	    <show chara="BertrandThink" position="center"/>
+	    <speak chara="_bertrandY">……Nhìn kìa.</speak>
+	    <goto goto="250" change="0"/>
+    </scene>
+    <scene id="250" background="fireGroundNorth.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <show chara="wattInspiredClose" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_Watt">Bianka, lâu rồi không gặp!</speak>
+	    <show chara="wattInspiredClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Jimmy? Cả anh phi công nữa?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="manfredSmileClose" position="left"/>
+	    <speak chara="_Manfred">Ha ha, chút dao động không gian cỏn con làm sao cản nổi đôi cánh của “Nam tước Đỏ” chứ?</speak>
+	    <show chara="manfredSadClose" position="left"/>
+	    <speak chara="_Manfred">Có điều máy móc dù sao cũng không linh hoạt bằng rồng thật…… Vốn chúng tôi bay trước ông ấy cơ, nhưng vì phải tìm chỗ hạ cánh nên lại tốn nhiều thời gian hơn.</speak>
+	    <show chara="manfredSadClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Có sao đâu! Chúng tôi hoàn toàn không ngờ hai người lại xuất hiện ở đây đấy?!</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="wattRelievedClose" position="left"/>
+	    <speak chara="_Watt">Bianka, tiến sĩ —— giờ sắp xếp thế nào đây?</speak>
+	    <show chara="wattRelievedClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Chúng ta phải xuyên qua “Mỏ Neo”, trở về khu vực lõi của “Đường hầm Huaca”! Đúng không, Schrödinger?</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">……Ừ. Nhân lúc còn kịp.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Cô và Rita nhờ tướng quân Bertrand đưa về, còn Shigure Kira và tôi sẽ đi chiếc máy bay cải tiến của “Nam tước Đỏ” ——</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Bất kể ai đến trước, ưu tiên phát cảnh báo và truy tìm tung tích của Roland!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="schroNoSwordTalkClose" position="center"/>
+	    <speak chara="_Schrodinger">Thời gian là tất cả.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="center"/>
+	    <speak chara="_Schrodinger">Đây có thể là cơ hội cuối cùng để cứu cả thế giới! Ai có thắc mắc gì, để sau hẵng giải thích!</speak>
+	    <goto goto="260" clockwise="1"/>
+    </scene>
+    <scene id="260" background="CG30-4.jpg">
+	    <bgm src="01_04_Darken-4.mp3" status="start"></bgm>
+	    <speak chara="_bertrandY">……Thế sự vô thường thật. Chưa đầy nửa ngày mà đã đủ cho bao nhiêu chuyện xảy ra.</speak>
+	    <speak chara="_bertrandY">Tuy đã quá muộn, nhưng ta vẫn muốn nói với Hoàng đế bệ hạ một câu ——</speak>
+	    <speak chara="_bertrandY">—— Quả nhiên, chàng “Bonaparte” của thời thanh xuân ấy, thật ra vẫn luôn sống tận sâu trong lòng ngài.</speak>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_bertrandY">À, các cô còn trẻ, không cần phải buồn cùng một ông già lụ khụ như ta đâu.</speak>
+	    <speak chara="_bertrandY">Dù chúng ta ai cũng mất đi vài cố nhân, nhưng chuyện của ta hẳn đã chẳng còn sóng gió gì nữa; còn chuyện của các cô thì thật ra chỉ mới bắt đầu.</speak>
+	    <speak chara="_Rita">……</speak>
+	    <speak chara="_bertrandY">Khi Hoàng đế còn là Hoàng đế, chỉ cần ngài đang làm việc thì chúng ta không thể thấy ở ngài thứ cảm xúc gọi là “đau buồn”.</speak>
+	    <speak chara="_bertrandY">Ngài nói, kiểu người vĩ đại nhất trên đời này gọi là “người bi quan tích cực hành động”.</speak>
+	    <speak chara="_bertrandY">Trước hết, người đó là một người bi quan: họ biết loài người phải không ngừng phấn đấu mới sinh tồn được, xưa nay chẳng hề có sức mạnh từ bi nào âm thầm che chở chúng ta.</speak>
+	    <speak chara="_bertrandY">Nhưng trên nền tảng ấy, họ lại tuyệt đối không tiêu cực, tuyệt đối không chùn bước: dù biết rõ sức mình nhỏ bé, họ vẫn kiên quyết tiến về phía mục tiêu.</speak>
+	    <speak chara="_bertrandY">Bởi họ hiểu sâu sắc rằng: trên thế giới này, chỉ hành động mới đem lại ý nghĩa, chỉ hành động mới thay đổi được vận mệnh.</speak>
+	    <speak chara="_bertrandY">Còn mọi tư tưởng không bao gồm hành động thì chẳng qua chỉ là một kiểu ngạo mạn tự cho mình là đúng mà thôi.</speak>
+	    <speak chara="_Rita">“Biết thì dễ, làm mới khó”. Tôi nhớ phương Đông có câu như vậy.</speak>
+	    <speak chara="_bertrandY">Đúng thế. Ngày trước Hoàng đế thường răn chúng ta: tư tưởng không có hành động, và hành động không có tư tưởng —— cả hai đều nguy hiểm như nhau.</speak>
+	    <speak chara="_bertrandY">Kẻ trước chỉ biết ngồi bàn suông, bụng đầy oán thán; kẻ sau chỉ biết làm theo cảm tính, đã rối lại càng thêm rối.</speak>
+	    <speak chara="_bertrandY">Hoàng đế bảo sự cân bằng ấy thật ra rất khó nắm bắt —— chính ngài cũng chỉ làm khá tốt vào dịp tổ chức biên soạn “Bộ luật Dân sự”.</speak>
+	    <speak chara="_bertrandY">Ngài nói “Bộ luật Dân sự” của mình là sự kết hợp hoàn hảo giữa tư duy và năng lực hành động, tuyệt đối sẽ không bị lịch sử bỏ rơi.</speak>
+	    <speak chara="_Bianka">……Việc của Valkyrie là cứu thế giới. Họ cũng tuyệt đối sẽ không bị lịch sử bỏ rơi.</speak>
+	    <speak chara="_bertrandY">Ha ha ha ha, cô nói rất đúng. Sự nghiệp của các cô là nền tảng của tất cả. Chỉ cần các cô không phản bội nó, các cô tuyệt đối xứng đáng được nhiều người ngợi ca nhất.</speak>
+	    <speak chara="_bertrandY">Các cô biết đấy, vì lợi ích của bản thân, của nước Pháp, Hoàng đế đã hy sinh cả châu Âu…… Rốt cuộc, đó cũng trở thành vết nhơ chí mạng của ngài.</speak>
+	    <speak chara="_bertrandY">Beethoven thậm chí đã giận dữ xé phăng trang tựa của bản giao hưởng viết tặng ngài, gạch chữ “Bonaparte” trên đó và đổi thành “một vị anh hùng”.</speak>
+	    <speak chara="_bertrandY">Dù sao thì, so với cả thế giới…… chỉ một vị Hoàng đế, chỉ mấy chục triệu người Pháp, cũng chẳng qua là thiểu số trong thiểu số mà thôi.</speak>
+	    <speak chara="_Bianka">Nhưng mà……</speak>
+	    <speak chara="_Bianka">……Thật ra có ai trong chúng ta dám chắc việc mình làm nhất định sẽ phù hợp với lợi ích của nhân loại, với sự tiến bộ của văn minh đâu?</speak>
+	    <speak chara="_bertrandY">Cô nghĩ được đến tầng ấy, thật sự rất tốt.</speak>
+	    <speak chara="_bertrandY">Theo những gì các cô kể lại, có lẽ chính vì muốn triệt để tránh điều đó mà Hoàng đế đã chọn cùng thần dân của mình hòa vào một dạng sống mới.</speak>
+	    <speak chara="_bertrandY">Nhưng cái giá là gì? Những thần dân ấy chính là đám tôi tớ trung thành nhất, cực đoan nhất của ngài khi xưa. Ngài kết hợp với họ, chẳng qua chỉ khiến cả một đám người càng cắm đầu cắm cổ lao đi trên con đường cố chấp.</speak>
+	    <speak chara="_bertrandY">Có lẽ nhặt nhạnh mảnh vỡ của toàn nhân loại rồi hòa tất cả làm một cũng là một con đường để vượt qua Honkai ——</speak>
+	    <speak chara="_bertrandY">—— nhưng ví dụ thô bạo ngay trước mắt chúng ta đây tuyệt đối là điều tệ hại nhất trong những điều tệ hại, là nghiệt thai sinh ra từ dục vọng méo mó của một cá nhân.</speak>
+	    <speak chara="_bertrandY">……Chỉ tiếc là một nửa thật sự của Hoàng đế bệ hạ đã chết chung với nó, còn đám tàn dư cặn bã sót lại thì dường như vẫn muốn gây sóng gió, thậm chí còn quá quắt hơn xưa.</speak>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_eyeDurandalQDurandal">Chủ nhân, giờ chưa phải lúc đau lòng hay tức giận đâu.</speak>
+	    <speak chara="_Bianka">Tôi hiểu. Trước khi thật sự cứu được thế giới này, mỗi người chúng ta…… đều không được đánh mất sự bình tĩnh.</speak>
+	    <bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Bianka đại nhân, tướng quân Bertrand —— xem ra chúng ta đã ở rất gần lối vào khe nứt không gian rồi.</speak>
+	    <speak chara="_Bianka">Rõ. Cứ thế lao thẳng vào.</speak>
+	    <speak chara="_Bianka">Dudu, để ý dò dao động của “Mỏ Neo”, hiệu chỉnh vị trí mục tiêu theo thời gian thực nhé.</speak>
+	    <speak chara="_eyeDurandalQDurandal">……Cứ để tôi lo!</speak>
+	    <goto goto="270" clockwise="1"/>
+    </scene>
+    <scene id="270" background="fortControlRoomDark.jpg">
+	    <bgm src="x_ruin.mp3" status="start"></bgm>
+	    <text>Di hài của các Tinh Ngữ Giả dần tan biến. Phòng giám sát trung tâm, nơi có thể điều khiển toàn bộ Mỏ Neo, giờ đây lặng ngắt như tờ.</text>
+	    <text>Ma vương mới sinh ra từ di hài của vị vua cũ, như con nhện ung dung ngự giữa trung tâm bong bóng thế giới, chậm rãi thưởng thức hương vị của con mồi.</text>
+	    <show chara="RolandBSKSmile" position="center"/>
+	    <speak chara="_laNinaNoName">……Trước khi chúng ta hoàn toàn từ biệt thế giới cũ, rốt cuộc các ngươi vẫn tìm được đến đây nhỉ.</speak>
+	    <show chara="RolandBSKNormal" position="center"/>
+	    <speak chara="_laNinaNoName">Mà để chúng ta trở thành vị thần siêu việt thế giới này…… thì còn năm phút nữa.</speak>
+	    <show chara="RolandBSKSmile" position="center"/>
+	    <speak chara="_laNinaNoName">Hơ hơ, chúng ta cũng khá hứng thú muốn xem mấy người các ngươi rốt cuộc còn làm được gì.</speak>
+	    <goto goto="280" change="#000000"/>
+    </scene>
+    <scene id="280" background="fortTunnelRed.jpg">
+	    <bgm src="x_Night.mp3" status="start"></bgm>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Lạ thật…… Sao ở đây lại chẳng có lấy một bóng người……</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestAngryClose" position="right"/>
+	    <speak chara="_Rita">Bianka đại nhân —— ngài nhìn phía đối diện kìa!</speak>
+	    <show chara="ritaVestAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">？！</speak>
+	    <goto goto="290" change="0"/>
+    </scene>
+    <scene id="290" background="fortTunnelRedRS.jpg">
+	    <bgm src="x_Night.mp3" status="continue"></bgm>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <speak chara="_ShigureKira">Bianka, Rita? Sao hai cô lại từ phía đối diện ——</speak>
+	    <show chara="ShigureKiraVNShockClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">—— Câu đó phải để tôi hỏi mới đúng!</speak>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Chẳng phải từ điểm hạ cánh, chúng ta đã chia hai ngả đi tìm tung tích Roland sao? Sao lại đụng mặt nhau thế này! Lối đi này đâu phải hình vòng tròn chứ!?</speak>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Chẳng phải ta còn bảo rồng với Watt và mọi người chờ ở chỗ xuất phát để tiếp ứng sao?!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Các cô…… có phải dọc đường cũng không gặp bất cứ ai không?</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Đúng vậy, đến một người canh gác cũng không có! Nhưng nếu bảo Honkai đã đánh chiếm pháo đài thì sao ngay cả chiến trường cũng được dọn dẹp thế này ——</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Honkai đương nhiên sẽ không cất công dọn dẹp chiến trường.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Vì chúng ta đã dùng chính đôi chân mình chứng minh lối đi này là hình vòng tròn, nên trong phạm vi suy nghĩ của tôi, chỉ còn một khả năng thôi ——</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Phần pháo đài dưới chân chúng ta rất có thể đã tách khỏi trật tự bình thường do “Mỏ Neo” tổ chức.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">……Nghĩa là sao?</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Bianka, cô hãy nghĩ thế này.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Pháo đài trong lòng đất này vốn được xây ở nơi gần “Mỏ Neo” nhất. Mà bản thân “Mỏ Neo” là gì?</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Là phần lõi tổ chức nên cả bong bóng thế giới cỡ lớn này, là cái “gáy sách” sắp xếp vô vàn không gian nhỏ khác nhau, như những trang sách, thành một thể có trật tự.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left"/>
+	    <speak chara="_Schrodinger">……Không, trong tình huống này, có lẽ ví với mớ dây dữ liệu rối như tơ vò trong máy tính điện tử thì hợp hơn.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Tóm lại, vì pháo đài ở quá gần Mỏ Neo nên thật ra nó rất dễ bị tách thành từng không gian nhỏ độc lập, mỗi cái gần như một mảnh thế giới riêng.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left"/>
+	    <speak chara="_Schrodinger">Nói cách khác, chúng ta gặp nhau, thật ra là do mỗi bên đã đi nửa vòng quanh “một thế giới” từ hai hướng ngược nhau.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Vậy…… chẳng lẽ bản thân pháo đài đã tan rã, mà chúng ta còn tìm nhầm mảnh vỡ cần đến sao?</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……Không. Nửa câu đầu thì đúng, nửa câu sau có vẻ không đúng.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Shigure Kira, cái…… “Niggurath”…… trên người cô, có phải cũng có cơ quan cảm nhận được năng lượng Honkai không?</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="right"/>
+	    <speak chara="_ShigureKira">Cơ quan? Lời cô lúc nào cũng khó hiểu…… Nhưng đúng vậy, “Niggurath” có cách cho tôi biết đại khái năng lượng Honkai xung quanh phân bố ra sao.</speak>
+	    <show chara="ShigureKiraVNShockClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……Vậy cô có cảm nhận được những tinh thể mà chúng ta điều tra trước đó không?</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraVNSeriousClose" position="right"/>
+	    <speak chara="_ShigureKira">Có một chút…… cảm giác lờ mờ.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="right"/>
+	    <speak chara="_ShigureKira">Tôi thậm chí còn thấy…… có khi nó đang giấu ngay trong bức tường đối diện chúng ta. Chắc không thể nào đâu nhỉ.</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordCalmClose" position="left"/>
+	    <speak chara="_Schrodinger">Không. Thật ra “khứu giác” của tôi cũng bảo tôi như thế.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Ừ. Vậy thì chuyện đơn giản rồi. Bianka ——</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">Cần tôi làm gì?</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Giơ thánh kiếm của cô lên, chém mở không gian chỗ đó ra.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left"/>
+	    <speak chara="_Schrodinger">Kẻ đầu sỏ mà chúng ta đang tìm, chắc hẳn đang trốn ngay phía bên kia bức tường này.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Đơn giản vậy thôi sao?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordCalmClose" position="left"/>
+	    <speak chara="_Schrodinger">Đơn giản vậy thôi.</speak>
+	    <show chara="schroNoSwordCalmClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">……Tốt lắm.</speak>
+	    <goto goto="300" change="0"/>
+    </scene>
+    <scene id="300" background="Fist01.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="start"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">Vậy thì tới đi!</speak>
+	    <goto goto="310" change="#ffffff"/>
+    </scene>
+    <scene id="310" background="fortControlRoomDark.jpg">
+	    <bgm src="01_04_Miracle.mp3" status="continue"></bgm>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNinaNoName">Ái chà, ái chà.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNinaNoName">Quả không hổ là các vị. “La Niña” đã cung kính chờ ở đây từ lâu.</speak>
+	    <show chara="RolandBSKSmile" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Ngươi, ngươi là ——</speak>
+	    <show chara="ShigureKiraVNShockClose" position="right"/>
+	    <speak chara="_ShigureKira">—— Ro, Roland?</speak>
+	    <show chara="ShigureKiraVNShockClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKNormal" position="left"/>
+	    <speak chara="_laNina">À…… Các ngươi nói chủ nhân ban đầu của thân xác này đấy à.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Tinh Ngữ Giả, hiệp sĩ Roland, giờ cô ta chỉ là một trong hàng vạn tế bào cấu thành chúng ta.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Không có gì đặc biệt, cũng chẳng mang ý nghĩa gì thêm. Thậm chí còn không được tham gia suy nghĩ.</speak>
+	    <show chara="RolandBSKSmile" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">……Nói cách khác, ngươi chỉ là một con ký sinh trùng chết tiệt chứ gì!</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKDis" position="left"/>
+	    <speak chara="_laNina">Chậc. Sinh vật thấp hèn, thô lỗ làm sao.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Muôn hình vạn trạng sinh vật trên thế giới này, ban đầu đều tiến hóa từ những đơn bào như vi khuẩn —— đó là phát hiện của Darwin ở một thế giới nào đó, chúng ta nghĩ chắc các ngươi đều biết.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Vậy nếu lấy đạo lý ấy ra để so sánh ——</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">—— thì chúng ta, “La Niña”, chính là do toàn thể thần dân của “Đế chế Napoleon” và hiệp sĩ Roland của các ngươi cùng “tiến hóa” mà thành, dưới tác dụng tuyệt diệu của Honkai.</speak>
+	     <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Cô ta làm nên xương cốt của chúng ta, chúng ta mở rộng trí tuệ của cô ta. Ngươi có thấy xương trong người ngươi ghen tị với bộ não của ngươi không?</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>	    
+	    <show chara="ShigureKiraVNTalkClose" position="right"/>
+	    <speak chara="_ShigureKira">……Toàn thứ lý lẽ quái gở gì thế này?</speak>
+	    <show chara="ShigureKiraVNTalkClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Thấy hoang đường sao, cô Shigure Kira? Cô sống sót được sau đòn tấn công của chúng ta, chẳng phải cũng nhờ cái lợi của việc hòa làm một với sinh vật khác sao?</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Vì sao chúng ta ưu việt hơn người thường vô số lần, chuyện đó thật sự khó hiểu với cô đến thế à?</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNSadClose" position="right"/>
+	    <speak chara="_ShigureKira">……Ngươi chỉ khiến ta thấy buồn nôn thôi.</speak>
+	    <show chara="ShigureKiraVNSadClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">À. Có lẽ vậy. Vì sự ra đời của chúng ta dường như hơi quá tuyệt diệu.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Nghĩ mà xem, đó là kết quả của biết bao chuyện nối tiếp nhau xảy ra nhờ cơ duyên trùng hợp ——</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Đầu tiên là Hoàng đế của chúng ta, ngài Napoleon. Để nền thống trị của mình kéo dài muôn đời, ông ta đã lắp ráp chúng ta lại với nhau làm linh kiện cho cơ thể ông ta;</speak>
+	    <show chara="RolandBSKDis" position="left"/>
+	    <speak chara="_laNina">tiếp đó là nước Cộng hòa các ngươi, vì muốn thoát khỏi mối đe dọa từ ông ta mà tự tiện cắt đi một phần bong bóng thế giới, khiến chúng ta, kể cả tinh thần, bị năng lượng Honkai trộn lẫn hoàn toàn vào nhau;</speak>
+	    <show chara="RolandBSKNormal" position="left"/>
+	    <speak chara="_laNina">sau đó nữa, tồn tại đối lập của Hoàng đế chết chung với ông ta, còn chúng ta biến thành “bộ não trong chậu”, bị giam giữa tinh thể Honkai;</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">nhưng cuối cùng, vị Tinh Ngữ Giả không hoàn chỉnh kia lại vừa khéo xuất hiện trước mặt, cho phép chúng ta nhập vào cơ thể cô ta mà niết bàn tái sinh.</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Nhưng giờ ngươi còn muốn làm gì nữa! Định lợi dụng lòng thương của bọn ta với Roland à?</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Hơ hơ, đúng là một cô bé nóng vội.</speak>
+	    <show chara="RolandBSKSmile" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Ngươi…… Ta không ngại xử lý ngươi như một chiến hữu bị Honkai xâm thực trên chiến trường đâu!</speak>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Mau cút khỏi cơ thể Roland, thánh kiếm “Durandal” còn có thể tha chết cho ngươi!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Ái chà ái chà. Vừa thô lỗ vừa nóng vội, y hệt một tên cướp nhí. Đồng đội của ngươi thì lại biết kiềm chế khá đấy ——</speak>
+	    <show chara="RolandBSKDis" position="left"/>
+	    <speak chara="_laNina">—— Nhưng tiếc thay. Lần này thật ra ngươi đúng, còn họ sai.</speak>
+	    <show chara="RolandBSKDis" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHateClose" position="right"/>
+	    <speak chara="_Bianka">……Ngươi đang ám chỉ cái gì?</speak>
+	    <show chara="biankaDressHateClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Đâu có, giờ chúng ta còn cần “ám chỉ” gì nữa?</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Ngay lúc ngươi vừa đe dọa chúng ta, quá trình đồng bộ giữa chúng ta và “Mỏ Neo” đã lặng lẽ hoàn tất. Từ nay về sau, chúng ta là “Mỏ Neo”, “Mỏ Neo” là chúng ta.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Còn các ngươi —— vì mải nghe chúng ta kể chuyện đời mình, đã phí hoài NĂM PHÚT CUỐI CÙNG có thể ngăn “La Niña” lại.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">……Đáng tiếc thật đấy.</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Đồng bộ…… với “Mỏ Neo”?</speak>
+	    <show chara="schroNoSwordTalkClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">A, tiến sĩ thân mến của chúng ta. Trong số họ, hẳn cô là người hiểu rõ nhất sức nặng của câu này.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">“Mỏ Neo” điều khiển thế giới này —— nếu thật sự có ai đồng bộ được với nó, người ấy không chỉ siêu thoát khỏi thế giới, mà thậm chí còn có thể quay lại lợi dụng mọi quy luật của thế giới.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Nói cách khác…… chúng ta, Con của Thần, “La Niña” ——</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">giờ đây đã trở thành —— vị thần của thế giới mà các ngươi vô cùng lo lắng này.</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNShockClose" position="right"/>
+	    <speak chara="_ShigureKira">Sao…… sao có thể chứ! Từ xưa đến nay chưa từng có ai điều khiển cùng lúc được dù chỉ một phần nghìn lượng thông tin của “Mỏ Neo” ——</speak>
+	    <show chara="ShigureKiraVNSeriousClose" position="right"/>
+	    <speak chara="_ShigureKira">—— Ngươi là cái thá gì mà ở đây phô trương thanh thế?!</speak>
+	    <show chara="ShigureKiraVNSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="RolandBSKSerious" position="left"/>
+	    <speak chara="_laNina">Phô trương thanh thế? Không, cô sai rồi, cô thần tượng ạ.</speak>
+	    <show chara="RolandBSKSeriousTalk" position="left"/>
+	    <speak chara="_laNina">“La Niña” là một người, mà cũng là một vạn người, mười vạn người. Những việc chúng ta làm được, cô căn bản không thể tưởng tượng nổi.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Yên tâm đi, thật ra đây là chuyện tốt.</speak>
+	    <show chara="RolandBSKSeriousTalk" position="left"/>
+	    <speak chara="_laNina">Việc Hoàng đế làm chẳng qua là giết gà lấy trứng, còn kế hoạch cắt rời của nước Cộng hòa cũng chỉ là đã hỏng thì cho hỏng luôn.</speak>
+	    <show chara="RolandBSKDis" position="left"/>
+	    <speak chara="_laNina">Chỉ có chúng ta, đứa con thánh được vận mệnh lựa chọn —— mới có thể khiến thế giới này rốt cuộc được tồn tại lâu dài, khiến nó có “ngày mai” và “ngày kia”.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Để chứng minh……</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Phải rồi, hay là để chúng ta sao chép vài người vừa mới chết, đưa họ trở lại thế giới này cho các ngươi, thấy sao?</speak>
+	    <show chara="RolandBSKBark" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Ngươi nói gì ——</speak>
+	    <goto goto="320" change="0"/>
+    </scene>
+    <scene id="320" background="fortDarkHonkai.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="start"></bgm>
+	    <text>Năng lượng Honkai từ trong cơ thể “La Niña” tuôn trào ra.</text>
+	    <text>Nhưng điều thật sự đáng sợ là —— phần lớn năng lượng ấy không hề tản đi bốn phía, mà ngưng tụ thành từng hình dáng vừa quen thuộc vừa xa lạ.</text>
+	    <goto goto="330" change="0"/>
+    </scene>
+    <scene id="330" background="fortControlRoomDark.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <show chara="darwinHonkai" position="center"/>
+	    <speak chara="_DarwinError">……</speak>
+	    <show chara="darwinHonkai" position="center" opacity="0.8"/>
+	    <show chara="soldierDeLaVegaHonkai" position="left"/>
+	    <speak chara="_soldierDeLaVegaError">……</speak>
+	    <show chara="soldierGarcilasoHonkai" position="right"/>
+	    <speak chara="_soldierGarcilasoError">……</speak>
+<hide position="left"></hide>
+<hide position="right"></hide>
+<hide position="center"></hide>
+	    <show chara="RolandBSKNormal" position="left"/>
+	    <speak chara="_laNina">Ái chà, hình như có chút trục trặc rồi.</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">Đúng rồi, sao chúng ta lại quên nhỉ —— tâm trí của những người này thật sự quá ngon, nên đã bị chúng ta tiêu hóa sạch sẽ, chẳng nhả ra được nữa.</speak>
+	    <show chara="RolandBSKBark" position="left"/>
+	    <speak chara="_laNina">Không sao…… Tuy màn “tái ngộ cảm động” đã không diễn ra ở đây ——</speak>
+	    <show chara="RolandBSKSmile" position="left"/>
+	    <speak chara="_laNina">—— nhưng nếu các ngươi đều bị chúng ta ăn hết, thì tất cả lại thật sự có thể đoàn tụ trong cùng một cơ thể đấy?</speak>
+	    <goto goto="340" change="0"/>
+    </scene>
+    <scene id="340" background="CG30-5.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">Đồ điên này!</speak>
+	    <speak chara="_laNina">Hừ! Định dựa vào “Durandal” để ra tay trước à?</speak>
+	    <goto goto="350" change="0"/>
+    </scene>
+    <scene id="350" background="CG30-6.jpg">
+	    <bgm src="x_BGM32_boss4.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_laNina">—— Trước cơ thể mang tên “Roland” này, ngươi định dạy cá cách bơi sao?!</speak>
+	    <speak chara="_Bianka">……Kiếm…… gãy rồi?</speak>
+	    <speak chara="_laNina">Sao nào, chẳng lẽ đến hôm nay ngươi mới nhận ra, điểm yếu của thanh kiếm này chính là bản thân “hình thái hoàn chỉnh” của nó?</speak>
+	    <speak chara="_laNina">Được rồi, nhân lúc đồng đội của ngươi không rảnh tay, chúng ta ưu tiên giải quyết ngươi trước vậy……</speak>
+	    <goto goto="360" change="0"/>
+    </scene>
+    <scene id="360" background="CG30-7.jpg">
+	    <bgm src="x_Tarot.mp3" status="start"></bgm>
+<shake position="all" time="250"></shake>
+	    <speak chara="_Rita">Đừng hòng!</speak>
+	    <show chara="iceFrozen" position="center"/>
+	    <speak chara="_laNina">Hửm? Đòn đóng băng à?</speak>
+	    <speak chara="_laNina">Nực cười ——</speak>
+	    <show chara="iceFrozen" position="back"/>
+	    <speak chara="_laNina">————</speak>
+	    <speak chara="_laNina">————————</speak>
+	    <goto goto="370" change="0"/>
+    </scene>
+    <scene id="370" background="fortDarkHonkai.jpg">
+	    <bgm src="x_Tarot.mp3" status="continue"></bgm>
+	    <show chara="RolandBSKBark" position="center"/>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_laNina">—— Thứ sức mạnh này thì làm gì được ta?!</speak>
+	    <goto goto="380" change="0"/>
+    </scene>
+    <scene id="380" background="fortDarkHonkaiRS.jpg">
+	    <bgm src="x_Tarot.mp3" status="continue"></bgm>
+	    <show chara="schroNoSwordTalkClose" position="center"/>
+	    <speak chara="_Schrodinger">—— Không. Cũng như ngươi vừa rồi, cô ấy đã giành được một khoảng thời gian quý giá.</speak>
+	    <show chara="schroNoSwordSmileClose" position="center"/>
+	    <speak chara="_Schrodinger">Bianka! Hãy dùng ý chí của chính cô để điều khiển đá quý của “Durandal”!</speak>
+	    <show chara="schroNoSwordSmileClose" position="center"/>
+	    <speak chara="_Schrodinger">Cô là chủ nhân hiện tại của nó, nó nhất định sẽ đáp lại ý chí của cô!</speak>
+	    <show chara="schroNoSwordSmileClose" position="center" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">……Rõ!</speak>
+	    <goto goto="390" change="0"/>
+    </scene>
+    <scene id="390" background="m_CG27-2.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">(Hỡi thánh kiếm của Roland……)</speak>
+	    <speak chara="_Bianka">(Nếu ngươi đồng ý để ta cứu lấy danh dự kiếp này của cô ấy……)</speak>
+	    <speak chara="_Bianka">(Nếu ngươi bằng lòng mượn cơ thể ta để tiêu diệt kẻ địch……)</speak>
+	    <speak chara="_Bianka">(……Thì hãy đáp lại tiếng gọi từ sâu thẳm lòng ta! Lưỡi Kiếm Bất Diệt!)</speak>
+	    <goto goto="400" change="0"/>
+    </scene>
+    <scene id="400" background="white.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_laNina">Không thể nào ——</speak>
+	    <speak chara="_laNina">Đây là —— cái gì?</speak>
+	    <goto goto="410" change="0"/>
+    </scene>
+    <scene id="410" background="CG30-8.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">Thì ra…… là như vậy.</speak>
+	    <speak chara="_Bianka">Với tư cách vũ khí, Soulium có thể thay thân xác Valkyrie hấp thụ, kiểm soát và giải phóng năng lượng Honkai……</speak>
+	    <speak chara="_Bianka">Nhưng ngược lại, Valkyrie cũng có thể dùng chính thân xác mình để tạm thời làm được những việc của Soulium!</speak>
+	    <speak chara="_Bianka">Vì vậy, “La Niña” gì đó kia, đồ cặn bã của thế giới này……</speak>
+	    <speak chara="_Bianka">Đây chính là chương trình thanh tẩy mà thánh kiếm đã chuẩn bị sẵn cho ngươi từ trước khi bọn ta lên đường ——</speak>
+	    <goto goto="420" change="0"/>
+    </scene>
+    <scene id="420" background="white.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">—— Chết đi!</speak>
+	    <goto goto="430" clockwise="1"/>
+    </scene>
+    <scene id="430" background="fortControlRoomDark.jpg">
+	    <bgm src="x_DLC_UI7.mp3" status="start"></bgm>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">—— Roland!</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraVNTalkClose" position="right"/>
+	    <speak chara="_ShigureKira">Đừng hoảng, Bianka. Năng lượng Honkai trong người cô ấy đã bị cô rút cạn, giờ cô ấy chỉ ngất đi bình thường thôi.</speak>
+	    <show chara="ShigureKiraVNSadClose" position="right"/>
+	    <speak chara="_ShigureKira">So với chuyện đó thì……</speak>
+	    <show chara="ShigureKiraVNSadClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Ừ…… Vấn đề căn bản nhất thật ra vẫn còn nguyên đó.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Tiến sĩ Schrödinger…… rốt cuộc cô đang nói đến……?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">……À. Các cô —— có lẽ thánh kiếm cũng không ngoại lệ —— đúng là không cảm nhận năng lượng Honkai nhạy bằng tôi và Shigure Kira.</speak>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">Chương trình thanh tẩy vừa rồi quả thật đã “xóa” đi phần ý thức lẫn trong luồng năng lượng Honkai đó.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Nhưng vấn đề là, năng lượng Honkai ấy đã kích hoạt quan hệ ràng buộc với “Mỏ Neo” —— ngay cả thánh kiếm cũng chỉ có thể xua nó vào sâu hơn trong “Mỏ Neo”, chứ không đẩy được ra ngoài bong bóng thế giới.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">……Cũng giống như cô khó mà trông mong bột giặt giặt sạch được chính chậu nước bẩn vậy.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Vậy…… tiếp theo sẽ xảy ra chuyện gì?</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Bong bóng thế giới này sẽ tạm thời yên ổn trở lại. Nhưng vì năng lượng Honkai tự do có tác dụng xâm thực “Mỏ Neo”, rất có thể nó vẫn sẽ tan rã hoàn toàn trong vòng ba đến năm năm.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">……Vẫn sẽ tan rã sao?</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Phải. Bong bóng thế giới này vẫn sẽ vỡ thành vô số mảnh, đi đến hồi kết của mình.</speak>
+	    <speak chara="_Schrodinger">Quá trình đó đã bắt đầu ngay từ giây đầu tiên sau khi “La Niña” chết.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Nghĩa là ngay cả khi chúng ta đang nói chuyện đây, bong bóng thế giới này cũng đang chậm rãi mà chắc chắn sụp đổ dần.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">—— Sao, sao có thể như thế được!</speak>
+<bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Đúng vậy. Chẳng ai muốn chấp nhận số phận đó cả.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">May là trong tình hình trước mắt, tôi quả thật có nghĩ ra một cách……</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">……nhưng với cá nhân cô, cái lợi và cái hại của nó gần như ngang nhau, nên tôi phải được cô đồng ý trước đã.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Không sao! Dù cô nói gì đi nữa —— chỉ cần cứu được hẳn thế giới này, tôi đều đồng ý!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Cô khoan kích động đã.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Cách tôi vừa nghĩ ra lúc này thật ra không thể giải quyết tận gốc vấn đề: nó chỉ là phương án thay thế cho mưu đồ tà ác của “La Niña”, chỉ có thể trì hoãn đáng kể “cái chết” của thế giới này mà thôi.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Còn nữa.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Một khi thực hiện, ngoài bốn người chúng ta, tất cả sẽ mắc kẹt trong bong bóng thế giới hấp hối này —— bất kể họ có muốn hay không.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Các khe nứt không-thời gian của bong bóng thế giới này sẽ bị khóa chặt từ bên ngoài. Chúng ta không có cơ hội từ biệt họ, không có cơ hội cho họ biết rốt cuộc chuyện gì đã xảy ra ở đây.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Thậm chí, chúng ta cũng chắc chắn sẽ mất đi cơ hội sửa chữa thanh “Durandal”.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Nhưng đồng thời, tôi cam đoan với cô: nhờ đó, thế giới này quả thật sẽ giành được một quãng thời gian quý giá để thở.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Dù là tôi, là Shigure Kira, là giáo chủ Otto của các cô, hay ai đó bên “Anti-Entropy”, trong quãng thời gian ấy đều có khả năng tìm ra cách giúp thế giới này.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Có điều…… vì đây là cách duy nhất tôi nghĩ ra được lúc này, nên xét về việc đưa ra quyết định, tất cả những điều trên thật ra vẫn chưa phải yếu tố then chốt.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Yếu tố then chốt nằm ở chỗ —— từ nay, vận mệnh của thế giới này sẽ gắn cả vào một mình cô.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Lẽ nào…… cô muốn tôi……</speak>
+<bgm src="01_04_Darken-4.mp3" status="start"></bgm>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">Ừ, chính là cái “lẽ nào” đó đấy.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Cô sẽ trực tiếp thay “La Niña” chiếm lấy vị trí có thể tự xưng là “thần” kia, khóa sự tồn vong của bong bóng thế giới với chính mình ——</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Chỉ cần cô còn sống, thế giới này sẽ còn tồn tại; ngược lại, nếu cô chết, nó cũng sẽ khởi động lại quá trình sụp đổ của mình.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Trước đây tôi cũng chưa từng nghĩ tới…… Khi làm vật chứa cho những viên đá quý của “Durandal”, cô thậm chí còn thể hiện tốt hơn cả thân kiếm Soulium vốn có của nó.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Như vậy, tuy chúng ta vẫn không thể tách hẳn năng lượng Honkai mà “La Niña” để lại khỏi “Mỏ Neo” ——</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">—— nhưng chúng ta có thể dùng đá quý của “Durandal” để phong ấn toàn bộ “Mỏ Neo”, cùng với chính bong bóng thế giới và năng lượng Honkai, vào trong cơ thể cô.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="right"/>
+	    <speak chara="_Bianka">……Hả? Trong cơ thể? Theo nghĩa đen á?</speak>
+	    <show chara="biankaDressScreamClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">Theo nghĩa đen. Cũng giống như vừa rồi cô để thân xác mình vận hành thay cho thân kiếm của “Durandal” vậy.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Giống như phép “nghịch đảo” trong hình học có thể chuyển một đối tượng từ bên ngoài đường tròn vào bên trong đường tròn ——</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Với kỹ thuật thao túng năng lượng của “Durandal”, chúng ta cũng có thể coi cô là đường tròn đó, rồi “nghịch đảo” bong bóng thế giới này từ bên ngoài cô vào bên trong cô.</speak>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">Sau khi phép “nghịch đảo” có hiệu lực, cô hoàn toàn có thể dùng “Genius” bình thường để trở về tổng bộ Schicksal.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Còn bong bóng thế giới hiện tại này……</speak>
+	    <speak chara="_Schrodinger">Phải rồi, nói theo một cách trong triết học thì ——</speak>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">—— nó sẽ trở thành “tiểu vũ trụ” của riêng cô.</speak>
+	    <show chara="schroNoSwordSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Đương nhiên, với riêng cô, đây không chỉ là một gánh nặng tinh thần: cô là Valkyrie, nên chuyện này thậm chí có thể khiến một số người ở Schicksal nảy ra ý định đem cô làm thí nghiệm trên người.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">……Nhưng như tôi vừa nói, đây là cách duy nhất tôi nghĩ ra được.</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Tôi không chắc nếu ta khoanh tay đứng nhìn, nghiên cứu thêm một thời gian thì có tìm được cách nào tốt hơn không……</speak>
+	    <show chara="schroNoSwordSeriousClose" position="left"/>
+	    <speak chara="_Schrodinger">Mà đến lúc đó, “Mỏ Neo” đã bị xâm thực và phá hoại nhiều hơn, rất có thể chúng ta sẽ mất cơ hội dùng đá quý của “Durandal” để “nghịch đảo” nó như bây giờ.</speak>
+	    <show chara="schroNoSwordTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Nếu để tôi suy đoán bằng “khứu giác” của mình với năng lượng Honkai…… thì chúng ta có khoảng một tuần an toàn để quyết định có tiến hành “nghịch đảo” hay không.</speak>
+<bgm src="11_22_Tiger.mp3" status="start"></bgm>
+	    <show chara="schroNoSwordTalkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">……Tiến sĩ, tôi nghĩ mình nghe đủ rồi.</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Cô chỉ cần cho tôi biết, rốt cuộc tôi phải làm thế nào mới nắm được “cọng rơm cứu mạng” này để cứu thế giới.</speak>
+	    <show chara="biankaDressSorrowClose" position="right"/>
+	    <speak chara="_Bianka">Tôi thích rất nhiều người trong thế giới này. Có những người trong số họ thậm chí đã hy sinh cả mạng sống vì tương lai của nó.</speak>
+	    <show chara="biankaDressAngryClose" position="right"/>
+	    <speak chara="_Bianka">Vì vậy, dù thế nào tôi cũng không muốn thế giới này phải đi đến tận thế. Chuyến đi của chúng ta đã tới được đây rồi, thì chúng ta cũng phải giúp họ bảo vệ nó đến cùng.</speak>
+	    <show chara="biankaDressAngryClose" position="right" opacity="0.8"/>
+	    <show chara="schroNoSwordSmileClose" position="left"/>
+	    <speak chara="_Schrodinger">……Bianka, cô thật sự là người dũng cảm nhất mà tôi từng gặp.</speak>
+	    <show chara="ShigureKiraVNShockClose" position="left"/>
+	    <speak chara="_ShigureKira">Nhưng mà…… cô cứ nhẹ nhàng như thế…… mà quyết định luôn cả cuộc đời sau này của mình sao? Đó là trách nhiệm với cả một thế giới đấy?!</speak>
+	    <show chara="ShigureKiraVNShockClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">……Tiền bối, chẳng phải cuộc đời của Valkyrie xưa nay vẫn luôn như thế sao?</speak>
+	    <show chara="biankaDressAngryClose" position="right"/>
+	    <speak chara="_Bianka">Chúng ta là chiến sĩ, là những người có thể bất ngờ bỏ mạng bất cứ lúc nào, cũng là những người mãi mãi gánh vận mệnh của mọi người trên vai mình.</speak>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Nếu ngay từ đầu, chúng ta đã không thể ngồi yên nhìn sự hủy diệt trước mắt ——</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">thì thật ra, từ khi ấy, chúng ta đã quyết định đời mình sẽ sống ra sao rồi.</speak>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Nếu có ai vẫn còn do dự về điều đó……</speak>
+	    <show chara="biankaDressHateClose" position="right"/>
+	    <speak chara="_Bianka">thì tôi nghĩ, chắc họ chưa từng suy nghĩ thật kỹ ——</speak>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">—— rằng trở thành “Valkyrie”, chiến đấu vì mọi điều tốt đẹp trên thế giới, rốt cuộc có nghĩa là gì.</speak>
+	    <show chara="biankaDressSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraVNTalkClose" position="left"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <goto goto="440" change="#ffffff"/>
+    </scene>
+    <scene id="440" background="CG13-1.jpg">
+	    <bgm src="12_14_Hero.mp3" status="start"></bgm>
+<show chara="memoryLoading" position="center" opacity="1.0"/>
+	    <speak chara="_Bianka">Vì những người mà tôi yêu quý,</speak>
+	    <goto goto="450" change="0"/>
+    </scene>
+    <scene id="450" background="CG10-2.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="1.0"/>
+	    <speak chara="_Bianka">vì nhiều người hơn nữa mà những người ấy yêu quý,</speak>
+	    <goto goto="460" change="0"/>
+    </scene>
+    <scene id="460" background="CG24-1.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="1.0"/>
+	    <speak chara="_Bianka">vì tất cả những con người đã khiến “con người” xứng đáng được gọi là “con người” ——</speak>
+	    <goto goto="470" change="0"/>
+    </scene>
+    <scene id="470" background="CG21-1.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+<show chara="memoryLoading" position="center" opacity="1.0"/>
+	    <speak chara="_Bianka">—— Họ từng khiến tôi xúc động, và tôi cũng sẵn lòng dâng hiến tất cả của mình để bảo vệ họ.</speak>
+	    <goto goto="480" change="0"/>
+    </scene>
+    <scene id="480" background="m_CG11-1.jpg">
+	    <bgm src="12_14_Hero.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">Hỡi thánh kiếm! Nếu ngươi vẫn còn ý thức, nếu ngươi vẫn thấy ta là một chủ nhân đáng để gửi gắm ——</speak>
+	    <speak chara="_Bianka">—— thì ngay bây giờ, hãy cùng ta vượt qua giới hạn của chính mình!</speak>
+	    <goto goto="490" change="#ffffff"/>
+    </scene>
+    <scene id="490" background="CG30-9-1.jpg">
+	    <bgm src="x_Lighting.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Bộ chiến giáp rực sáng bỗng phủ khắp toàn thân…… Bianka đại nhân và thánh kiếm đã dung hợp ở tầng sâu hơn sao?</speak>
+	    <speak chara="_ShigureKira">Đến cả không gian cũng bắt đầu méo đi rồi! Cái thứ sau lưng cô ấy…… là lỗ đen à?!</speak>
+	    <speak chara="_Schrodinger">Không, thứ đó phải gọi là “chân trời sự kiện” —— lỗ đen chỉ là một trong những cách tạo ra nó thôi.</speak>
+	    <speak chara="_Schrodinger">Xem ra bản thân “Lưỡi Kiếm Bất Diệt” cũng hiểu rất rõ phép “nghịch đảo” mà tôi nói rốt cuộc là thế nào.</speak>
+	    <speak chara="_ShigureKira">Lật ngược cả thế giới…… rồi thu nó vào “một điểm” không có thể tích trong một thế giới khác sao?</speak>
+	    <speak chara="_Schrodinger">Bản thân bong bóng thế giới có khối lượng rất nhỏ, nên Bianka và “Durandal” mới làm được điều này.</speak>
+	    <speak chara="_Schrodinger">Cô Rita, chuẩn bị sẵn “Genius” của các cô đi. Shigure Kira, cô cũng cho “Niggurath” của mình vào trạng thái hưng phấn đi.</speak>
+	    <speak chara="_Schrodinger">Roland vốn là Tinh Ngữ Giả do “Mỏ Neo” sinh ra, nên dù thế nào, cô ấy cũng sẽ bị cưỡng ép kéo vào bên trong bong bóng thế giới.</speak>
+	    <speak chara="_Schrodinger">Mọi người…… sắp đến lúc chúng ta phải nói lời tạm biệt rồi.</speak>
+	    <speak chara="_Bianka">Tiến…… sĩ……</speak>
+	    <speak chara="_Rita">Bianka đại nhân? Ngài không cần gắng nói đâu ——</speak>
+	    <goto goto="500" change="0"/>
+    </scene>
+    <scene id="500" background="CG30-9-2.jpg">
+	    <bgm src="x_Lighting.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">Không sao……</speak>
+	    <speak chara="_Bianka">Tôi đang…… ngày càng quen hơn rồi……</speak>
+	    <speak chara="_Bianka">Tôi cảm nhận được…… cả đất trời trong cơ thể mình……</speak>
+	    <speak chara="_Bianka">Có người đang đón chào bầu trời xanh mới tinh…… có người đang ôm chặt lấy bạn bè……</speak>
+	    <speak chara="_Bianka">……Tôi sẽ trân trọng tất cả bọn họ.</speak>
+	    <goto goto="510" change="0"/>
+    </scene>
+    <scene id="510" background="CG30-9-1.jpg">
+	    <bgm src="x_Lighting.mp3" status="continue"></bgm>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_Bianka">—— Rita, ngay bây giờ! Khởi động “Genius”!</speak>
+	    <speak chara="_Bianka">Phép “nghịch đảo” sắp kết thúc rồi, chúng ta sẽ bị bắn ra khoảng hư không của Biển Lượng Tử đấy!</speak>
+	    <goto goto="520" change="0"/>
+    </scene>
+    <scene id="520" background="white.jpg">
+	    <bgm src="x_Lighting.mp3" status="continue"></bgm>
+	    <speak chara="_Rita">Rõ! Bianka đại nhân!</speak>
+	    <end post="U2FsdGVkX1+Uikg4fnAgehPgXIiy"/>
+    </scene>
+  </story>
+</data>

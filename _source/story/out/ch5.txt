@@ -1,0 +1,317 @@
+5:0000|Hình như bạn vừa có một giấc mơ. Bạn mơ thấy mình vẫn còn sống ở viện điều dưỡng bên Nga.
+5:0001|Thành phố nơi viện điều dưỡng tọa lạc tên là Sochi. Ba mặt là núi, một mặt hướng biển, bốn mùa đều như mùa xuân.
+5:0002|Bạn thảnh thơi len lỏi qua những con ngõ trải nhựa chật hẹp trong khu phố, không khí trong lành cuốn sạch mọi u ám khỏi buồng phổi.
+5:0003|Đang độ tháng Sáu, bên những phiến đá lề đường loang lổ vì mưa gió, dăm ba bông kế dại nhô đầu lên khỏi đám cỏ.
+5:0004|Đó là loài hoa màu đỏ tía, đầy gai, kiêu hãnh và bướng bỉnh, có thể tự do vươn lên cả trên mảnh đất cằn cỗi nhất.
+5:0005|Hệt như tất cả những con người nghèo khó mà cần cù.
+5:0006|Đàn ong bận rộn bay qua bay lại giữa những đóa hoa. Quả thật, bạn đã ngửi thấy mùi hương của mẹ.
+5:0007|Chẳng rõ khi nào. Chẳng rõ nơi đâu. Có lẽ chỉ là một ảo giác kỳ quặc nào đó.
+5:0008|Nhưng ít nhất là trong giấc mơ này, bạn tin chắc rằng những điều nay đã chẳng còn quan trọng, mà vẫn khiến lòng người hụt hẫng ấy, đang say ngủ trên mảnh đất này như một chiếc hộp thời gian.
+5:0009|Băng qua làn sương mỏng từ suối nước nóng, bạn đứng bên bờ Biển Đen xanh thẳm.
+5:0010|Từ các thủy thủ tàu Argo cho đến Ostrovsky sau khi mù cả hai mắt: vô số anh hùng, hữu danh lẫn vô danh, đều từng lắng nghe tiếng sóng ở nơi đây.
+5:0011|Chú thích:
+5:0012|Nikolai Alekseyevich Ostrovsky (Николай Алексеевич Островский, 1904 - 1936) là một nhà văn Liên Xô với cuộc đời như huyền thoại. Ông nhập ngũ năm 15 tuổi, 16 tuổi bị thương ở đầu khi chiến đấu và mù mắt phải, 23 tuổi thì liệt toàn thân, mù cả hai mắt. Vậy mà chính trong tình cảnh ấy, ông vẫn kiên trì đọc cho vợ chép lại, và đến năm 29 tuổi thì hoàn thành một cuốn tiểu thuyết mang tính tự truyện về niềm tin, nghị lực và sự khẳng định bản thân: “Thép đã tôi thế đấy”.
+5:0013|Những cánh hải âu tự do nô đùa giữa đất trời. Quả thật, bạn đã ngửi thấy mùi hương của mẹ.
+5:0014|Chẳng rõ khi nào. Chẳng rõ nơi đâu. Có lẽ chỉ là một ảo giác kỳ quặc nào đó.
+5:0015|Yo, chào buổi sáng.
+5:0016|Ở trong khoang tàu cách biệt với thiên nhiên thế này, muốn giữ nếp ngủ sớm dậy sớm thật ra cũng khó phết đấy.
+5:0017|Chà, với một thuyền trưởng phải đợi báo thức reo mười lần mới chịu bò dậy thì chắc là vậy nhỉ?
+5:0018|Tất nhiên, một Valkyrie đạt chuẩn sẽ không đời nào để thói quen sinh hoạt xấu của mình làm phiền đến đồng đội!
+5:0019|Ơ, nhưng chuyện tôi nghe được từ cô Rita hình như hơi khác thì phải?
+5:0022|……Này. Chị, chị ấy đã nói những gì?
+5:0023|Cô ấy có nói gì đâu? Chẳng qua là——
+5:0024|“Ngủ một hồi thì đầu bị vùi luôn dưới gối” này——
+5:0025|“Một đêm đạp chăn xuống giường năm lần” này——
+5:0026|“Cuối cùng cũng hết lăn lộn, ai dè sáng ra nước dãi đã thấm ướt cả ga giường” này——
+5:0027|Dừng! Dừng! Dừng lại!
+5:0028|Sao chị ấy lại kể cho cô nghe——không đúng, sao chị ấy lại đi bịa cho cô nghe mấy chuyện không hề có thật đó chứ!
+5:0029|Ha ha ha ha! Cái đó thì cô phải đi hỏi chính chủ chứ nhỉ?
+5:0030|Ưm ưm ưm ưm ưm……
+5:0031|Bianka đại nhân, thuyền trưởng Shakespeare, tôi xin phép.
+5:0032|Đây là bữa sáng hôm nay: món chính là bánh mì lát chiên mỡ cá voi, món kèm có thịt xông khói trứng ốp, măng tây muối xào tôm nõn và salad táo, món súp là súp kem nấm——
+5:0033|——Xin mời dùng bữa.
+5:0034|(Đáng ghét, lờ đẹp luôn chủ đề ban nãy! Nhưng mà……)
+5:0035|……Thơm quá!
+5:0036|(Nhồm nhoàm nhồm nhoàm)
+5:0037|Bánh, bánh mì chiên này ngon quá trời ngon?!!
+5:0038|Rita, sao chị giỏi thế hả?
+5:0039|Được Bianka đại nhân khen ngợi là vinh hạnh của tôi.
+5:0040|……Đừng, đừng tưởng hối lộ kiểu này là tôi, tôi sẽ tha cho chị nhé?
+5:0041|Tùy, tùy tiện đem chuyện riêng tư của đội trưởng đi kể với người khác là không tốt! Biết chưa hả, phụ tá?!
+5:0042|Phụt, Rita sẽ khắc cốt ghi tâm ạ.
+5:0043|……Nhìn kiểu gì cũng thấy là chị chẳng định nhớ mà?!
+5:0044|Chẳng biết cánh đàn ông xứ nào vẫn truyền tai nhau một câu nói cổ xưa thế này——
+5:0045|“Muốn nắm được trái tim một cô gái, trước hết phải nắm được dạ dày của cô ấy.”
+5:0046|Đúng lúc đang ăn sáng no đến ợ lên ợ xuống, câu ngạn ngữ chẳng có chút logic nào ấy lại hiện ra trong đầu bạn, không lệch đi đâu được.
+5:0047|Ừm, xem ra mọi người đều ăn sáng xong cả rồi. “Caledonia” cũng đã nổi lên mặt nước và sắp cập cảng.
+5:0048|Hôm nay trời đẹp, nên tôi mong các vị sẽ chấp nhận một quyết định đột xuất có phần “lỗ mãng”——
+5:0049|——Tất cả mọi người, 24 giờ, nghỉ xả hơi một ngày cho đã!!
+5:0050|Oa hô!!!
+5:0051|Tuyệt cú mèo!!!
+5:0052|Những người “đi nhờ tàu” muốn định cư ở Alexandria sẽ được đích thân thuyền trưởng tôi đây lo liệu thủ tục;
+5:0053|còn các vị ở đây, xin cứ thỏa sức ăn uống vui chơi trong thành phố không ngủ này đi! Miễn là không cờ bạc, chi phí tôi bao hết!
+5:0054|Thuyền trưởng muôn năm!!!
+5:0055|Kỳ nghỉ muôn năm!!!
+5:0056|E hèm. Các vị đã theo tôi ngang dọc khắp nơi thì dĩ nhiên quá quen với “quê nhà” rồi; nhưng giờ chúng ta cũng có vài người bạn mới lên tàu.
+5:0057|Vì vậy, với tư cách thuyền trưởng, ngay lúc sắp cập cảng này, tôi xin ban bố mệnh lệnh có lẽ là quan trọng nhất trong cả ngày——
+5:0058|Thuyền viên cũ mới nghe đây, mọi người phải bốc thăm bắt cặp để đi chơi cùng nhau! Cấm tụ tập bè phái, phải thật thà hai người một nhóm đấy! Cứ như đi hẹn hò vậy!
+5:0059|Phụt.
+5:0060|Hả?
+5:0061|Ơ……
+5:0063|Nào nào, đồ bốc thăm tôi cũng chuẩn bị sẵn hết rồi nhé?
+5:0064|Các vị muốn tự mình chọn lấy vận mệnh——hay để thuyền trưởng tôi quyết định thay đây?
+5:0065|Nếu là vế sau thì tôi không đảm bảo là không gian lận đâu đấy!
+5:0066|Chậc…… Cái gọi là “trưởng đoàn kịch”, ai cũng cứ liên tục tự thêm đất diễn cho mình thế này à?
+5:0067|Ha ha ha ha, thế cũng hay mà.
+5:0068|Mấy đứa đã ngại thì để ông đây “bốc thăm” trước cho!
+5:0069|(Khuấy khuấy)
+5:0070|Được, lấy cái này! Hấp!!
+5:0071|Ô ô ô! "S"! Đây chẳng lẽ là chỉ chính cô sao, cô thuyền trưởng?
+5:0072|Ha ha ha ha, đúng rồi đúng rồi! Có điều thế này thì ông phải đi cùng tôi thu xếp cho đồng bào của ông trước đã nhé, hì hì.
+5:0073|Chuyện đó không thành vấn đề! Mấy năm nay họ đều chăm lo cho lão, lão cũng nên có trách nhiệm đến cùng mới phải.
+5:0074|Được…… Vậy ai tiếp theo nào?
+5:0075|……Hôm qua đã để mọi người phải bận tâm rồi.
+5:0076|(Khuấy khuấy)
+5:0078|……Xem ra chúng ta chung một nhóm.
+5:0079|Tôi chẳng có mấy thiện cảm với quân nhân——nhưng vì chúng ta có chung tiếng mẹ đẻ, làm hướng dẫn viên cho anh thì vẫn được thôi.
+5:0080|……Mong được cô giúp đỡ.
+5:0082|(Khuấy khuấy)
+5:0084|A ha ha…… Cái này hình như là tôi rồi.
+5:0085|……Phù.
+5:0086|Thôi được. Cái cậu này nhìn thì chẳng khiến người ta yên tâm nổi, nhưng chắc cũng không gây ra được chuyện gì phiền phức đâu.
+5:0087|Vậy nhờ cậu chỉ giáo nhé?
+5:0088|Ơ…… Cảm ơn? Dù, dù tôi không chắc đó có thật là lời khen không nữa……
+5:0089|Haizz…… Cậu thợ máy à, tính cậu đúng là hiền quá mức rồi đấy.
+5:0090|……Xem ra còn lại là tôi với cô Rita nhỉ?
+5:0091|Đúng là vậy rồi. Có đặc sản địa phương nào chúng ta có thể mua về cho mọi người không?
+5:0092|Ưm…… “Đặc sản” à…… Hơi đau đầu đấy.
+5:0093|Bởi vì phạm vi để lựa chọn thật sự là rất, rất rộng đó?
+5:0095|Thế nào? Có cảm tưởng gì về đường chân trời của “thành phố lớn nhất thế giới” không?
+5:0096|Hừ. Cái này gọi là “hoài cổ” thì đúng hơn là “phồn hoa” chứ nhỉ? Giống kiểu cảng Aden, hay Kolkata ấy?
+5:0097|Ái chà. Toàn là những nơi mà——dù ở thế giới nào tôi cũng chưa từng đặt chân đến.
+5:0098|Vậy để tôi nghĩ xem…… Florence hay Istanbul thì sao? Hình dung được chưa?
+5:0099|……Vẫn là những nơi tôi chưa đến bao giờ, nhưng tôi đại khái hiểu ý cô rồi.
+5:0100|A——Thế kỷ 21, thời đại thông tin, chắc phải tuyệt lắm nhỉ? Mọi nền văn minh đã qua, đến khi ấy đều lắng lại thành lịch sử đẹp đẽ!
+5:0101|Ghen tị với các cô thật đấy! Bao giờ dẫn tôi đi chơi một chuyến được không?
+5:0102|Ơ…… Cái này hình như hơi……
+5:0103|Ha ha ha ha, đừng tưởng thật chứ! Cứ để một người cổ đại như tôi được nghiêm túc ghen tị với các cô chút đi mà!
+5:0104|Rồi rồi——dù sao thì hôm nay cũng là ngày nghỉ trọn vẹn hiếm có của các vị đấy nhé?
+5:0105|Giải tán giải tán! Giải tán tại chỗ! Ha ha ha ha!
+5:0106|Thuyền trưởng tàu Caledonia ngửa mặt cười vang mấy tiếng, rồi đẩy hết đám hành khách lẫn cấp dưới của mình, nhét cả vào chiếc xuồng đưa đò.
+5:0107|Các nhóm nhất định phải tách ra đi riêng từng đôi đấy nhé? Ai không chấp nhận “hẹn hò cưỡng chế” thì chuẩn bị nhận “hình phạt đặt riêng” của thuyền trưởng đi! Ha ha ha ha!
+5:0108|Rồi, coi như đã lên bờ. Thành phố này quản lý cũng xuề xòa thật, đến một cái hải quan làm cảnh cũng không có.
+5:0109|Ưm…… Cái, cái đó…… về cách quản lý của thành phố này thì——
+5:0110|——A, đến rồi kìa.
+5:0111|Cái gì đến? Cậu nói cho rõ ràng được khôn——
+5:0112|Ngài James Watt và quý cô chưa rõ danh tính——Chào mừng đến với Alexandria.
+5:0114|Thưa quý cô chưa rõ danh tính, bản máy là cảnh sát của thành phố này. Vì đây là lần đầu cô đến thành phố, bản máy cần cô đăng ký một số thông tin cơ bản.
+5:0115|Ha. Vậy ra đây chính là “cách quản lý” mà cậu muốn nói hả, Jimmy?
+5:0116|Đúng, đúng vậy! Siêu lắm phải không!!
+5:0117|Mời cô nhập thông tin cơ bản.
+5:0118|Họ tên: Bianka Ataegina……
+5:0119|Giới tính: nữ……
+5:0120|Tuổi: 12……
+5:0121|Sinh nhật: ngày 1 tháng 1…… Mặc dù tôi không biết lịch pháp ở chỗ các người tính thế nào……
+5:0122|Tóm lại, cuối cùng lấy dấu vân tay nữa——thế là được rồi chứ?
+5:0123|Vâng. Cảm ơn cô đã hợp tác. Chúc cô có một chuyến đi vui vẻ!
+5:0124|Tuy, tuy là một năm có ba trăm sáu mươi lăm ngày…… nhưng đây, đây là lần đầu tôi gặp người có sinh nhật đúng vào mùng một Tết Dương lịch đấy……
+5:0125|Chậc. Nhìn trộm thông tin riêng tư của người khác không phải hành vi của quý ông đâu nhé, nhóc!
+5:0126|Á á á á á xin lỗi! Tôi, tôi không cố ý……
+5:0127|Ờ……
+5:0128|Thôi thôi, có phải chuyện gì to tát đâu. Xem cậu cuống cả lên kìa.
+5:0129|Với lại, đó cũng chẳng phải sinh nhật thật…… chỉ là bác sĩ ở viện điều dưỡng tiện tay điền giúp tôi thôi.
+5:0130|Tiện, tiện tay điền? Sinh, sinh nhật á?
+5:0131|Ừ. Dù sao cũng chẳng biết rốt cuộc mình sinh ngày nào, chi bằng lấy luôn ngày đầu năm cho tiện. Cậu thấy đúng không?
+5:0132|……Hình, hình như cũng có lý phết.
+5:0133|Vậy thì sao? Giờ chúng ta làm gì? Đi đâu?
+5:0134|Ưm…… Ừm……
+5:0135|A, đúng rồi!
+5:0136|Cái, cái đó, hay là mình thuê một robot hướng dẫn viên nhé? Đằng nào cũng được hoàn tiền mà.
+5:0137|Khoan. Không chỉ cảnh sát, đến cả hướng dẫn viên du lịch cũng do robot làm à?
+5:0138|Đúng, đúng vậy. Thế nên tôi mới bảo đây là một thành phố rất siêu mà.
+5:0139|Ưm…… Tôi thì hơi lo không biết đám robot này rốt cuộc chịu trách nhiệm trước ai…… Lỡ như……
+5:0140|Là một cơ quan tên “Hiệp hội Quản lý Thành phố”——vì nơi làm việc của họ nên cũng được gọi là “Tòa Thị chính”——họ dùng robot để giữ gìn trị an và thu thuế.
+5:0141|……Thế thành viên của cơ quan này là thần thánh phương nào?
+5:0142|Do người dân trực tiếp bầu ra, mỗi năm thay một lần.
+5:0143|Thật ra vì hệ thống máy móc có thể tự bảo trì nên gần như ai cũng làm được việc ở cơ quan này——những việc thực sự phải làm thì đại khái cũng giống “bồi thẩm đoàn” trong tòa án Anh vậy.
+5:0144|Ưm…… Ra, ra là vậy…… Tiên tiến đến bất ngờ đấy.
+5:0145|Mà này, cậu cứ nói câu nào dài là lại hết nói lắp nhỉ?
+5:0146|Thế, thế à?
+5:0147|Tôi, tôi cũng không rõ nữa……
+5:0148|A, cô nhìn kìa! Đó, đó là robot hướng dẫn viên đấy!
+5:0149|Chào mừng quý vị đến với Alexandria.
+5:0150|Bản máy có thể cung cấp miễn phí thông tin chỉ dẫn cơ bản về thành phố; nếu cần đi kèm hướng dẫn tham quan, xin vui lòng bỏ vào ba đồng drachma và xác minh danh tính.
+5:0151|Drachma? Là cái gì?
+5:0152|Là, là tiền đó. Đồng, đồng tiền phát hành ở đây gọi là “drachma”. Là tiếng Hy Lạp.
+5:0153|Tuy trông không cầu kỳ lắm, nhưng 1 drachma thực ra tương đương 10 grain vàng——hàm lượng vàng cũng khá cao đấy.
+5:0154|Chậc. Thế “10 grain” lại là bao nhiêu?
+5:0155|“Grain” là trọng lượng tính trung bình của “một hạt lúa mì”. Vàng rất quý giá nên người ta cần dùng đơn vị nhỏ li ti như vậy: đúng kiểu “so đo từng cắc từng ly”.
+5:0156|Mà nói đến so đo từng cắc từng ly…… bây giờ các bạn đang có một cơ hội tiết kiệm tiền đây!
+5:0157|……Nghĩa là sao? Mà không, trước hết thì cô là ai vậy?
+5:0158|Tôi á? Tôi có thể đưa các bạn đi tham quan thành phố một cách thú vị hơn——toàn những thứ mà đám máy móc này không bao giờ kể, lại chỉ lấy có hai drachma thôi!
+5:0159|……Tức là cô cũng là “hướng dẫn viên” à?
+5:0160|Hướng dẫn viên? Không không không, tôi chẳng đời nào theo đuổi lâu dài thứ lao động lặp đi lặp lại đó đâu.
+5:0161|Sở dĩ lời thuyết minh của tôi khác về bản chất với lời thuyết minh của robot, đó là vì cách tư duy của tôi khác về bản chất với cách tư duy của robot.
+5:0162|Nói cách khác, tôi là triết gia, còn chúng thì không.
+5:0163|Ơ…… Rốt cuộc cô đang nói cái gì thế?
+5:0164|Được rồi, xem ra giữa chúng ta tồn tại sự bất nhất rất lớn về tiền giả định——
+5:0165|Nói cách khác, tôi cần để các bạn hiểu thêm về mình thì mới thể hiện được là tôi vừa ngon vừa rẻ!
+5:0166|Nói gì thì nói…… cái cô mà tôi còn chẳng biết phải xưng hô thế nào này——cô làm ơn đừng nói chuyện bằng cái giọng khó hiểu đó nữa được không?!
+5:0167|Không thành vấn đề! Dù thật ra là không thể nào!
+5:0168|Chào mọi người, tên tôi là Thales ho Milesios, nghề nghiệp là viện trưởng thống lĩnh ba quân của Viện Nghiên cứu Siêu hình học thuộc Đại Thư viện——nói cách khác là một “triết gia” hàng thật giá thật, trăm phần trăm chính hiệu.
+5:0169|Đây, danh thiếp của tôi, xin nhận lấy.
+5:0170|……Oa! Đúng là nhân viên của “Đại Thư viện” đó thật này! Siêu quá!
+5:0171|……Đại Thư viện? Chẳng phải trong lịch sử nó đã bị đốt mấy lần——
+5:0172|Chú thích:
+5:0173|Trong lịch sử, Đại Thư viện từng hai lần bị thiêu hủy thảm khốc: khi Caesar chinh phục Ai Cập năm 47 TCN và trong thời kỳ nội chiến cuối thế kỷ 3. Theo Edward Gibbon, năm 391, chi nhánh của Đại Thư viện đặt tại đền Serapeum cũng bị tín đồ Cơ Đốc phá hủy, khiến cả sách lẫn công trình rốt cuộc không còn gì sót lại.
+5:0174|Không, khác hoàn toàn! “Đại Thư viện” ở đây là cơ quan nghiên cứu siêu nhất thế giới đấy! Nghe nói đã truyền thừa suốt hai nghìn năm cơ!
+5:0175|Hơn nữa, đủ loại robot trong thành phố này cũng đều do “Đại Thư viện” thiết kế và chế tạo đó!
+5:0176|Ái chà chà, tin đồn dạo này bay xa đến mức nào rồi không biết.
+5:0177|Bộ phận nghiên cứu của “Đại Thư viện” thật ra mới có lịch sử chưa đầy hai trăm năm thôi——chẳng đáng ngưỡng mộ đến thế đâu, cậu em.
+5:0178|Dù, dù là vậy, được, được chuyên nghiên cứu “siêu hình học” ở Đại Thư viện thì cô, cô vẫn siêu lắm mà!
+5:0179|……Thế rốt cuộc “siêu hình học” là cái gì? Mà lại khiến cậu sùng bái đến mức này.
+5:0180|Ưm…… Nếu nói kỹ thuật công trình mà tôi nghiên cứu là môn học “xử lý vật liệu hữu hạn”……
+5:0181|……thì “siêu hình học” chính là môn học “tìm hiểu đối tượng vô hạn”! Có thể nói là triết học của triết học!
+5:0182|……Chẳng hiểu cậu đang nói gì hết.
+5:0183|Ý cậu ấy là, các môn học thông thường nghiên cứu sự vật và hành vi trong thế giới hiện thực; còn “siêu hình học” nghiên cứu các khái niệm trừu tượng và mối quan hệ giữa chúng.
+5:0184|Vì hiện thực suy cho cùng là hữu hạn, còn cái trừu tượng xét về phạm vi tiềm năng lại là vô hạn, nên cậu ấy mới ví von như ban nãy.
+5:0185|Nhân tiện, tôi không tán thành chuyện “siêu hình học” là “triết học của triết học” gì đó đâu.
+5:0186|Đó chỉ là thiên kiến của người xưa khi các ngành học còn quá kém phát triển: chính họ đã trộn vào triết học quá nhiều thứ vốn không thuộc về triết học.
+5:0187|“Triết học là phần của siêu hình học không thể bàn luận trực tiếp bằng logic hình thức”——đó là quan điểm của tôi.
+5:0188|Xét về quan hệ bao hàm thì ngược hẳn với cách nói ban nãy của cậu ấy.
+5:0189|Khoa học càng phát triển sâu rộng, “trận địa” của “triết học” càng co hẹp lại. Đó là quy luật phát triển của bản thân khoa học, cũng là sự tiến bộ của loài người.
+5:0191|Mớ “giải thích” này của cô thà đừng giải thích còn hơn! Làm tôi càng như lạc vào sương mù!
+5:0192|Mà này, tôi để ý từ nãy rồi——cái “viện trưởng thống lĩnh ba quân” của cô là sao? Là “triết gia” mà kiêm luôn chức vụ quân đội à?
+5:0193|À, cái đó hả. Thật ra chỉ là nói đùa thôi.
+5:0194|Vì nhân viên chính thức của “Viện Nghiên cứu Siêu hình học”, tính cả tôi cũng chỉ có ba người: thế nên mới là “thống lĩnh ba quân”.
+5:0195|——Thuộc loại “hễ giải thích ra là thấy nhạt toẹt” đó! Hì hì hì hì!
+5:0197|Mà “chỉ có ba người”——nghe cũng thê thảm thật. Nên cô mới phải đi làm hướng dẫn viên kiếm thêm à?
+5:0199|Cậu em, trông cậu có vẻ rành thành phố này hơn cô ấy——
+5:0200|——cậu nói cho cô ấy biết, 100 drachma mua được bao nhiêu thứ đi.
+5:0201|Ưm…… Một, một trăm drachma thì……
+5:0202|……Chắc, chắc là mua được nguyên một thùng dầu nhờn động cơ! Phải hai thủy thủ lực lưỡng mới khiêng nổi đấy!
+5:0203|Ví, ví dụ kiểu gì vậy trời……
+5:0204|Ưm, ừm…… Vậy, vậy nếu quy đổi ra giá thực phẩm thì……
+5:0205|……Khoảng, khoảng nửa con bò đực chăng? Hoặc nguyên một con lợn?
+5:0206|(Vậy chắc là…… 2000 euro? Hay ít hơn một chút?)
+5:0207|Hờ, thế thì đúng là cũng được coi như một chút “tài sản” rồi. Sao, cô định nói lương tuần của cô có những “100 drachma” à?
+5:0208|Lương tuần?
+5:0209|Nửa ngày là tôi lĩnh được 100 drachma rồi mà.
+5:0211|Nửa ngày 100 drachma, vậy một ngày 200 drachma, xấp xỉ 4000 euro……
+5:0212|Thế một tháng là 120 nghìn euro…… Vậy một năm là……
+5:0213|1,44 triệu euro?? Thế, thế chẳng phải còn cao hơn cả lương của Valkyrie cấp A à?!
+5:0214|Va, Valkyrie cấp A? Thì ra “Valkyrie” cũng chia cấp bậc à?
+5:0215|Ơ…… Xin lỗi, tôi thất thố rồi. Cấp bậc gì đó không quan trọng.
+5:0216|E hèm. Tóm lại, cô Thales, cô khẳng định mình bắt chuyện với chúng tôi không phải vì tiền, đúng không?
+5:0217|Tất nhiên! Trông các bạn cực kỳ thú vị, nên tôi muốn trò chuyện với các bạn, kể chuyện về thành phố này!
+5:0218|Thế nào? Cơ hội dạo phố cùng một “triết gia” không phải ngày nào cũng có đâu nhé?
+5:0219|Hay thì chắc cũng hay đấy——
+5:0220|——nhưng cô đã giàu thế rồi, chi bằng miễn phí luôn cho chúng tôi đi?
+5:0222|Ha ha ha ha! Cái cô này, xem ra còn thú vị hơn tôi tưởng đấy!
+5:0223|Đã xác nhận dấu vân tay.
+5:0224|Cô Thales, nghiên cứu viên đặc cấp của Đại Thư viện, chào mừng cô sử dụng hệ thống hướng dẫn “Hải Đăng”.
+5:0225|Hai nhóc tinh nghịch này——
+5:0226|——chuyến tham quan thành phố của các bạn cứ để tôi làm chủ nhà tiếp đãi nhé?
+5:0227|Hả? Cô…… trả phí đi kèm của robot giúp chúng tôi à?
+5:0228|“Tư duy với tư cách lý trí tất yếu sẽ rơi vào mâu thuẫn, tất yếu sẽ dẫn đến chỗ tự phủ định chính nó.”
+5:0229|Chú thích:
+5:0230|Trích từ phần “Khoa học Logic” trong “Bách khoa thư các khoa học triết học” của Hegel (G. W. F. Hegel). Vì thời trẻ tác giả từng xuất bản một cuốn sách khác trùng tên, nên cuốn này thường được gọi là “Tiểu Logic”.
+5:0231|Khi lâm vào thế tiến thoái lưỡng nan trong một việc, ta nên đảo ngược tư duy, xem xét lại nhu cầu thật sự của các bên liên quan rốt cuộc là gì.
+5:0232|Áp dụng vào chuyện vừa rồi——các bạn cần hướng dẫn viên, nhưng trong tiềm thức lại không muốn bị lừa; tôi muốn trò chuyện với các bạn, nhưng các bạn lại chưa quen tôi.
+5:0233|Vì toàn bộ chuyện này chẳng có quan hệ tất yếu nào với việc các bạn có thuê tôi hay không, nên tôi phải chủ động nhảy ra khỏi mâu thuẫn ấy.
+5:0234|Nói cách khác, tôi nên đảo ngược ý định “thu tiền”, chuyển sang chiến lược “bỏ tiền ra”. Như vậy, mục tiêu của tất cả chúng ta đều đạt được!
+5:0235|……Chỉ cần cô cứ trả tiền giúp chúng tôi mãi thế này, chúng ta sẽ là bạn thân nhất.
+5:0236|Phụt, không ngờ cái người nhìn đã biết là “thẳng ruột ngựa” như cô thỉnh thoảng cũng có khiếu hài hước đấy.
+5:0237|……Này! Có phải cô vừa nói gì đó rất quá đáng không?
+5:0238|Tóm lại, nghĩa vụ của “siêu hình học” là khảo sát chính tư duy, khảo sát năng lực và giới hạn của nó trong việc nắm bắt “cái thực”. Nếu nói kỹ điểm này thì các bạn phải nghe tôi giảng hết một học kỳ——nên bây giờ thôi vậy.
+5:0239|(Nhập lệnh cho robot)
+5:0240|Đã nhận lệnh. Bây giờ bắt đầu hướng dẫn tham quan.
+5:0241|Vị trí hiện tại của chúng ta là quảng trường trung tâm khu bến cảng: với quý vị đang trong chuyến du lịch, đây là nơi lý tưởng để chọn mua quà lưu niệm.
+5:0242|Khu bến cảng không chỉ san sát đủ loại cửa hàng mà còn là khu miễn thuế theo luật định: quý vị có thể yên tâm mua sắm hàng cao cấp chất lượng tốt, giá phải chăng.
+5:0243|Các sản phẩm được đề xuất hôm nay gồm: bánh chiffon bột gạo của “Vườn Trái Cây Sông Nile”, nhum biển đóng hộp của “Ký Ức Nicosia” và đồ thủy tinh mỹ nghệ của “Nàng Tiên Cá Copenhagen”! Kính mời quý vị chọn mua!
+5:0244|Cái này…… sao nghe y hệt giọng nhân viên chào hàng thế……
+5:0245|Ái chà, dù sao cũng là thành phố thương mại mà. Chuyện này mong các bạn thông cảm nhé?
+5:0246|Có điều, nếu cần tôi bổ sung gì đó thì——các bạn có biết thực phẩm, trang phục và công trình kiến trúc khác nhau thế nào về mô thức thẩm mỹ không?
+5:0247|……Không, không biết.
+5:0248|Này nhé——“giáo chủ” mà tôi quen cũng vậy, cô cũng vậy——có phải “triết gia” nào cũng thích dùng câu hỏi tu từ để tự sướng một hồi trước khi thao thao bất tuyệt không?
+5:0249|Phụt, cô đúng là một đứa trẻ có suy nghĩ khác thường. Tốt lắm tốt lắm!
+5:0250|Ai, ai là trẻ con hả! Tôi, tôi là Valkyrie tại ngũ đàng hoàng đấy, hiểu chưa?
+5:0251|Với, với lại, chính cô trông có giống người lớn đâu? Viện trưởng tí hon?!
+5:0252|A, a, hiểu rồi hiểu rồi——
+5:0253|——vậy ta quay lại chủ đề ban nãy, nói về sự khác biệt giữa thực phẩm, trang phục và công trình kiến trúc nhé.
+5:0254|E hèm. Thật ra điểm cốt lõi rất đơn giản: điều tôi muốn nhấn mạnh là “hạn sử dụng”.
+5:0255|……Hạn, hạn sử dụng?
+5:0256|Đúng vậy. Thực phẩm có hạn sử dụng tệ nhất: vừa khó bảo quản, mà ăn xong là cũng hết luôn.
+5:0257|Trang phục thì ở mức giữa: thường mặc được từ vài năm đến mười mấy năm; với những bộ lễ phục ít dùng, thậm chí có thứ như váy cưới còn truyền được từ đời bà sang đời cháu.
+5:0258|Còn công trình kiến trúc dĩ nhiên có hạn sử dụng dài nhất: tuy chi phí đắt đỏ, nhưng một khi đã xây xong thì thường dùng được tới mấy thế kỷ.
+5:0259|Nói cách khác, tôi có thể ăn ba bữa ba món khác nhau, mỗi ngày mặc một bộ đồ khác nhau, nhưng đành phải bất lực “chịu đựng” việc tòa nhà mình ở trông không đủ thời thượng.
+5:0260|Ẩm thực và thời trang có những trào lưu muôn hình vạn trạng, chỉ trong thời gian tương đối ngắn đã phô bày được bức tranh toàn cảnh lặp đi lặp lại, tiến hóa theo hình xoắn ốc;
+5:0261|còn công trình kiến trúc chỉ chậm rãi phản chiếu những đổi thay thẩm mỹ trong dòng chảy lịch sử, mọi sự “lật đổ” mang tính “cách mạng” đều phải trả giá bằng việc phá hủy hoàn toàn lịch sử trước đó.
+5:0262|Một khi đã hiểu điều này, bất cứ ai trân trọng lịch sử cũng đành phải tìm đủ mọi cách làm mới công năng bên trong, để giữ trọn giá trị độc đáo của công trình lịch sử về diện mạo và kết cấu.
+5:0263|Ví dụ như quảng trường trung tâm này——hai trăm năm trước, đây đâu phải “khu miễn thuế” gì, mà là “chợ nô lệ”.
+5:0264|……Chợ nô lệ?!
+5:0265|Ừ. Nơi công khai mua bán người sống.
+5:0266|Hơn nữa, có lẽ các bạn chưa biết: thành phố này, cho đến tận hôm nay, vẫn còn duy trì một dạng chế độ nô lệ về mặt nợ nần tiền bạc.
+5:0267|……Cô nói gì cơ?
+5:0268|Chuyện, chuyện này là thật——bất cứ ai phá sản ở Alexandria đều sẽ trở thành “nô lệ khế ước công” có tên trong sổ của Tòa Thị chính.
+5:0269|Chà, đại khái là tù nhân nhưng vẫn được tự do thân thể ấy mà——cho đến khi trả hết cả gốc lẫn lãi khoản chi công mà Tòa Thị chính phải bỏ thêm ra vì vụ phá sản của bạn mới thôi.
+5:0270|——Dù là bằng cách tịch thu thu nhập của bạn trong thời hạn khế ước, hay có người trả nợ thay bạn cũng được.
+5:0271|Nếu một đời không trả hết thì hai đời. Hai đời không xong thì ba đời. Tóm lại, đây là khoản nợ có tính kế thừa, mà lãi suất 7,5% cũng chẳng thấp chút nào.
+5:0272|……Thế thì dã man quá rồi còn gì?
+5:0273|Dã man…… sao. Trong mắt cô thì có lẽ đúng là như vậy.
+5:0274|Mặc dù trên thực tế, thành phố này không có nhà tù, không có án tử hình, mà chỉ có “tịch thu tài sản” và “cách ly lưu đày”.
+5:0275|Nhưng dù sao đi nữa, xét theo lịch sử của thành phố này, chế độ nô lệ có tính tất yếu của nó——hiện giờ hạn chế được đến mức chỉ còn mỗi loại “nô lệ khế ước công” thật ra đã là tiến bộ rất lớn rồi.
+5:0276|……Tôi nghe không hiểu. Nhưng tôi dám chắc rằng, dù là chế độ nô lệ hay bắt cả nhà liên đới chịu tội thì đều là thứ luật lệ dã man không thể chấp nhận được.
+5:0277|Ừm, tôi tin bất cứ ai đến từ một thời đại tiên tiến hơn đều sẽ không thật lòng chấp nhận nó.
+5:0278|Nhưng mục đích chính của các bạn hôm nay là tham quan đúng không? Vậy cứ tạm gác mấy chuyện này ra sau đầu đi đã!
+5:0279|——Đợi đến khi hiểu biết có hệ thống về cả thành phố rồi, tự mình đưa ra phán đoán cũng chưa muộn.
+5:0280|Đây chính là “Tòa Thị chính” mà chúng ta vừa nhắc đến. Nghe xem robot giới thiệu thế nào nhé?
+5:0281|Tòa Thị chính Alexandria được thành lập cách đây 165 năm, vào năm Cộng hòa thứ nhất, xây bằng tài sản của bạo chúa bị những người cách mạng tịch thu, sau đó được dùng làm nơi làm việc chung của cơ quan lập pháp “Hội đồng Công quyết” và cơ quan hành chính “Hiệp hội Quản lý Thành phố”.
+5:0282|Tòa Thị chính được thiết kế theo phong cách Hy Lạp, hai bên cầu vòm đặt tượng các vĩ nhân của thế giới bên ngoài, lần lượt là Aristotle, Alexander Đại đế, Solon, Pericles, Leonidas I, cùng với Spartacus, Gracchus, Caesar, Cicero và Augustus.
+5:0283|Nếu quý vị muốn tìm hiểu thêm về một vị nào đó, xin nhập số hiệu dưới bức tượng vào bản máy, bản máy có thể cung cấp phần thuyết minh chi tiết.
+5:0284|So với mấy người cổ đại này, tôi lại muốn biết cái “Hội đồng Công quyết” kia là thế nào hơn——tên nghe lạ ghê.
+5:0285|Nói đơn giản thì đó là cơ quan tổ chức trưng cầu dân ý toàn dân, rồi thông qua cách ấy để sửa đổi hoặc ban hành luật pháp.
+5:0286|Có điều, để tôi tiêm phòng trước cho các bạn: “nô lệ” và “người ngoài” đều không có quyền công dân. Họ không được tham gia bất kỳ cuộc bỏ phiếu nào.
+5:0288|“Bạo chúa” bị lật đổ hơn một trăm năm trước mà máy hướng dẫn nhắc đến chính là tập đoàn quân phiệt hải tặc kiểm soát cả thành phố thời bấy giờ.
+5:0289|Nhưng các bạn phải hiểu rằng, những người vùng lên khởi nghĩa khi ấy thật ra cũng là hải tặc cả. Đó là cuộc đấu tranh giữa “hải tặc bình dân” và “hải tặc quý tộc”.
+5:0290|Cái này……
+5:0291|Thành phố này phía bắc giáp vịnh biển sâu, phía nam dựa vào hồ nước ốc đảo, lại có nhánh sông Nile chảy vòng quanh từ đông sang tây——dễ thủ khó công như thế, đương nhiên sẽ có đủ hạng người ngoài vòng pháp luật muốn chiếm làm của riêng.
+5:0292|Đã, đã vậy thì sao nó lại phát triển thành đô thị thương mại được? Đáng lẽ phải là pháo đài quân sự chứ?
+5:0293|He he, dĩ nhiên là vì nơi đây vốn đã là vị trí địa lý trọng yếu, cực kỳ thích hợp để làm trạm dừng thương mại rồi! Thương nhân đâu có sợ hải tặc——chỉ cần đối phương chịu thu phí bảo kê là được!
+5:0294|Suy cho cùng, cái gọi là “chính phủ” cũng vậy, “nhà nước” cũng thế, chẳng phải cũng chỉ là “bộ máy bạo lực để giai cấp này áp bức giai cấp khác” thôi sao?
+5:0295|Nhìn chung, việc “xã hội dã man” tự phát “hòa bình hóa” là sự tự hồi phục của xã hội, là chuyện tốt; nhưng xét về mặt thay đổi phong tục tập quán, lịch sử ấy cũng khiến văn hóa thành phố mang theo một số tàn dư không lành mạnh.
+5:0296|……Ý cô là “chế độ nô lệ” nhỉ.
+5:0297|Tất nhiên. Nhưng mỉa mai ở chỗ, vì trình độ phát triển của thành phố này thật sự quá cao——nên dù mang thân phận “nô lệ”, chất lượng sống của mỗi người vẫn vượt xa những vùng khác bên ngoài.
+5:0298|Nhà tắm công cộng, bồn cầu giật nước, bảo hiểm y tế cơ bản, trị an xã hội tốt, những thứ này ở nơi khác khó mà được hưởng lắm.
+5:0300|A. Nhắc mới nhớ, chếch đối diện con phố này là chỗ làm việc thường ngày của tôi đấy! Các bạn có muốn vào tham quan không? Đại Thư viện!
+5:0301|“Đại Thư viện” trước kia là bảo tàng tư nhân của bạo chúa, xa nhất có thể truy về ngôi đền thành phố thời hoang sơ. Vào năm Cộng hòa thứ hai, nơi này được cải tạo thành cơ quan nghiên cứu và phổ biến khoa học.
+5:0302|Người dân Alexandria hết sức coi trọng vị trí của đổi mới khoa học trong sự phát triển của toàn xã hội, họ trao cho “Đại Thư viện” địa vị chính quyền ngang hàng với “Hội đồng Công quyết” và “Hiệp hội Quản lý Thành phố”. Sau khi công chức robot trở nên phổ biến, “Đại Thư viện” còn sáp nhập chức năng của “Tòa Phán quyết”, trở thành một cực vô cùng quan trọng trong cơ cấu quyền lực của thành phố.
+5:0303|Tuy vẻ ngoài của Đại Thư viện mang đậm nét châu Á, nội thất bên trong thật ra lại tương tự Tòa Thị chính, đều theo phong cách Hy Lạp được quy hoạch từ đầu kỷ Cộng hòa.
+5:0304|Dù trong và ngoài cùng một công trình lại sử dụng hai trường phái nghệ thuật khác hẳn nhau, điều đáng kinh ngạc là sự nối tiếp giữa chúng vô cùng tự nhiên, là một ví dụ xuất sắc hiếm có trong cải tạo kiến trúc.
+5:0305|Đại Thư viện mở cửa miễn phí cho người có hộ tịch của thành phố; người từ nơi khác đến cần được công dân thành phố bảo lãnh hoặc nộp trước tiền đặt cọc mới có thể vào.
+5:0306|——Câu cuối cùng của robot ấy, các bạn có nghe ra điểm khác biệt nào không?
+5:0307|Có, có phải là “người có hộ tịch của thành phố” khác với “công dân thành phố” không?
+5:0308|Chính xác. Vế trước bao gồm cả những nô lệ không có quyền công dân, còn vế sau thì chỉ gồm những “công dân” có quyền ấy.
+5:0309|Nhưng mà, trong điện đường tri thức thì không cần nghĩ đến những vấn đề xã hội phức tạp! Mọi người cứ vào mở mang tầm mắt trước đã nào!
+5:0310|Oa, oa hô……
+5:0311|Quy, quy mô này kinh thật…… Đào xuống tận mười tầng hầm rồi ấy nhỉ?
+5:0312|Phần mở rộng xuống dưới là khu mới xây mấy năm gần đây; còn phần trên mặt đất là sách riêng của đám bạo chúa ngày trước——hồi đó thật ra chỉ để ra vẻ tao nhã thôi.
+5:0313|Nói thì nói vậy, họ cũng thực sự cứu được rất nhiều tác phẩm suýt thất truyền: chẳng hạn như “Hiến pháp các thành bang Hy Lạp” và “Toàn tập hài kịch Aristophanes”.
+5:0314|Tất nhiên, nếu các bạn muốn đọc bản tiểu thuyết của “Homu Đại Mạo Hiểm” hay “Homu Tam Quốc Chí”——thì thật ra ở đây cũng có luôn.
+5:0315|……Cái gì, đến cả “Homu” cũng có á?!
+5:0316|——Khoan, “bản tiểu thuyết”??
+5:0317|Vì chúng đều do “người từ bên ngoài” nhớ lại rồi kể lại mà. Thật ra tác phẩm của thế giới khác được lưu giữ ở đây, tuyệt đại đa số đều là “hồi ức” kiểu đó chứ không phải “nguyên bản”.
+5:0318|Nếu trong mấy cuốn này có chỗ nào không khớp với những gì các bạn biết thì nhất định phải đánh dấu lại nhé? May mắn là còn kiếm được tiền thưởng đấy!
+5:0319|Chuyện này…… trên tàu bọn tôi có mấy vị văn hào tự xưng là Shakespeare với Cervantes đấy——hôm nào bảo họ đến thử xem sao?
+5:0320|A. Cảnh ở cửa sau này đẹp quá.
+5:0321|Ha ha, để thư giãn đầu óc và đôi mắt thì đây đúng là “đất lành phong thủy” hiếm có đấy.
+5:0322|Thế nào, có cảm nhận được chút gì về vẻ đẹp của chính “văn minh” không?
+5:0323|……Ý cô là “nghệ thuật kiến trúc” à?
+5:0324|……Không, không chỉ có vậy.
+5:0325|Nếu không có con người đời đời nối tiếp để “sống” nên nội hàm, thì dù là kim tự tháp hay đền Parthenon cũng chỉ là một đống hình khối chồng chất vô nghĩa mà thôi.
+5:0326|Nói sâu hơn, thẩm mỹ suy cho cùng là một quá trình mà ý chí tự do nương nhờ giác quan để tự thăng hoa.
+5:0327|Ở nơi sâu thẳm của tâm hồn, nơi mọi thông tin bên ngoài hòa vào và nối liền nhau, ta vượt qua thời gian và không gian để đồng điệu với một “bước sóng tinh thần” nhất định, rồi tận hưởng niềm xúc động từ đó mà ra.
+5:0328|Còn vẻ đẹp của “văn minh” nằm ở chỗ vô số niềm xúc động ấy lại có thể đan dệt thành những bức tranh lớn hơn, phức tạp hơn——trong đó, mỗi ý chí tự do đều là một sợi tơ, một mảng màu làm nên bức tranh.
+5:0329|Từng phần thì xấu xí, mà toàn thể lại huy hoàng.
+5:0330|……Thôi được, tôi biết ngay là cô lại sắp nói mấy câu khó hiểu mà. Jimmy, chúng ta——
+5:0331|——Khoan đã, người đâu rồi?! Thằng nhóc đó chạy đi đâu mất rồi??

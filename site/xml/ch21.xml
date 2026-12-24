@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="CG20-2.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <speak chara="_Roland">Đây là mộ liệt sĩ vô danh của nước Cộng hòa.</speak>
+	    <speak chara="_Roland">Mỗi cái tên khắc ở mặt sau đài tưởng niệm đều ứng với một chiến sĩ mà chúng tôi không thể đưa thi thể trở về.</speak>
+	    <speak chara="_Roland">Và cả…… những Tinh Ngữ Giả không thể để lại thi thể.</speak>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="chileRiverMountain.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">……Không thể để lại thi thể? Là, là đúng theo nghĩa đen sao?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="rolandNormalClose" position="right"/>
+	    <speak chara="_Roland">Phải. Nếu Tinh Ngữ Giả bị thương chí mạng, vật chất tạo nên cơ thể sẽ phân rã cực nhanh…… rồi cứ thế tan biến như cát vậy.</speak>
+	    <show chara="rolandNormalClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="left"/>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="ritaVestHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="rolandEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">A ha ha…… Hình như tôi lỡ miệng nói ra chuyện đáng sợ lắm thì phải……</speak>
+	    <show chara="rolandLaughClose" position="right"/>
+	    <speak chara="_Roland">Đừng bận tâm mấy chuyện không thay đổi được ấy! Kiểu “da ngựa bọc thây” mới là làm phiền người khác chứ nhỉ? Ha ha ha ha.</speak>
+	    <show chara="rolandLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="rolandSmileClose" position="right"/>
+	    <speak chara="_Roland">Nói mới nhớ —— các vị có để ý thứ tôi vừa gắn lên vai không?</speak>
+	    <show chara="rolandSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Đây là…… quân hàm à?</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="rolandLaughClose" position="right"/>
+	    <speak chara="_Roland">Đúng rồi, là “chỉ huy cấp phó quân đoàn” đấy nhé? Mỗi khi đến pháo đài, tôi đều đeo chúng theo quy định.</speak>
+	    <show chara="rolandEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">Có điều, mang thứ cứng ngắc này bên trong giáp động lực thì…… một lúc còn được, chứ lâu là khó chịu lắm.</speak>
+	    <show chara="rolandSmileClose" position="right"/>
+	    <speak chara="_Roland">Thế nên tôi với binh sĩ thường tháo hết ra cất đi! Ha ha ha ha.</speak>
+	    <show chara="rolandSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ưm……</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Thật ra…… nhắc đến giáp động lực, tôi có một thắc mắc nhỏ……</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Nếu bản thân cô Roland đã có thiên phú kháng năng lượng Honkai —— thì cô đâu cần mặc bộ đồ bảo hộ nặng nề thế này làm gì?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="rolandSmileClose" position="right"/>
+	    <speak chara="_Roland">Phì…… Chỉ xét về khả năng vận động thì đúng là vậy thật……</speak>
+	    <show chara="rolandNormalClose" position="right"/>
+	    <speak chara="_Roland">Nhưng cá nhân tôi nghĩ —— binh sĩ ngày nào cũng phải điều khiển thứ máy móc nặng nề này, thì tôi cũng đâu nên tự cho mình đặc quyền?</speak>
+	    <show chara="rolandSeriousClose" position="right"/>
+	    <speak chara="_Roland">Nếu lúc làm nhiệm vụ thường ngày mà không hiểu được cái khó của binh sĩ, thì đến khi ra chiến trường, nơi thật sự cần cơ động linh hoạt, tôi sẽ rất khó ra lệnh cho đúng.</speak>
+	    <show chara="rolandNormalClose" position="right"/>
+	    <speak chara="_Roland">……Bất cứ ai, đã làm chỉ huy quân sự thì từng giờ từng phút —— đều có thể chỉ bằng một mệnh lệnh mà định đoạt sống chết của vô số người.</speak>
+	    <show chara="rolandSeriousClose" position="right"/>
+	    <speak chara="_Roland">Mọi quân nhân đều phải luôn kính sợ điều đó.</speak>
+	    <show chara="rolandSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="rolandEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">A…… thật tình, sao tôi lại lái sang chuyện nặng nề nữa rồi.</speak>
+	    <show chara="rolandLaughClose" position="right"/>
+	    <speak chara="_Roland">Đi thôi! Chúng ta sang phía bên kia thung lũng —— đến đường hầm và pháo đài nào!</speak>
+	    <goto goto="30" change="#ffffff"/>
+    </scene>
+    <scene id="30" background="railwayChileValley.jpg">
+	    <bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Đây là…… đường sắt? Loại đường sắt cho tàu hỏa chạy ấy hả?</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Đúng thế! Dù là quân đoàn hay vật tư chiến đấu, chỉ cần không gấp thì đều chở tới đây bằng đường sắt trước.</speak>
+	    <show chara="rolandArmorLaughClose" position="right"/>
+	    <speak chara="_Roland">Dù sao thì bên này cũng là lối vào chính của đường hầm mà, băng thông khá lớn.</speak>
+	    <show chara="rolandArmorLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……Băng thông? Kiểu của mạng Internet ấy à?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Có gì lạ đâu? Năng lực vận chuyển của kênh thông tin thì đương nhiên phải tính bằng “băng thông” rồi.</speak>
+	    <show chara="rolandArmorEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">……Ủa, trước đó tôi chưa nhắc tới sao? “Đường hầm Huaca” nối được các địa điểm khác nhau trên mặt đất qua tâm Trái Đất chính là vì nó có thể biến vật chất thành thông tin, rồi lại biến thông tin thành vật chất đấy.</speak>
+	    <show chara="rolandArmorEmbarrassClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Chuyện…… chuyện này chẳng phải giống hệt nguyên lý của Genius sao!</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorLaughClose" position="right"/>
+	    <speak chara="_Roland">A. Hóa ra thứ đưa các vị tới đây cũng là công nghệ tương tự à? Hì hì, vậy thì những gì ta sắp trải qua chắc chắn sẽ khiến các vị thấy quen quen cho xem!</speak>
+	    <goto goto="40" clockwise="1"/>
+    </scene>
+    <scene id="40" background="railwayStationSaksaqWaman.jpg">
+	    <bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ái chà. Một nhà ga cổ điển quá nhỉ!</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">Chuyện đó…… vì bức tường này là di tích cổ hàng thật giá thật mà.</speak>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Người xưa vì tín ngưỡng thờ thiên nhiên mà dựng đền thần ở đây —— bức tường đá sừng sững hơn ngàn năm này chính là minh chứng cho tấm lòng thành kính của họ.</speak>
+	    <show chara="rolandArmorLaughClose" position="right"/>
+	    <speak chara="_Roland">Kể cả người đi bằng tàu chở quân cũng phải xuống ở ga này, rồi xuống lòng đất đổi sang tuyến chuyên dụng bên trong đường hầm.</speak>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Mọi người chờ ở sân ga một lát nhé, giờ tôi đi làm các thủ tục cần thiết.</speak>
+	    <show chara="rolandArmorSmileClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Ồ ồ, vất vả cho cô rồi!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <text>Nữ kỵ sĩ điều khiển bộ giáp động lực nặng nề bước vào một chốt gác trông như trạm kiểm soát. Đằng xa vang lên tiếng còi tàu hỏa gợi bao hoài niệm.</text>
+	    <text>Làn gió thu mát lạnh của miền vĩ độ cao lướt qua mái tóc hơi rối, khiến Bianka bất giác nhớ lại mấy ngày từng ở Arkhangelsk.</text>
+	    <text article="1">&lt;p class="article-text">Архангельск —— viết bằng chữ Latin là Arkh-angel-sk, “Thành phố của Tổng lãnh thiên thần”. Người phụ trách khu vực này của chi bộ Cực Bắc là một Valkyrie hạng D tên “Misha”. Tuy chỉ là nhân viên văn phòng, nhưng một mình cô ấy đã thu xếp mọi việc của cả tỉnh đâu ra đấy.&lt;/p></text>
+	    <text article="1">&lt;p class="article-text">Misha từng nói, nếu cơ quan nào của Schicksal cũng vắng như chùa bà Đanh giống chỗ cô, nếu mọi việc của Schicksal đều đơn giản như các Valkyrie nhận nhiệm vụ rồi đi diệt quái thú Honkai —— thì thế giới này hẳn sẽ vô cùng tươi đẹp. Bởi điều đó có nghĩa là ai ai cũng được sống trong hòa bình.&lt;/p></text>
+	    <text>Tiếng còi tàu mỗi lúc một gần. Chắc là chở thêm vật tư hoặc quân số mới đến cho pháo đài.</text>
+	    <text>Roland từ chốt gác bước ra, tay vẫy vẫy thứ gì đó trông như giấy tờ tạm thời.</text>
+	    <text>Hình như cô đã gửi lại bộ giáp động lực nặng nề kia —— trông cô giờ nhỏ nhắn đáng yêu y như Misha.</text>
+	    <text>Bianka chạy về phía cô đang vẫy gọi ——</text>
+	    <text>—— thầm cầu nguyện hòa bình cho thế giới này.</text>
+	    <goto goto="50" clockwise="1"/>
+    </scene>
+    <scene id="50" background="railwayStationTunnel.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+	    <show chara="shakesCasualQuestionClose" position="left"/>
+	    <speak chara="_Shakespeare">Phù…… Leo xuống cái cầu thang dài thế này, tôi thấy hai đầu gối mình sắp hỏng đến nơi rồi.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Mà này —— đây là thứ xe chúng ta sắp ngồi đấy à? Nói sao nhỉ…… cũng dễ thương đấy chứ?</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="rolandEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">A ha ha, thật ra là cải tạo từ xe goòng mỏ hạng nhẹ bình thường thôi.</speak>
+	    <speak chara="_Roland">Chi phí đào bên trong “Đường hầm Huaca” rất cao, nên chúng tôi chọn phương án thiết kế nhẹ nhất cho tuyến này.</speak>
+	    <show chara="rolandEmbarrassClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Hừm, nếu toàn con gái ngồi thì thật ra vừa khít nhỉ? Chỉ có ông lão đằng kia là phải chịu khó một chút thôi!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="cervantesSmileClose" position="right"/>
+	    <speak chara="_Miguel">Ha ha ha, các cháu nhìn mấy anh lính đằng kia đi, người ta mặc nguyên giáp động lực mà vẫn ngồi vào đấy thôi! So với họ thì chúng ta cúi đầu khom lưng một chút có đáng gì đâu?</speak>
+	    <show chara="champoSweatyClose" position="right"/>
+	    <speak chara="_Champollion">Mà sao lại “toàn con gái ngồi thì vừa khít” chứ…… Đứng lại so với nhau thì người cao nhất trong nhóm lại là tôi đây này? Hắt xì!</speak>
+	    <show chara="champoSweatyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng cô còn trẻ mà! Hay là do ngày nào cũng ngồi văn phòng thám tử nên cột sống của cô đã thành ra như ông lão rồi?</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Hèn gì trong nhóm chỉ có mỗi cô bị cảm.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="cervantesSmileClose" position="right"/>
+	    <speak chara="_Miguel">Dù sao thì cơ hội hiếm có, chúng ta mau thử xem nào!</speak>
+	    <show chara="cervantesLaughClose" position="right"/>
+	    <speak chara="_Miguel">Nó làm ta nhớ tới khoang chèo trên chiến thuyền Galleass —— chỉ khác là lần này chẳng phải góp chút sức cơ bắp nào, ha ha ha ha!</speak>
+	    <show chara="cervantesLaughClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Oa, khoang chèo sao? Đó đúng là nơi hội tụ mùi hôi nồng nặc của hormone nam giới nhỉ! Rất giàu kịch tính, tuyệt lắm!</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="cervantesSmileClose" position="right"/>
+	    <speak chara="_Miguel">Ha ha, tuy có một từ dù nghe dịch rồi ta vẫn chẳng hiểu —— nhưng ta đồng ý với cô! Mồ hôi là một trong những thứ vừa xấu xí nhất vừa tuyệt diệu nhất trên đời!</speak>
+	    <show chara="cervantesSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Sở thích của các đại văn hào đúng là người thường khó mà hiểu nổi.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Nếu suy nghĩ của nghệ sĩ lúc nào cũng dễ hiểu thì bản thân nghệ thuật cũng đâu còn chiều sâu gì để nói nữa, phải không ạ?</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka" remark="next">Hừ…… Chính vì quá nuông chiều họ nên mới có người lật ngược cái bồn tiểu lại rồi tuyên bố đó là tác phẩm nghệ thuật đấy chứ?</speak>
+			<remark post="U2FsdGVkX1+TtcIcw6vru39zAYww">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Đài phun nước” (Fountain) là tác phẩm ra đời năm 1917 của Marcel Duchamp (Henri-Robert-Marcel Duchamp, 1887-1968), nghệ sĩ Mỹ gốc Pháp, bậc thầy của trường phái Dada. Trong tác phẩm này, Duchamp dùng một bồn tiểu bằng sứ kiểu Bedfordshire mua tại cửa hàng của xưởng sắt J. L. Mott ở số 118 Đại lộ số 5, New York, đặt lộn ngược nó lại, đặt tên là “Đài phun nước” và ký tên “R. Mutt 1917” bằng kiểu chữ vẽ nguệch ngoạc.</p>
+			</remark>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Gì cơ gì cơ? Bên thế giới các cô còn có tác phẩm tiên phong đến vậy à? Tôi cứ tưởng “Trong khi chờ Godot” đã là đỉnh cao của sự phi lý rồi chứ!</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Hừ hừ…… Biết đâu chính vì loại người này cứ mọc ra không ngớt nên “năng lượng Honkai” ở thế giới chúng tôi mới nhiều đến mức bùng nổ đấy?</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Này, đùa kiểu đó là cô bé hơi hẹp hòi rồi nhé? Xã hội loài người có ý nghĩa chính là nhờ nó muôn màu muôn vẻ mà!</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Giá mà đám người nào đó ở phía bên kia Trái Đất cũng có được khiếu thẩm mỹ như vậy, thì giờ chúng ta đâu cần đi giải quyết mối đe dọa từ bức tường năng lượng nào nữa!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <text>Chẳng biết nên coi là tinh ý hay vô duyên, đúng lúc Bianka cảm thấy thế giới quan của mình lung lay thì chuông xe “tít tít tít” đồng loạt vang lên.</text>
+	    <text>Theo hướng dẫn của Roland, cả nhóm khẩn trương nối đuôi nhau lên xe —— và ngay sau đó, tiếng động cơ gầm rú đã át hết mọi giọng nói bình thường.</text>
+	    <text>Bức tường xi măng ngoài cửa sổ lùi vùn vụt, đoàn xe lao vào bóng tối như một chuyến tàu điện ngầm.</text>
+	    <text>Đúng lúc Bianka nghĩ bụng “cũng chỉ đến thế thôi” thì ——</text>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="trainWindowStrangeLight.jpg">
+	    <bgm src="09_13_Sine.mp3" status="start"></bgm>
+	    <text>—— Thứ ánh sáng kỳ diệu ngoài cửa sổ đã hút hồn tất cả những người lần đầu tới đây.</text>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="CG21-1.jpg">
+	    <bgm src="09_13_Sine.mp3" status="continue"></bgm>
+	    <speak chara="_Shakespeare">Oa! Đây chính là “gáy sách” của thế giới sao?</speak>
+	    <speak chara="_Bianka">Đẹp quá……</speak>
+	    <speak chara="_Roland">Đúng không? Cứ như phiên bản đời thực của đường sắt ngân hà vậy!</speak>
+	    <speak chara="_Roland" remark="next">A…… Các vị có biết “Đêm trên đường sắt ngân hà” không? Nghe nói đó là một cuốn truyện cổ tích mà ngay ở thế giới gốc cũng chưa được viết xong……</speak>
+			<remark post="U2FsdGVkX182b3s6B7lBgLF40mWY">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Đêm trên đường sắt ngân hà” là tác phẩm đồng thoại nổi tiếng của nhà văn Nhật Bản Miyazawa Kenji (1896-1933), xuất bản năm 1934. Khi tác giả qua đời, toàn bộ cuốn sách vẫn còn ở dạng bản thảo, nên tác phẩm hiện tồn tại 4 phiên bản, khác nhau khá nhiều. Dù vậy, nhờ những ý tưởng kỳ diệu đậm chất duy mỹ, tác phẩm vẫn được đông đảo độc giả yêu mến —— bản thân Miyazawa Kenji, nhiều năm sau khi mất, còn được tôn vinh là nhà văn “tầm cỡ quốc dân” của Nhật Bản.</p>
+			</remark>
+	    <speak chara="_Bianka">Ưm…… Hình như có nghe qua…… mà hình như cũng không……</speak>
+	    <speak chara="_Bianka">Rita có biết truyện này không?</speak>
+	    <speak chara="_Rita">Vâng. Đường sắt ngân hà là chuyến tàu linh hồn nối liền mặt đất với thiên quốc…… Trong giấc mơ, ta sẽ cùng người bạn thân nhất ngồi trên đó dạo quanh bầu trời sao.</speak>
+	    <speak chara="_Bianka">……Truyện gì mà buồn quá vậy.</speak>
+	    <speak chara="_Rita">Truyện cổ tích xưa nay vẫn luôn tìm một điểm cân bằng tinh tế giữa nỗi buồn bất lực và sự ấm áp lòng người mà.</speak>
+	    <speak chara="_Rita">Hơn nữa…… nghe nói khi bắt đầu viết câu chuyện này, em gái của tác giả vừa mới qua đời.</speak>
+	    <speak chara="_Bianka">Chuyện này……</speak>
+	    <speak chara="_Bianka">Xin lỗi. Tôi không nên dùng từ “buồn” để nói về một tác phẩm dũng cảm như thế.</speak>
+	    <speak chara="_Shakespeare">Ha ha ha ha, Valkyrie các cô nghiêm túc quá rồi. Đời người vốn dĩ có chuyến đi nào làm lại được đâu, trân trọng “ichi-go ichi-e” mới là sự lãng mạn mộc mạc nhất chứ!</speak>
+	    <speak chara="_Bianka">“Ichi-go ichi-e”?</speak>
+	    <speak chara="_Rita">Nghĩa là “cả đời chỉ có một lần” ạ.</speak>
+	    <speak chara="_Miguel">Dù nhiều năm sau có gặp lại nhau, thì cả đối phương lẫn chính mình cũng chẳng còn tâm cảnh của ngày ấy nữa.</speak>
+	    <speak chara="_Shakespeare">Nhưng đó cũng đâu phải chuyện xấu? Cái từ mà ta gọi là “lãng mạn”, chính vì khó lặp lại nên mới càng quyến rũ chứ!</speak>
+	    <speak chara="_Shakespeare">“Ôi Romeo, Romeo! Cớ sao chàng lại là Romeo!”</speak>
+	    <speak chara="_Shakespeare">—— Nếu các cô chưa xem vở kịch của tôi thì câu này cũng đâu thể khiến các cô thắt lòng đến thế, đúng không?</speak>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="CG21-1-2.jpg">
+	    <bgm src="09_13_Sine.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">……Tôi hoàn toàn chẳng hiểu cô đang nói gì.</speak>
+	    <speak chara="_Rita">Xin Bianka đại nhân cứ yên tâm, dù tên tôi có đổi thành Brünnhilde hay Ortlinde thì Rita vẫn mãi là người hầu trung thành của ngài.</speak>
+	    <speak chara="_Bianka">Này……! Chị, chị có biết thế này là công khai trêu ghẹo cấp trên không hả?!</speak>
+	    <goto goto="90" clockwise="1"/>
+    </scene>
+    <scene id="90" background="commandCenterHuaca.jpg">
+	    <bgm src="theme.mp3" status="start"></bgm>
+	    <show chara="DarwinFunnyClose" position="center"/>
+	    <speak chara="_DarwinNoName">Ái chà, Roland, xem ra cô với các Valkyrie hợp nhau quá nhỉ.</speak>
+	    <show chara="DarwinSmileClose" position="center"/>
+	    <speak chara="_DarwinNoName">Xin tự giới thiệu: tôi là bộ trưởng Bộ Quốc phòng của nước Cộng hòa, cũng là tư lệnh pháo đài này —— Anna Charles Darwin.</speak>
+	    <show chara="DarwinFunnyClose" position="center"/>
+	    <speak chara="_Darwin" remark="next">Mời các vị ngồi xuống cùng thưởng thức trà mate.</speak>
+			<remark post="U2FsdGVkX18o9bCa4l1P1Um8gxrF">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Trà mate (yerba mate) là một loại trà thảo mộc truyền thống của Nam Mỹ, giàu caffeine, làm từ lá sấy khô của cây nhựa ruồi Paraguay. Ở Argentina, nó được mệnh danh là “quốc trà”.</p>
+			</remark>
+	    <hide position="center"></hide>
+	    <text article="1">&lt;p class="article-text">—— Xuống xe ở ga “Trung tâm Chỉ huy”, đi qua mấy lớp cửa đều có người chuyên phụ trách đóng mở, nhóm Bianka đã gặp được bộ trưởng Quốc phòng Darwin, người chờ họ từ lâu.&lt;/p> <br /> &lt;p class="article-text">Đối phương tự giới thiệu ngắn gọn, còn Roland cũng lần lượt giới thiệu thân phận từng người trong nhóm Bianka.&lt;/p></text>
+	    <text>Màn chào hỏi như công văn hành chính này khiến Bianka, người đã nén một câu hỏi từ nãy đến giờ, bứt rứt vô cùng.</text>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Ừm…… Giờ tôi hỏi được rồi chứ?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="right"/>
+	    <speak chara="_Darwin">Lúc nào cô hỏi cũng được mà. Cô muốn hỏi gì nào?</speak>
+	    <show chara="DarwinSmileClose" position="right" opacity="0.8"/>	    
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Vừa rồi…… ngài nói mình họ “Darwin” phải không? Chẳng, chẳng lẽ là vị viết “Nguồn gốc các loài”……</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinFunnyClose" position="right"/>
+	    <speak chara="_Darwin">A ha ha, cô nói cha tôi à? Lúc tôi rời thế giới ấy, đúng là ông đang dự định viết một tác phẩm mang tính đảo lộn như vậy.</speak>
+	    <show chara="DarwinSmileClose" position="right"/>
+	    <speak chara="_Darwin">Tôi rất vui khi biết rằng suốt hơn một trăm năm, cuốn sách ấy đã thay đổi cách nhìn thế giới của bao nhiêu người.</speak>
+	    <show chara="DarwinSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">A…… Hóa ra là “con gái” sao?</speak>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng nếu vậy thì…… cuốn “Nguồn gốc các loài” mà ngài đọc hẳn là tác phẩm của cụ Charles ở một thế giới khác chứ?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="right"/>
+	    <speak chara="_Darwin">Không đâu. Theo tôi được biết, một Darwin là nam giới, vừa xuất bản thành công “Nguồn gốc các loài” vừa cưới vợ sinh con —— thì trong mọi thế giới đã biết, chỉ có duy nhất cha tôi mà thôi.</speak>
+	    <show chara="DarwinEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Vậy, vậy là ngài cũng giống “đại tư tế” ở Yucatán, đã trải qua một thời gian rất dài trong Biển Lượng Tử dưới dạng thông tin, nên xét về kết quả thì coi như nhảy đến tương lai sao?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinFunnyClose" position="right"/>
+	    <speak chara="_Darwin">……Tôi nghĩ, về bản chất thì không phải thế.</speak>
+	    <show chara="DarwinFunnyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng mà…… trường hợp của ngài đâu thể giải thích bằng “điểm khởi đầu hoặc tốc độ trôi của thời gian giữa các bong bóng thế giới khác nhau” được?</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="right"/>
+	    <speak chara="_Darwin">Ừ, đúng là không phải trường hợp đó đâu nhé? Mà tôi cũng không giống “con rắn” các vị từng gặp, biến thành một tồn tại trường sinh bất lão.</speak>
+	    <show chara="DarwinNormalClose" position="right"/>
+	    <speak chara="_Darwin">Những chuyện tôi kể có mâu thuẫn về thời gian, đó chỉ là vì ——</speak>
+	    <show chara="DarwinSeriousClose" position="right"/>
+	    <speak chara="_Darwin">—— Tôi là Tinh Ngữ Giả sinh ra từ cái chết. Là bản sao của người khác.</speak>
+	    <show chara="DarwinSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……“Sinh ra từ cái chết”? “Bản sao”? Ngài, rốt cuộc ngài đang nói gì vậy?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="right"/>
+	    <speak chara="_Darwin">“Anna Charles Darwin” thật đã qua đời vì bệnh từ năm 10 tuổi.</speak>
+	    <speak chara="_Darwin">Còn người đang đứng trước mặt các vị đây —— cô ấy chỉ thừa kế một tàn ảnh trong Biển Lượng Tử mà thôi.</speak>
+	    <show chara="DarwinNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……？！</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="right"/>
+	    <speak chara="_Darwin">Đừng hiểu lầm, nói vậy không có nghĩa tôi là hồn ma hay linh thể gì cả. Đây chỉ là kết quả của việc áp dụng năng lực “sao chép thế giới” của Mỏ Neo Ether lên “con người” thôi.</speak>
+	    <show chara="DarwinNormalClose" position="right"/>
+	    <speak chara="_Darwin">Dù là thành tựu văn minh hay sinh mệnh có trí tuệ, chúng đều là biểu tượng trực quan của “entropy âm”. Các vị có thể coi “Mỏ Neo Ether” như một “môi trường nuôi cấy” để “cố định” entropy âm……</speak>
+	    <show chara="DarwinNormalClose" position="right" opacity="0.8"/>
+	    <show chara="schroMemoryClose" position="left"/>
+	    <speak chara="_Schrodinger">……Mà entropy âm thì luôn sinh ra song hành với nội năng ảo —— tức là năng lượng Honkai.</speak>
+	    <show chara="schroTalkClose" position="left"/>
+	    <speak chara="_Schrodinger">Về lý thuyết, đúng là ta có thể làm ngược lại, dùng năng lượng Honkai kiểm soát được để tạo ra “entropy âm” mới.</speak>
+	    <show chara="schroMemoryClose" position="left"/>
+	    <speak chara="_Schrodinger">—— Đó chính là nguyên lý cơ bản nhất của “Ngai Vàng Ánh Trăng”.</speak>
+	    <show chara="schroMemoryClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="right"/>
+	    <speak chara="_Darwin">Phì. Quả không hổ là tiến sĩ Schrödinger, người đề ra khái niệm “entropy âm” —— xem ra ngài đã hiểu rõ đầu đuôi rồi.</speak>
+	    <show chara="DarwinSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ờ…… Rốt cuộc hai người đang nói gì thế?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="schroMemoryClose" position="right"/>
+	    <speak chara="_Schrodinger">……</speak>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Các cô Valkyrie này, các cô có biết năng lực của “Herrscher thứ nhất” không?</speak>
+	    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Ý cô là “Minh chủ” của Anti-Entropy à? Ông ta có thể sao chép từ hư không đủ loại máy móc, thánh di vật, thậm chí cả Thần Chi Khóa, đúng không?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">Ừ, tóm tắt khá đấy. Có điều…… nếu bắt bẻ câu chữ thì ông ta không sao chép những thứ đó “từ hư không”.</speak>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Ông ta điều khiển năng lượng Honkai tích tụ trong cơ thể để kiến tạo trật tự theo chiều ngược lại, làm ra những vật phẩm tương đương với “entropy âm” ấy.</speak>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">Thông thường, năng lượng Honkai khó kiểm soát như ngựa hoang đứt cương —— nhưng người đó là Herrscher, một kẻ siêu năng lực có thể hoàn toàn phá vỡ mọi lẽ thường ở một phương diện nào đó.</speak>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Cô Darwin…… “Mỏ Neo Ether” của các cô cũng có sức mạnh tương tự…… chỉ là các cô không thể tùy ý điều khiển nó…… phải vậy không?</speak>
+	    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">Ưm…… Nói chính xác thì bản thân “Mỏ Neo Ether” cũng hoàn toàn không có thứ siêu năng lực muốn gì được nấy đó.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Nó chỉ có thể “vớt” từ Biển Lượng Tử —— từ đại dương thông tin mênh mông này —— một chút thông tin mà nó đủ khả năng tái hiện thôi.</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Hai vị Valkyrie đến được đây hẳn đều đã trải qua quá trình vật chất của bản thân bị biến thành thông tin, rồi thông tin ấy lại được biến trở về vật chất.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">—— Đó chính là một kiểu “vớt” đặc biệt, có định hướng.</speak>
+	    <show chara="DarwinFunnyClose" position="left"/>
+	    <speak chara="_Darwin">Kiểu “vớt” này luôn được giữ ở “thì hiện tại tiếp diễn”, tinh thần và ý chí của hai vị là liên tục —— vì thế, dù đã vượt qua thế giới, hai vị vẫn là chính mình.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Còn toàn bộ thông tin về “Anna Charles Darwin” thì đã ở “thì quá khứ hoàn thành” từ lâu. Mỏ Neo Ether chỉ tình cờ đọc được đoạn thông tin sắp tan biến ấy trong Biển Lượng Tử rồi biểu đạt nó ra lần nữa mà thôi.</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">……Đó là lý do tôi hiểu rất rõ mình chỉ là bản sao của một nhân vật lịch sử nào đó.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Có lẽ tồn tại một cơ chế khác phức tạp hơn, có thể khiến người chết sống lại thật sự —— nhưng rõ ràng “Mỏ Neo” của thế giới này không có năng lực đó.</speak>
+	    <show chara="DarwinNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSorrowClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Cảm ơn sự thẳng thắn của ngài, cô Darwin.</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ngài cố ý đi thẳng vào vấn đề, kể cho chúng tôi những chuyện có thể gọi là cơ mật này —— cũng có nghĩa là nước “Cộng hòa” đang rất cần “tàu Caledonia” chúng tôi giúp đỡ, phải không?</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaLaughClose" position="left"/>
+	    <speak chara="_DraculaNoName">Ha ha ha ha! Không hổ là nữ thuyền trưởng tóc đỏ tung hoành bảy biển, nói câu nào trúng câu đó! Suýt nữa là tôi yêu cô từ cái nhìn đầu tiên rồi đấy nhé?</speak>
+	    <show chara="DraculaLaughClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="right"/>
+	    <speak chara="_Darwin">Này, Ilona, không được tự nhiên xông vào rồi còn trêu chọc khách như vậy chứ!</speak>
+	    <show chara="DarwinEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_DraculaNoName">Hừ hừ, Anna, cô lên tới bộ trưởng Quốc phòng rồi mà vẫn khó tính như xưa.</speak>
+	    <show chara="DraculaSmileClose" position="left"/>
+	    <speak chara="_DraculaNoName">Tôi là Ilona Drăculești, tư lệnh Cận vệ quân số 1 —— các vị cũng có thể gọi tôi bằng biệt danh “Dracula”.</speak>
+	    <show chara="DraculaNormalClose" position="left"/>
+	    <speak chara="_Dracula">Khác với cô nàng xinh đẹp “khó tính” đứng cạnh đây, tôi là một Tinh Ngữ Giả có thể tồn tại độc lập, không cần đến “Mỏ Neo Ether” ——</speak>
+	    <show chara="DraculaSmileClose" position="left"/>
+	    <speak chara="_Dracula">—— Nói cách khác là tôi đã sống từ năm trăm năm trước cho tới tận hôm nay đấy! Sao nào, “ma cà rồng” có lợi hại không?</speak>
+	    <show chara="DraculaSmileClose" position="left" opacity="0.8"/>
+	    <show chara="DarwinFunnyClose" position="right"/>
+	    <speak chara="_Darwin">Phì, vậy để tôi phiên dịch cho nhé: “Tôi chìm nổi trong Biển Lượng Tử suốt năm trăm năm, từ lâu đã chẳng còn bận tâm mình là người hay quái vật nữa. Các vị cũng đừng truy cứu làm gì nhé?”</speak>
+	    <show chara="DarwinSmileClose" position="right"/>
+	    <speak chara="_Darwin">Ilona, ý là vậy, không sai chứ?</speak>
+	    <show chara="DarwinSmileClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_Dracula">……Được rồi, đáng lẽ tôi phải nhận ra từ lâu, cái đồ đáng ghét nhà cô lần nào cũng phá hỏng hình tượng hoàn hảo của tôi.</speak>
+	    <show chara="DraculaLaughClose" position="left"/>
+	    <speak chara="_Dracula">Này các bạn của Roland, có phải các vị cũng thấy cô Darwin này vụng ăn nói đến không ngờ, lúc nào cũng khiến người ta khó mà trò chuyện tiếp được không?</speak>
+	    <show chara="DraculaLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Ờ…… Ngược lại, tôi thấy mình khá thích kiểu nói thẳng nói thật này? Ít ra còn đỡ hơn nhiều so với vị Giáo chủ suốt ngày thần thần bí bí của chúng tôi.</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">……Mà người đó cũng coi như có ơn cứu mạng tôi, tôi nói xấu ông ta thế này hình như cũng hơi kỳ.</speak>
+	    <show chara="schroSeriousClose" position="right"/>
+	    <speak chara="_Schrodinger">……Tạm gác chuyện của thế giới kia lại đã.</speak>
+	    <show chara="schroCalmClose" position="right"/>
+	    <speak chara="_Schrodinger">Thưa các vị của “Cộng hòa Inca” —— mục tiêu quân sự quan trọng duy nhất của các vị là tiêu diệt đế quốc ở phía bên kia Trái Đất —— tôi tóm tắt như vậy hẳn là không sai chứ?</speak>
+	    <show chara="schroCalmClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_Dracula">Ái chà, đây là tiến sĩ Schrödinger lừng danh đấy ư?</speak>
+	    <show chara="DraculaSeriousClose" position="left"/>
+	    <speak chara="_Dracula">Ngài nói đúng. Bản thân nước Cộng hòa này, ý nghĩa tồn tại của nó, chính là để chống chọi với thứ “thiên tai” như thế.</speak>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_Dracula">……Tuy là dạo gần đây có hơi giật gấu vá vai.</speak>
+	    <show chara="DraculaSmileClose" position="left"/>
+	    <speak chara="_Dracula">Vậy, ngài cố ý kéo câu chuyện về với thực tế cơ bản nhất —— là vì đã sẵn có một phương pháp để “đạt được mục tiêu” rồi sao?</speak>
+	    <show chara="DraculaSmileClose" position="left" opacity="0.8"/>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">Hà hà, các vị có thể nghĩ như thế. Nhưng trước hết tôi phải hỏi một câu nghe rất chẳng liên quan ——</speak>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">Ở nước Cộng hòa này có nghề nào kiểu như “thần tượng biểu diễn” không?</speak>
+	    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Tự dưng cô hỏi chuyện đó làm g ——</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">—— A.</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="DraculaFunnyClose" position="right"/>
+	    <speak chara="_Dracula">……Sao thế? “Thần tượng biểu diễn” có quan hệ đặc biệt gì với các vị à?</speak>
+	    <show chara="DraculaFunnyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Nói đơn giản thì chúng tôi đang lắp ráp một món vũ khí cực mạnh đã thất truyền từ lâu.</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">—— Mà một linh kiện của món vũ khí đó có thể đang nằm trên người một “thần tượng biểu diễn”.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="DraculaLaughClose" position="right"/>
+	    <speak chara="_Dracula">Ha ha ha ha, các vị đang đùa hay nói thật vậy?</speak>
+	    <show chara="DarwinSeriousClose" position="right"/>
+	    <speak chara="_Darwin">Cô Bianka, có phải các vị đang nói đến những viên đá quý giúp khôi phục sức mạnh của thánh kiếm “Durandal” không?</speak>
+	    <show chara="DarwinSeriousClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Đúng vậy. Nhờ mối liên hệ giữa nó và mấy viên đá quý, Dudu đã cung cấp một số hình ảnh làm manh mối tìm kiếm ——</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">—— Đến rồi! Bianka đại nhân, đến rồi đến rồi!</speak>
+	    <show chara="durandalOutstretchOpen" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="left"/>
+	    <speak chara="_Bianka">Này! Đừng có tự nhiên ngắt lời người khác, cái đồ ngốc này! Cái gì “đến rồi” cơ?</speak>
+	    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+	    <show chara="durandalOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Đương nhiên là “đá quý Tình Yêu” màu vàng rồi!</speak>
+	    <show chara="durandalOutstretchOpen" position="right"/>
+	    <speak chara="_SwordDurandalQ">Tôi cảm nhận được nó đột nhiên xuất hiện ở khoảng không gian quanh đây! Cứ như vừa nhảy qua thời không vậy!</speak>
+	    <show chara="durandalOutstretchOpen" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Hả?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="champoQuestionClose" position="right"/>
+	    <speak chara="_Champollion">……A.</speak>
+	    <show chara="champoNormalClose" position="right"/>
+	    <speak chara="_Champollion">Có lẽ người mang viên đá cũng đã dùng “Đường hầm Huaca”. Chẳng phải họ bảo nguyên lý của nó giống như “liên kết siêu không gian” sao?</speak>
+	    <show chara="champoSmileClose" position="right"/>
+	    <speak chara="_Champollion">—— Cô Darwin, hôm nay trong pháo đài có lịch trình gì đặc biệt không?</speak>
+	    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Vào khoảng giờ này à? Một tiếng nữa có buổi biểu diễn úy lạo ——</speak>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">—— Khoan đã, chẳng lẽ 【cô】 ngôi sao ấy chính là “thần tượng mang đá quý” mà các vị đang tìm?!</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Giờ này…… đúng là cô ấy hẳn vừa mới tới pháo đài!</speak>
+	    <show chara="DarwinSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">“Cô ngôi sao”?</speak>
+	    <show chara="biankaDressScreamClose" position="right"/>
+	    <speak chara="_Bianka">……Có phải cô ấy buộc tóc đuôi ngựa dài, màu xanh nhạt không? Trông tràn đầy sức sống, đúng không?</speak>
+	    <show chara="biankaDressScreamClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_Dracula">Ái chà, các vị quen cô ấy thật à?</speak>
+	    <show chara="DraculaFunnyClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">A…… không, phải nói sao nhỉ ——</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaLaughClose" position="left"/>
+	    <speak chara="_Dracula">Được rồi được rồi, thế chúng ta còn lề mề ở đây làm gì? Mau đến thẳng hiện trường thôi!</speak>
+	    <show chara="DraculaSmileClose" position="left"/>
+	    <speak chara="_Dracula">Các vị muốn hỏi chuyện cô ấy trước buổi diễn chứ gì? Đi nào đi nào! Kế hoạch chiến lược gì đó thì lát nữa từ từ trao đổi cũng được mà!</speak>
+	    <show chara="DraculaSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="right"/>
+	    <speak chara="_Bianka">A —— Đừng, đừng có đẩy tôi! Tôi tự biết đi mà!</speak>
+	    <goto goto="95" clockwise="1"/>
+    </scene>
+    <scene id="95" background="stageHuaca.jpg">
+	    <bgm src="09_13_dannyBoy.mp3" status="start"></bgm>
+	    <text>Có lẽ vì chưa cho khán giả vào nên hội trường của pháo đài yên tĩnh hơn nhiều so với dự đoán.</text>
+	    <text>Bianka đang định xông thẳng vào hậu trường ——</text>
+	    <text>—— thì bỗng tiếng nhạc đệm khẽ vang lên, một cô gái đáng yêu trong trang phục biểu diễn bước ra sân khấu và bắt đầu thử giọng.</text>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="stageHuacaCloseUp.jpg">
+	    <bgm src="09_13_dannyBoy.mp3" status="continue"></bgm>	    
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Tiếng hát của em ♬ anh có nghe thấy không ♪</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Nụ cười của anh ♬ là nắng ấm sau cơn mưa ♪</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Thiên thần giáng xuống trần gian ♪</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Cầu vồng là điệu múa của mây ♪</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Dã thú dịu dàng lao đi cuồng dại ♬</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Hồng gai kịch độc hoang dại vươn mình ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Vì có anh ♪ em trân quý vô ngần số mệnh ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Vì có anh ♪ em gắng học cách kiên cường ♬</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Hai tâm hồn từ lâu đã hòa làm một ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Em chỉ mong bóng hình thôi xa cách ♪</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Đầu ngón tay từng khẽ chạm vào nhau ♬</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Em chỉ mong ký ức mãi rạng ngời ♪</speak>
+	    <end post="U2FsdGVkX18nlZmHoGxgv3pMXtlH"/>
+    </scene>
+  </story>
+</data>

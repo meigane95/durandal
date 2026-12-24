@@ -1,0 +1,12 @@
+
+/* ===== Bản tiếng Việt ===== */
+@font-face{font-family:"Be Vietnam Pro";src:url(../fonts/BeVietnamPro-Regular.ttf);font-weight:400}
+@font-face{font-family:"Be Vietnam Pro";src:url(../fonts/BeVietnamPro-Medium.ttf);font-weight:500}
+@font-face{font-family:"Be Vietnam Pro";src:url(../fonts/BeVietnamPro-Bold.ttf);font-weight:700}
+/* chữ Việt dài hơn: 3 dòng mỗi khung thoại thay vì 2 */
+.dialog-text,.dialog-text .article-text,.dialog-text .article-text-h,.dialog-text .article-text-s,.dialog-text .article-text-c{font-size:1.22rem;line-height:1.6667rem}
+.history-text,.remark-text,.history-text p,.remark-text p{font-size:1.22rem;line-height:2rem}
+.article-text{text-indent:1.5rem}
+.dialog-chara-text{font-weight:500;white-space:nowrap}
+.article-frame p{line-height:1.45rem}
+.achievement-chapter-text{font-style:normal;font-weight:700;font-size:2.2rem}

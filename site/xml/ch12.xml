@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="beachAzores.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+    <text>Khi nhóm Shakespeare từ “hiện trường tang lễ” trở về, thủy thủ trưởng Lalla đã chỉ huy mọi người dựng xong một bục diễn thuyết tạm ngay tại chỗ tàu ngầm Caledonia cập bờ.</text>
+    <text>Vị thuyền trưởng tóc đỏ gọi thuộc hạ của mình tụ lại, ra hiệu rằng mình sắp có đôi lời phát biểu.</text>
+	  	<goto goto="20" change="#ffffff"/>	
+	  </scene>
+	  <scene id="20" background="CG12-1.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">E hèm.</speak>
+    <speak chara="_Shakespeare">Mọi người đều biết, thuyền trưởng của các vị không thích kiểu diễn thuyết làm màu.</speak>
+    <speak chara="_Shakespeare">Đúng là cô ấy từng để Antony trong vở kịch chỉ nhờ ba tấc lưỡi mà báo được thù cho Caesar ——</speak>
+    <speak chara="_Shakespeare">—— nhưng các vị cũng biết đấy, so với vị độc tài quan vinh quang kia, hay những kẻ ám sát vinh quang kia, gã này chẳng qua chỉ là một thằng hề buộc phải gánh lấy cái ác của lịch sử mà thôi.</speak>
+    <speak chara="_Shakespeare">Vậy nên, trở lại chuyện chính. Trước hết, thuyền trưởng của các vị sẽ nói thật rõ ràng cho các vị biết:</speak>
+    <speak chara="_Shakespeare">Đích đến hiện tại của chúng ta là bán đảo Yucatán. Chúng ta tới đó để tìm lại một viên đá quý, hay nói đúng hơn là một linh kiện, dùng để lắp ráp món vũ khí có thể cứu cả thế giới này.</speak>
+    <speak chara="_Shakespeare">Vẫn như mọi khi, thuyền trưởng của các vị sẽ tìm cho các vị cách phát tài thật ngon lành trong chuyến đi ——</speak>
+    <speak chara="_Shakespeare">—— ở Tân Thế Giới, nơi người thường không tài nào tự mình đặt chân tới, cơ hội kiếm tiền của mọi người chỉ có nhiều hơn chứ không ít đi.</speak>
+	  	<goto goto="30" change="0"/>	
+	  </scene>
+	  <scene id="30" background="CG12-2.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">……Thế nhưng, hôm nay, vào thời khắc chúng ta sắp rời khỏi Cựu Thế Giới quen thuộc này ——</speak>
+    <speak chara="_Shakespeare">—— với tư cách thuyền trưởng, tôi thấy cần phải để các vị biết rõ ràng không kém một chuyện nữa:</speak>
+    <speak chara="_Shakespeare">Rằng vì sao trong thời gian tới, chúng ta phải thực hiện một chuyến hải trình dài chưa từng có trong lịch sử.</speak>
+    <speak chara="_Shakespeare">Phải: chúng ta không chỉ đi dọc Đại Tây Dương mà còn băng ngang Thái Bình Dương, dấu chân chúng ta sẽ in trên những mảnh đất khác nhau của bốn, năm châu lục.</speak>
+    <speak chara="_Shakespeare">……Mà bản thân ý nghĩa của việc này tuyệt đối vượt xa mọi thứ mà tiền bạc và danh vọng có thể đem lại cho bất cứ ai.</speak>
+	  	<goto goto="40" change="0"/>	
+	  </scene>
+	  <scene id="40" background="CG12-1.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">Mọi người biết đấy, thuyền trưởng của các vị lúc nào cũng nhấn mạnh rằng các vị không chỉ là hải tặc của tàu Caledonia, mà còn là diễn viên của đoàn kịch King's Men.</speak>
+    <speak chara="_Shakespeare">—— Các anh em, đó không phải vì thuyền trưởng của các vị nhớ nghề cũ, muốn một ngày nào đó trong tương lai bắt mọi người tập kịch rồi lên sân khấu biểu diễn đâu.</speak>
+    <speak chara="_Shakespeare">—— Các anh em, thuyền trưởng của các vị muốn nói thế này:</speak>
+    <speak chara="_Shakespeare">Thế giới chính là một sân khấu lớn, và mỗi người sống một đời rực rỡ đều là diễn viên xuất sắc nhất trên sân khấu ấy!</speak>
+	  	<goto goto="50" change="0"/>	
+	  </scene>
+	  <scene id="50" background="CG12-2.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">Chúng ta là hải tặc. Giá trị quan của hải tặc rất đơn giản, chỉ gói gọn trong hai chữ: tự do.</speak>
+    <speak chara="_Shakespeare">Trên đại dương, ở nơi chẳng có thứ luật pháp phiền toái nào trói buộc, chúng ta cướp đoạt mọi thứ, chia sẻ mọi thứ, muốn sống thế nào thì sống thế ấy.</speak>
+    <speak chara="_Shakespeare">—— Nhưng e rằng những ngày như vậy sẽ mỗi lúc một ít đi.</speak>
+    <speak chara="_Shakespeare">Vì sao ư? Vì có một sợi thòng lọng đã quàng vào cổ chúng ta từ lâu, và từng giờ từng khắc nó đều đang siết chặt lên trên!</speak>
+    <speak chara="_Shakespeare">Sợi thòng lọng vô hình này đã treo cổ biết bao vị thần hộ mệnh nơi đất khách ——</speak>
+    <speak chara="_Shakespeare">Tên của họ gồm có:</speak>
+    <speak chara="_Shakespeare">England,</speak>
+    <speak chara="_Shakespeare">Scotland,</speak>
+    <speak chara="_Shakespeare">Ireland,</speak>
+    <speak chara="_Shakespeare">Pháp,</speak>
+    <speak chara="_Shakespeare">Hà Lan,</speak>
+    <speak chara="_Shakespeare">Đức,</speak>
+    <speak chara="_Shakespeare">Scandinavia,</speak>
+    <speak chara="_Shakespeare">Ba Lan,</speak>
+    <speak chara="_Shakespeare">Bohemia,</speak>
+    <speak chara="_Shakespeare">Hungary,</speak>
+    <speak chara="_Shakespeare">Wallachia,</speak>
+    <speak chara="_Shakespeare">Bulgaria,</speak>
+    <speak chara="_Shakespeare">Serbia,</speak>
+    <speak chara="_Shakespeare">Albania,</speak>
+    <speak chara="_Shakespeare">Hy Lạp,</speak>
+    <speak chara="_Shakespeare">Ý,</speak>
+    <speak chara="_Shakespeare">và cả Iberia.</speak>
+	  	<goto goto="60" change="0"/>	
+	  </scene>	  
+	  <scene id="60" background="CG12-3.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">……Phải, hẳn một số người trong các vị từng nghe nói, bên trên những cái tên muôn hình muôn vẻ ấy, họ còn có một cái tên chung:</speak>
+    <speak chara="_Shakespeare">“Europa”.</speak>
+    <speak chara="_Shakespeare">Đã có một thời, dưới sự chở che của những vị thần lớn nhỏ ấy, người dân Europa sống tự do, sung túc, an cư lạc nghiệp:</speak>
+    <speak chara="_Shakespeare">Có thể nói, đó là chốn đào nguyên đích thực, là miền đất vàng rải khắp nơi.</speak>
+    <speak chara="_Shakespeare">—— Nhưng còn bây giờ?</speak>
+    <speak chara="_Shakespeare">Đúng như những gì ta vẫn luôn thấy mỗi khi đi trên Địa Trung Hải —— vùng đất bao la ấy đang hoang tàn thê thảm sau bức tường cao, không ai có thể đặt chân tới, càng không ai có thể sinh sống.</speak>
+    <speak chara="_Shakespeare">Và khởi đầu của toàn bộ bi kịch này đều đến từ một truyền thuyết ——</speak>
+	  	<goto goto="70" change="0"/>	
+	  </scene>
+	  <scene id="70" background="CG12-2.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+   	<speak chara="_Shakespeare">“Vào ngày thu phân, Hoàng đế đã lên bờ ở Amsterdam.”</speak>
+    <speak chara="_Shakespeare">Ngày nay, chúng ta không còn cách nào kiểm chứng “Hoàng đế” này rốt cuộc là ai. Nhưng rõ ràng, thủ đoạn mà hắn dựa vào để thống trị hoàn toàn khác với bất cứ quốc vương, thị trưởng hay tư tế nào chúng ta từng biết.</speak>
+    <speak chara="_Shakespeare">Các cụ già kể rằng: “Vị Hoàng đế xứ lạ dẫn theo đám tôi tớ xứ lạ, diễu võ giương oai giữa phố lớn. Rồi chuyện kỳ quái xảy ra.”</speak>
+    <speak chara="_Shakespeare">“Trong số những người nhìn thấy đoàn người ấy, có một nửa bất giác nhập bọn cùng họ, cứ như thể sinh ra đã là tôi tớ của Hoàng đế.”</speak>
+    <speak chara="_Shakespeare">“Tôi tớ của Hoàng đế không ăn không uống, cũng chẳng bao giờ ngủ: họ chỉ vây quanh Hoàng đế của mình, vừa hát bằng thứ ngôn ngữ chúng ta không hiểu, vừa kiên định hành quân về phía trước.”</speak>
+    <speak chara="_Shakespeare">“Cứ như thế, họ vượt núi, băng sông, tới tận phế tích của tòa thành cổ nằm giữa lòng đại lục.”</speak>
+    <speak chara="_Shakespeare">“Chúng ta không biết Hoàng đế đã làm gì. Nhưng phế tích ấy dường như bỗng được rót đầy năng lượng, những bức tường của nó lớp lớp mọc lên như gương soi trong gương.”</speak>
+    <speak chara="_Shakespeare">“Những bức tường ấy như cuốn theo mọi ngọn lửa và sấm sét trên đời: bất kể con người, loài vật hay cả cỏ cây, hễ chạm vào là bốc hơi, là hóa thành tro bụi trắng bệch.”</speak>
+	  	<goto goto="80" change="0"/>	
+	  </scene>	  
+	  <scene id="80" background="CG12-3.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">—— Đó là chuyện mà chính ông bà tổ tiên của các vị đã trải qua.</speak>
+    <speak chara="_Shakespeare">Một thế kỷ sau, bức tường tưởng chừng bất khả chiến bại này đã gặm nhấm trọn đất đai của cả một châu lục ——</speak>
+    <speak chara="_Shakespeare">—— nhất là năm năm trước, các vị đều đã nghe về thảm kịch Gibraltar bị nuốt chửng.</speak>
+    <speak chara="_Shakespeare">Không ai biết sắp tới chúng ta còn phải đối mặt với tai ương thế nào nữa……</speak>
+    <speak chara="_Shakespeare">……trừ phi có người đứng lên, đi phá hủy thứ thiên tai hủy diệt tất cả kia, đi giành lại cả thế giới của chúng ta từ tay gã “Hoàng đế” đó.</speak>
+	  	<goto goto="90" change="0"/>	
+	  </scene>
+	  <scene id="90" background="CG12-4.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_Shakespeare">Các vị! Cướp cả một thế giới! Là đạo tặc trên biển lớn, còn mục tiêu nào khiến người ta sôi máu hơn thế nữa không?</speak>
+    <speak chara="_Shakespeare">Đến khi chúng ta già yếu, cứ để con con cháu cháu tha hồ mà ghen tị với chuyến phiêu lưu này của chúng ta đi!</speak>
+    <speak chara="_Shakespeare">……Các vị, thuyền trưởng của các vị tuy xưa nay vẫn cợt nhả, nhưng tuyệt đối không bao giờ đánh một trận mà không chuẩn bị.</speak>
+    <speak chara="_Shakespeare">Điều tôi muốn nói với các vị là: ngay lúc này, chúng ta đang có một cơ hội tuyệt vời để giành lấy món vũ khí có thể tái tạo lại cả thế giới!</speak>
+    <speak chara="_Shakespeare">Nào, hỡi lữ khách ẩn mình sau mặt sắt, hỡi vị tiến sĩ đến từ dị giới! Đã đến lúc kể cho mọi người nghe về chuyến nhảy vọt chiều không gian huyền thoại của cô ba mươi năm trước rồi!</speak>
+	  	<goto goto="100" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="100" background="beachAzores.jpg">
+	  	<bgm src="05_01_themeEin.mp3" status="start"></bgm>
+    <text>Theo hướng tay thuyền trưởng chỉ, “Người Mặt Sắt” đã tháo mặt nạ, lần đầu tiên xuất hiện trước mặt toàn thể thủy thủ đoàn.</text>
+    <text>Thanh kiếm Durandal trong tay cô cũng phối hợp giữ nguyên hình dạng vũ khí vốn có.</text>
+	  	<goto goto="110" change="#ffffff"/>	
+	  </scene>	  	  	  
+	  <scene id="110" background="CG12-5.jpg">
+	  	<bgm src="05_01_themeEin.mp3" status="continue"></bgm>
+    <speak chara="_Ironface">Chào mọi người.</speak>
+    <speak chara="_Ironface">Tên tôi là Erwin Rhiannon Schrödinger. Rất xin lỗi vì trước đây, do một số nguyên nhân, tôi không thể cho mọi người biết thân phận thật của mình.</speak>
+    <speak chara="_Schrodinger">Có điều, thuyền trưởng đã bảo tôi giới thiệu về quá khứ của mình, vậy tôi cũng nhân dịp này nói rõ luôn ——</speak>
+    <speak chara="_Schrodinger">—— khác với phần lớn các vị, tôi rời bỏ thế giới và vũ trụ mình từng sống bằng chính ý chí của bản thân.</speak>
+    <speak chara="_Schrodinger">Phải, giống như hai vị Valkyrie vừa gia nhập với chúng ta đang đứng dưới kia.</speak>
+    <speak chara="_Schrodinger">Nói chính xác thì tôi và họ đến từ cùng một thế giới, từng phục vụ cho cùng một tổ chức.</speak>
+    <speak chara="_Schrodinger">……Có điều, đó cũng là chuyện của mấy chục năm trước rồi.</speak>
+    <speak chara="_Schrodinger">Khi ấy, tôi bị cuốn vào một cuộc khủng hoảng bất ngờ.</speak>
+    <speak chara="_Schrodinger">Trong cuộc khủng hoảng đó, vì hàng loạt sự cố, tôi đã đánh mất “tính ổn định” để tồn tại như một thực thể vật lý.</speak>
+    <speak chara="_Schrodinger">Nội năng ảo bạo tẩu, hạt mất đi tính unita ——</speak>
+    <speak chara="_Schrodinger">Người ở thế giới đó gọi hiện tượng hiếm gặp này là:</speak>
+    <speak chara="_Schrodinger">“Lượng tử hóa”.</speak>
+    <speak chara="_Schrodinger">Thực thể phai dần, ý thức mơ hồ, để rồi cuối cùng rơi xuống đáy “Biển Lượng Tử”, bị giam cầm trong khe hẹp giữa các thế giới, nơi có mức năng lượng thấp nhất……</speak>
+    	<bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+    <speak chara="_Schrodinger">……Đáng lẽ mọi chuyện phải là như vậy.</speak>
+    <speak chara="_Schrodinger">Thế nhưng, vô cùng may mắn, trong lúc chầm chậm chìm xuống vực thẳm bên ngoài thế giới ấy, tôi đã tình cờ chạm vào thanh thánh kiếm có một không hai này.</speak>
+    <speak chara="_Schrodinger">Khi đó, nó là một khối kim loại đã đánh mất linh hồn; còn tôi là một hồn ma vất vưởng đã mất đi thân xác.</speak>
+    <speak chara="_Schrodinger">Tôi nhờ nó mà ổn định được sự tồn tại của mình; nó dựa vào tôi mà tìm lại được sức mạnh vốn có.</speak>
+    <speak chara="_Schrodinger">Cuối cùng, chúng tôi gom đủ năng lượng để thực hiện một “cú nhảy” đủ sức thoát khỏi vực thẳm đó.</speak>
+    <speak chara="_Schrodinger">Chỉ có điều, lúc ấy chúng tôi đã rời xa thế giới ban đầu của mình quá lâu ——</speak>
+    <speak chara="_Schrodinger">—— lâu đến mức bên ngoài chẳng còn “cột mốc tín hiệu” nào để định vị, chúng tôi hoàn toàn không thể chỉ định sau “cú nhảy” mình sẽ xuất hiện ở 【đâu】.</speak>
+    <speak chara="_Schrodinger">……Nhưng kết quả thì như các vị đã thấy: chúng tôi, không còn nguyên vẹn, đã đến được 【nơi này】.</speak>
+    <speak chara="_Schrodinger">Tuy tôi không phải người theo thuyết định mệnh, nhưng tôi tin rằng trong thế giới dị dạng mà chúng ta đang sống, thanh kiếm này có nhiệm vụ của riêng nó phải hoàn thành ——</speak>
+    <speak chara="_Schrodinger">—— đó là chém đứt bức tường tai ương đang đe dọa tất cả chúng ta.</speak>
+    <bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+    <speak chara="_Schrodinger" remark="next">……Thuyền trưởng, có thể cho tôi mượn “Ngôi sao châu Phi” của cô một lát không?</speak>
+			<remark post="U2FsdGVkX19iXpOj+BlU3UoHLW2y">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Ngôi sao châu Phi” là một tên gọi khác của kim cương Cullinan (Cullinan Diamond). Đây là viên kim cương thô tự nhiên lớn nhất mà con người từng phát hiện cho đến nay, nặng 3106 carat (tương đương khoảng 621 gam).</p>
+				<p class="article-text">Sau khi có được viên kim cương vào năm 1907, chính phủ Đế quốc Anh đã lệnh cho thợ kim hoàn cắt nó thành 9 viên lớn (cùng nhiều viên nhỏ) để tiện chế tác tiếp. Viên lớn nhất (530,2 carat) được gắn trên đỉnh quyền trượng hoàng gia, viên lớn thứ hai (317,4 carat) được gắn ở mặt trước vương miện Đế quốc.</p>
+			</remark> 
+	  	<goto goto="120" change="#ffffff"/>	
+	  </scene>	  
+	  <scene id="120" background="beachAzores.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="continue"></bgm>
+    <show chara="shakesQuestionClose" position="left"/>
+    <speak chara="_Shakespeare">Hả? Không phải cô định dùng nó để…… thử kiếm thật đấy chứ?</speak>
+    <show chara="shakesQuestionClose" position="left" opacity="0.8"/>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">……Đằng nào cô cũng có đem nó đi bán lấy tiền đâu, đúng không?</speak>
+    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+    <show chara="shakesPityClose" position="left"/>
+    <speak chara="_Shakespeare">……</speak>
+    <show chara="shakesSweatyClose" position="left"/>
+    <speak chara="_Shakespeare">……Thôi được, dù sao đá thô có đẹp đến mấy thì rốt cuộc cũng là để đem ra cắt.</speak>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Cắt cho tôi đẹp đẹp một chút nhé?</speak>
+	  	<goto goto="130" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="130" background="beachAzores.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="continue"></bgm>
+    <text>Mười phút sau, viên kim cương thô to cỡ quả cà tím được mang ra từ phòng thuyền trưởng.</text>
+    <text>Thứ này tuy kích cỡ đáng kinh ngạc, nhưng bề mặt thô ráp không chút ánh sáng của nó cứ khiến người ta ngờ rằng nó chỉ là một cục thủy tinh.</text>
+    <text>—— Có điều, ai từng tận tay chạm vào sẽ cảm nhận được rõ ràng, qua cái chất cảm nhẹ tênh như “tan chảy” ngay tức khắc bởi hơi ấm lòng bàn tay, rằng đây đích thực là thứ tinh thể “thuần khiết nhất” trên đời.</text>
+    <text>Trong lúc mọi người chuyền tay nhau ngắm viên kim cương, tiến sĩ Schrödinger nhẹ nhàng cắm ngược thanh thánh kiếm vào giữa một tảng đá ngầm.</text>
+    <text>Bàn tay phải đang nắm chuôi kiếm của cô tỏa ra ánh huỳnh quang tím, dường như đang truyền năng lượng cho món vũ khí kỳ lạ này.</text>
+    <text>“Xong rồi.” Tiến sĩ vẫn giữ cái giọng lạnh nhạt thường ngày, chìa tay trái ra sau. “Đưa kim cương cho tôi đi.”</text>
+    <text>Cô nhẹ nhàng cầm lấy món báu vật hiếm có trên đời, như người thợ mộc với chiếc bào, lại như người thợ gốm với đất sét ——</text>
+    <text>—— rồi áp sát nó vào một bên lưỡi thánh kiếm, khẽ khàng, vững vàng lướt qua. Hệt như phết bơ lên bánh mì.</text>
+    <text>……Khi tiến sĩ lại giơ viên đá lên cho mọi người chiêm ngưỡng, chỗ vừa “phết bơ” đã thành một mặt cắt tinh thể phẳng mịn, sáng trong lấp lánh.</text>
+    <text>Giữa nỗi kinh ngạc đến gần như nghẹt thở của thủy thủ đoàn, tiến sĩ thản nhiên lật rồi xoay viên đá hết lần này tới lần khác như gọt khoai tây, để thánh kiếm dọn sạch từng tì vết trên bề mặt nó.</text>
+    <text>Cuối cùng, cô bình thản trả viên đá đã gọt xong cho thuyền trưởng:</text>
+    <text>“Tôi không phải thợ kim hoàn chuyên nghiệp, chỉ biết cố giữ lại kích thước của viên đá hết mức có thể.”</text>
+    <text>“……Mong là nó không bị mất giá.”</text>
+    <text>Tiến sĩ rút thánh kiếm ra khỏi tảng đá ngầm với gương mặt không chút biểu cảm, rồi tắt đi ánh huỳnh quang trên bề mặt nó.</text>
+    <text>Cô đi xuyên qua đám đông tự động dạt sang hai bên, giẫm lên những con sóng vỡ vụn như hoa tuyết, trở về đài chỉ huy của tàu Caledonia.</text>
+	  	<goto goto="140" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="140" background="submarineCabinBlur.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+    <show chara="shakesBagaLeftClose" position="left"/>
+    <speak chara="_Shakespeare">Ái chà, tiến sĩ Schrödinger, màn biểu diễn vừa rồi đúng là đặc sắc quá đi mất!</speak>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Lúc nãy tôi còn lo “Ngôi sao châu Phi” sẽ bị bổ làm đôi ấy chứ!</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="schroCalmClose" position="right"/>
+    <speak chara="_Schrodinger">Ha ha, nếu cô hứa sau đó không đòi tôi bồi thường thì tôi cũng khá muốn làm dứt khoát gọn gàng như vậy đấy.</speak>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">……Mà này, hai vị Valkyrie đằng kia —— từ nãy đến giờ, trông hai cô rành rành là có điều muốn nói mà cứ ngập ngừng nhỉ?</speak>
+    <show chara="schroSmileClose" position="right"/>
+    <speak chara="_Schrodinger">Chúng ta thẳng thắn nói chuyện một chút, thế nào?</speak>
+    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaHesitateClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biancaShyClose" position="left"/>
+    <speak chara="_Bianka">Chuyện đó……</speak>
+    <show chara="biankaChayaoClose" position="left"/>
+    <speak chara="_Bianka">C-chẳng lẽ cô chính là cái người siêu nổi tiếng, “vừa sống vừa chết”, “Schrödinger” ấy à?</speak>
+    <show chara="biankaChayaoClose" position="left" opacity="0.8"/>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">……Hả?</speak>
+    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">……Chắc Bianka đại nhân muốn nói “con mèo vừa sống vừa chết”.</speak>
+    <show chara="rita17SquintClose" position="left" opacity="0.8"/>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">……À, cái đó à.</speak>
+    <show chara="schroSmileClose" position="right"/>
+    <speak chara="_Schrodinger">Sao đây, với các cô, thành tích nổi tiếng nhất của tôi lại là một thí nghiệm tưởng tượng nhàm chán đến thế à?</speak>
+    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="left"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaHesitateClose" position="left"/>
+    <speak chara="_Bianka">N-nhàm chán á? Nhưng “con mèo của Schrödinger” thật sự là một phép ví von rất thịnh hành mà?</speak>
+    <show chara="biankaHesitateClose" position="left" opacity="0.8"/>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">Nói sao nhỉ…… Đó chẳng qua là một nghịch lý hoang đường được dựng lên từ cái gọi là “cố tình dùng sai” mà thôi.</speak>
+    <show chara="schroCalmClose" position="right"/>
+    <speak chara="_Schrodinger">Haizz. Tôi cũng không phải không hiểu vì sao nó lại thịnh hành.</speak>
+    <show chara="schroMemoryClose" position="right"/>
+    <speak chara="_Schrodinger">……</speak>
+    <speak chara="_Schrodinger">…………</speak>
+    <show chara="schroSmileClose" position="right"/>
+    <speak chara="_Schrodinger">Thôi vậy, bây giờ cũng chẳng phải lúc thích hợp để kể chuyện ngày xưa cho các cô.</speak>
+    <show chara="schroSeriousClose" position="right"/>
+    <speak chara="_Schrodinger">Chuyện đã qua thì các cô muốn hiểu thế nào cũng được, quan trọng thật sự lúc này là giải quyết vấn đề của thế giới này.</speak>
+    <show chara="schroSeriousClose" position="right" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="left"/>
+    <speak chara="_Rita">（……）</speak>
+    <show chara="rita17NormalClose" position="left" opacity="0.8"/>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">……Có một chuyện tôi mới chỉ nghi ngờ thôi: nhưng có lẽ cho các cô biết tôi đang nghi ngờ như vậy thì tốt hơn.</speak>
+    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+    <show chara="schroSeriousClose" position="right"/>
+    <speak chara="_Schrodinger">Tôi ngờ rằng loại “bong bóng thế giới” như nơi chúng ta đang ở thật ra có tuổi thọ —— hơn nữa còn ngắn hơn nhiều so với những vũ trụ “chính quy”.</speak>
+    <show chara="schroTalkClose" position="right"/>
+    <speak chara="_Schrodinger">Nếu sự thật đúng là thế thì chúng ta phải hành động càng sớm càng tốt.</speak>
+    <show chara="schroCalmClose" position="right"/>
+    <speak chara="_Schrodinger">Nhìn vào thái độ phớt lờ thế giới bên ngoài của chủ nhân “bức tường”…… không chừng họ vốn cho rằng thế giới bên ngoài có hay không cũng chẳng sao.</speak>
+    <show chara="schroCalmClose" position="right" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="left"/>
+    <speak chara="_Bianka">Chuyện này……</speak>
+    <show chara="biankaAngryClose" position="left" opacity="0.8"/>
+    <show chara="schroSmileClose" position="right"/>
+    <speak chara="_Schrodinger">Tất nhiên, đây chỉ là trực giác thôi —— không có bằng chứng ủng hộ, cũng chẳng có bằng chứng phản bác.</speak>
+    <show chara="schroCalmClose" position="right"/>
+    <speak chara="_Schrodinger">Biết đâu chúng ta lại bất ngờ phát hiện ra người bên trong “bức tường” thật ra cũng len lỏi khắp mọi ngóc ngách của thế giới bên ngoài?</speak>
+    <show chara="schroCalmClose" position="right" opacity="0.8"/>
+    	<bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">……Ha ha ha ha! Thế nên mới nói, thay vì bàn mấy chuyện không đâu này, chi bằng quan tâm đến thời tiết bên ngoài chút đi nhé?</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Thời tiết? Chẳng lẽ sắp có bão sao?</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="shakesSweatyClose" position="left"/>
+    <speak chara="_Shakespeare">À không không không, không phải ý đó đâu.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Ý tôi là, điểm đến lần này của chúng ta là vùng nhiệt đới đấy nhé? Tới nơi rồi, mọi người đâu thể cứ mặc lớp trong lớp ngoài kín mít thế này được, đúng không?</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Nhưng đừng lo, thuyền trưởng của các vị đã chuẩn bị sẵn cho các vị rồi ——</speak>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">—— nào, cùng thử quần áo mới thôi!</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaChayaoClose" position="right"/>
+    <speak chara="_Bianka">Khoan khoan khoan, đừng có tự tiện ném quần áo sang đây chứ? Chẳng lẽ lại thay ngay tại đây à? Mà bộ đồ này ——</speak>
+    <show chara="biankaChayaoClose" position="right" opacity="0.8"/>
+    <show chara="shakesBagaLeftClose" position="left"/>
+    <speak chara="_Shakespeare">Có sao đâu nào? Đuổi hết đám con trai ra ngoài là được chứ gì?</speak>
+    <show chara="shakesBagaLeftClose" position="left" opacity="0.8"/>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaBiteClose" position="right" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Đừng lo, Bianka đại nhân. Tôi sẽ che người giúp ngài.</speak>
+    <show chara="rita17SquintClose" position="left" opacity="0.8"/>
+    <show chara="biankaChayaoClose" position="right"/>
+    <shake position="right" time="250"></shake>    
+    <speak chara="_Bianka">……Rita! Vấn đề không phải ở chỗ đó!!</speak>
+	  	<goto goto="150" clockwise="1"/>	
+	  </scene>
+	  <scene id="150" background="black">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+    <speak chara="_SomeOneTalking">Này…… c-cỡ của cái áo này thật sự không có vấn đề gì chứ?</speak>
+    <speak chara="_SomeOneTalking">Ơ? Kiểu này rõ ràng rất hợp với Bianka đại nhân mà……</speak>
+    <speak chara="_SomeOneTalking">……Rita thì thôi không nói. Cái người đằng kia! Bộ đồ mới của chính cô có khác gì mấy so với bộ cũ đâu hả!</speak>
+    <speak chara="_SomeOneTalking">Tôi á? Tôi là thuyền trưởng mà, khác nhiều quá thì thủy thủ đoàn không quen mất, phải không?</speak>
+    <speak chara="_SomeOneTalking">À, có điều những lúc trong tàu nóng quá thì mọi người đều phải mặc đồ bơi mà làm việc đấy nhé?</speak>
+    <speak chara="_SomeOneTalking">……Này!</speak>
+    <speak chara="_SomeOneTalking">Nói trước, tôi là ngoại lệ.</speak>
+    <speak chara="_SomeOneTalking">Thừa lời, tiến sĩ thì đến điều hòa thân nhiệt còn chẳng cần nữa là.</speak>
+    <speak chara="_SomeOneTalking">—— Tóm lại, dáng đẹp chẳng phải là để khoe cho mọi người ngắm sao? Các cô đã là “Valkyrie” thì chẳng phải nên thử những bộ đồ xinh nhất, đáng yêu nhất à?</speak>
+    <speak chara="_SomeOneTalking">C-cô đánh tráo khái niệm! Với lại cô có hiểu lầm gì về Valkyrie —— A! Rita! Ư, ưm……</speak>
+    <speak chara="_SomeOneTalking">Ừm, cỡ quả nhiên không có vấn đề gì. Vậy thì tiếp theo là váy……</speak>
+	  	<goto goto="160" change="#ffffff"/>	
+	  </scene>
+	  <scene id="160" background="submarineCabinBlur.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Oa. Vừa như in đấy chứ!</speak>
+    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShyClose" position="right"/>
+    <speak chara="_Bianka">……C-c-có không?</speak>
+    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestNaughtyClose" position="left"/>
+    <speak chara="_Rita">Vâng. Nhất là phần nơ bướm, đáng yêu lắm đấy ạ?</speak>
+    <show chara="ritaVestNaughtyClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShyClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Tốt, mọi người đều hài lòng rồi thì hay là chúng ta làm một buổi “truyền hình trực tiếp” đi?</speak>
+    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShockClose" position="right"/>
+    <speak chara="_Bianka">……T-t-truyền hình trực tiếp?</speak>
+    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">……Tôi nghĩ ý cô ấy là liên lạc bằng video không dây.</speak>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Trước đây cô ấy có nhờ tôi thiết lập kênh liên lạc giữa tàu Caledonia và Alexandria ——</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">—— như thế này đây.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <text>Tút —— tút —— tút ——</text>
+    <show chara="AliceSurprisedCloseE" position="left"/>
+    <speak chara="_Alice">Có phải…… tiến sĩ Schrödinger không ạ? Mọi người đã ra tới Đại Tây Dương rồi sao?</speak>
+    <show chara="AliceSurprisedCloseE" position="left" opacity="0.8"/>
+    <show chara="schroSmileClose" position="right"/>
+    <speak chara="_Schrodinger">Phải. Cô Shelley có bận không?</speak>
+    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+    <show chara="AliceSmileCloseE" position="left"/>
+    <speak chara="_Alice">Vâng, cô ấy đang ở trong thư phòng. Có cần tôi mời cô ấy qua đây không?</speak>
+    <show chara="AliceSmileCloseE" position="left" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Không cần đâu, chẳng có chuyện gì quan trọng cả. Gọi Jimmy ra là được ——</speak>
+    <show chara="shakesCasualNormalClose" position="right"/>
+    <speak chara="_Shakespeare">—— để cậu ấy thẩm định xem trong mấy người chúng tôi, đồ mới của ai đáng yêu nhất.</speak>
+    <show chara="shakesCasualNormalClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose" position="left"/>
+    <speak chara="_Bianka">……Này!</speak>
+    <show chara="AliceSmileCloseE" position="left"/>
+    <speak chara="_Alice">……Phụt. Được ạ. Xin chờ một lát.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <speak chara="_Alice">……Jimmy! Thuyền trưởng tìm cậu này!</speak>
+	  	<goto goto="170" clockwise="1"/>	
+	  </scene>
+	  <scene id="170" background="deepWater.jpg">
+	  	<bgm src="01_18_tango.mp3" status="start"></bgm>
+    <text>Tương truyền, vào một ngày nọ của thế kỷ 13 trước Công nguyên, trên núi Ida ngoại ô thành Troy, thiên hậu Hera, nữ thần trí tuệ và chiến tranh Athena, cùng nữ thần tình yêu Aphrodite đã trao cho hoàng tử Paris một quả táo vàng khắc dòng chữ “Tặng nữ thần đẹp nhất”.</text>
+    <text>“Hỡi hoàng tử Jimmy Paris tuấn tú, xin hãy nói cho chúng ta biết, ai mới xứng đáng có được quả táo vàng to lớn, lộng lẫy, đáng giá liên thành này?”</text>
+    <text>“Ta là Hera Shakespeare, nếu chàng trao quả táo vàng cho ta, ta bảo đảm chàng sẽ trở thành người đàn ông giàu có nhất thế gian.”</text>
+    <text>“Paris đại nhân, tôi là Aphrodite Rossweisse, nếu ngài trao quả táo vàng cho tôi, tôi sẽ phù hộ cho ngài và người yêu đời đời kiếp kiếp không chia lìa.”</text>
+    <text>“Hừ, tên ngốc đờ đẫn nhà ngươi, cứ đưa quả táo vàng cho Athena Ataegina ta là đúng rồi! Ta sẽ truyền cho ngươi những vũ khí và kỹ thuật chiến đấu tiên tiến nhất, biến ngươi thành đại anh hùng vô địch thiên hạ!”</text>
+    <text>—— E hèm, tất cả những điều trên đều là nói nhảm.</text>
+    <text>Dù gì thì hiện giờ đã là ngày 5 tháng 3 năm 2012 ở thế giới bên ngoài —— cho dù là trong một bong bóng nào đó giữa Biển Lượng Tử, các nữ thần cũng sẽ chẳng vì ghen tuông mà bắt đầu khai chiến đâu.</text>
+    <text>……Thế nhưng, khi sao dời vật đổi, khi mặt trời lại nhô lên từ mặt biển: thủy thủ đoàn tàu Caledonia sẽ thật sự bị cuốn vào một cuộc tranh chấp liên quan đến tính mạng của người khác.</text>
+	  	<goto goto="180" clockwise="1"/>	
+	  </scene>	  	  
+	  <scene id="180" background="black">
+	  	<bgm src="01_21_1-second-of-silence.mp3" status="stop"></bgm>
+    <text remark="next">Ngày hôm sau, 12.19.19.17.18 theo lịch Đếm Dài Yucatán, 2-Đá Lửa ——</text>
+			<remark post="U2FsdGVkX1+RLgYWFCb0+htv8E3C">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Nói một cách chặt chẽ, nửa đầu của ngày này (12.19.19.17.18) thuộc lịch Đếm Dài, còn nửa sau (2-Đá Lửa) thuộc “lịch Tzolk'in” (Tzolk'in, tương tự hệ thống can chi), xoay vòng theo chu kỳ 260 ngày.</p>
+				<p class="article-text">Lịch Đếm Dài của người Maya dùng một chuỗi chữ số nhớ dần lên hàng trước để biểu thị ngày tháng và năm, đại thể lấy cơ số 20. Đơn vị ngày gọi là kin (k'in), 20 kin là 1 winal (winal hoặc uinal), 18 winal là 1 tun (tun, 360 ngày, khoảng 1 năm), 20 tun là 1 katun (k'atun, khoảng 19,7 năm), 20 katun là 1 baktun (bak'tun, khoảng 394,3 năm). Bốn đơn vị cao hơn “baktun” nhưng cực kỳ ít được dùng lần lượt là piktun (Pictun, khoảng 7885 năm), kalabtun (Calabtun, khoảng 157703 năm), kinchiltun (Kinchiltun, khoảng 3154069 năm) và alautun (Alautun, khoảng 63081377 năm).</p>
+				<p class="article-text">Tái bút: Trong thế giới của chúng ta, ngày 21 tháng 12 năm 2012 ứng với dãy số trong lịch Đếm Dài là: 13.0.0.0.0. (Điều này khiến nó mang cái ý nghĩa gọi là “ngày tận thế”.)</p>	
+			</remark>     
+	  	<goto goto="190" change="#ffffff"/>	
+	  </scene>	  
+	  <scene id="190" background="mayanVillage.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+    <show chara="OfficerClose" position="left"/>
+    <speak chara="_OfficerNoName">Hôm nay ta đến để khuyên nhủ lần cuối.</speak>
+    <show chara="OfficerClose" position="left"/>
+    <speak chara="_OfficerNoName">Nếu lũ mọi rợ không chịu khai hóa các ngươi cứ khăng khăng cố chấp, nhất quyết ăn mừng “kỷ nguyên mới” theo lối man rợ của mình ——</speak>
+    <show chara="OfficerClose" position="left"/>
+    <speak chara="_OfficerNoName">—— thì đừng trách bọn ta không tuân thủ giao ước đình chiến ngày lễ thiêng, phải dùng vũ lực ép các ngươi tiếp nhận nền văn hóa tiến bộ!</speak>
+    <show chara="OfficerClose" position="left" opacity="0.8"/>
+    <show chara="PriestAngryClose" position="right"/>
+    <speak chara="_PriestNoName">Hừ. Lũ yêu quái Liên bang các ngươi, đồ không có đức tin!</speak>
+    <show chara="PriestSeriousClose" position="right"/>
+    <speak chara="_PriestNoName">Còn dám nói “giao ước đình chiến ngày lễ thiêng” —— Những thứ tổ tiên truyền lại, e là các ngươi đã quên sạch từ lâu rồi chứ gì?</speak>
+    <show chara="PriestSeriousClose" position="right" opacity="0.8"/>
+    <show chara="WarriorClose" position="left"/>
+    <speak chara="_WarriorNoName">Không được vô lễ! Chỉ là lũ man di, không chịu chuyên tâm học tập tư tưởng của đại tư tế, vậy mà còn dám ——</speak>
+    <show chara="WarriorClose" position="left" opacity="0.8"/>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">—— Không cần nhiều lời.</speak>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">Bọn chúng đã quyết như vậy thì chúng ta cũng đành phải ra tay.</speak>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">Hãy để phong tục man rợ của các ngươi bị chư thần Sao Kim nguyền rủa muôn đời đi!</speak>
+    <show chara="OfficerClose" position="right" opacity="0.8"/>
+    <show chara="WitchSeriousClose" position="left"/>
+    <speak chara="_WitchNoName">Khoan đã, xin đừng khai chiến lúc này, thưa bà, thưa tướng quân Liên bang!</speak>
+    <show chara="WitchSeriousClose" position="left" opacity="0.8"/>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">……Hửm?</speak>
+    <show chara="OfficerClose" position="right" opacity="0.8"/>
+    <show chara="PriestCalmClose" position="left"/>
+    <speak chara="_PriestNoName">……Con bé ngốc. Đã đến nước này rồi, cháu tưởng chỉ dăm ba câu là đuổi được đám người này về sao?</speak>
+    <show chara="PriestCalmClose" position="left" opacity="0.8"/>
+    	<bgm src="bigTask.mp3" status="start"></bgm>
+    <show chara="biankaDressDarkClose" position="right"/>
+    <speak chara="_BiankaOutsiderNoName">Hừ.</speak>
+    <show chara="biankaDressDarkClose" position="right" opacity="0.8"/>
+    <show chara="OfficerClose" position="left"/>
+    <speak chara="_OfficerNoName">……Kẻ nào?</speak>
+    <show chara="OfficerClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressSneerClose" position="right"/>
+    <speak chara="_BiankaOutsiderNoName">Hừ hừ, không biết chứ gì ——</speak>
+    <show chara="biankaDressShoutClose" position="right"/>
+    <speak chara="_BiankaOutsiderNoName">—— Ta chính là Valkyrie chuyên dùng bạo lực để trừng trị mọi thứ bạo lực!</speak>
+    <show chara="biankaDressShoutClose" position="right"/>
+    <speak chara="_BiankaOutsiderNoName">Còn thuyền trưởng của ta, bây giờ có lời muốn nói!</speak>
+    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_ShakespeareOutsiderNoName">E hèm. Tục ngữ có câu: dĩ hòa vi quý, hòa khí sinh tài —— cho nên xin các vị hãy bớt giận.</speak>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_ShakespeareOutsiderNoName">Ý trời đã khiến hạm đội của chúng tôi cập bờ đúng vào lúc này ——</speak>
+    <speak chara="_ShakespeareOutsiderNoName">—— vậy thì hai bên chi bằng nể mặt tôi một chút, tạm thời bãi binh đình chiến, thế nào?</speak>
+	  	<end post="U2FsdGVkX19HfLhF9LrPGSRzvmiU"/>	
+	  </scene>
+	</story>
+</data>

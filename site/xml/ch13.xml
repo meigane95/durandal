@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="mayanBeach.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+    <text>Mười lăm phút trước ——</text>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Oa! Biển đẹp quá, cả bầu trời nữa!</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+    <speak chara="_Shakespeare">Nếu không có việc gì, tôi thật muốn nằm dài trên bãi cát này phơi nắng cả buổi chiều.</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left" opacity="0.8"/>
+    <show chara="champoSmileClose" position="right"/>
+    <speak chara="_Champollion">Thuyền trưởng Shakespeare…… Chúng ta đặc biệt cập bờ ở đây là vì thấy trên bờ có dấu hiệu người ở mà, phải không?</speak>
+    <show chara="champoSmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualMercyClose" position="left"/>
+    <speak chara="_Shakespeare">Rồi rồi, cô nói đúng. Chúng ta cần tiếp tế và người dẫn đường. Nhưng quan trọng nhất vẫn là người dẫn đường.</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+    <speak chara="_Shakespeare">Mà nói mới nhớ, đây dù sao cũng không phải Alexandria, chắc chẳng có mấy người biết tiếng Anh.</speak>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Thế nên chi bằng ta tổng kết trước ở đây luôn đi —— các vị, mọi người biết nói những thứ tiếng nào?</speak>
+    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressSneerClose" position="right"/>
+    <speak chara="_Bianka">……Này. Tôi cứ tưởng cô là thuyền trưởng thì phải nắm rõ thông tin cơ bản của thủy thủ đoàn như lòng bàn tay chứ?</speak>
+    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Ái chà, tôi thấy ngôn ngữ bất đồng thì cũng chẳng có gì to tát —— nhưng đã nghĩ tới chuyện này rồi thì tiện miệng hỏi luôn thôi.</speak>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Tôi thì chỉ biết tiếng Anh với tiếng Latin…… Nhưng Valkyrie các cô hình như ai cũng biết mấy ngoại ngữ liền nhỉ?</speak>
+    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose" position="right"/>
+    <speak chara="_Bianka">Hừ.</speak>
+    <show chara="biankaDressSneerClose" position="right"/>
+    <speak chara="_Bianka">Tiếng Anh, tiếng Đức, tiếng Nga, tiếng Pháp —— bổn tiểu thư cũng chỉ biết có bốn thứ tiếng này thôi, tàm tạm ấy mà?</speak>
+    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualNormalClose" position="left"/>
+    <speak chara="_Shakespeare">Còn cô hầu gái thì sao?</speak>
+    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose" position="right"/>
+    <speak chara="_Rita">……Tuy tôi từng học qua loa hơn chục ngôn ngữ chính trên thế giới, nhưng cũng không tự tin là dùng được ở “Tân Thế Giới” này.</speak>
+    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">Khoan…… khoan đã. Chị khoan đã cho tôi.</speak>
+    <show chara="biankaDressSneerClose" position="left"/>
+    <speak chara="_Bianka">“Từng học hơn chục ngôn ngữ chính trên thế giới”? Cái chị này…… chẳng lẽ đến cả tiếng Hán chị cũng biết nói à?</speak>
+    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestSmileClose" position="right"/>
+    <speak chara="_Rita">“Nhất khúc tân từ tửu nhất bôi, Khứ niên thiên khí cựu đình đài. Tịch dương tây hạ kỷ thời hồi?”</speak>
+    <show chara="ritaVestNormalClose" position="right"/>
+    <speak chara="_Rita">“Vô khả nại hà hoa lạc khứ, Tự tằng tương thức yến quy lai. Tiểu viên hương kính độc bồi hồi.”</speak>
+    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressBiteClose" position="left"/>
+    <speak chara="_Bianka">Cái này…… Còn tiếng Nhật? Chị cũng biết sao?</speak>
+    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestNaughtyClose" position="right"/>
+    <speak chara="_Rita" remark="next">“Furuike ya / kawazu tobikomu / mizu no oto”.</speak>
+			<remark>
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Bên bờ ao cũ / chú ếch khẽ nhảy vào / nước kêu tõm</p>
+				<p class="article-text">—— Matsuo Bashō</p>
+			</remark>
+    <show chara="ritaVestNaughtyClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose" position="left"/>
+    <speak chara="_Bianka">V-v-vậy…… còn tiếng Tây Ban Nha?</speak>
+    <show chara="biankaDressScreamClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose" position="right"/>
+    <speak chara="_Rita" remark="next">"Cuando una puerta se cierra, otra se abre. "</speak>
+			<remark>
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Khi một cánh cửa đóng lại, luôn có một cánh cửa khác đã mở ra.</p>
+				<p class="article-text">—— “Don Quixote”, quyển một, chương 21</p>
+			</remark>
+    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose" position="left"/>
+    <speak chara="_Bianka">……B-biết hết thật à?</speak>
+    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorLaughClose" position="right"/>
+    <speak chara="_Miguel">Ha ha ha ha, câu cuối này hình như chính là câu ta từng viết đấy!</speak>
+    <show chara="cervantesSailorLaughClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestSmileClose" position="left"/>
+    <speak chara="_Rita">Đúng vậy, thưa ngài Cervantes, đó là câu trong “Don Quixote” của ngài.</speak>
+    <show chara="ritaVestSmileClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose" position="right"/>
+    <speak chara="_Shakespeare">Thế còn ông chú đến từ Tây Ban Nha đây, chú có biết thứ tiếng kỳ kỳ quái quái nào không?</speak>
+    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorSmileClose" position="left"/>
+    <speak chara="_Miguel">Ưm…… “Kỳ kỳ quái quái” à…… Vậy tiếng Ả Rập chắc không tính đâu nhỉ……</speak>
+    <show chara="cervantesSailorNormalClose" position="left"/>
+    <speak chara="_Miguel">Mấy thứ tiếng châu Âu mà ai cũng biết ít nhiều thì dĩ nhiên càng không tính……</speak>
+    <show chara="cervantesSailorLaughClose" position="left"/>
+    <speak chara="_Miguel">Xin lỗi, vậy thì đúng là không có rồi.</speak>
+    <show chara="cervantesSailorLaughClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+    <speak chara="_Shakespeare">Ưm…… Trong số những người khác thì Lalla với tiến sĩ Schrödinger phải ở lại trông tàu……</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">A. Nhắc mới nhớ, cô Champollion, cô là nhà khảo cổ mà chưa từng học ngôn ngữ “bản địa” nào của Tân Thế Giới sao?</speak>
+    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">……Xin lỗi, tôi chỉ nghiên cứu tiếng Copt của Ai Cập thôi.</speak>
+    <show chara="champoSweatyClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose" position="right"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, cũng phải, trước giờ cô toàn nghiên cứu Ai Cập cổ đại mà!</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Thôi kệ! Lấy hên vậy, để mấy vị biết tiếng Tây Ban Nha “đi tiên phong” nhé? —— Dù sao thứ tiếng ấy cũng rất hợp để “phó mặc cho trời” mà!</speak>
+    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">……Này, câu đó của cô có logic gì không vậy?</speak>
+    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorLaughClose" position="right"/>
+    <speak chara="_Miguel">……Ha ha ha ha, ta đoán cô ấy muốn nói “nhà vua dùng tiếng Tây Ban Nha để trò chuyện với Chúa” chứ gì?</speak>
+    <show chara="cervantesSailorLaughClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Đúng rồi đúng rồi, chính là nó.</speak>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Được rồi, chúng ta mau lên đường thôi —— tiến về nơi có người ở!</speak>
+    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="right"/>
+    <speak chara="_Bianka" remark="next">(……Khoan, vừa rồi họ đang nói tới điển tích gì à? Sao hình như chỉ có mỗi mình là không biết thế?)</speak>
+			<remark post="U2FsdGVkX1+el5qtmajBs2CXtBqo">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Ta dùng tiếng Tây Ban Nha để trò chuyện với Chúa, dùng tiếng Ý để tán tỉnh phụ nữ, dùng tiếng Pháp để hàn huyên với các quý ông, còn dùng tiếng Đức để dạy ngựa.”</p>
+				<p class="article-text">—— Charles V (vua Tây Ban Nha, hoàng đế Đế quốc La Mã Thần thánh)</p>
+			</remark>
+	  	<goto goto="20" clockwise="1"/>
+	  </scene>
+	  <scene id="20" background="mayanWallBroken.jpg">
+	  	<bgm src="morning.mp3" status="start"></bgm>
+    <show chara="shakesCasualQuestionClose" position="left"/>
+    <speak chara="_Shakespeare">Này ——! Ở —— đây —— có —— ai —— không ——?</speak>
+    <show chara="shakesCasualDislikeClose" position="left"/>
+    <speak chara="_Shakespeare">……Có —— ai —— nghe —— thấy —— tôi —— nói —— không ——?</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+    <speak chara="_Shakespeare">Lạ thật…… Không có ai sao……</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">……Khoan đã, hình như trong rừng có người đang chạy về phía này.</speak>
+	  	<goto goto="25" change="#ffffff"/>
+	  </scene>
+	  <scene id="25" background="mayanWallBroken.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+    <show chara="cervantesSailorLaughClose" position="left"/>
+    <speak chara="_Miguel">Cô gái đằng kia ơi! Cô có biết nói tiếng Tây Ban Nha không?</speak>
+    <show chara="cervantesSailorLaughClose" position="left" opacity="0.8"/>
+    <show chara="WitchShockClose" position="right"/>
+    <speak chara="_WitchNoName">……</speak>
+    <show chara="WitchSadClose" position="right"/>
+    <speak chara="_WitchNoName">Ngài là…… người của Liên bang?! Nhưng mà, quần áo ngài mặc……</speak>
+    <show chara="WitchSadClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorNormalClose" position="left"/>
+    <speak chara="_Miguel">……Liên bang? Đó là gì? Một quốc gia ở đây à? Mexico?</speak>
+    <show chara="cervantesSailorNormalClose" position="left" opacity="0.8"/>
+    <show chara="WitchShockClose" position="right"/>
+    <speak chara="_WitchNoName">……Ơ?</speak>
+    <show chara="WitchSadClose" position="right"/>
+    <speak chara="_WitchNoName">Ngài…… không biết Liên bang sao?</speak>
+    <show chara="WitchShockClose" position="right"/>
+    <speak chara="_WitchNoName">Nhưng mà…… thứ tiếng ngài đang nói…… đúng là “tiếng chuẩn Liên bang” mà?</speak>
+    <show chara="WitchShockClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorSmileClose" position="left"/>
+    <speak chara="_Miguel">……Hả? Thứ tiếng chúng ta đang nói đây rõ ràng gọi là “tiếng Tây Ban Nha” mà.</speak>
+    <show chara="cervantesSailorLaughClose" position="left"/>
+    <speak chara="_Miguel">“Tiếng chuẩn Liên bang”? Tên gì mà lạ thế.</speak>
+    <show chara="cervantesSailorLaughClose" position="left" opacity="0.8"/>
+    <show chara="WitchSadClose" position="right"/>
+    <speak chara="_WitchNoName">……？</speak>
+    <show chara="WitchShockClose" position="right"/>
+    <speak chara="_WitchNoName">……A! Tôi hiểu rồi!</speak>
+    <show chara="WitchHappyClose" position="right"/>
+    <speak chara="_WitchNoName">Các ngài là “người trôi dạt” phải không? Cũng giống như “đại tư tế” bên Liên bang, đều xuyên từ thế giới khác đến đây!</speak>
+    <show chara="WitchHappyClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorLaughClose" position="left"/>
+    <speak chara="_Miguel">Ờ…… Ta nghĩ chắc là cô nói đúng đấy?</speak>
+    <show chara="cervantesSailorLaughClose" position="left" opacity="0.8"/>
+    <show chara="WitchSmileClose" position="right"/>
+    <speak chara="_WitchNoName">—— Vậy thì tốt quá!</speak>
+    <show chara="WitchSeriousClose" position="right"/>
+    <speak chara="_WitchNoName">Hỡi ngài trôi dạt thần thông quảng đại! Tuy hơi đường đột —— nhưng quân đội Liên bang đang chuẩn bị tấn công làng chúng tôi, tôi xin mạo muội cầu xin ngài giúp đỡ!</speak>
+    <show chara="WitchSeriousClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorStareClose" position="left"/>
+    <speak chara="_Miguel">……Hửm?</speak>
+    <show chara="cervantesSailorStareClose" position="left" opacity="0.8"/>
+    <show chara="WitchSeriousClose" position="right"/>
+    <speak chara="_WitchNoName">T-tôi là “Người Mang Thần Dụ” của ngôi làng này, là “hóa thân nơi trần thế” của Ix Tab, vị thần hộ mệnh nơi đây.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="WitchSmileClose-up" position="center"/>
+    <speak chara="_WitchNoName">Nếu các vị đại nhân bằng lòng ra tay cứu giúp chúng tôi……</speak>
+    <show chara="WitchSeriousClose-up" position="center"/>
+    <speak chara="_WitchNoName">Sau đó, bắt làng chúng tôi làm gì cho các ngài cũng được!</speak>
+	  	<goto goto="30" clockwise="1"/>	
+	  </scene>	
+	  <scene id="30" background="mayanVillage.jpg">
+	  	<bgm src="bigTask.mp3" status="start"></bgm>
+    <text>Hiện tại ——</text>
+    <show chara="OfficerClose" position="left"/>
+    <speak chara="_OfficerNoName">Các ngươi nói…… cái gì?</speak>
+    <show chara="OfficerClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose" position="right"/>
+    <speak chara="_RitaOutsiderNoName">……Bất đồng ngôn ngữ đúng là phiền thật. Xem ra tôi đành dịch sát nghĩa đen những lời Bianka đại nhân vừa nói vậy.</speak>
+    <show chara="ritaVestAngryClose" position="right"/>
+    <speak chara="_RitaOutsiderNoName">“Cút về quê nhà các ngươi đi, cả đời này đừng hòng đến xâm lược ngôi làng này nữa!”</speak>
+    <show chara="ritaVestNaughtyClose" position="right"/>
+    <speak chara="_RitaOutsiderNoName">—— Hết ạ.</speak>
+    <show chara="ritaVestNaughtyClose" position="right" opacity="0.8"/>
+    <show chara="WarriorClose" position="left"/>
+    <speak chara="_WarriorNoName">Các, các, các ngươi…… dám sỉ nhục quân nhân Liên bang thần thánh đến thế, t-ta phải quyết đấu với các ngươi!</speak>
+    <show chara="WarriorClose" position="left" opacity="0.8"/>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">……Đừng kích động, người anh em Chakhal.</speak>
+    <show chara="OfficerClose" position="right"/>
+    <speak chara="_OfficerNoName">Quên rồi sao? Chúng ta đến để mang văn minh cho họ. Đừng để chính mình trông lại giống một đám dân du mục man rợ.</speak>
+    <show chara="OfficerClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_BiankaOutsiderNoName">……</speak>
+    <show chara="biankaDressSneerClose" position="left"/>
+    <speak chara="_BiankaOutsiderNoName">Nực cười thật, trong lịch sử loài người, bọn cướp giương cái chiêu bài như các ngươi còn ít chắc?</speak>
+	  	<goto goto="40" change="0"/>	
+	  </scene>
+	  <scene id="40" background="CG13-2.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+    <speak chara="_BiankaOutsiderNoName">Rita, đưa găng đấm đây.</speak>
+    <speak chara="_RitaOutsiderNoName">Vâng, Bianka đại nhân.</speak>
+	  	<goto goto="50" change="0"/>	
+	  </scene>	  
+	  <scene id="50" background="CG13-3.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+    <speak chara="_BiankaOutsiderNoName">Lũ cặn bã tự cho mình là đúng, ỷ mạnh hiếp yếu các ngươi……</speak>
+    <speak chara="_BiankaOutsiderNoName">……mở to mắt mà nếm thử sức mạnh của Valkyrie đi.</speak>
+	  	<goto goto="60" change="0"/>	
+	  </scene>	
+	  <scene id="60" background="CG13-4.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+    <speak chara="_BiankaOutsiderNoName">Rồi thì ——</speak>
+	  	<goto goto="70" change="0"/>	
+	  </scene>
+	  <scene id="70" background="Fist01.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+	  	<shake position="all" time="250"></shake>
+    <speak chara="_OfficerNoNameShort">Cái ——</speak>
+	  	<goto goto="80" change="0"/>	
+	  </scene>
+	  <scene id="80" background="Fist02.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+	  	<shake position="all" time="250"></shake>
+    <speak chara="_WarriorNoNameShort">Uaaaaaaaaa ——</speak>
+	  	<goto goto="90" change="0"/>	
+	  </scene>
+	  <scene id="90" background="CG13-5.jpg">
+	  	<bgm src="bigTask.mp3" status="continue"></bgm>
+	  	<shake position="all" time="250"></shake>
+    <speak chara="_BiankaOutsiderNoName">—— từ đâu đến thì cút xéo về đó cho ta!</speak>
+	  	<goto goto="100" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="100" background="mayanVillage.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+    <show chara="PriestAngryClose" position="left"/>
+    <speak chara="_PriestNoName">Aaaa! Trời đất ơi! Thần linh phù hộ!</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestNoName">Ngài nhất định là hóa thân nơi trần thế của chiến thần Buluc Chabtan, đặc biệt đến để cứu chúng tôi!</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressNormalClose" position="right"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestSquintClose" position="left"/>
+    <speak chara="_Rita">(Bà ấy nói ngài là hóa thân của một vị chiến thần ở đây, đặc biệt đến để cứu họ.)</speak>
+    <show chara="ritaVestSquintClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShyClose" position="right"/>
+    <speak chara="_Bianka">(……Ưm, th-thế này cũng ngại thật đấy. Phần phiên dịch tiếp theo cũng nhờ chị nhé, Rita.)</speak>
+    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestNoName">……A, xin lỗi, cái thân già vô dụng này quên béng cả việc giới thiệu bản thân.</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestNoName">Người ngoài gọi ngôi làng này là “El Rey”; già đây là Tazumal, “Itz'at Winik” ở đây, cũng tương đương với trưởng làng.</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Còn đây là cháu gái già, Eikenal, cũng là hóa thân đương nhiệm của Ix Tab —— thần hộ mệnh của làng chúng tôi.</speak>
+    <show chara="WitchHappyClose" position="left"/>
+    <speak chara="_WitchTrueName">Mong được mọi người giúp đỡ.</speak>
+    <show chara="WitchHappyClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShyClose" position="right"/>
+    <speak chara="_Bianka">……T-tôi là Bianka, còn đây là thuyền trưởng Shakespeare và hầu gái Rita.</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Mong được chiếu cố nhé?</speak>
+    <show chara="ritaVestSmileClose" position="right"/>
+    <speak chara="_Rita">Tazumal đại nhân, Eikenal đại nhân, từ nay xin được chỉ giáo nhiều hơn.</speak>
+    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+    <show chara="WitchShyClose" position="left"/>
+    <speak chara="_WitchTrueName">Đ-đại nhân gì chứ…… Thật sự không dám nhận đâu ạ, tôi chỉ giống như một nữ tu hay vu nữ thôi.</speak>
+    <show chara="WitchShyClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressSmileAhClose" position="right"/>
+    <speak chara="_Bianka">Ha ha, đừng để ý, đừng để ý! Rita chỉ quen miệng nói vậy thôi mà.</speak>
+    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">A —— phải rồi phải rồi! Các vị từ xa tới, chắc chắn còn chưa được bữa nào nóng sốt phải không?</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Có muốn nếm thử bánh ngô nướng từ bột mới xay không?</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">Ồ ồ, có phải món “taco” trong truyền thuyết không?</speak>
+    <show chara="cervantesSailorSmileClose" position="right" opacity="0.8"/>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Ôi chao, hóa ra ân nhân cũng biết. Vậy thì già càng phải đích thân xuống bếp, tuyệt đối không thể để các vị chê hương vị không chuẩn được.</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorLaughClose" position="right"/>
+    <speak chara="_Miguel">Ha ha ha ha, con sâu tham ăn trong bụng lão bắt đầu réo rồi đây!</speak>
+    <show chara="cervantesSailorLaughClose" position="right" opacity="0.8"/>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Eikenal, cháu trò chuyện với các vị đại nhân nhé, bà đi nhóm lửa ngay đây!</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="WitchShyClose" position="right"/>
+    <speak chara="_WitchTrueName">Không thành vấn đề ạ, thưa bà! C-cháu cũng rất muốn biết thêm về thế giới bên kia đại dương!</speak>
+	  	<goto goto="110" clockwise="1"/>	
+	  </scene>
+	  <scene id="110" background="mayanRoom.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+    <show chara="WitchShockClose-up" position="left"/>
+    <speak chara="_WitchTrueName">……Họ dùng ro-robot để quản lý thành phố ạ?</speak>
+    <show chara="WitchShockClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressSmileClose-up" position="right"/>
+    <speak chara="_Bianka">Ừ, chúng chịu thương chịu khó, giúp được con người nhiều việc lắm đấy? Đúng rồi, giống mấy con “sứ ma” cực kỳ tiện lợi trong thần thoại ấy.</speak>
+    <show chara="biankaDressSighClose-up" position="right"/>
+    <speak chara="_Bianka">……Dù công nghệ kiểu này cũng kéo theo những mối nguy khác.</speak>
+    <show chara="biankaDressSighClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchSeriousClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Chẳng lẽ là…… nó khiến các vị thần Ai Cập dễ nổi giận hơn? Vì cảm thấy con người không còn dựa dẫm vào các ngài như trước nữa?</speak>
+    <show chara="WitchSeriousClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="right"/>
+    <speak chara="_Bianka">Không không không, cho dù cô có nói thế —— thì đó cũng là con người nhờ nỗ lực của mình mà “cai sữa” thành công khỏi thần linh thôi, đúng không?</speak>
+    <speak chara="_Bianka">Có người mẹ nào lại đi giận con vì chuyện như vậy chứ?</speak>
+    <show chara="biankaDressHesitateClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchShockClose-up" position="left"/>
+    <speak chara="_WitchTrueName">……Ưm, thì ra còn có cách nhìn như thế nữa.</speak>
+    <show chara="WitchShockClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSmileClose-up" position="right"/>
+    <speak chara="_Rita">……Phụt.</speak>
+    <show chara="ritaVestSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShyClose-up" position="left"/>
+    <speak chara="_Bianka">Này! Tự dưng chị cười cái gì hả, Rita?</speak>
+    <show chara="biankaDressShyClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose-up" position="right"/>
+    <speak chara="_Rita">Không có gì, chỉ là thấy Bianka đại nhân và Eikenal đại nhân vừa gặp đã thân nên tôi rất vui thôi.</speak>
+    <show chara="ritaVestSquintClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressAngryClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressBiteClose-up" position="left"/>
+    <speak chara="_Bianka">Ch-chị, chị nói ngốc nghếch gì vậy hả!</speak>
+    <show chara="biankaDressBiteClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose-up" position="right"/>
+    <speak chara="_Rita">(Eikenal đại nhân, dáng vẻ xấu hổ của Bianka đại nhân cũng rất đáng yêu phải không ạ?)</speak>
+    <show chara="ritaVestSquintClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">(……A ha ha ha, Rita đại nhân cứ như chị gái của Bianka đại nhân vậy.)</speak>
+    <show chara="WitchHappyClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressShoutClose-up" position="right"/>
+    <speak chara="_Bianka">Này! Hai người đừng có tự tiện lôi tôi ra trêu chứ!</speak>
+    <show chara="biankaDressBiteClose-up" position="right"/>
+    <speak chara="_Bianka">(Rita, chị có thật sự dịch đàng hoàng những gì tôi nói không đấy?)</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <speak chara="_PriestTrueName">Eikenal, lại đây một chút! Mẻ bánh đầu tiên xong rồi này?</speak>
+    <show chara="WitchSmileClose-up" position="center"/>
+    <speak chara="_WitchTrueName">Vâng, cháu tới ngay đây!</speak>
+	  	<goto goto="120" clockwise="1"/>	
+	  </scene>
+	  <scene id="120" background="mayanRoom.jpg">
+	  	<bgm src="11_29_lab.mp3" status="continue"></bgm>
+    <show chara="biankaDressSmileAhClose-up" position="left"/>
+    <speak chara="_Bianka">Oa! Bữa ăn thịnh soạn quá!</speak>
+    <show chara="biankaDressSmileAhClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="right"/>
+    <speak chara="_Shakespeare">Oa, nói theo kiểu Alexandria thì có khi món này còn vượt cả trình độ mấy cái “nhà hàng Cậu Bé Lốp Xe” rồi ấy nhỉ?</speak>
+    <show chara="shakesCasualLaughClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose-up" position="left"/>
+    <speak chara="_Bianka">T-tóm lại là, tôi không khách sáo đâu nhé!</speak>
+	  	<goto goto="130" change="0"/>	
+	  </scene>	
+	  <scene id="130" background="CG13-1.jpg">
+	  	<bgm src="11_29_lab.mp3" status="stop"></bgm>
+    <shake position="all" time="250"></shake>
+    <speak chara="_Bianka">Uoa! Cay quá!</speak>
+    <bgm src="11_29_lab.mp3" status="continue"></bgm>
+    <speak chara="_WitchTrueName">Bianka đại nhân? ……N-ngài không sao chứ?</speak>
+    <speak chara="_Bianka">Đ-đương nhiên rồi! Valkyrie đường đường chính chính đời nào lại thua mấy quả ớt!</speak>
+    <speak chara="_Bianka">Bánh ngô ngon lắm! Thịt nạc, thịt mỡ, cả cà chua nữa, tất cả đều nướng vừa tới!</speak>
+    <speak chara="_Bianka">Ch-chỉ là tôi chưa chuẩn bị tinh thần nên tự dưng bị cay thôi! Hoàn toàn không sao hết!</speak>
+    <speak chara="_Shakespeare">Hầy…… Rõ ràng hình như người ta còn cố ý bớt ớt cho hợp khẩu vị chúng ta rồi đấy……</speak>
+    <speak chara="_Bianka">Ph-phiền quá đi! Đồ thuyền trưởng ngốc! Không cần cô lo!</speak>
+    <speak chara="_Shakespeare">……Thế à? Vậy để tôi ra nói với bà trưởng làng, bảo bà mẻ sau cho thêm chút ớt vậy.</speak>
+    <speak chara="_Bianka">Cô, cô, cô —— Cô đứng lại đó cho tôi!</speak>
+	  	<goto goto="140" clockwise="1"/>	
+	  </scene>		  
+	  <scene id="140" background="mayanRoom.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+    <show chara="shakesCasualLaughClose-up" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, hết ăn nổi rồi, hết ăn nổi rồi, ăn nữa là nứt bụng mất!</speak>
+    <show chara="shakesCasualLaughClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressSighClose-up" position="right"/>
+    <speak chara="_Bianka">……Đồ thuyền trưởng thùng cơm, tính hết từ đầu đến cuối, tôi thấy cô ăn không dưới hai pound đâu nhỉ?</speak>
+    <show chara="biankaDressSighClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Không sao đâu, từ ngày mai, suốt mười ngày liền đều là lễ hội quan trọng, mọi người còn nhiều dịp cùng nhau thưởng thức món ngon lắm ạ?</speak>
+    <show chara="WitchHappyClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="right"/>
+    <speak chara="_Bianka">Mười ngày liền đều là lễ hội?</speak>
+    <show chara="biankaDressShockClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchSmileClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Vâng. Vì hôm nay là 12.19.19.17.18 —— đến ngày kia, 13.0.0.0.0, chúng tôi sẽ đón một “baktun” mới rồi.</speak>
+    <show chara="WitchSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="right"/>
+    <speak chara="_Bianka">“Baktun”?</speak>
+    <show chara="biankaDressHesitateClose-up" position="right" opacity="0.8"/>
+    <show chara="champoSmileClose-up" position="left"/>
+    <speak chara="_Champollion">—— A, cái này thì tôi từng nghe nói. “Baktun” là một đơn vị tính năm trong “lịch Đếm Dài” của người Maya, dài chừng bốn trăm năm theo công lịch.</speak>
+    <show chara="champoNormalClose-up" position="left"/>
+    <speak chara="_Champollion">Thế nên bản thân ý nghĩa của ngày này đại khái tương đương với “thế kỷ mới” của chúng ta…… không, phải nói là “thiên niên kỷ mới” mới đúng.</speak>
+    <show chara="champoSmileClose-up" position="left"/>
+    <speak chara="_Champollion">Cô Eikenal, cô vừa nói mười ngày liền đều là lễ hội —— hẳn mỗi ngày trong đó đều mang ý nghĩa tôn giáo riêng nhỉ?</speak>
+    <show chara="champoSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">À, cái đó thì không ạ.</speak>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Lễ hội là lễ hội thôi —— ngoài nghi thức “thỉnh thần dụ” trước khi lễ hội bắt đầu, trong suốt thời gian đó sẽ không có hoạt động tế lễ nào khác.</speak>
+    <show chara="WitchSmileClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Suy cho cùng, tín ngưỡng của chúng tôi không khuyến khích kiểu suy nghĩ “mỗi người tự mình giao tiếp trực tiếp với thần linh” như người Liên bang.</speak>
+    <show chara="WitchSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……Không được nói chuyện với các ngài ấy trong lòng hay lúc thiền định sao?</speak>
+    <show chara="biankaDressShockClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Nếu cô có điều mong cầu thì không được.</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Các vị thần đều làm theo ý mình, hấp tấp đặt câu hỏi hay đưa ra yêu cầu với các ngài, không khéo lại rước bất hạnh vào thân.</speak>
+    <show chara="WitchSadClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressAngryClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressHesitateClose-up" position="left"/>
+    <speak chara="_Bianka">Nói thật thì…… tôi hơi…… không hiểu nổi.</speak>
+    <show chara="biankaDressHesitateClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualMercyClose-up" position="right"/>
+    <speak chara="_Shakespeare">Tín ngưỡng vốn không nói lý lẽ. Cô chỉ có thể chọn “tin” hay “không tin”, chứ không phải “hiểu” hay “không hiểu”.</speak>
+    <show chara="shakesCasualMercyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressAngryClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressAngryClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose-up" position="right"/>
+    <speak chara="_Shakespeare">Nhưng nhìn từ góc khác, thứ tín ngưỡng mà chúng ta thấy hơi kỳ quặc này cũng chính là “tinh thần nhân văn” độc đáo của ngôi làng này đấy!</speak>
+    <show chara="shakesCasualConfidentClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="WitchShockClose-up" position="left"/>
+    <speak chara="_WitchTrueName">“Tinh…thần…nhân…văn”? Đó là…… một loại thuật ngữ chuyên môn sao ạ?</speak>
+    <show chara="WitchShockClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose-up" position="right"/>
+    <speak chara="_Shakespeare">Ái chà. Phiền rồi đây. Cái này thì…… dăm ba câu đúng là khó mà giải thích cho rõ……</speak>
+    <show chara="shakesCasualConfidentClose-up" position="right"/>
+    <speak chara="_Shakespeare">Tiến sĩ khảo cổ đằng kia ơi, cô có cách nào hay để tóm gọn nó lại không?</speak>
+    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+    <show chara="champoSweatyClose-up" position="right"/>
+    <speak chara="_Champollion">Ừm…… Để tôi nghĩ xem……</speak>
+    <show chara="champoNormalClose-up" position="right"/>
+    <speak chara="_Champollion">Nói đơn giản thì đó là một môi trường cố gắng hết mức tôn trọng 【quan niệm giá trị】 và 【phẩm giá】 của từng người, đồng thời bảo vệ 【tự do tư tưởng】.</speak>
+    <show chara="champoSmileClose-up" position="right"/>
+    <speak chara="_Champollion">Chẳng hạn, mở đầu “Tuyên ngôn Nhân quyền và Dân quyền” có hai câu thế này ——</speak>
+    <show chara="champoNormalClose-up" position="right"/>
+    <speak chara="_Champollion">“Con người sinh ra và luôn luôn tự do, bình đẳng về quyền lợi.”</speak>
+    <show chara="champoSmileClose-up" position="right"/>
+    <speak chara="_Champollion">“Những quyền ấy là tự do, tài sản, an toàn và chống lại áp bức.”</speak>
+    <show chara="champoSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">……？</speak>
+    <show chara="WitchShyClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="right"/>
+    <speak chara="_Shakespeare">Chà, nói cụ thể thì cũng giống như việc các cô tách bạch hoàn toàn giữa ăn mừng lễ hội và cúng tế thần linh vậy ——</speak>
+    <show chara="shakesCasualConfidentClose-up" position="right"/>
+    <speak chara="_Shakespeare">Cái gọi là “tinh thần nhân văn” chính là cho rằng xã hội này nên cố gắng hết mức để tất cả mọi người đều được sống theo ý mình.</speak>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">Xét theo tiêu chuẩn ấy thì những người làm việc thần thánh như cô Eikenal nên cố gắng đừng ép tất cả mọi người phải công nhận tín ngưỡng của cô, hay tuân theo chuẩn mực đạo đức giống hệt cô.</speak>
+    <show chara="shakesCasualNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchShockClose-up" position="left"/>
+    <speak chara="_WitchTrueName">A, đạo lý này thì tôi hiểu.</speak>
+    <show chara="WitchSmileClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Tôi là hóa thân của thần Ix Tab trong ngôi làng này, thay cả làng gánh chịu hỉ nộ ái ố của ngài là trách nhiệm tôi không thể thoái thác.</speak>
+    <show chara="WitchSeriousClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Tôi sẽ không để người khác phải gánh rủi ro khi giao tiếp với thần —— vì đó vốn là công việc mà tôi phải làm tròn.</speak>
+    <show chara="WitchSeriousClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="right"/>
+    <speak chara="_Shakespeare">……Ra là vậy. Ừm, giảm ảnh hưởng của thần linh lên người thường xuống mức thấp nhất, đó cũng là một việc rất có ý nghĩa đấy!</speak>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">Mỗi người đều là một đứa trẻ đang dần khôn lớn. Rồi sẽ có một ngày, cậu bé hay cô bé ấy nhận ra cha mẹ mình đều không phải toàn năng. Rốt cuộc thì mọi chuyện chỉ có thể dựa vào chính mình.</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="right"/>
+    <speak chara="_Shakespeare">—— Thần linh cũng giống như cha mẹ chúng ta vậy. Sự giúp đỡ của các ngài dành cho chúng ta có lẽ đã kết thúc từ trước cả “Sáng Thế Ký” rồi.</speak>
+    <show chara="shakesCasualConfidentClose-up" position="right"/>
+    <speak chara="_Shakespeare">Nhưng đó chẳng phải chuyện gì đáng buồn. Ngược lại, đó thật ra là dấu hiệu cho thấy một con người, một dân tộc đã thật sự trưởng thành ——</speak>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">—— vì nó chứng tỏ họ đã có thể chịu trách nhiệm cho mọi hành vi của mình. Họ đã hoàn toàn tự do.</speak>
+    <show chara="shakesCasualNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchShockClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Tự do…… sao……</speak>
+    <show chara="WitchHappyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Vâng, tối nay khi thỉnh thần dụ, tôi sẽ lấy “tự do” làm chủ đề!</speak>
+    <show chara="WitchHappyClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="right"/>
+    <speak chara="_Bianka">Ơ?</speak>
+    <show chara="biankaDressShockClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Tuy hiện giờ làng chúng tôi vẫn cần các vị quý nhân che chở mới giữ được độc lập ——</speak>
+    <show chara="WitchSmileClose-up" position="left"/>
+    <speak chara="_WitchTrueName">—— nhưng tôi tin rồi sẽ có một ngày, dù là dân làng chúng tôi hay người Liên bang phía bên kia, tất cả đều có thể sống không gánh nặng, tự do tự tại trên thế giới này!</speak>
+    <show chara="WitchSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressSmileAhClose-up" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressSmileAhClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">……Từ chiều nay, tôi phải bắt đầu chuẩn bị cho nghi thức thỉnh thần dụ rồi.</speak>
+    <show chara="WitchShyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Đến ngày mai…… nếu mọi chuyện suôn sẻ…… có thể cho tôi gia nhập đoàn tàu của các vị được không?</speak>
+    <show chara="WitchHappyClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Tôi muốn dùng chính đôi chân mình để tìm hiểu thế giới bên ngoài ngôi làng này, bên ngoài bán đảo này!</speak>
+    <show chara="WitchHappyClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="right"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, đương nhiên là không thành vấn đề!</speak>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">—— Kể cả cô có muốn tôi dắt cô bỏ nhà đi ngay bây giờ thì cũng không phải không được đâu nhé?</speak>
+    <show chara="shakesCasualNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="WitchSmileClose-up" position="left"/>
+    <speak chara="_WitchTrueName">Dù có bị Ix Tab nguyền rủa cũng không sao ạ?</speak>
+    <show chara="WitchSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="right"/>
+    <speak chara="_Shakespeare">Ừ, không sao đâu?</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="right"/>
+    <speak chara="_Shakespeare">Chỉ là nếu làm vậy thì dân làng cô có thấy mình “sắp bị nguyền rủa” hay không, chuyện đó tôi không biết được……</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="right" opacity="0.8"/>
+    <show chara="ritaVestHesitateClose-up" position="left"/>
+    <speak chara="_Rita">(……Thuyền trưởng, câu này hình như hơi ——)</speak>
+    <show chara="ritaVestHesitateClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">(Không sao, cô cứ dịch nguyên văn là được.)</speak>
+    <show chara="shakesCasualNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="ritaVestNormalClose-up" position="left"/>
+    <speak chara="_Rita">Thuyền trưởng nói cô ấy không sợ lời nguyền; nếu bây giờ cô bỏ nhà ra đi, vấn đề duy nhất thật ra là ——</speak>
+    <show chara="ritaVestAngryClose-up" position="left"/>
+    <speak chara="_Rita">—— cô có bằng lòng chấm dứt trách nhiệm gắn liền với tín ngưỡng ấy hay không.</speak>
+    <show chara="ritaVestAngryClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShockClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……</speak>
+    <show chara="WitchShockClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressBiteClose-up" position="left"/>
+    <speak chara="_Bianka">(Này! Mấy người làm cái gì vậy! Không khí tự dưng nguội ngắt rồi kìa!)</speak>
+    <show chara="biankaDressBiteClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……Không, không phải vậy đâu, cô Bianka.</speak>
+    <show chara="WitchShyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">Ơ? Cô…… cô nghe hiểu tiếng Anh sao?</speak>
+    <show chara="biankaDressShockClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Không…… Nhưng tôi biết vừa rồi cô đang lo cho tôi. Cảm ơn cô.</speak>
+    <show chara="WitchHappyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShyClose-up" position="left"/>
+    <speak chara="_Bianka">A…… kh-không có gì……</speak>
+    <show chara="biankaDressShyClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchSeriousClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Thuyền trưởng Shakespeare nói đúng. Tôi là hóa thân của thần linh…… Trước khi quyết định tương lai của chính mình, trước hết tôi phải làm tròn bổn phận với dân làng.</speak>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Vì tương lai của họ…… bản thân tôi có phải chịu đựng khổ nạn thế nào cũng đều xứng đáng.</speak>
+    <show chara="WitchShyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressHesitateClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchHappyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……Xin lỗi, hình như chính tôi lại tự tiện làm câu chuyện nặng nề thêm rồi.</speak>
+    <show chara="WitchSeriousClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Nhưng mà, mọi người còn nhớ những lời vị tướng quân Liên bang kia nói không?</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Có một điểm ông ta nói không sai —— khác với những vị thần mới mà họ rước về, các vị thần cổ xưa vẫn luôn phù hộ chúng tôi quả thật vừa khát máu vừa tàn khốc.</speak>
+    <show chara="WitchSadClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressShockClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchSeriousClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Thần mặt trời Kinich Ahau, thần ngô Hun Hunahpu, đều cần con người cử hành nghi lễ trích máu để nuôi dưỡng.</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Thần chết Kisim chỉ chấp nhận những người mắc bệnh da mãn tính làm tư tế của mình.</speak>
+    <show chara="WitchSeriousClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Thần mưa Chaac mỗi khi suy yếu còn phải hưởng dụng những bé trai còn sống để khôi phục thần lực.</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Ngay cả Ix Tab, thần hộ mệnh của làng chúng tôi, vị nữ thần dịu dàng che chở cho những người mẹ khó sinh và những người tự sát, cũng cần chúng tôi dùng dây thừng xuyên qua lưỡi để giúp ngài hiển linh.</speak>
+    <show chara="WitchSadClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose-up" position="left"/>
+    <speak chara="_Bianka">Chuyện này…… chuyện này quả thật quá hoang đường!</speak>
+    <show chara="biankaDressScreamClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……Tôi hiểu điều cô muốn nói, cô Bianka.</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Đó cũng là nguyên nhân cốt lõi khiến những người Liên bang chỉ trích chúng tôi man rợ, hung tàn.</speak>
+    <show chara="WitchSadClose-up" position="right" opacity="0.8"/>
+    <show chara="champoColdClose-up" position="left"/>
+    <speak chara="_Champollion">Xin thứ cho tôi nói thẳng, đó xem ra chỉ là cái cớ để họ mở rộng lãnh thổ thôi.</speak>
+    <show chara="champoColdClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchSeriousClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……Nhưng ít nhất, chính sự thật này đã khiến những người lính ấy hoàn toàn coi thường truyền thống của chúng tôi, không phải sao?</speak>
+    <show chara="WitchSadClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Dù là để giảm bớt đau đớn hay để xóa đi những lời chỉ trích —— tôi đều mong các vị thần phù hộ chúng tôi có thể cho phép những phàm nhân hèn mọn này được sống nhẹ nhõm hơn, tự do hơn.</speak>
+    <show chara="WitchSadClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose-up" position="left"/>
+    <speak chara="_Bianka">Khoan đã —— chẳng phải chỉ cần chính các cô tự quyết định “thay đổi” là được sao?</speak>
+    <show chara="biankaDressBiteClose-up" position="left"/>
+    <speak chara="_Bianka">Bởi vì “thần”, suy cho cùng, chỉ là linh hồn và ý chí của con người được thăng hoa lên mà thôi?</speak>
+    <show chara="biankaDressBiteClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShockClose-up" position="right"/>
+    <speak chara="_WitchTrueName">……</speak>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Vâng, cô nói không sai.</speak>
+    <show chara="WitchSmileClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Nhưng chính vì thế…… nghi thức tối nay mới càng quan trọng.</speak>
+    <show chara="WitchHappyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Nghi thức “ngày tận cùng của kỷ nguyên” bốn trăm năm mới được cử hành một lần —— chỉ có nắm lấy cơ hội như vậy mới giúp được các vị thần thay đổi một lần dứt khoát ấn tượng cố hữu mà các ngài để lại cho thế gian.</speak>
+    <show chara="WitchHappyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressShockClose-up" position="left" opacity="0.8"/>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Tôi thật lòng biết ơn các vị quý nhân đã đến làng chúng tôi hôm nay.</speak>
+    <show chara="WitchSmileClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Mọi người không chỉ giúp chúng tôi đuổi người Liên bang đi ——</speak>
+    <show chara="WitchHappyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">—— mà còn khiến tôi thêm quyết tâm cầu xin nữ thần cho phép đổi thay.</speak>
+    <show chara="WitchShyClose-up" position="right"/>
+    <speak chara="_WitchTrueName">Cho nên…… thật sự, thật sự rất cảm ơn mọi người.</speak>
+	  	<goto goto="150" clockwise="1"/>	
+	  </scene>
+	  <scene id="150" background="mayanWallBroken.jpg">
+	  	<bgm src="theme.mp3" status="start"></bgm>
+    <show chara="shakesCasualSeriousClose" position="left"/>
+    <speak chara="_Shakespeare">……Cô bé đội lông vũ vào hang bế quan rồi. Mà này, hai vị Valkyrie của chúng ta đâu?</speak>
+    <show chara="shakesCasualSeriousClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">Mấy cô bé hình như không muốn nhìn cô ấy chuẩn bị cho mấy cái nghi thức tự hành hạ đó, nhưng lại thấy mình không đủ lý do để can thiệp, nên đã về tàu trước rồi.</speak>
+    <show chara="cervantesSailorStareClose" position="right"/>
+    <speak chara="_Miguel">Tuy chúng ta quả thật không tiện nói gì nhiều —— nhưng phong tục tập quán ở đây đúng là khiến người ta thắt cả lòng.</speak>
+    <show chara="cervantesSailorStareClose" position="right" opacity="0.8"/>
+    <show chara="champoColdClose" position="left"/>
+    <speak chara="_Champollion">……Với lại, giờ tự dưng tôi thấy hơi lo. Không biết cô bé đó có làm chuyện gì dại dột không nữa.</speak>
+    <show chara="champoColdClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualQuestionClose" position="right"/>
+    <speak chara="_Shakespeare">……Chuyện dại dột?</speak>
+    <show chara="shakesCasualQuestionClose" position="right" opacity="0.8"/>
+    <show chara="champoQuestionClose" position="left"/>
+    <speak chara="_Champollion">Nghi thức của họ tuy giữ kín không nói ra, nhưng nhiều khả năng là có dùng đến một số loại thuốc gây ảo giác. Cố ý loại bỏ cảm giác đau, theo đuổi sự cuồng nhiệt.</speak>
+    <show chara="champoColdClose" position="left"/>
+    <speak chara="_Champollion">……Nhìn cái vẻ cố gắng hết mình ấy của cô bé, có trời mới biết cuối cùng sẽ thành ra thế nào.</speak>
+    <show chara="champoColdClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">Để giữ cái gọi là “thần bí” và “thiêng liêng”, dĩ nhiên cô bé cần phải làm vậy.</speak>
+    <show chara="cervantesSailorStareClose" position="right"/>
+    <speak chara="_Miguel">Có điều, xét theo lý trí thì là con dân của Chúa, ngay từ đầu lão đã thấy thứ tín ngưỡng dị giáo này tệ hại hết chỗ nói.</speak>
+    <show chara="cervantesSailorStareClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha! Ông cụ quả nhiên rất đậm chất “Tây Ban Nha” đấy!</speak>
+    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">Ưm? ……Chuyện đó thì chưa chắc đâu nhé?</speak>
+    <show chara="cervantesSailorSmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualNormalClose" position="left"/>
+    <speak chara="_Shakespeare">Ơ?</speak>
+    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">Là vì, từ lâu lắm rồi lão đã nghĩ, những tín đồ ngoại giáo hay những người vô thần kia, e rằng cũng nhìn người Tây Ban Nha chúng ta bằng ánh mắt thương hại y hệt như thế thôi?</speak>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">Đấng Christ là gì? Đấng Christ là hóa thân của Chúa, là một phần của “Ba Ngôi”.</speak>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">—— Nếu không bàn đến chuyện thần có thật hay không, thì điều đó chẳng khác bao nhiêu so với thân phận của đứa trẻ ban nãy.</speak>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">Vậy, Đấng Christ đã làm gì? Để gột rửa nguyên tội trên mình mọi phàm nhân chúng ta, Đấng Christ đã hy sinh chính mình.</speak>
+    <show chara="cervantesSailorNormalClose" position="right"/>
+    <speak chara="_Miguel">—— Nếu không bàn đến chuyện thần có thật hay không, thì điều đó cũng chẳng khác bao nhiêu so với việc họ tự đâm mình, trích máu tế thần.</speak>
+    <show chara="cervantesSailorLaughClose" position="right"/>
+    <speak chara="_Miguel">Mà những người không tin vào vị Chúa duy nhất của chúng ta, dĩ nhiên cũng sẽ không thấy thần tính của Người là thật.</speak>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">—— Vậy thì trong mắt họ, phải chăng đến cả chính Đấng Christ cũng chỉ là một kẻ tốt bụng quá mức, vừa cố chấp, cổ hủ, lại vừa mơ mộng hão huyền?</speak>
+    <show chara="cervantesSailorSmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">……Oa.</speak>
+    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorLaughClose" position="right"/>
+    <speak chara="_Miguel">Ôi chao ôi chao, nếu là ở nước Tây Ban Nha 【kia】, nơi lão từng sống, thì dĩ nhiên không đời nào được phát ngôn như vậy.</speak>
+    <show chara="cervantesSailorSmileClose" position="right"/>
+    <speak chara="_Miguel">—— Nhưng ở thế giới này, không chỉ chúng ta mà hầu hết mọi người ở “Cựu Thế Giới” hình như đều không có kiểu cuồng tín ấy nhỉ?</speak>
+    <show chara="cervantesSailorSmileClose" position="right" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">Dù sao “bức tường” cũng đã tồn tại hơn 100 năm; đủ mọi loại người cuồng tín có lẽ đã bị “tiêu thụ” gần hết từ lâu rồi.</speak>
+    <show chara="champoSweatyClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+    <speak chara="_Shakespeare">……Người ở vùng xa xôi hẻo lánh thì chưa chắc. Nhưng chúng ta cũng đâu thể quyết định thay họ chuyện gì.</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Thay vì chuyện đó, trước khi cô bé ra khỏi hang vào buổi tối, chúng ta nên tập trung lo cho xong việc của mình đã. Ví dụ như ——</speak>
+    <show chara="shakesCasualLaughClose" position="right"/>
+    <speak chara="_Shakespeare">—— bột ngô ở đây ngon lắm, ta mua nhiều nhiều một chút đi!</speak>
+	  	<goto goto="160" clockwise="1"/>	
+	  </scene>  	  
+	  <scene id="160" background="12_12_blackCloud.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+    <text>Nắng chiều ngả về tây.</text>
+	  	<goto goto="170" change="0"/>	
+	  </scene>
+	  <scene id="170" background="starNight.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+    <text>Sao trời dần mọc.</text>
+	  	<goto goto="175" change="0"/>	
+	  </scene>    
+	  <scene id="175" background="submarinePipe.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>    
+    <text>Trong tàu ngầm Caledonia, Bianka Ataegina đã trải qua 12 giờ đồng hồ thấp thỏm không yên.</text>
+    <text>Dù là chỉnh vũ khí, học tiếng Tây Ban Nha hay đánh bài, cô đều không sao tập trung hoàn toàn được.</text>
+    <text>Cảm giác khó chịu này khiến cô nhớ lại lúc mình, với tư cách Valkyrie, chờ thực hiện nhiệm vụ đầu tiên.</text>
+    <text>Khi ấy cô không được xếp vào đội hình thứ nhất tác chiến chính diện; sau 15 phút dài như cả năm trời thấp thỏm chờ đợi trên trực thăng, các đội viên dự bị được báo là có thể xuất kích.</text>
+    <text remark="next">Trước mặt là pháo đài Agra. Sau lưng là đền Taj Mahal. Những tài sản quý giá này của văn minh nhân loại chính là thứ các Valkyrie phải bảo vệ trong chiến dịch lần đó.</text>
+			<remark post="U2FsdGVkX1+ZeN1QQy+0Qu+c5q+Y">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Pháo đài Agra (tiếng Hindi: आगरा क़िला, tiếng Urdu: آگرہ قلعہ) là hoàng cung thời cực thịnh của đế quốc Mughal ở Ấn Độ, nơi ở của sáu đời hùng chủ gồm Babur, Humayun, Akbar, Jahangir, Shah Jahan và Aurangzeb.</p>
+				<p class="article-text">Đền Taj Mahal nổi tiếng nằm cách pháo đài Agra 2,5 km về phía đông nam, là lăng mộ Shah Jahan xây cho vợ mình, Mumtaz Mahal. Cuối đời, Shah Jahan bị con trai Aurangzeb đoạt ngôi và giam trong pháo đài Agra; suốt tám năm cuối cùng, ông chỉ có thể từ đây lặng lẽ ngóng nhìn Taj Mahal.</p>
+			</remark>    	
+    <text>Vì vậy, các Valkyrie ở đội hình thứ nhất phải tìm cách dụ quái thú Honkai ra khỏi khu vườn trong pháo đài, giảm thiệt hại của tòa thành xuống mức thấp nhất; còn đội hình thứ hai của Bianka thì phải chặn đường lui của chúng, ghìm chúng lại trên lòng sông Yamuna và hỗ trợ đội hình thứ nhất tiêu diệt.</text>
+    <text>Đáng lẽ mọi việc phải diễn ra đâu vào đấy như thế ——</text>
+	  	<goto goto="180" change="0"/>	
+	  </scene>
+	  <scene id="180" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+    <show chara="ritaVestNormalClose" position="left"/>
+    <speak chara="_Rita">Bianka đại nhân, Tazumal đại nhân của làng El Rey đến tìm ngài.</speak>
+    <text>—— Sự xuất hiện của nữ hầu cắt ngang dòng hồi tưởng của thiếu nữ.</text>
+    <show chara="ritaVestNormalClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShockClose" position="right"/>
+    <speak chara="_Bianka">Tìm…… tôi?</speak>
+    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestNormalClose" position="left"/>
+    <speak chara="_Rita">Vâng, bà ấy chỉ đích danh muốn gặp ngài.</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Hỡi hóa thân của chiến thần Buluc Chabtan! Hóa thân của Ix Tab, người dẫn dắt những linh hồn khổ nạn, sai già này đến mời ngài, xin ngài giúp nó hoàn thành nghi thức.</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressNormalClose" position="right"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestSmileClose" position="left"/>
+    <speak chara="_Rita">Bà ấy nói Eikenal đại nhân muốn mời Bianka đại nhân đến giúp cô ấy hoàn thành nghi thức tế lễ. Hình như họ thật sự coi ngài là hóa thân của thần linh rồi.</speak>
+    <show chara="ritaVestSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+    <show chara="PriestSeriousClose" position="left"/>
+    <speak chara="_PriestTrueName">Đây là thần dụ của nữ thần Ix Tab —— chỉ có ngài, cũng là hóa thân của thần linh, mới đủ tư cách giúp cháu gái già hoàn thành nghi thức.</speak>
+    <show chara="PriestSmileClose" position="left"/>
+    <speak chara="_PriestTrueName">Trăm sự nhờ ngài.</speak>
+    <show chara="PriestSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShyClose" position="right"/>
+    <speak chara="_Bianka">……T-tôi hiểu rồi.</speak>
+	  	<goto goto="190" clockwise="1"/>	
+	  </scene>	  	  	    	  	  
+	  <scene id="190" background="mayanCandleCave.jpg">
+	  	<bgm src="01_18_horror.mp3" status="start"></bgm>
+    <text>Hang động đá vôi được dân làng tôn làm thánh địa này lúc này thắp đầy nến.</text>
+    <text>Bà trưởng làng không nói một lời, dẫn Bianka đi sâu vào trong —— nghe nói ngay cả một bậc cao niên đức cao vọng trọng như bà cũng không được hé miệng nói câu nào trong hang này.</text>
+    <text>—— Đó là đặc quyền của “hóa thân thần linh”.</text>
+    <text>Ánh nến leo lét lay động trong câm lặng.</text>
+    <text>Những giọt nước rơi xuống cõi phàm, thỉnh thoảng lại vỡ tung trên những măng đá màu vàng sữa.</text>
+    <text>Trong thoáng mơ hồ, tựa như máu đang nhỏ xuống từ đầu ngón tay Valkyrie.</text>
+    <text>—— Đó là nhiệm vụ đầu tiên Bianka tham gia với tư cách Valkyrie.</text>
+    <text>—— Và trong nhiệm vụ ấy, cũng chỉ có một mình Bianka sống sót trở về.</text>
+    <text>Từ khi đó, cô bắt đầu nhận ra mình khác biệt.</text>
+    <text>Không phải đơn giản là vận may bùng nổ. Cũng không phải thiên phú hơn người theo nghĩa hiển nhiên.</text>
+    <text>Mà là cô dần nhận ra, với người bình thường, ở bất cứ lĩnh vực nào cũng tồn tại một cái “trần nhà” vô hình —— dù cố gắng thế nào, họ cũng không thể vượt qua giới hạn ấy.</text>
+    <text>—— Còn cô thì khác. Trong lĩnh vực chiến đấu, chỉ cần cố gắng, cô sẽ trưởng thành.</text>
+    <text>Trực giác mách bảo cô rằng, người như thế chính là cái gọi là “thiên tài”.</text>
+    <text>—— Thế nhưng ý chí của cô lại tuyệt đối không chịu thừa nhận điều đó.</text>
+    <text>Cô muốn tin rằng bất cứ ai cũng có khả năng vượt qua chính mình hơn.</text>
+    <text>Cô tuyệt đối không muốn thừa nhận rằng, với người bình thường, chuyện ấy lại là một thứ xa xỉ hoàn toàn.</text>
+    <text>Bà trưởng làng dừng bước.</text>
+    <text>Đoạn đường nơi sâu nhất của hang này, Bianka phải một mình đi qua —— vì “hóa thân của thần” kia đã nói, khi Bianka đến được đây, một nghi thức cần giữ bí mật hẳn đã bắt đầu.</text>
+    <text>Mười bước, hai mươi bước, ba mươi bước.</text>
+    <text>Rẽ, băng qua khe nứt trên vách đá, lại rẽ.</text>
+    <text>Xung quanh vẫn tĩnh lặng. Không có ai tấu nhạc, cũng chẳng nghe thấy tiếng guốc gỗ giẫm vang vọng.</text>
+    <text>Cuối vệt ánh nến là một tấm rèm nền đỏ hoa văn đen, dệt những chữ tượng hình trông như vật tổ.</text>
+    <show chara="biankaDressDarkClose" position="center"/>
+    <speak chara="_Bianka">……Cô Eikenal? Tôi vào đấy nhé.</speak>
+    <hide position="center"></hide>
+    <text>—— Đó là một trong vài câu tiếng Tây Ban Nha cô vừa học vội theo kiểu nước đến chân mới nhảy.</text>
+    <text>Chỉ là, chẳng có ai đáp lại tiếng gọi ấy của cô.</text>
+    <text>Mang theo nghi hoặc, Valkyrie vén tấm rèm lên ——</text>
+	  	<goto goto="200" change="0"/>	
+	  </scene>
+	  <scene id="200" background="CG13-6.jpg">
+	  	<bgm src="01_18_horror.mp3" status="continue"></bgm>
+		<cg src="CG13-6.jpg" bg="CG13-6.jpg" fadeIn="0" fadeOut="1"></cg>
+    <text>—— và nhìn thấy cảnh tượng mà cô không muốn thấy nhất.</text>
+	  	<end post="U2FsdGVkX19NCGf3MWcQ4Va1Xf3k"/>	
+	  </scene>	  
+	</story>
+</data>

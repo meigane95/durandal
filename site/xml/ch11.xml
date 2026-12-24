@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="seaWaveIslandNoNameRS.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+﻿    <text>“Tôi vốn chẳng có liên quan gì đến loài người các cô.”</text>
+    <text>—— Một thanh kiếm biết tự bay qua bay lại đã tuyên bố như vậy.</text>
+    <text>Có điều, thế tuyệt không có nghĩa là nó muốn xa lánh loài người. Hoàn toàn ngược lại, sự nhiệt tình thái quá của nó mới là thứ thật sự khiến người ta đau đầu.</text>
+    <text>Ví dụ như……</text>
+	  	<goto goto="20" change="#ffffff"/>	
+	  </scene>
+	  <scene id="20" background="submarineCabinBlurSunset.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+    <show chara="biankaBiteClose" position="left"/>
+    <speak chara="_Bianka">Được rồi được rồi, ngươi có thôi đi không hả!</speak>
+    <show chara="biankaShoutClose" position="left"/>
+    <speak chara="_Bianka">Ta đã khai cả chiều cao cân nặng lẫn ngày tháng năm sinh cho ngươi rồi…… Hóng chuyện cũng phải có giới hạn chứ?</speak>
+    <show chara="biankaShoutClose" position="left" opacity="0.8"/>
+    <show chara="durandalOutstretchOpen" position="right"/>
+    <speak chara="_SwordDurandalQ">Ấy chà ấy chà, đừng giận mà…… Chẳng phải tôi chỉ muốn hiểu thêm mọi mặt về chủ nhân mới của mình thôi sao?</speak>
+    <show chara="durandalOutstretchOpen" position="right" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="left"/>
+    <speak chara="_Bianka">Hơ, nếu ngươi thật sự coi mình là người hầu thì lúc rảnh đi mà trao đổi riêng với vị đồng nghiệp bên cạnh này chẳng phải được rồi à?</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">A ha ha ha……</speak>
+    <show chara="biankaSighClose" position="left"/>
+    <speak chara="_Bianka">Ta thấy là lúc trước ngươi lỡ miệng nói ra điều gì “không nên nói”, nên giờ mới đánh trống lảng, liên tục lái sang chuyện khác chứ gì?</speak>
+    <show chara="biankaSighClose" position="left" opacity="0.8"/>
+    <show chara="durandalWhite" position="right"/>
+    <speak chara="_SwordDurandalQ">Đánh, đánh trống lảng? Tôi, tôi có đánh trống lảng gì đâu……</speak>
+    <show chara="durandalWhite" position="right" opacity="0.8"/>
+    <show chara="champoNormalClose" position="left"/>
+    <speak chara="_Champollion">Ồ? Trước khi khởi hành, chẳng phải cậu tự nhận là “không có liên quan gì đến loài người” sao?</speak>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">Chuyện đó không cần giải thích một chút à?</speak>
+    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaShoutClose" position="right"/>
+    <speak chara="_Bianka">Đúng rồi, chính là chuyện đó ——</speak>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Khoan. Thám tử rởm, sao cô cũng ở trên con tàu này vậy?</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">……“Thám tử rởm”?</speak>
+    <show chara="champoSweatyClose" position="left" opacity="0.8"/>
+    <show chara="durandalOutstretchWhite" position="right"/>
+    <speak chara="_SwordDurandalQ">Nghề chính của cô tiến sĩ là “nhà khảo cổ học” mà nhỉ? Vậy gọi là “thám tử rởm” chẳng phải quá chuẩn sao?</speak>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">Chậc…… Chủ nhân đang nói chuyện, vũ khí không được chen ngang!</speak>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">……Nhưng thôi, cứ cho là vậy đi. Quan trọng là vì sao cô lại ở đây.</speak>
+    <show chara="biankaAngryClose" position="right" opacity="0.8"/>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">À…… ý cô là vì sao một nhà khảo cổ học trước giờ vẫn thám hiểm ở Ai Cập, nay lại ra khơi cùng mọi người chứ gì?</speak>
+    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Đúng thế, chẳng phải cô là chuyên gia “Ai Cập học” sao? Rời khỏi Ai Cập thì cô được lợi gì?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">……Phì.</speak>
+    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">Đại tiểu thư, có phải cô nhầm gì rồi không?</speak>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">Tôi vì muốn đến Ai Cập thám hiểm nên mới học những kiến thức liên quan, chứ đâu phải vì học những kiến thức đó nên mới đến Ai Cập thám hiểm?</speak>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">Tôi cũng giống các cô, đều là người chí ở bốn phương, lẽ nào lại để mình bị trói chân ở một nơi, một thời điểm?</speak>
+    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……Là, là vậy sao?</speak>
+    <show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">Vả lại, rõ ràng là thuyền trưởng Shakespeare của các cô đích thân nhờ tôi lên tàu mà.</speak>
+    <show chara="champoSweatyClose" position="left" opacity="0.8"/>
+    <show chara="biankaHesitateClose" position="right"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ừ, là tôi nhờ cô ấy.</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Jimmy rời tàu rồi, nên tôi đành để “Người Mặt Sắt” phụ trách việc của thợ máy.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">—— Trong tình huống này, tôi cho rằng tiến sĩ Champollion là người thích hợp nhất cho chức “đại phó”.</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaChayaoClose" position="right"/>
+    <speak chara="_Bianka">Khoan, cô làm thế mà cô Lalla không giận sao? Xét theo thâm niên thì kiểu gì chức phó này cũng phải là cô ấy chứ?</speak>
+    <show chara="biankaChayaoClose" position="right" opacity="0.8"/>
+    <show chara="lallaSighClose" position="left"/>
+    <speak chara="_Lalla">……Em gái à, em định trông mong một nhà khảo cổ học đi làm việc của thủy thủ trưởng sao?</speak>
+    <show chara="lallaSighClose" position="left" opacity="0.8"/>
+    <show chara="biancaShyClose" position="right"/>
+    <speak chara="_Bianka">Ơ, không, ý em là……</speak>
+    <show chara="biancaShyClose" position="right" opacity="0.8"/>
+    <show chara="lallaSmileClose" position="left"/>
+    <speak chara="_Lalla">Ha ha ha ha, trên con tàu này, thuyền viên ai cũng bình đẳng cả đấy.</speak>
+    <show chara="lallaSighClose" position="left"/>
+    <speak chara="_Lalla">Hay là em thấy ngày thường thuyền trưởng Shakespeare có lên mặt gì với ai không?</speak>
+    <show chara="lallaSighClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Cô ta ấy ạ? Lên mặt?</speak>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Không không không không, làm gì có chuyện đó.</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="lallaSmileClose" position="left"/>
+    <speak chara="_Lalla">Thế nên chúng ta cũng cứ tin tưởng những người khác bằng tấm lòng như vậy, chẳng phải là được rồi sao.</speak>
+    <show chara="lallaSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biancaShyClose" position="right"/>
+    <speak chara="_Bianka">Chị nói đúng. Vừa rồi là em nghĩ nhiều quá, xin lỗi chị.</speak>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……A.</speak>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">Chết thật, lại bị cái tên đó lái hẳn sang chuyện khác rồi.</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Dudu, bước ra đây cho ta!</speak>
+    <show chara="biankaShoutClose" position="right" opacity="0.8"/>
+    <show chara="durandalOutstretchOpen" position="left"/>
+    <speak chara="_SwordDurandalQ">……Cái đó, tuy cô bảo tôi bước ra…… nhưng tôi làm gì có chân?</speak>
+    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+    <show chara="biankaBiteClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Ngươi có chân hay không thì liên quan gì đến ta!</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Nào, giải thích đàng hoàng cho bọn ta nghe…… Sao lúc trước ngươi lại nói mình “không có liên quan gì đến loài người”?</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Lần này cấm đánh trống lảng nữa!!</speak>
+    <show chara="biankaShoutClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">A ha ha…… chuyện đó à……</speak>
+    <show chara="durandalOutstretchStare" position="left"/>
+    <speak chara="_SwordDurandalQ">……Thật ra chỉ là vài lý do rất riêng tư thôi…… Mọi người không phiền chứ?</speak>
+	  	<goto goto="30" clockwise="1"/>	
+	  </scene>
+	  <scene id="30" background="deepWater.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+    <speak chara="_SwordDurandalQ">……Đây là một câu chuyện từ rất lâu, rất lâu về trước.</speak>
+    <speak chara="_SwordDurandalQ" remark="next">Lâu đến mức Chukotka và Alaska vẫn còn nối liền làm một, còn lục địa Mu thì chưa chìm xuống đáy sâu rãnh Mariana.</speak>
+			<remark post="U2FsdGVkX1+r7a9bQUR5x7guBqvh">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Trong địa chất học, “cầu đất liền Bering” chỉ một vùng rộng lớn, phía tây bắt đầu từ sông Lena của Nga, phía đông đến sông Mackenzie của Canada, phía bắc chạm bờ bắc biển Chukchi, phía nam tới bán đảo Kamchatka.</p>
+				<p class="article-text">Trong kỳ băng hà thuộc kỷ Đệ Tứ (cách nay khoảng 125.000 năm đến khoảng 14.500 năm), mực nước biển của Trái Đất thấp hơn ngày nay chừng 100 ~ 200 mét. Điều này không chỉ khiến eo biển Bering “bãi bể hóa nương dâu” thành đất liền, mà còn biến cả cầu đất liền Bering thành một vùng đất mênh mông rộng tới 1000 km, tổng diện tích 1,6 triệu km² (tương đương diện tích Khu tự trị Duy Ngô Nhĩ Tân Cương).</p>
+			</remark>    
+    <speak chara="_SwordDurandalQ">Vào thời đó, có một nhóm người đã tự tiện chế tạo ra tôi.</speak>
+    <speak chara="_SwordDurandalQ">Tôi phải cảm ơn họ vì đã ban cho tôi đủ trí tuệ…… Nhưng nói thật, đó là một đám người rất nhàm chán.</speak>
+    <speak chara="_SwordDurandalQ">Hình như họ thuộc một hội nhóm theo lối sống khổ hạnh nào đó, ngày đêm nghiên cứu thứ kỹ thuật gọi là “tác chiến”.</speak>
+    <speak chara="_SwordDurandalQ">Họ cũng định bắt tôi học những thứ đó.</speak>
+    <speak chara="_SwordDurandalQ">Nói chính xác thì, vì tôi vốn có năng lực tính toán siêu mạnh, họ hy vọng tôi học được một kỹ thuật mà người phàm khó lòng điều khiển……</speak>
+    <speak chara="_SwordDurandalQ">—— thao túng các hạt vi mô để thay đổi cấu trúc và tính chất vật lý của vật thể. Chẳng hạn, tạo ra một lớp đứt gãy chân không bên trong vật thể, nhờ đó cắt được những thứ vốn khó cắt bằng cách cơ học.</speak>
+    <speak chara="_SwordDurandalQ">……Ban đầu, tôi cũng như một đứa học sinh tiểu học tập viết, cứ theo kế hoạch của họ mà luyện đi luyện lại vài kỹ năng cơ bản, rồi cố định thành quả thành cấu trúc phần cứng của mình.</speak>
+    <speak chara="_SwordDurandalQ">Trong phiên bản hoàn chỉnh của tôi, có 5 trên 7 đơn vị điều khiển cơ bản thật ra đều do tôi tự tạo ra nhờ kiểu “luyện tập” đó.</speak>
+    <speak chara="_SwordDurandalQ">……Họ có một thuật ngữ riêng cho chuyện này, gọi là “học máy”.</speak>
+    <speak chara="_SwordDurandalQ">Ngày qua ngày, sau hàng chục tỷ, hàng trăm tỷ lần tính toán mô phỏng, quá trình “học máy” gian khổ rốt cuộc cũng hoàn thành.</speak>
+    <speak chara="_SwordDurandalQ">Phiên bản hoàn chỉnh của tôi đã thật sự có được kỹ năng thao túng hạt vi mô để thay đổi tính chất vĩ mô.</speak>
+    <speak chara="_SwordDurandalQ">……Thế nhưng, cũng chính vào khoảnh khắc ấy, tôi cảm nhận được thứ cảm xúc chí mạng nhất của loài người các cô……</speak>
+    <speak chara="_SwordDurandalQ">—— “sự buồn chán”.</speak>
+	  	<goto goto="40" change="#ffffff"/>	
+	  </scene>
+	  <scene id="40" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+    <show chara="durandalStare" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Hả? “Buồn chán”?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Phải đấy. Hình như triết gia của loài người các cô cũng từng nói rồi mà?</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ" remark="next">“Chỉ có một vấn đề triết học thật sự nghiêm túc, đó là ‘tự sát’.”</speak>
+			<remark post="U2FsdGVkX19sLW9HF0LaUTt98Jxa">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đây là câu mở đầu tác phẩm triết học “Thần thoại Sisyphus” (Le Mythe de Sisyphe) của Albert Camus. Ở đây, từ “tự sát” bao hàm sự phủ định đối với triết học, lý tính và mọi giá trị siêu hình.</p>
+			</remark>    
+    <show chara="durandalSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">Những kẻ tạo ra tôi đã trao cho tôi một mục tiêu có thể hoàn thành mỹ mãn trong thời gian hữu hạn……</speak>
+    <show chara="durandalClose" position="left"/>
+    <speak chara="_SwordDurandalQ">Nhưng họ chưa từng nghĩ xem tôi, ý thức của tôi, trong quãng đời sau đó phải chịu đựng nỗi cô độc và trống vắng của việc không có mục tiêu sống như thế nào.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Lúc nãy tôi cũng nói rồi, họ là một hội nhóm khổ hạnh, chính họ cũng đang sống mà coi mình như một thứ công cụ.</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ">……Mọi người nói xem, những con người như thế làm sao lại quan tâm tôi nghĩ gì, làm sao lại để ý đến tương lai của tôi?</speak>
+    <show chara="durandalStare" position="left" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="right"/>
+    <speak chara="_Rita">Lẽ nào ngài……</speak>
+    <show chara="rita17NormalClose" position="right" opacity="0.8"/>
+    <show chara="durandalSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">Đúng vậy. Nghĩ thông vấn đề đó rồi, tôi dứt khoát nhắm mắt đi ngủ một giấc thật đã.</speak>
+    <show chara="durandalSquint" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……“Ngủ”?</speak>
+    <show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Ưm…… nói bằng từ ngữ dễ hiểu với các cô thì là “tắt máy” nhỉ?</speak>
+    <show chara="durandalOutstretchWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Khóa trái cửa nhà mình lại, chẳng phải muốn ngủ bao lâu thì ngủ sao? Tôi đâu có như loài người các cô, không ăn cơm là chết đói.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">A, trong mắt họ ở bên ngoài, chắc tôi trông như một chiếc máy tính bị treo, “không phản hồi” nữa ấy nhỉ.</speak>
+    <show chara="durandalOutstretchSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">—— Không chừng họ còn tưởng trong này có “lỗi chương trình” gì đó, rồi cắm đầu cắm cổ tìm cách “sửa” tôi? Ha ha ha ha!</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Dĩ nhiên tôi cũng không đến nỗi thật sự muốn “tự sát” hay “tự kỷ”, nên vẫn cài vài điều kiện đánh thức. Có điều……</speak>
+    <show chara="durandalStare" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Có điều?</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="durandalClose" position="left"/>
+    <speak chara="_SwordDurandalQ">……Có điều mọi chuyện thường diễn biến ngược hẳn với những gì tôi mong đợi.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Lần đầu tiên, tôi nghĩ “cứ ngủ 100 năm rồi tính”……</speak>
+    <show chara="durandalSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">—— kết quả, vừa tỉnh dậy thì trong vòng mấy nghìn cây số chẳng còn lấy một ai để nói chuyện nữa.</speak>
+    <show chara="durandalSquint" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……Lẽ nào ——</speak>
+    <show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Đúng vậy, lúc ấy, nền văn minh đầu tiên mong manh của các cô đã diệt vong rồi.</speak>
+    <show chara="durandalSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">Tuy trong tàn tích của nền văn minh vẫn tìm được khối thứ thú vị, nhưng kiểu thám hiểm mà không thể chia sẻ niềm vui với ai thật sự chán vô cùng.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Thế là tôi lại lăn ra ngủ, lần này nghĩ bụng: “Giá mà có người chịu nói chuyện với mình mỗi ngày thì tốt.”</speak>
+    <show chara="durandalOutstretchSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">Thế mà lúc tôi tỉnh dậy, mọi người đoán xem sao nào? Một đám người man rợ đang vây quanh tôi làm trò cúng tế kỳ quặc!</speak>
+    <show chara="durandalOutstretchStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Đám người đó thật sự quá tởm! Ai nấy chỉ biết gào khóc với tôi! Coi tôi như thùng rác để trút tâm trạng xấu!</speak>
+    <show chara="durandalClose" position="left"/>
+    <speak chara="_SwordDurandalQ">Tôi đành phải ra tay dạy cho họ một bài học, rồi đổi sang chỗ an toàn hơn ngủ tiếp.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Lần này, tôi nghĩ: “Nếu không có cô gái đáng yêu nào nghiêm túc trò chuyện với mình thì mình sẽ không bao giờ dậy nữa.”</speak>
+    <show chara="durandalWhite" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">—— Khoan khoan khoan khoan. Cái tên này, sao điều ước của ngươi cứ lần sau lại sến hơn lần trước thế?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalOutstretchWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">……Ơ? Sao lại gọi là “sến” được? Rõ ràng là định vị ngày càng chuẩn xác chứ!</speak>
+    <show chara="durandalOutstretchOpen" position="left"/>
+    <speak chara="_SwordDurandalQ">Thưa các vị, tôi chính là thích các cô gái đáng yêu đấy! Chính là thích những cô gái ngốc nghếch, nghiêm túc, mê mộng tưởng mà lại chẳng có mấy bạn bè đấy!</speak>
+    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+    <show chara="biankaChayaoClose" position="right"/>
+    <speak chara="_Bianka">……Này! Ngươi đang nói ai đấy hả!</speak>
+    <show chara="biankaChayaoClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Tôi đang nói về những con người thật sự tốt và những chuyện thật sự tốt đẹp mà tôi gặp khi tỉnh dậy lần thứ ba.</speak>
+    <show chara="durandalWhite" position="left" opacity="0.8"/>
+    <show chara="biancaShyClose" position="right"/>
+    <speak chara="_Bianka">……Ờ, ý ngươi là ——</speak>
+    <show chara="biancaShyClose" position="right" opacity="0.8"/>
+    <show chara="durandalOutstretchStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Các hiệp sĩ của Charlemagne, ai cũng là đồ ngốc đáng yêu cả!</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Cô biết không, có một lần, họ còn muốn nhờ tôi giúp để “bay lên mặt trăng” nữa cơ!</speak>
+    <show chara="durandalStare" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Khoan khoan khoan khoan, đừng nói là…… sau đó ngươi thật sự đưa họ bay lên cái 【mặt trăng】 kia đấy nhé?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">……Cô ngốc à. Tôi có phải tên lửa đâu, làm sao mà bay ra ngoài vũ trụ thật được.</speak>
+    <show chara="durandalWhite" position="left" opacity="0.8"/>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">Thế ý ngươi là gì chứ!</speak>
+    <show chara="biankaBiteClose" position="right" opacity="0.8"/>
+    <show chara="durandalSquint" position="left"/>
+    <speak chara="_SwordDurandalQ">Hì hì, tuy tôi không thể đưa họ bay lên mặt trăng thật…… nhưng có thể giúp họ tạo ra khung cảnh “y như trên mặt trăng” mà.</speak>
+    <show chara="durandalSquint" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalOpen" position="left"/>
+    <speak chara="_SwordDurandalQ">Từng nghe tới “Camargue” chưa? Đó là một vùng đầm lầy mặn ở cửa sông Rhône, đại khái nằm giữa hai thành phố Marseille và Montpellier.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Nói ngắn gọn, tôi đã giúp một hiệp sĩ biến nơi ấy thành một lớp vỏ muối trắng khổng lồ như gương, để một hiệp sĩ khác khi đến đó vào ban đêm sẽ có cảm giác như mình đang đứng trên mặt trăng.</speak>
+    <show chara="durandalWhite" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">……Khoan khoan khoan khoan, chưa nói đến chuyện ngươi làm cách nào cho nước hồ biến mất sạch…… Khiến người ta cảm thấy mình ở trên mặt trăng? Để được cái gì?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalClose" position="left"/>
+    <speak chara="_SwordDurandalQ">Người thời đó khá mê tín mà. Họ tin rằng những thứ không tồn tại trên mặt đất thì trên mặt trăng đều có cả.</speak>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">Thế là có người định nhân dịp đó giúp một hiệp sĩ phát điên vì thất tình tìm lại lý trí của mình.</speak>
+    <show chara="durandalClose" position="left"/>
+    <speak chara="_SwordDurandalQ">……Ưm, nói trắng ra, người phát điên ấy chính là chủ nhân trước của tôi, hiệp sĩ Roland.</speak>
+    <show chara="durandalClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Này. Khoan đã.</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Hiệp sĩ Roland? Thất tình? Phát điên? Ngươi ——</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">—— ngươi đang nói nhăng nói cuội cái gì thế hả! Một người vĩ đại như vậy sao có thể làm ra chuyện ngu ngốc đến thế!!</speak>
+    <show chara="biankaShoutClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQ">……Nhưng là thật mà.</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQ">Hơn nữa, để xoa dịu cô ấy, hiệp sĩ Astolfo còn đặc biệt thay một bộ dạng mới hợp gu của cô ấy cơ.</speak>
+	  	<goto goto="50" change="0"/>	
+	  </scene>
+	  <scene id="50" background="CG11-1.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+    <speak chara="_SwordDurandalQ">Lúc ấy, hiệp sĩ Roland không khỏi cảm thán:</speak>
+    <speak chara="_SwordDurandalQ">“A, cảnh sắc mới hoang vu mà tĩnh lặng làm sao…… Cảm giác rời xa cõi trần, thật tuyệt.”</speak>
+	  	<goto goto="60" change="0"/>	
+	  </scene>
+	  <scene id="60" background="CG11-2.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="continue"></bgm>
+    <speak chara="_SwordDurandalQ">Hiệp sĩ Astolfo bèn bước tới gần cô và nói:</speak>
+    <speak chara="_SwordDurandalQ">“Phải, ánh trăng đêm nay thật đẹp lạ thường.”</speak>
+	  	<goto goto="70" change="0"/>	
+	  </scene>	  
+	  <scene id="70" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaAngryClose" position="right" opacity="0.8"/>
+    <show chara="durandalOutstretchOpen" position="left"/>
+    <speak chara="_SwordDurandalQ">Thế nào…… khung cảnh này, bầu không khí này, cũng thú vị lắm đấy chứ?</speak>
+    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Tởm hết chỗ nói.</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="durandalOpen" position="left"/>
+    <speak chara="_SwordDurandalQ">……Hửm?</speak>
+    <show chara="durandalOpen" position="left" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">Chê những người tạo ra mình nhàm chán, rồi lại đi xúi các hiệp sĩ ấy làm mấy trò ngu ngốc……</speak>
+    <show chara="biankaBiteClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Về bản chất, ngươi chẳng phải chỉ là một kẻ tởm lợm thích gây chuyện mua vui thôi sao?!</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Uổng công ta từng ngưỡng mộ ngươi vì câu chuyện về Roland!!</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <speak chara="_Bianka">Tệ hại!!!</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="durandalDeadfish" position="center"/>
+    <speak chara="_SwordDurandalQ">……A, đi mất rồi.</speak>
+    <show chara="durandalWhite" position="center"/>
+    <speak chara="_SwordDurandalQ">……Lạ thật, tôi vừa nói gì khiến người ta nổi giận à?</speak>
+    <hide position="center"></hide>
+		<show chara="durandalWhite" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, dĩ nhiên rồi.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Dù sao thì cô bé ấy còn thú vị hơn, đáng yêu hơn cả Roland mà cậu quen đấy.</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="durandalClose" position="right"/>
+    <speak chara="_SwordDurandalQ">……Tôi chỉ thấy cô ấy sẽ không lừa tôi làm cu li như Shelley thôi. Ngoài ra thì thật sự chẳng có cảm giác gì.</speak>
+    <show chara="durandalClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha. Bản thân cô bé là người cứng nhắc, nhưng điều đó đâu mâu thuẫn với chuyện cô bé “vừa đáng yêu vừa thú vị”?</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Ở cạnh nhau lâu rồi cậu sẽ hiểu.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">À, phải rồi phải rồi. Còn một chuyện nữa tôi cần cậu xác nhận lại……</speak>
+	  	<goto goto="80" clockwise="1"/>	
+	  </scene>
+	  <scene id="80" background="submarineCorridor.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+    <show chara="biankaHesitateClose" position="right"/>
+    <speak chara="_Bianka">……Rita.</speak>
+    <show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="left"/>
+    <speak chara="_Rita">Có chuyện gì vậy, Bianka đại nhân?</speak>
+    <show chara="rita17NormalClose" position="left" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">……Tôi càng lúc càng không hiểu chúng ta đang làm gì nữa.</speak>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Ban đầu, chúng ta chỉ thuận theo sự sắp đặt của số phận mà tìm hiểu thế giới này, nên tạm coi là không có vấn đề gì……</speak>
+    <show chara="biankaHesitateClose" position="right"/>
+    <speak chara="_Bianka">—— nhưng từ khi cập bến Alexandria, những chuyện ngoài tầm kiểm soát của chúng ta bắt đầu nhiều lên……</speak>
+    <show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">……Chuyện đó cũng khó tránh khỏi, Bianka đại nhân. Dù sao chúng ta đều chỉ là người phàm thôi mà.</speak>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Ngay cả Giáo chủ Otto cũng không thể nắm mọi việc trong lòng bàn tay được, đúng không ạ?</speak>
+    <show chara="rita17SmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">Nhưng mà……</speak>
+    <show chara="biankaAngryClose" position="right" opacity="0.8"/>
+    <show chara="rita17HesitateClose" position="left"/>
+    <speak chara="_Rita">Tôi hiểu nỗi bất an của ngài, Bianka đại nhân.</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Trước đây ngài toàn phụ trách nhiệm vụ chiến đấu phải không ạ? Vậy thì bây giờ thấy chưa quen là hết sức bình thường.</speak>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Con người là loài phức tạp. Ai cũng có suy nghĩ riêng của mình. Ai cũng có lập trường riêng của mình.</speak>
+    <show chara="rita17NormalClose" position="left"/>
+    <speak chara="_Rita">Nhưng mỗi người lại không thể thiếu người khác. Chẳng ai có thể sinh tồn một mình trên thế gian này.</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">……Ngài xem, bản thân sự “tồn tại” của mỗi người đã là một mâu thuẫn.</speak>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Vậy mà vô vàn mâu thuẫn ấy hội tụ lại, lại kỳ diệu cấu thành xã hội, tạo nên văn minh.</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">—— Nhìn vậy có phải lại giống một mâu thuẫn ở tầng bậc khác không ạ?</speak>
+    <show chara="rita17SquintClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">Rita, chị ——</speak>
+    <show chara="biankaProudClose" position="right"/>
+    <speak chara="_Bianka">—— chẳng lẽ chị đọc nhiều sách lắm à? Nói chuyện cứ như giáo viên ấy!</speak>
+    <show chara="biankaProudClose" position="right" opacity="0.8"/>
+    <show chara="rita17NaughtyClose" position="left"/>
+    <speak chara="_Rita">……Phì. Chuyện đó ấy ạ, trước đây cũng có vài nhiệm vụ cần đến.</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Tóm lại, thật ra chúng ta chỉ cần theo sát những mấu chốt để hoàn thành nhiệm vụ…… Còn mọi chuyện khác, tôi nghĩ người ngoài như chúng ta không cần can thiệp.</speak>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Cụ thể thì…… mấu chốt hiện giờ chính là thanh kiếm kỳ lạ kia. Bianka đại nhân cũng thấy quanh nó đầy những bí ẩn, đúng không ạ?</speak>
+    <show chara="rita17SmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaHesitateClose" position="right"/>
+    <speak chara="_Bianka">……Dĩ nhiên rồi. Nhưng mà ——</speak>
+    <show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Không sao đâu, chúng ta vẫn còn dư dả thời gian.</speak>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Bianka đại nhân chỉ cần từ từ làm quen với nó theo nhịp độ của mình là được.</speak>
+	  	<goto goto="90" clockwise="1"/>	
+	  </scene>	  
+	  <scene id="90" background="black">
+	  	<bgm src="" status="stop"></bgm>
+    <text>Ngày hôm sau ——</text>
+	  	<goto goto="100" change="0"/>	
+	  </scene>
+	  <scene id="100" background="submarineCabinBlur.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+    <speak chara="_ShakespeareRadio">Hây, chào mọi người! Tôi là thuyền trưởng của các vị, Shakespeare đại nhân, biệt danh “Barbarossa” đây!</speak>
+	  	<goto goto="110" change="0"/>	
+	  </scene>
+	  <scene id="110" background="submarinePipe.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <speak chara="_ShakespeareRadio">Sau mấy đêm trên đất liền, mọi người còn quen với cuộc sống trên tàu không? Có phải đã nóng lòng muốn lên bờ hít thở khí trời rồi không?</speak>
+	  	<goto goto="120" change="0"/>	
+	  </scene>
+	  <scene id="120" background="submarineEngine.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <speak chara="_ShakespeareRadio">Báo cho mọi người một tin vui…… “Tàu Caledonia” của chúng ta đã rời Địa Trung Hải và tới khu tiếp tế trung chuyển: quần đảo Azores!</speak>
+	  	<goto goto="130" change="0"/>	
+	  </scene>
+	  <scene id="130" background="submarineCorridor.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <speak chara="_ShakespeareRadio">Tàu của chúng ta sẽ cập bờ ở phía đông đảo chính, mọi người có ba mươi phút hoạt động tự do trên bờ!</speak>
+	  	<goto goto="140" change="0"/>	
+	  </scene>
+	  <scene id="140" background="submarineCabinBlur.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <speak chara="_ShakespeareRadio">Hết giờ tự do, tôi sẽ công bố với mọi người mục tiêu thám hiểm mới…… Hãy đón chờ nhé! Giải tán!</speak>
+    <show chara="biankaProudClose" position="right"/>
+    <speak chara="_Bianka">Quần đảo Azores…… Nói vậy là chúng ta sắp đến ranh giới giữa bán cầu Đông và bán cầu Tây rồi nhỉ?</speak>
+    <show chara="biankaProudClose" position="right" opacity="0.8"/>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Đúng vậy, Bianka đại nhân.</speak>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Giúp được chiếc tàu ngầm kiểu cũ này đi hơn 5000 km chỉ trong một đêm…… “Hải lưu cao tốc” ở đây quả là không thể xem thường.</speak>
+    <show chara="rita17SquintClose" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">……Cũng thường thôi mà? Cứ coi như một kiểu đường sắt cao tốc nào đó là chấp nhận được chứ gì?</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <speak chara="_IronfaceRadio">A. Chào mọi người. Tôi là thợ máy. Xin chen ngang một thông báo……</speak>
+    <speak chara="_IronfaceRadio">Cô Bianka, cô Rita, lát nữa xin hai cô nán lại ở chỗ lên bờ một chút.</speak>
+    <speak chara="_IronfaceRadio">Thuyền trưởng sẽ cử hành một nghi thức ngắn, hy vọng hai cô cũng có mặt.</speak>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……Nghi thức ngắn? Là cái gì vậy?</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="left"/>
+    <speak chara="_Rita">Hay là chúng ta cứ đến xem thử đi, Bianka đại nhân?</speak>
+	  	<goto goto="150" clockwise="1"/>	
+	  </scene>
+	  <scene id="150" background="beachAzores.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <show chara="shakesBagaLeftClose" position="left"/>
+    <speak chara="_Shakespeare" remark="next">“Nhân loại mới đẹp đẽ làm sao!”</speak>
+    <show chara="shakesBagaRightClose" position="left"/>
+    <speak chara="_Shakespeare" remark="next">“Ôi, thế giới mới tươi đẹp, có những con người như thế ở trong!”</speak>
+			<remark post="U2FsdGVkX1+K0FwbVchk9QrW7DBz">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">"How beauteous mankind is! O brave new world, that has such people in it!"</p>
+				<p class="article-text">—— William Shakespeare, “Giông tố” (The Tempest), hồi 5 cảnh 1</p>
+			</remark>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">……Ơ, hai cô đến sớm thế!</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Hừ, dù sao cũng chẳng có việc gì làm.</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Còn cô, ban nãy đang luyện giọng đấy à? Lời thoại gì mà kỳ cục thế!</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="shakesSweatyClose" position="left"/>
+    <speak chara="_Shakespeare">Nghe trộm là không tốt đâu nhé…… E hèm.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Nói chung, hai cô đã đến rồi thì ta xuất phát luôn nhé?</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……Ơ?</speak>
+    <show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, tiếng là nghi thức, nhưng thật ra chúng ta cũng không cần quá nhiều người tham gia.</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Đi thôi. À, đúng rồi, mang theo cái hũ gốm bên chân cô nhé.</speak>
+    <show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">……Hả? Mang cái này làm gì?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Đừng hỏi, cầm cho chắc vào…… Thiếu cái hũ này thì nghi thức của chúng ta chẳng còn ý nghĩa gì nữa đâu.</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……？</speak>
+	  	<goto goto="160" clockwise="1"/>	
+	  </scene>
+	  <scene id="160" background="smallCapeAzores.jpg">
+	  	<bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+    <text>Quần đảo Azores nằm sâu giữa Đại Tây Dương, trong thế giới thực là một chốn bồng lai với mấy trăm nghìn người sinh sống.</text>
+    <text>Thế nhưng, trong thế giới này ở phía bên kia Biển Lượng Tử, nơi các thành viên “tàu Caledonia” đặt chân lên chỉ là một hòn đảo không một bóng người……</text>
+    <text>—— Rừng cây lặng lẽ và gió biển rít gào kể về một vẻ đẹp tự nhiên vượt lên trên cả cô độc và trống vắng.</text>
+    <text>Bước chân của Shakespeare dừng lại bên một mũi đất nhô ra biển.</text>
+    <text>Cô cầm lấy chiếc hũ gốm trong lòng Bianka, “tõm” một tiếng, ném thẳng xuống biển.</text>
+    <text>Mặc kệ vẻ mặt sững sờ của Bianka, cô lại rút từ trong túi ra một tờ giấy viết thư, rồi cứ thế cất tiếng đọc.</text>
+    <speak chara="_Shakespeare">“Hỡi tiến sĩ (hay thầy thuốc)…… hãy chữa lành cho chính mình đi. Chỉ sau đó, ngươi mới có cách chữa lành cho bệnh nhân của ngươi.”</speak>
+    <speak chara="_Shakespeare">“Có hàng nghìn hàng vạn con đường chưa ai đặt chân, ở đó có hàng nghìn hàng vạn thứ sức khỏe và hàng nghìn hàng vạn hòn đảo sự sống chưa ai hay biết.”</speak>
+    <speak chara="_Shakespeare">“Giấc mơ của mỗi người đều là một cánh buồm táo bạo: một nửa là con thuyền, một nửa là cuồng phong. Còn ta chỉ lặng lẽ đứng trên mũi đất, đối mặt với biển cả mà ngươi đã tự nguyện gieo mình vào.”</speak>
+    <speak chara="_Shakespeare">“Ác quỷ lột đi một lớp da, tên của hắn cũng theo đó mà rơi rụng. Khi ngươi đến được bờ bên kia: vạn vật đều là hư ảo, và mọi điều đều được phép.”</speak>
+    <speak chara="_Shakespeare">“Vĩnh biệt, bạn của ta, kẻ thù của ta. Amen.”</speak>
+    <text>Rồi cô chắp hai tay lại, ném luôn cả tờ giấy ấy xuống biển.</text>
+    <show chara="biankaSurpriseClose" position="right"/>
+    <speak chara="_Bianka">……Đây là?</speak>
+    <show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+    <show chara="shakesColdClose" position="left"/>
+    <speak chara="_Shakespeare">Điếu văn Shelley viết cho Faust.</speak>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Nghe nói ngày trước Faust từng nửa đùa nửa thật bảo với cô ấy rằng muốn được chôn trong “cung điện vĩnh hằng của Atlantis”.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Tôi nghĩ, ném xuống từ chỗ này thì chắc ông ta vẫn toại nguyện được thôi.</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaAngryClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">À, dĩ nhiên…… cái hũ cô ôm ban nãy, bên trong đựng chính là tro cốt của ông chú đó đấy.</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaShoutClose" position="right"/>
+    <speak chara="_Bianka">Này! Không cần cô cố tình nhắc đâu!!</speak>
+    <show chara="biankaShoutClose" position="right" opacity="0.8"/>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Được rồi, đi thôi…… Đã đến lúc cho tất cả mọi người biết đích đến mới của chúng ta rốt cuộc là đâu.</speak>
+	  	<end post="U2FsdGVkX19la3YPrfPofuX3vBWf"/>	
+	  </scene>
+	</story>
+</data>

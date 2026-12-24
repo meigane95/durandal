@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="stageHuacaCloseUp.jpg">
+	    <bgm src="09_13_dannyBoy.mp3" status="start"></bgm>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Nỗi nhớ của em ♬ anh có nhận được không ♪</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Làn tóc của anh ♬ là gió mát đêm hè ♪</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Cánh hoa phủ kín lối về ♪</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Lữ khách chẳng biết đi đâu ♪</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Trái tim thổn thức chẳng thể nào yên ♬</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Liều thuốc độc nồng cháy vẫn ngọt như thuở đầu ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Vì có anh ♪ em trân quý vô ngần số mệnh ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Vì có anh ♪ em gắng học cách kiên cường ♬</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Mười năm đã lỡ làng qua ♬</speak>
+	    <show chara="ShigureKiraSingingPassionFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Em chỉ mong bóng hình thôi xa cách ♪</speak>
+	    <show chara="ShigureKiraSingingCloseEyeFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Bốn mùa vẫn đợi phía trước ♬</speak>
+	    <show chara="ShigureKiraSingingLyricalFar" position="center"/>
+	    <speak chara="_ShigureKiraNoName">Em chỉ mong ký ức mãi rạng ngời ♪</speak>
+	    <goto goto="20" change="#ffffff"/>
+    </scene>
+    <scene id="20" background="stageHuaca.jpg">
+	    <bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">(Đúng là nghệ sĩ thực thụ…… hát hay quá……)</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">(Không đúng không đúng, rõ ràng mình đến đây để tìm đá quý mà!)</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Cô thần tượng trên sân khấu ơi —— cho tôi xin chút thời gian được không?</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">Các…… các cô là?</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">Quý cô xinh đẹp, xin hỏi cô đã từng nhặt được một viên “đá quý Tình Yêu” màu vàng chưa ạ?</speak>
+	    <show chara="durandalOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">Nó có thể tiếp quản một phần chức năng cơ thể của người dùng, giúp cô làm tốt những việc luyện đi luyện lại mà mãi vẫn không thành thạo nổi!</speak>
+	    <show chara="durandalOutstretchStare" position="left"/>
+	    <speak chara="_SwordDurandalQ">Dù là viết chữ, vẽ tranh hay ca hát, nhảy múa, tất cả đều dễ như chơi!</speak>
+	    <show chara="durandalOutstretchStare" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">……Rồi sao?</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">Chúng tôi mong cô có thể trả lại viên đá quý này cho chúng tôi!</speak>
+	    <show chara="durandalClose" position="left"/>
+	    <speak chara="_SwordDurandalQ">Tên tôi là “Durandal”, từ “đá quý Dũng Khí” màu đỏ cho đến “đá quý Chi Phối” màu tím, tất cả vốn đều là linh kiện của tôi!</speak>
+	    <show chara="durandalClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">……Sau đó thì sao? Cậu định gom đủ đá quý của mình để làm gì?</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">Phá vỡ “bức tường” đang thống trị châu Âu, cứu lấy toàn bộ thế giới này!</speak>
+	    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">……Vậy cậu có biết tôi, thần tượng siêu thời không “Shigure Kira”, lại đang chuẩn bị cho điều gì không?</speak>
+	    <show chara="ShigureKiraAngryClose" position="right" opacity="0.8"/>
+	    <show chara="durandalWhite" position="left"/>
+	    <speak chara="_SwordDurandalQ">Chuẩn bị một buổi diễn ca hát nào đó? Kiểu chỉ cần nhép miệng là được ấy?</speak>
+	    <show chara="durandalWhite" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKira">……Này.</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="durandalOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">？</speak>
+	    <show chara="durandalOpen" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKira">……Đừng có coi thường concert, cái lũ chẳng biết gì này.</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKira">Mấy vị tướng quân đi cùng ở phía sau ơi ——</speak>
+	    <show chara="ShigureKiraSneerClose" position="right"/>
+	    <speak chara="_ShigureKira">—— Có thể nhờ các vị mời đám phá rối này ra ngoài không?</speak>
+	    <speak chara="_ShigureKira">Bây giờ là thời gian chuẩn bị quý báu, có chuyện gì thì đợi concert kết thúc rồi hẵng nói.</speak>
+	    <show chara="ShigureKiraSneerClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaSmileClose" position="left"/>
+	    <speak chara="_Dracula">Ái chà, gặp phải một người rất có khí phách rồi đây.</speak>
+	    <show chara="DraculaFunnyClose" position="left"/>
+	    <speak chara="_Dracula">Vậy chúng ta cứ “cung kính không bằng tuân lệnh”, thưởng thức xong buổi diễn này rồi tính tiếp nhé?</speak>
+	    <show chara="DraculaFunnyClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Này…… Chẳng phải ban đầu chính cô là người cuống cuồng đẩy chúng tôi đến đây sao?</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="DraculaLaughClose" position="left"/>
+	    <speak chara="_Dracula">Ha ha ha ha, chẳng lẽ cô không thích người có khí phách như cô Shigure à?</speak>
+	    <show chara="DraculaLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">À, tuy hơi đường đột……</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Nhưng nhân tiện đang rảnh ra được chút thời gian, có thể phiền các vị truyền thêm cho chúng tôi ít kinh nghiệm chống Honkai không?</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Dĩ nhiên, đáp lại, chúng tôi cũng sẽ giới thiệu với mọi người tình thế chiến lược và cách bố trí quân sự cụ thể của nước Cộng hòa.</speak>
+	    <show chara="DarwinNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, tôi thấy thế lại hay ấy chứ? Đằng nào cũng còn khá lâu concert mới bắt đầu mà?</speak>
+	    <show chara="DarwinFunnyClose" position="left"/>
+	    <speak chara="_Darwin">Thế nào, các Valkyrie, có tiện không?</speak>
+	    <show chara="DarwinFunnyClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">Ưm, trao đổi về mặt này thì đương nhiên là rất cần thiết rồi……</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Nhưng cụ thể các cô muốn tìm hiểu về mặt nào? Tổ chức hay trang bị? Hay lĩnh vực nào khác mà các cô quan tâm?</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Nếu tiện, tôi mong các vị có thể bắt đầu từ lịch sử của tổ chức “Schicksal”.</speak>
+	    <show chara="DarwinFunnyClose" position="left"/>
+	    <speak chara="_Darwin">Tư liệu về mảng này thì ngay cả Đại Thư viện Alexandria cũng hiếm khi thu thập được.</speak>
+	    <show chara="DarwinFunnyClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">Ồ. Đã vậy thì chúng tôi yêu cầu các cô cung cấp ít thông tin cơ mật tương xứng, chắc cũng không thành vấn đề chứ?</speak>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">—— Cũng như việc cho tôi mượn tấm chăn đẹp thế này để giữ ấm vậy?</speak>
+	    <show chara="champoBlanketLaughClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Ha ha, đương nhiên là được. Dẫu sao từ rất lâu rồi chúng tôi đã mong những người như các vị sẽ đến mà.</speak>
+	    <show chara="DarwinSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Từ rất lâu rồi?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Phải. Đợi tôi nói đến phần liên quan thì tự khắc cô sẽ hiểu.</speak>
+	    <goto goto="30" clockwise="1"/>
+    </scene>
+    <scene id="30" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <text>Ánh đèn. Nhịp phách. Vần điệu.</text>
+	    <text>Du dương. Vang dội. Trào dâng.</text>
+	    <text>Trực tiếp đúng là trực tiếp. Dù là trận bóng, triển lãm nghệ thuật hay concert, việc “có mặt tại chỗ” luôn mang một ma lực, có thể kích hoạt trung khu cảm xúc của con người lên công suất cực đại.</text>
+	    <text>Truyền hình hay tư liệu ghi lại dĩ nhiên cho góc nhìn đẹp nhất, nhưng cũng tước mất khả năng để cảm xúc của khán giả tự do phiêu du.</text>
+	    <text>Chẳng biết từ lúc nào, các Valkyrie và các tướng quân đã ngừng bàn bạc khe khẽ, bắt đầu chăm chú thưởng thức màn biểu diễn trên sân khấu.</text>
+	    <goto goto="40" change="0"/>
+    </scene>
+    <scene id="40" background="CG22-1.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <speak chara="_ShigureKira">Калинка♬ калинка♬ калинка моя♪ (Hoa tuyết cầu, hoa tuyết cầu, đóa tuyết cầu của tôi)</speak>
+	    <speak chara="_ShigureKira">В саду ягода малинка♬ малинка моя♪ (Trong vườn mọc đầy mâm xôi đỏ, trái mâm xôi của tôi)</speak>
+	    <speak chara="_ShigureKira">Ах♪ под сосною♬ под зеленою♬ (A, dưới gốc thông, dưới bóng cây xanh)</speak>
+	    <speak chara="_ShigureKira">Спать положите вы меня♪ (Hãy ru tôi ngủ yên)</speak>
+	    <speak chara="_ShigureKira">Ай-люли♪ люли♬ ай-люли♪ люли♬ (Ai-liu-li, liu-li, ai-liu-li, liu-li)</speak>
+	    <speak chara="_ShigureKira">Спать положите вы меня♪ (Hãy ru tôi ngủ yên)</speak>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="CG22-2.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <speak chara="_ShigureKira">Калинка♬ калинка♬ калинка моя♪ (Hoa tuyết cầu, hoa tuyết cầu, đóa tuyết cầu của tôi)</speak>
+	    <speak chara="_ShigureKira">В саду ягода малинка♬ малинка моя♪ (Trong vườn mọc đầy mâm xôi đỏ, trái mâm xôi của tôi)</speak>
+	    <speak chara="_ShigureKira">Ах♪ сосёнушка♬ ты зеленая♬ (A, cây thông nhỏ, chàng thông xanh biếc)</speak>
+	    <speak chara="_ShigureKira">Не шуми ты надо мной♪ (Xin đừng xào xạc trên đầu tôi)</speak>
+	    <speak chara="_ShigureKira">Ай-люли♪ люли♬ ай-люли♪ люли♬ (Ai-liu-li, liu-li, ai-liu-li, liu-li)</speak>
+	    <speak chara="_ShigureKira">Не шуми ты надо мной♪ (Xin đừng xào xạc trên đầu tôi)</speak>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="CG22-3.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <speak chara="_ShigureKira">Калинка♬ калинка♬ калинка моя♪ (Hoa tuyết cầu, hoa tuyết cầu, đóa tuyết cầu của tôi)</speak>
+	    <speak chara="_ShigureKira">В саду ягода малинка♬ малинка моя♪ (Trong vườn mọc đầy mâm xôi đỏ, trái mâm xôi của tôi)</speak>
+	    <speak chara="_ShigureKira">Ах♪ красавица♬ душа-девица♬ (A, người đẹp ơi, cô gái của hồn tôi)</speak>
+	    <speak chara="_ShigureKira">Полюби же ты меня♪ (Hãy mau đến yêu tôi đi)</speak>
+	    <speak chara="_ShigureKira">Ай-люли♪ люли♬ ай-люли♪ люли♬ (Ai-liu-li, liu-li, ai-liu-li, liu-li)</speak>
+	    <speak chara="_ShigureKira">Полюби же ты меня♪ (Hãy mau đến yêu tôi đi)</speak>
+	    <goto goto="70" change="#ffffff"/>
+    </scene>
+    <scene id="70" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <speak chara="_AudienceLot">Kira, Kira, ngôi sao Kira!</speak>
+	    <speak chara="_AudienceLot">Lấp la, lấp lánh, sáng long lanh!</speak>
+	    <show chara="ShigureKiraCuteFar" position="center"/>
+	    <speak chara="_ShigureKira">Cảm ơn mọi người! Yêu mọi người nhất!</speak>
+	    <goto goto="80" clockwise="1"/>
+    </scene>
+    <scene id="80" background="commandCenterHuaca.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">(Đó chính là thần tượng…… là ngôi sao sao……)</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraCuteClose" position="right"/>
+	    <speak chara="_ShigureKira">Thế nào? Buổi diễn cũng được đấy chứ?</speak>
+	    <show chara="ShigureKiraCuteClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Tuyệt lắm! Tôi thấy lâu lắm rồi mình mới được nghe hát đã đến thế!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKira">Vậy…… các cô đã hiểu thứ mà các cô gọi là “linh kiện” có giá trị lớn thế nào với người khác chưa?</speak>
+	    <show chara="ShigureKiraAngryClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……！</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">Tôi ấy à…… ngày trước chỉ là một đứa biết ngước nhìn các ngôi sao trên sân khấu, còn bản thân thì chẳng làm được gì.</speak>
+	    <show chara="ShigureKiraSneerClose" position="right"/>
+	    <speak chara="_ShigureKira">—— Biết sao được, ai bảo tôi xui xẻo, bẩm sinh hát lạc nhịp lạc tông kia chứ?</speak>
+	    <show chara="ShigureKiraThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">Ưm…… Nói mới nhớ…… hình như còn có người lấy giọng hát nguyên bản của tôi đi nghiên cứu chế tạo vũ khí sóng âm nữa cơ.</speak>
+	    <show chara="ShigureKiraConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Nhưng đó đều là chuyện từ xưa lắc xưa lơ rồi!</speak>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKira">Tôi của bây giờ là một thần tượng chính hiệu của mảnh đất này. Tôi cho rằng các cô không có quyền cướp 【cô ấy】 khỏi cuộc sống của mọi người.</speak>
+	    <show chara="ShigureKiraSneerClose" position="right"/>
+	    <speak chara="_ShigureKira">“Đá quý” thì tôi có thể cho các cô mượn —— nhưng xong việc nhất định phải trả lại cho tôi.</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKira">Ít nhất là lúc này, tôi vẫn chưa thể để những người yêu tiếng hát của mình phải thất vọng.</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinFunnyClose" position="left"/>
+	    <speak chara="_Darwin">……Nhưng cô vẫn sẵn lòng cho họ mượn đá quý, phải không?</speak>
+	    <show chara="DarwinFunnyClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKira">Miễn là các vị đảm bảo được với tôi rằng đây không phải một cuộc phiêu lưu bốc đồng.</speak>
+	    <show chara="ShigureKiraThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">Là công dân nước Cộng hòa, dĩ nhiên tôi ủng hộ đất nước mình —— nhưng tôi cũng không muốn thấy những nguồn lực quý giá ấy bị phung phí một cách dễ dàng.</speak>
+	    <show chara="ShigureKiraThinkClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="left"/>
+	    <speak chara="_Rita">Kira đại nhân không muốn thế giới này cũng giẫm lên vết xe đổ của “Honkai lần thứ hai”, phải không ạ?</speak>
+	    <show chara="ritaVestSquintClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraAngryClose" position="right"/>
+	    <speak chara="_ShigureKira">Đương nhiên rồi! Kiểu thắng thảm như thế, chẳng phải cũng chỉ là “còn hơn thua” thôi sao?</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKira">……Khoan đã. Cô hầu gái —— sao cô lại cố ý nhắc đến chuyện này?</speak>
+	    <show chara="ShigureKiraQuestionClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="left"/>
+	    <speak chara="_Rita">Đương nhiên vì ngài là Valkyrie tiền bối của chúng tôi mà, Kira đại nhân.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Shigure Kira…… SHIGURE KIRA…… Kira Shigure…… A!</speak>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">Cô, chẳng lẽ cô chính là Shigure Kira của “Tiểu đội Sói Tuyết”?</speak>
+	    <show chara="biankaDressScreamClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraQuestionClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSneerClose" position="right"/>
+	    <speak chara="_ShigureKira">Đáng ghét, các cô cứ nhấn mạnh chuyện đó thì chẳng phải khiến tôi trông như hồn ma hiện ra giữa ban ngày sao!</speak>
+	    <show chara="ShigureKiraCuteClose" position="right"/>
+	    <speak chara="_ShigureKira">Các, các cô cũng đâu phải lần đầu gặp “Tinh Ngữ Giả”?</speak>
+	    <show chara="ShigureKiraCuteClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Ờ, đúng là không phải……</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Ái chà. Hóa ra cô Kira cũng là “Tinh Ngữ Giả” à? Tôi cứ tưởng mấy năm nay, “Tinh Ngữ Giả” mới ra đời chỉ có mỗi cô Roland thôi chứ!</speak>
+	    <show chara="DarwinSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Ơ?</speak>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Khoan khoan khoan…… Chẳng phải cô Darwin là “bộ trưởng Bộ Quốc phòng” của nước này sao?</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Đúng vậy.</speak>
+	    <show chara="DarwinNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">……Thế sao đến cả nước mình rốt cuộc có bao nhiêu “Tinh Ngữ Giả” mà cô cũng không nắm rõ hả! Thế thì tắc trách quá rồi!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">Ưm…… chuyện này…… cũng là bất đắc dĩ thôi.</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Chẳng giấu gì các vị. Những năm gần đây…… sức mạnh của “Mỏ Neo Ether” đã yếu đi rất nhiều so với trước.</speak>
+	    <show chara="DarwinSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">“Yếu đi” nghĩa là ——</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Khi tôi ra đời ở thế giới này với tư cách “Tinh Ngữ Giả”, tôi mới 10 tuổi.</speak>
+	    <speak chara="_Darwin">Thời đó, người ta vẫn còn có thể dùng Mỏ Neo Ether để “dẫn dụ” Tinh Ngữ Giả, ấn định nơi họ “chuyển sinh” đều nằm trong đất nước này.</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Vì vậy, dù chỉ là một đứa trẻ như tôi cũng được phát hiện kịp thời, rồi cuối cùng trưởng thành và trở thành quân nhân.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">……Nhưng tôi cũng là người cuối cùng được may mắn như thế.</speak>
+	    <show chara="DarwinNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Người…… cuối cùng……?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Kể từ một sự cố 27 năm trước, nước Cộng hòa không còn cách nào “dẫn dụ” các Tinh Ngữ Giả mới đến về lãnh thổ của mình nữa.</speak>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">Tuy mới ba năm trước, chúng tôi có được Roland —— nhưng khi ấy cô ấy chỉ được lính tuần tra tình cờ “nhặt” về mà thôi.</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Có thể nói Tinh Ngữ Giả vốn là “độc quyền” của nước Cộng hòa…… Sau khi mất đi con đường đặc biệt để có được họ, chúng tôi cũng dần rơi vào thế yếu trong cuộc chiến với kẻ địch.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Bởi lẽ, dù chúng tôi có đi khắp thế giới tìm những Tinh Ngữ Giả “chuyển sinh” ngẫu nhiên ấy thì cũng rất khó sàng lọc họ ra khỏi những “kẻ lang thang” bình thường.</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">……Trừ phi ta chấp nhận coi thường cuộc sống hòa bình mà dùng những thủ đoạn cực kỳ khốn nạn. Các giá trị của nước Cộng hòa chắc chắn không cho phép điều đó.</speak>
+	    <show chara="DarwinSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……Cô vừa nói “kẻ lang thang”? Họ có gì khác với “Tinh Ngữ Giả” à?</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Chúng tôi dùng từ “kẻ lang thang” để chỉ những người vô tình xuyên qua ranh giới của bong bóng thế giới rồi rơi sang bên này.</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Tinh Ngữ Giả do Mỏ Neo Ether sao chép ra thì bẩm sinh đã có sức đề kháng rất mạnh với năng lượng Honkai —— nhưng “kẻ lang thang” bình thường rõ ràng không có thiên phú đó.</speak>
+	    <show chara="DarwinEmbarrassedClose" position="left"/>
+	    <speak chara="_Darwin">Hơn nữa, điều rất không may là…… hơn hai mươi năm nay, số “kẻ lang thang” vẫn không ngừng tăng lên. Điều đó khiến chúng tôi càng khó nhận ra ai là Tinh Ngữ Giả.</speak>
+	    <show chara="DarwinEmbarrassedClose" position="left" opacity="0.8"/>
+	    <show chara="schroTalkClose" position="right"/>
+	    <speak chara="_Schrodinger">……Chẳng lẽ là vì “tính tồn tại” của thế giới này đã yếu đi?</speak>
+	    <show chara="schroTalkClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">……Tôi không biết.</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">Nhưng nếu đúng là như vậy…… thì rất có thể thời gian còn lại của chúng tôi không nhiều nữa.</speak>
+	    <show chara="DarwinNormalClose" position="left"/>
+	    <speak chara="_Darwin">Nếu cuối cùng bong bóng thế giới tan biến, thì với số ít người may mắn, đón chờ họ là số phận mờ mịt trôi dạt trong Biển Lượng Tử……</speak>
+	    <show chara="DarwinSeriousClose" position="left"/>
+	    <speak chara="_Darwin">……Còn với đa số kém may mắn, điều đó có nghĩa là biến mất, thẳng thừng và dứt khoát —— chết đi cùng với chính thế giới này.</speak>
+	    <show chara="DarwinSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressAngryClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressAngryClose" position="right" opacity="0.8"/>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">Vì thế tôi mới nói như vậy đấy? “Từ rất lâu rồi chúng tôi đã mong những người như các vị sẽ đến”.</speak>
+	    <show chara="DarwinSmileClose" position="left"/>
+	    <speak chara="_Darwin">—— Mời mọi người cùng xem đoạn video này.</speak>
+	    <goto goto="90" clockwise="1"/>
+    </scene>
+    <scene id="90" background="railwayChileValley.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="start"></bgm>
+	    <speak chara="_ThoreauNoName">Đất nước này xưa kia được gọi là “Tawantinsuyu”, nghĩa là “bốn phần của thế giới”.</speak>
+	    <speak chara="_ThoreauNoName">Bốn phần ấy lấy cố đô Cusco làm trung tâm —— tên gốc của thành phố là “Qosqo”, có nghĩa là “chiếc rốn của mặt đất”.</speak>
+	    <speak chara="_ThoreauNoName">Từ đó, vùng phía nam gọi là “Qullasuyu”, vùng phía bắc gọi là “Chinchaysuyu”, vùng phía tây gọi là “Kuntisuyu”, vùng phía đông gọi là “Antisuyu” —— dãy “Andes” chạy dọc lục địa cũng từ đó mà có tên.</speak>
+	    <speak chara="_ThoreauNoName">Quốc hiệu “Inca” hiện nay của chúng tôi, thuở ban đầu là danh xưng riêng của “hoàng tộc” —— còn giờ đây, nó nói lên rằng toàn thể người dân đều mang vinh quang như bậc quân vương.</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="chileRiverMountain.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_ThoreauNoName">Người dân đất nước này chưa bao giờ tôn sùng vũ lực. Họ thích khoe cuộc sống tươi đẹp của mình hơn, để thu hút người từ nơi khác đến gia nhập —— dĩ nhiên, trong đó có cả các Tinh Ngữ Giả.</speak>
+	    <speak chara="_ThoreauNoName">Các giá trị của “Inca” dựa trên lý trí, hòa thuận và bình đẳng, tuyệt đối không cho phép đối với mình thì theo một chuẩn mực, đối với người lại theo một chuẩn mực khác.</speak>
+	    <speak chara="_ThoreauNoName">Họ luôn dùng sự chân thành và tôn trọng để kết thêm bạn mới, có thêm những đồng bào ruột thịt.</speak>
+	    <speak chara="_ThoreauNoName">Ngay từ thời vương quốc, họ đã chia đều đất đai và mọi của cải vô chủ khác cho từng người mới đến —— thậm chí còn đặt ra riêng một đơn vị đo diện tích đất cho việc này, gọi là “tupu”.</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="trainWindowStrangeLight.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_ThoreauNoName">Từ thời xa xưa, khi còn chưa thoát khỏi mông muội và mê tín, họ đã dựng nên những bức tường đá kỳ quan khít khao không cần vữa, cùng những ngôi đền Mặt Trời dùng vàng ròng thay cho vữa;</speak>
+	    <speak chara="_ThoreauNoName">Và khi công nghiệp hiện đại gõ cửa thời đại, họ lại kiểm soát thành công “Mỏ Neo Ether”, nhờ nó mà chống lại âm mưu hủy diệt thế giới của kẻ địch hung ác.</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="chileIceMountain.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_ThoreauNoName">Ngay cả ở thời chưa có gia súc lẫn công cụ bằng sắt, tổ tiên của người “Inca” đã có thể cắt gọt và mài nhẵn những tảng đá to như người khổng lồ.</speak>
+	    <speak chara="_ThoreauNoName">Họ đục lấy những khối nguyên liệu ấy từ trên núi cao, đưa chúng vượt qua sông suối và hẻm vực, rồi dựng nên trên đồng bằng những công trình tưởng như chỉ phép thuật mới làm được.</speak>
+	    <goto goto="130" change="0"/>
+    </scene>
+    <scene id="130" background="railwayStationSaksaqWaman.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_ThoreauNoName">Những tảng đá khổng lồ được mài phẳng phiu lạ thường, xếp khít đến mức lưỡi dao cũng khó lọt qua —— mặc dù những người thợ xây này không có cần cẩu và ròng rọc, cũng chẳng có thước đo hay ê ke.</speak>
+	    <speak chara="_ThoreauNoName">Các khối đá to nhỏ khác nhau, bề mặt cũng chẳng hề đều đặn —— vậy mà những con người khéo léo tuyệt vời ấy có thể ghép chúng khít khao thành một khối, khiến những bức tường đá không dính chút vữa nào cũng đứng vững ngàn năm.</speak>
+	    <speak chara="_ThoreauNoName" remark="next">Kiệt xuất nhất trong các quần thể kiến trúc này mang tên “Sacsayhuamán”, chúng ta thậm chí sẽ thấy bản thân cái tên ấy đã mang một ma lực nào đó.</speak>
+			<remark post="U2FsdGVkX1+jnuocdZ8L2fVP9+jU">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Sacsayhuamán (tiếng Quechua: Saksaq Waman, “chim ưng mãn nguyện”) là di tích một pháo đài của Đế quốc Inca ở Peru, cách cố đô Cusco khoảng 2 km, nằm ở độ cao 3700 mét so với mực nước biển.</p>
+				<p class="article-text">Tường thành Sacsayhuamán hoàn toàn được xếp và ghép từ những tảng đá khổng lồ đã mài nhẵn, không dùng vôi, xi măng hay bất kỳ vật liệu kết dính nào tương tự. “Những tảng đá được dùng đều to lớn đến kinh ngạc, nhưng lại bù khuyết cho nhau, tôn nhau lên, khít khao không kẽ hở, liền thành một khối, khiến cả công trình toát lên khí thế hùng vĩ…… vượt trên cả bảy kỳ quan thế giới mà người ta từng ghi chép” (“Bình luận về hoàng gia Inca”).</p>
+			</remark>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="12_12_cloudSky.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_ThoreauNoName">Từ rừng mưa tới núi tuyết, từ sông lớn tới sông băng —— nền văn minh trên mảnh đất này sinh sôi không ngừng, cư dân nguyên thủy và những người đến từ thế giới khác đã cùng nhau vẽ nên bức tranh nhân loại đa dạng, rực rỡ.</speak>
+	    <speak chara="_ThoreauNoName">Hỡi những anh hùng từ bên kia đại dương, thậm chí từ bờ bên kia Biển Lượng Tử, kế hoạch phá hủy “bức tường” của các vị gắn liền với lợi ích của tất cả mọi người, dĩ nhiên chúng tôi sẽ hết lòng giúp đỡ và phối hợp trong mọi khả năng.</speak>
+	    <speak chara="_ThoreauNoName">Nhưng trước lúc đó —— tôi mong các vị tận dụng sự thuận tiện của Mỏ Neo để đi thêm nhiều nơi, ngắm thêm nhiều cảnh trên mảnh đất vĩ đại này.</speak>
+	    <goto goto="150" change="0"/>
+    </scene>
+    <scene id="150" background="commandCenterHuaca.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <show chara="thorConfidentCloseE" position="center"/>
+	    <speak chara="_ThoreauNoName">Tôi là nghị trưởng nước Cộng hòa, Sophia Henry Thoreau.</speak>
+	    <show chara="thorConfidentCloseE" position="center" opacity="0.8"/>
+	    <show chara="thorSmileCloseE" position="center"/>
+	    <speak chara="_Thoreau">Tôi đã chuẩn bị cho các vị một món quà lớn liên quan đến “đá quý” tại thủ đô Quito —— các vị có thể đến bất cứ lúc nào.</speak>
+	    <end post="U2FsdGVkX18dfFFAJqAR6U1qiNI2"/>
+    </scene>
+  </story>
+</data>

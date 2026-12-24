@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="rocketFactory.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+	  <text>Dưới chân Kim Tự Tháp, Trung tâm Nghiên cứu Phát triển Tên lửa ——</text>	
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Xong, chúng ta đã hoàn toàn kiểm soát được chiếc máy chủ từ xa bí ẩn đó. Không cần lo robot lại bị chiếm quyền hàng loạt nữa.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Nhưng…… hội trưởng Shelley, tôi cho rằng ngài có nghĩa vụ kể cho chúng tôi nghe đôi điều về lịch sử thành phố này.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Một đoạn lịch sử 【đã bị lãng quên】.</speak>   
+    <show chara="schroSeriousClose" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyShockedClose" position="right" opacity="0.8"/>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">……“Tiến sĩ Faust” rốt cuộc là ai? Theo nhật ký trong máy chủ đó, hình như ông ta quen ngài.</speak>  
+    <show chara="schroSeriousClose" position="left" opacity="0.8"/>
+    <show chara="shelleyBoredClose" position="right"/>
+    <speak chara="_Shelley">……Người đó là cộng sự nghiên cứu của tôi từ rất lâu về trước. 18 năm trước, anh ta định dùng não người ghép thành siêu máy tính nên bị người dân trục xuất khỏi thành phố.</speak>
+    <show chara="shelleyBoredClose" position="right" opacity="0.8"/>
+    <show chara="schroCalmClose" position="left"/>
+    <speak chara="_Schrodinger">……Ra vậy. Đúng là một “nhà khoa học điên” chính hiệu.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Tuy chiếc máy chủ đó do chính “tiến sĩ Faust” này dựng nên…… nhưng chúng ta cũng chẳng thể truy cứu trách nhiệm một người đã qua đời.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">……Qua đời, sao.</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Phải. Mới hai ngày trước thôi. Nguyên nhân có vẻ là “làm việc quá sức”.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shelleyShockedClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyShockedClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Trước đó, ông ta đã thiết kế xong chương trình chiếm quyền robot. Máy chủ ấy chỉ đang tự động thực thi kế hoạch tấn công.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Còn kẻ bắt cóc Jimmy ở thư viện là thuộc hạ của Faust.</speak>
+    <speak chara="_Schrodinger">Vì Faust đột ngột qua đời, họ lại không biết bảo trì máy chủ, nên cuống quá hóa liều, bắt cóc ba học giả, trong đó có Jimmy.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">—— Có điều, như vậy cũng nghĩa là những người bạn đang phá án bắt cóc của chúng ta sẽ vừa khéo chiếm luôn được căn cứ của Faust.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">……Mà chắc sẽ rất nhẹ nhàng.</speak>
+    <speak chara="_Schrodinger">Vì ngoài Jimmy và chiếc máy chủ ấy ra, trong căn cứ không còn ai sống sót nữa.</speak>
+    <show chara="schroSeriousClose" position="left" opacity="0.8"/>
+    <show chara="micheSeriousClose" position="right"/>
+    <speak chara="_Michel">……Chuyện này là sao?</speak>
+    <show chara="micheSeriousClose" position="right" opacity="0.8"/>
+    <show chara="shakesQuestionClose" position="right"/>
+    <speak chara="_Shakespeare">Này! Jimmy…… rốt cuộc cậu ấy đã gặp phải chuyện gì?!</speak>
+    <show chara="shakesQuestionClose" position="right" opacity="0.8"/>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Căn cứ đó xảy ra rò rỉ khí độc. Jimmy rất may mắn, cậu ấy được một chiếc máy chủ cứu giúp, hiện tình trạng sức khỏe vẫn tốt.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shakesQuestionClose" position="right"/>
+    <speak chara="_Shakespeare">……Được máy chủ cứu? Nghĩa là sao?</speak>
+    <show chara="shakesQuestionClose" position="right" opacity="0.8"/>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Thuyền trưởng, vừa nãy cô cũng nghe rồi đấy.</speak>
+    <speak chara="_Schrodinger">Cái ông Faust này cứ khăng khăng muốn dựng siêu máy tính ghép từ não người…… Cho nên, bản thân chiếc máy chủ ông ta tạo ra cũng có ý thức về bản thân.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Hơn nữa, theo ghi chép trên cỗ máy đó……</speak>
+    <speak chara="_Schrodinger">—— nó còn có một thiết bị đầu cuối hình người rất đáng yêu, và tự xưng là “Alice”.</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shakesPityClose" position="right"/>
+    <speak chara="_Shakespeare">……</speak>
+    <show chara="shakesLaughClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Shakespeare">Ha ha ha ha!</speak>
+    <show chara="shakesSmileClose" position="right"/>
+    <speak chara="_Shakespeare">Khoan khoan, cái cậu Jimmy đó…… không phải là phải lòng người ta rồi đấy chứ!</speak>
+    <show chara="shakesLaughClose" position="right"/>
+    <speak chara="_Shakespeare">Búp bê máy đáng yêu, cô nam quả nữ chung một phòng, lại còn là ân nhân cứu mạng…… Ha ha ha ha ha ha!</speak>
+    <show chara="shakesLaughClose" position="right" opacity="0.8"/>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">……E hèm.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Dù nói thế nào, xét một cách khách quan, cỗ máy đó vẫn là phần tử khủng bố gây rối trật tự thành phố.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Hơn nữa, trong vụ rò rỉ khí độc tôi vừa kể, cô ấy còn thấy chết mà không cứu các con tin khác và những thuộc hạ kia của Faust.</speak>
+    <show chara="schroTalkClose" position="left"/>
+    <speak chara="_Schrodinger">Cô ấy khai rằng đối phương đe dọa “an toàn thân thể” của mình…… nhưng kiểu gì cũng không thể tính là phòng vệ chính đáng được, phải không, hội trưởng Shelley?</speak>
+    <show chara="schroTalkClose" position="left" opacity="0.8"/>
+    <show chara="shelleyColdClose" position="right"/>
+    <speak chara="_Shelley">Dĩ nhiên là không.</speak>
+    <show chara="shelleyColdClose" position="right" opacity="0.8"/>
+    <show chara="micheFocusClose" position="right"/>
+    <speak chara="_Michel">Theo luật ở đây, nhẹ nhất cũng phải chịu trên mười năm lao động nghĩa vụ và quản thúc tại gia.</speak>
+    <show chara="micheSeriousClose" position="right"/>
+    <speak chara="_Michel">Mà xét đến thân phận đặc biệt là một cỗ máy, tình hình có thể còn phức tạp hơn.</speak>
+    <show chara="micheSeriousClose" position="right" opacity="0.8"/>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">……Không, thân phận “cỗ máy” cũng có mặt lợi mà?</speak>
+    <show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+    <show chara="micheFocusClose" position="right"/>
+    <speak chara="_Michel">……Ý cô là sao?</speak>
+    <show chara="micheFocusClose" position="right" opacity="0.8"/>
+    <show chara="shakesSweatyClose" position="left"/>
+    <speak chara="_Shakespeare">Chẳng phải các vị vừa nói cô “Alice” này rất có thể được ghép từ não người sao?</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Vậy thì những 【bộ não người】 ấy ắt phải có nguồn gốc, đúng không nào?</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Ít nhất theo luật hiện hành, “Alice” vẫn là 【mấy con người ban đầu】 bình thường ấy, phải chứ?</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="micheDrySmileClose" position="right"/>
+    <speak chara="_Michel">Chuyện này…… miễn cưỡng thì cũng có thể giải thích như vậy. Rồi sao?</speak>
+    <show chara="micheDrySmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Rồi các vị cứ xét xử như một vụ án của người bình thường thôi. Tội gây rối trật tự, vụ rò rỉ khí độc, đáng phạt thế nào thì phạt thế ấy.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Vả lại, chính vì đối phương đồng thời là một cỗ máy nên chứng cứ lại càng rõ ràng rành mạch…… có phải không, cô giáo Schrödinger?</speak>
+    <show chara="shakesSmileClose" position="left" opacity="0.8"/>
+    <show chara="schroSmileClose" position="left"/>
+    <speak chara="_Schrodinger">Đúng vậy. Giờ chúng ta nắm quyền quản trị viên của máy chủ đó, nên ghi chép, ký ức, thậm chí cả cảm xúc hiện tại của nó đều hoàn toàn minh bạch với chúng ta.</speak>
+    <show chara="schroSmileClose" position="left" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Thấy chưa?</speak>
+    <show chara="shakesConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Với lại nếu không có gì bất ngờ…… thì nguồn gốc của những bộ não ấy chính là những người nước ngoài mất tích bí ẩn mấy năm trước, đúng không?</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">Nhìn như vậy, trong toàn bộ vụ việc, “Alice” này cố nhiên là kẻ gây hại, nhưng đồng thời cũng là người bị hại đấy chứ?</speak>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Nếu các vị lo bồi thẩm đoàn khó thống nhất ý kiến này nọ, cứ dẫn dắt theo hướng đó là ổn thôi, nhỉ?</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="shelleyArrogantClose" position="right"/>
+    <speak chara="_Shelley">……</speak>
+    <show chara="shelleySmileClose" position="right"/>
+    <speak chara="_Shelley">Xem ra cô có điều muốn nhờ vả, Shakespeare. Nói thẳng ra được không?</speak>
+    <show chara="shelleySmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">Ái chà. Ha ha ha ha, bị nhìn thấu rồi sao.</speak>
+    <show chara="shakesSmileClose" position="left"/>
+    <speak chara="_Shakespeare">……Chẳng giấu gì ngài, tôi mong khi thời cơ chín muồi, các vị có thể trả lại “Tinh thể Lý Trí” cho chúng tôi.</speak>
+    <show chara="schroSeriousClose" position="left"/>
+    <speak chara="_Schrodinger">Vì đó là vũ khí duy nhất có thể chống lại “bức tường” kia trên biển.</speak> 
+	  	<goto goto="20" clockwise="1"/>	
+	  </scene>
+	  <scene id="20" background="truckInterior.jpg">
+	  	<bgm src="12_14_moonLight.mp3" status="start"></bgm>
+   	<text>Bianka Ataegina lặng lẽ cảm nhận từng nhịp xóc nảy của thùng xe tải trên con đường sỏi cát.</text>
+    <text>Jimmy Watt, người bạn đồng hành cô rút thăm trúng trong giờ tự do buổi sáng, giờ đang cúi đầu ngồi đối diện cô, chẳng nói một lời.</text>
+    <text>Cô biết đây là một anh chàng không giỏi ăn nói.</text>
+    <text>Thế nhưng chính vì vậy, cách vụ việc này khép lại càng khiến cô như bị hóc xương.</text>
+    <text>Ở nơi sâu nhất trong căn cứ đó, cô đã tìm thấy một đôi thiếu niên thiếu nữ thất thần, hoang mang.</text>
+    <text>Thiếu niên tên là Jimmy, thiếu nữ tên là Alice.</text>
+    <text>Jimmy bị bắt cóc đưa tới căn cứ này. Vậy mà sau khi gặp lại nhóm Bianka, trên mặt cậu chàng lại chẳng có chút vui mừng nào vì được tự do.</text>
+    <text>Cậu ngập ngừng muốn nói lại thôi, chỉ lẳng lặng đưa cho Bianka một bản fax.</text>
+    <text>Đó là văn bản do “Hội trưởng Hiệp hội Quản lý Thành phố” ký tên, trình bày việc họ đã giành quyền kiểm soát căn cứ trước cả đội hành động mặt đất ra sao, kèm theo ý kiến xử lý đối với thiếu nữ kia và toàn bộ nơi này.</text>
+    <text>Thiếu nữ là ân nhân cứu mạng của Jimmy, nhưng cũng là nghi phạm thấy chết không cứu. Hơn nữa, xét khách quan, cô còn là người chịu trách nhiệm cho vụ náo loạn toàn thành phố.</text>
+    <text>……Mặc dù ở chuyện sau, bản thân cô ấy xem ra khá vô tội.</text>
+    <text>……Nói gì thì nói, dù sao cô ấy cũng chỉ là một chiếc máy tính.</text>
+    <text>Nói là vậy, nhưng thái độ trước sau của anh chàng Jimmy trước mặt Bianka lại vô cùng đáng ngờ.</text>
+    <text>……Đáng ngờ đến mức ngay cả Bianka cũng thấy có gì đó không ổn.</text>
+    <text>Đứng trước những người quen cũ, cậu ta chỉ biết hỏi những câu kiểu “sau này ai sẽ phụ trách bảo trì hoạt động hằng ngày cho Alice”.</text>
+    <text>……Có lẽ thợ máy là cái nghề chỉ hạng quái nhân như thế mới đảm đương nổi.</text>
+    <text>Vậy mà ——</text>
+    <text>Vậy mà lại đi yêu từ cái nhìn đầu tiên với một con búp bê, một chiếc máy tính?</text>
+    <text>Nghĩ đến đây, Bianka lắc đầu thật mạnh.</text>
+    <text>Cô không đời nào ghen tị với hai cái đứa mất mặt hết chỗ nói này.</text>
+    <text>Đúng, trong bất cứ hoàn cảnh nào cũng không đời nào.</text>
+	  	<goto goto="30" clockwise="1"/>	
+	  </scene>
+	  <scene id="30" background="black">
+	  	<bgm src="" status="stop"></bgm>
+    	<text>Ba ngày sau ——</text>
+	  	<goto goto="40" change="#ffffff"/>	
+	  </scene>
+	  <scene id="40" background="alexandriaCityLandscape.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="start"></bgm>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Chậc. Bọn mình đi câu cá về luôn rồi mà phiên tòa này…… vẫn chưa xong nữa sao?</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSmileClose" position="left"/>
+    <speak chara="_Miguel">Ừm…… Chắc bồi thẩm đoàn cần nhiều thời gian để “tiêu hóa vụ án”.</speak>
+    <show chara="cervantesLaughClose" position="left"/>
+    <speak chara="_Miguel">Dù sao đối tượng xét xử cũng là một chiếc “máy tính” chắp vá từ não người……</speak>
+    <speak chara="_Miguel">—— Ôi chao, nói thật, chỉ riêng sự tồn tại của cô bé ấy thôi cũng đủ cho bộ xương già này tiêu hóa một thời gian rồi.</speak>
+    <show chara="cervantesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……Chuyện đó ấy à. Cứ gặp nhiều chuyện kỳ quái vào, dần dần rồi cũng thấy bình thường thôi.</speak>
+    <show chara="biankaProudClose" position="right"/>
+    <speak chara="_Bianka">Nói cho đúng thì ông đã thuộc dạng dễ chấp nhận cái mới lắm rồi đấy.</speak>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">Đáng ghét là cái bà Shelley kia, nói cái gì mà “không phải người dân thành phố thì không được dự thính”, thế là đuổi thẳng bọn mình ra ngoài!</speak>
+    <show chara="biankaAngryClose" position="right"/>
+    <speak chara="_Bianka">Hừ, nói thế thì sao Rita lại được ở lại trong tòa chứ?</speak>
+    <show chara="biankaAngryClose" position="right" opacity="0.8"/>
+    <show chara="cervantesLaughClose" position="left"/>
+    <speak chara="_Miguel">Ha ha, chẳng phải cô Rita phải ra làm chứng sao? Nhân chứng thì đâu có phân biệt “người dân” hay “không phải người dân”?</speak>
+    <show chara="cervantesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……Haizz, thì cháu than thở với ông chút thôi mà.</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <sound src="03_22_bellX3.mp3"/>
+    <text>Boong —— Boong —— Boong ——</text>
+    <show chara="cervantesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">A.</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSmileClose" position="left"/>
+    <speak chara="_Miguel">Cuối cùng cũng xử xong rồi à?</speak>
+	  	<goto goto="50" clockwise="1"/>	
+	  </scene>
+	  <scene id="50" background="courtStep.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+			<cg src="CG10-1.jpg" bg="courtStep.jpg" fadeIn="0" fadeOut="500"></cg>
+    <show chara="wattSurpriseClose" position="left"/>
+    <speak chara="_Watt">……Để, để mọi người đợi lâu rồi!</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">Lúc tuyên, tuyên “có tội” bọn tôi giật cả mình…… May mà kết quả không tệ, phải không Alice?</speak>
+    <show chara="wattRelievedClose" position="left" opacity="0.8"/>
+    <show chara="AliceSmileClose" position="right"/>
+    <speak chara="_Alice">Vâng!</speak>
+    <show chara="AliceShyClose" position="right"/>
+    <speak chara="_Alice">……Không, ý tôi là…… thật sự rất xin lỗi mọi người.</speak>
+    <show chara="AliceSilentClose" position="right"/>
+    <speak chara="_Alice">Tôi thật không dám tưởng tượng bồi thẩm đoàn lại khoan dung đến vậy……</speak>
+    <show chara="AliceSilentClose" position="right" opacity="0.8"/>
+    <show chara="biankaSneerClose" position="left"/>
+    <speak chara="_Bianka">Rồi rồi, thế rốt cuộc phán quyết là gì?</speak>
+    <show chara="biankaSneerClose" position="left" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="right"/>
+    <speak chara="_Rita">Quản thúc tại gia mười năm, lao động nghĩa vụ hai mươi năm, giao nộp quyền quản lý hệ thống năm mươi năm. Nhưng được bảo vệ quyền riêng tư.</speak>
+    <show chara="rita17SquintClose" position="right"/>
+    <speak chara="_Rita">—— Có điều, quan trọng hơn cả là người giám sát thi hành toàn bộ các hình phạt này chính là cậu Jimmy của chúng ta.</speak>
+    <show chara="rita17SquintClose" position="right" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSighClose" position="left"/>
+    <speak chara="_Bianka">Chậc. Đúng là hời cho hai người quá nhỉ, hử?</speak>
+    <show chara="biankaSighClose" position="left" opacity="0.8"/>
+    <show chara="AliceShockClose" position="right"/>
+    <speak chara="_Alice">……Xin lỗi! Bản thân tôi cũng thấy phán quyết này thật sự vô cùng ——</speak>
+    <show chara="AliceShockClose" position="right" opacity="0.8"/>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">—— Này, này, Alice, Bianka nói gì cô đừng để bụng nhé.</speak>
+    <show chara="wattInspiredClose" position="left"/>
+    <speak chara="_Watt">……Dù sao cũng khác với cô Rita, cô ấy thật ra rất thích đùa mà.</speak>
+    <show chara="biankaSighClose" position="left" opacity="0.8"/>
+    <show chara="wattRelievedClose" position="right"/>
+    <speak chara="_Watt">—— Đúng, đúng không?</speak>
+    <show chara="wattRelievedClose" position="right" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaProudClose" position="left"/>
+    <speak chara="_Bianka">Rồi, rồi, rồi, cứ cho là thế đi.</speak>
+    <show chara="biankaConfidentClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSneerClose" position="left"/>
+    <speak chara="_Bianka">Cái cậu này, mấy ngày không gặp, những cái khác thì chẳng tiến bộ gì……</speak>			
+	  	<goto goto="60" change="0"/>
+	  </scene>	  
+	  <scene id="60" background="CG10-2.jpg">
+	  	<bgm src="12_29_busyHarbor.mp3" status="continue"></bgm>
+    <speak chara="_Bianka">—— mà gan thì to ra hẳn nhỉ! Hả?</speak>
+	  	<goto goto="70" clockwise="1"/>	
+	  </scene>
+	  <scene id="70" background="alexandriaHarbor.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……Vậy là cậu, cả ông sĩ quan Đức kia nữa, đều định ở lại thành phố này sao?</speak>
+    <show chara="wattShyClose" position="left"/>
+    <speak chara="_Watt">……Ừm, thủ, thủ tục nhập tịch thật ra hôm qua đã xong rồi.</speak>
+    <show chara="wattSighClose" position="left"/>
+    <speak chara="_Watt">Dù, dù sao tôi cũng không yên tâm để người khác làm mấy việc như 【giám sát Alice】…… Nên, nên trước phiên tòa tôi đã nộp sẵn đủ loại đơn mà sau này có thể cần tới.</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">Còn anh Manfred thì vẫn luôn tìm cách phục chế chiếc máy bay của mình…… Về khoản này, tôi và Alice ít nhiều cũng giúp được chút việc.</speak>
+    <show chara="wattRelievedClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">Chậc. Sao tôi cứ ngửi thấy mùi “dàn xếp ngầm” thế nhỉ.</speak>
+    <speak chara="_Bianka">Quả nhiên là cái bà Shelley ấy mở cửa sau cho hai người chứ gì?</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">……A ha ha, a ha ha ha ha.</speak>
+    <show chara="wattJihuatongClose" position="left"/>
+    <speak chara="_Watt">Nói mới nhớ, cô có biết cụ thể Alice phải làm loại lao động nghĩa vụ nào không?</speak>
+    <show chara="wattJihuatongClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……Hửm? Là gì? Dù sao cũng không thể là “lao động chân tay” được nhỉ?</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="wattSmileClose" position="left"/>
+    <speak chara="_Watt">Hội trưởng Shelley nói, do ý đồ của người thiết kế, chúng ta không cần điều chỉnh Alice nhiều mà cô ấy vẫn đảm đương được việc điều khiển nhiều robot cùng lúc.</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">Ngài ấy bảo loại việc này có thể giao hết cho chương trình chạy ngầm, nên sẽ không tạo gánh nặng cho nhân cách của chính Alice.</speak>
+    <show chara="wattInspiredClose" position="left"/>
+    <speak chara="_Watt">Còn sở dĩ có nhu cầu này……</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">—— là vì hội trưởng định trả “Tinh thể Lý Trí” mà ngài ấy đang giữ cho thuyền trưởng Shakespeare, và cho cô nữa.</speak>
+    <speak chara="_Watt">Chắc mọi người đều biết rồi nhỉ? Cái gọi là “đá quý” của hội trưởng Shelley thật ra chính là “Tinh thể Lý Trí” vốn được khảm trên thanh bảo kiếm “Durandal”.</speak>
+    <show chara="wattRelievedClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">Ừm. Mà nghe nói họ đã đưa “viên đá quý” tới chỗ thuyền trưởng rồi. Hình như hai bên đạt được thỏa thuận gì đó. ……Rồi sao?</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="wattShyClose" position="left"/>
+    <speak chara="_Watt">Nên, nên là…… Giờ đã mất đi “trí tuệ nhân tạo mạnh” ấy, thành phố này thật ra rất cần sức mạnh của Alice.</speak>
+    <show chara="wattSighClose" position="left"/>
+    <speak chara="_Watt">Tất, tất nhiên, vụ việc lần này gây ra áp lực dư luận rất lớn. Thậm chí chính hội trưởng Shelley cũng định nhận trách nhiệm từ chức tại đại hội bất thường mấy ngày nữa.</speak>
+    <show chara="wattSadClose" position="left"/>
+    <speak chara="_Watt">Nhưng sóng gió dù sao cũng chỉ là nhất thời. Đối mặt với tương lai, chúng ta phải có tính toán lâu dài hơn.</speak>
+    <show chara="wattSmileClose" position="left"/>
+    <speak chara="_Watt">Vì vậy, hội trưởng Shelley muốn tận dụng thời gian rảnh sắp tới để cùng tôi hoàn thành việc nâng cấp cho Alice…… để sau này cô ấy có năng lực mạnh hơn mà phục vụ mọi người.</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">……Dĩ nhiên, đây cũng là nguyện vọng của chính Alice.</speak>
+    <show chara="wattShyClose" position="left"/>
+    <speak chara="_Watt">Tuy, tuy nói lĩnh vực ứng dụng robot chắc chắn sẽ vì làn sóng dư luận này mà bị hạn chế nhiều trong vài năm tới……</speak>
+    <show chara="wattSighClose" position="left"/>
+    <speak chara="_Watt">—— nhưng thật ra thành phố này từ lâu đã không thể hoàn toàn rời xa chúng nữa rồi.</speak>
+    <show chara="wattRelievedClose" position="left"/>
+    <speak chara="_Watt">……Người thật sự cần thay đổi là chúng ta. Tại tòa, viện trưởng Thales đã nói thế này:</speak>
+    <show chara="wattInspiredClose" position="left"/>
+    <speak chara="_Watt">“Trật tự xã hội là do con người chúng ta đặt ra. Vậy thì chúng ta cũng có nghĩa vụ giúp robot, cùng những trí tuệ thuộc đủ mọi hình thái khác……”</speak>
+    <speak chara="_Watt">“—— tìm được một chỗ đứng thuộc về chúng trong xã hội này.”</speak>
+    <show chara="wattSurpriseClose" position="left"/>
+    <speak chara="_Watt">A. Nhóm thuyền trưởng tới rồi.</speak>
+	  	<goto goto="80" change="#ffffff"/>	
+	  </scene>
+	  <scene id="80" background="alexandriaHarbor.jpg">
+	  	<bgm src="peerGynt.mp3" status="continue"></bgm>
+    <show chara="shakesLaughClose" position="right"/>
+    <speak chara="_Shakespeare">Sao hả Bianka, có thấy cậu thợ máy nhỏ của tôi bỗng chốc trưởng thành hẳn lên không?</speak>
+    <show chara="shakesLaughClose" position="right" opacity="0.8"/>
+    <show chara="biankaSighClose" position="left"/>
+    <speak chara="_Bianka">Chậc. Trưởng thành cái gì chứ, rõ ràng là còn trẻ con hơn cả trước kia.</speak>
+    <show chara="biankaSighClose" position="left" opacity="0.8"/>
+    <show chara="wattShyClose" position="right"/>
+    <speak chara="_Watt">……</speak>
+    <show chara="wattShyClose" position="right" opacity="0.8"/>
+    <show chara="durandalOpen" position="left"/>
+    <speak chara="_SwordDurandalQNoName">……Chẳng phải có câu thế này sao: cái giá của trưởng thành gọi là “tự chuốc phiền não”.</speak>
+    <show chara="durandalOutstretchOpen" position="left"/>
+    <speak chara="_SwordDurandalQNoName">Để cậu ấy cùng Alice lớn lên giữa đủ thứ khó khăn trong ngoài, chẳng phải cũng rất tốt ư?</speak>
+    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaShoutClose" position="right"/>
+    <shake position="right" time="250"></shake>
+    <speak chara="_Bianka">Này này, cái tên tự nhiên như ruột này là sao đây? Lại là thiết bị đầu cuối từ xa của nhà khoa học quái dị nào nữa à?</speak>
+    <show chara="biankaShoutClose" position="right" opacity="0.8"/>
+    <show chara="durandalWhite" position="left"/>
+    <speak chara="_SwordDurandalQNoName">……A, đau lòng quá. Tôi mới thay đổi diện mạo một chút mà đại tiểu thư đã không nhận ra tôi là ai rồi.</speak>
+    <show chara="durandalWhite" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Thế rốt cuộc ngươi là ai hả?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="durandalOutstretchStare" position="left"/>
+    <speak chara="_SwordDurandalQNoName">Ghét ghê, tôi là tôi chứ ai……</speak>
+    <show chara="durandalOpen" position="left"/>
+    <speak chara="_SwordDurandalQNoName">—— là kẻ đã tìm lại được cơ thể và đôi mắt, hiện đang cùng các cô tìm những bộ phận cần thiết còn lại……</speak>
+    <show chara="durandalStare" position="left"/>
+    <speak chara="_SwordDurandalQNoName">—— chính là thanh kiếm được các cô gọi là “Durandal” đó.</speak>
+    <show chara="durandalOutstretchOpen" position="left"/>
+    <speak chara="_SwordDurandalQNoName">Nếu chê tên dài quá, cứ gọi tôi là “Dudu” cũng được. Ừm ừm.</speak>
+    <show chara="durandalOutstretchOpen" position="left" opacity="0.8"/>
+    <show chara="biankaBiteClose" position="right"/>
+    <speak chara="_Bianka">……Cái gì?!</speak>
+    <show chara="biankaBiteClose" position="right" opacity="0.8"/>
+    <show chara="ironWhiteClose" position="left"/>
+    <speak chara="_Ironface">Là thật đấy.</speak>
+    <show chara="ironBlueClose" position="left"/>
+    <speak chara="_Ironface">“Tinh thể Lý Trí” là một trí tuệ nhân tạo mạnh…… Nói cách khác, nó có ý thức độc lập về bản thân.</speak>
+    <show chara="ironBlueClose" position="left"/>
+    <speak chara="_Ironface">Trong nhận thức của nó, “Durandal” chính là cơ thể nó, còn nó chính là bộ não của “Durandal”.</speak>
+    <show chara="ironBlueClose" position="left" opacity="0.8"/>
+    <show chara="shakesLaughClose" position="left"/>
+    <speak chara="_Shakespeare">—— Và lúc tôi khảm viên đá quý này vào thân kiếm, nó lập tức điều khiển mấy thứ…… gọi là “Soulium” nhỉ? Rồi biến mình thành ra thế này.</speak>
+    <show chara="shakesLaughClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSneerClose" position="right"/>
+    <speak chara="_Bianka">Thuyền trưởng Shakespeare, chắc chắn là cô 【lại】 giở trò gì trong chuyện này chứ gì?</speak>
+    <show chara="biankaSneerClose" position="right" opacity="0.8"/>
+    <show chara="rita17SquintClose" position="left"/>
+    <speak chara="_Rita">Không. Về điểm này, tôi có thể làm chứng rằng Shakespeare đại nhân trong sạch.</speak>
+    <show chara="rita17SquintClose" position="left" opacity="0.8"/>
+    <show chara="biankaSighClose" position="right"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaSighClose" position="right" opacity="0.8"/>
+    <show chara="rita17HesitateClose" position="left"/>
+    <speak chara="_Rita">Chỉ là……</speak>
+    <show chara="rita17HesitateClose" position="left" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="right"/>
+    <speak chara="_Bianka">……Chỉ là sao?</speak>
+    <show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="rita17SmileClose" position="left"/>
+    <speak chara="_Rita">Ngài có thể điều khiển Soulium tự biến hình, Dudu đại nhân……</speak>
+    <show chara="rita17SmileClose" position="left" opacity="0.8"/>
+    <show chara="durandalSquint" position="right"/>
+    <speak chara="_SwordDurandalQ">Hửm? “Dudu đại nhân”? Gọi thế nghe được đấy chứ. Hì hì.</speak>
+    <show chara="durandalSquint" position="right" opacity="0.8"/>
+    <show chara="rita17NormalClose" position="left"/>
+    <speak chara="_Rita">Vậy thì…… hẳn ngài không phải cái gọi là “thánh di vật”…… không phải vũ khí tiêu chuẩn của kỷ nguyên văn minh trước, đúng không ạ?</speak>
+    <show chara="rita17NormalClose" position="left" opacity="0.8"/>
+    <show chara="shakesQuestionClose" position="right"/>
+    <speak chara="_Shakespeare">……Kỷ nguyên văn minh trước? Là cái mà các cô từng nói ——</speak>
+    <show chara="shakesQuestionClose" position="right" opacity="0.8"/>
+    <show chara="biankaSeriousClose" position="left"/>
+    <speak chara="_Bianka">Suỵt. Cô im đã.</speak>
+    <show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+    <show chara="durandalSquint" position="right"/>
+    <speak chara="_SwordDurandalQ">Ưm……</speak>
+    <show chara="durandalDeadfish" position="right"/>
+    <speak chara="_SwordDurandalQ">Nói cũng phải nhỉ. Dĩ nhiên tôi không thể là thứ “vũ khí tiêu chuẩn” gì đó được.</speak>
+    <show chara="durandalOutstretchWhite" position="right"/>
+    <speak chara="_SwordDurandalQ">—— Đúng hơn thì, tôi vốn chẳng có mấy liên quan đến loài người các cô đâu.</speak>
+		<end post="U2FsdGVkX1+CYuuJ64mMoKc8hF6N"/>
+	  </scene> 
+	</story>
+</data>

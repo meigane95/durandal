@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="deepWater.jpg">
+	    <bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+	    <text>—— Vài ngày sau.</text>
+	    <goto goto="20" change="0"/>
+    </scene>
+    <scene id="20" background="submarineCabinBlurDeep.jpg">
+	    <bgm src="11_15_shakespeareTheme.mp3" status="continue"></bgm>
+	    <show chara="AliceSmileCloseE" position="left"/>
+	    <speak chara="_Alice">Thưa các vị, theo tính toán hải trình, tàu Caledonia đã băng qua bồn trũng Caribe và đến vùng biển ven lục địa Nam Mỹ.</speak>
+	    <show chara="AliceSmileCloseE" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Ôi chao, tốt quá rồi!</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Dòng hải lưu Gulf Stream gần như là một cấu trúc xoắn ốc, làm chúng ta phải đi vòng xa ơi là xa!</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="Officer3PClose" position="left"/>
+	    <speak chara="_Officer3PNoName">Chỉ mới gần nửa ngày mà đã đi được quãng đường đủ vòng quanh cả “Liên bang” một lượt…… Tốc độ của tàu lặn đúng là kinh người.</speak>
+	    <show chara="Officer3PClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="right"/>
+	    <speak chara="_Shakespeare">Hì hì, tất cả là nhờ dòng hải lưu tốc độ cao đấy ——</speak>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">—— chứ xét về tốc độ tuyệt đối thì con tàu này của chúng ta còn chẳng nhanh bằng xe đạp trên mặt đất đâu nhé?</speak>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">À phải —— cậu tên là “Ketuya” nhỉ —— trước đây cậu nói khoảng năm mươi năm trước, “Liên bang” của các cậu từng giao lưu một thời gian ngắn với “quốc gia phương Nam xa xôi”?</speak>
+	    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="Officer3PClose" position="left"/>
+	    <speak chara="_Officer3PKetuya">À…… đó là câu chuyện hồi nhỏ tôi nghe bà kể.</speak>
+	    <show chara="Officer3PClose" position="left"/>
+	    <speak chara="_Officer3PKetuya">Bà bảo, ở phương Nam rất xa rất xa, nơi tận cùng trời đất, có một quốc gia lãnh thổ rộng lớn. Hồi bà còn bé, thương nhân nước ấy thỉnh thoảng lại đến Liên bang chúng tôi buôn bán với mọi người.</speak>
+	    <show chara="Officer3PClose" position="left"/>
+	    <speak chara="_Officer3PKetuya">Nhưng chẳng được bao lâu —— chắc là vì văn hóa, tập quán khác nhau quá —— có người trong số họ phạm luật Liên bang, bị tịch thu tài sản, trục xuất khỏi lãnh thổ.</speak>
+	    <show chara="Officer3PClose" position="left"/>
+	    <speak chara="_Officer3PKetuya">Từ đó về sau, không còn thương nhân phương Nam nào đặt chân lên đất Liên bang nữa. Bà bảo có lẽ quốc gia ấy đã suy tàn rồi.</speak>
+	    <show chara="Officer3PClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Nhưng mà…… chúng ta cũng không loại trừ được khả năng “quốc gia phương Nam” này đến nay vẫn còn tồn tại?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Có lẽ vậy. Nhưng điều thật sự mấu chốt là, rất có thể nó trùng khớp với tung tích của một viên đá quý nào đó.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Các vị còn nhớ không?</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Trung tâm vũ trụ bên rìa sa mạc —— đó là nơi chúng ta tìm thấy đá quý ở Ai Cập;</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">hang động xanh biếc giữa rừng mưa —— đó là nơi chúng ta tìm thấy đá quý ở Yucatán;</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">còn những nơi đang chờ chúng ta tìm kiếm thì có “đóa hoa nở giữa tuyết phủ”, “thần tượng trên sân khấu”, “hòn đảo hoang vu với những tượng đá đổ nghiêng”……</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">……và “thành phố được núi lửa cùng những dãy núi tuyết bao quanh”.</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">Lẽ nào…… mọi người đã tra ra thành phố đó là nơi nào rồi?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="AliceShyCloseE" position="left"/>
+	    <speak chara="_Alice">Vâng…… Theo toàn bộ tài liệu của Đại Thư viện, thành phố mà nơi chân trời có thể thấy cùng lúc ba ngọn núi lửa phủ tuyết, lại có phong cách kiến trúc khớp với lời các vị mô tả, thì chỉ có một.</speak>
+	    <show chara="AliceSmileCloseE" position="left"/>
+	    <speak chara="_Alice">Nó nằm ngay trên lục địa Nam Mỹ mà chúng ta sắp đến, là thành phố núi cao trên đường xích đạo —— “Quito”.</speak>
+	    <show chara="AliceShyCloseE" position="left"/>
+	    <speak chara="_Alice">Tiến sĩ Schrödinger nói, ở thế giới phía bên kia, thành phố này là thủ đô của “Cộng hòa Ecuador”.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare" remark="next">Trong thế giới này, rất có thể không có quốc gia nào lấy thẳng “xích đạo” làm tên. Nhưng nếu chúng ta tìm được cách liên lạc với “quốc gia phương Nam bí ẩn” kia……</speak>
+			<remark post="U2FsdGVkX18OFrvF00I9p7sYzHxu">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Ecuador” trong tiếng Tây Ban Nha có nghĩa là “xích đạo”.</p>
+			</remark>	    
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">……thì chúng ta cũng có cách đến thành phố “Quito” này một cách suôn sẻ?</speak>
+	    <show chara="biankaDressSmileClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Đúng vậy. Dọc đường cứ hỏi thăm nhiều vào, kiểu gì cũng có cách.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="AliceSurprisedCloseE" position="right"/>
+	    <speak chara="_Alice">A, nếu vậy thì…… thuyền trưởng có muốn cho tàu nổi lên một lần ngay bây giờ không? Các vị đã ở rất gần “quần đảo ABC” rồi.</speak>
+	    <show chara="AliceSurprisedCloseE" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">…… “Quần đảo ABC”?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Có gì đâu, chỉ là một cách viết tắt rất nhạt nhẽo thôi. Lên trên xem là các cô biết ngay.</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <goto goto="30" clockwise="1"/>
+    </scene>
+    <scene id="30" background="landCuracao.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Đảo Aruba, đảo Bonaire ở đằng xa, cộng thêm đảo Curaçao ngay dưới chân chúng ta.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">A、B、C。</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualSeriousClose" position="left"/>
+	    <speak chara="_Shakespeare">Tôi nói rồi mà? Một cách viết tắt rất nhạt nhẽo, chỉ thế thôi.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">……Có điều, một cái tên mà nhạt nhẽo thì thường là vì nó chẳng nói lên được nội dung gì.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Lấy ví dụ, hòn đảo trước mặt chúng ta đây rất đáng để thám hiểm —— chí ít nó cho thấy lục địa Nam Mỹ chẳng phải chốn man hoang gì.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Vì trên đảo này có “đường sá”, phải không ạ?</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Chính xác.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Có lẽ các cô đã quen với cuộc sống mà trong tầm mắt lúc nào cũng có đường sá…… Nhưng xin lưu ý: tự nhiên thì chẳng bao giờ xây cơ sở hạ tầng giúp con người cả.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">A.</speak>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Tức là nơi này ít nhất cũng từng có “con người” sinh sống! Mà chắc là đông nữa!</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Chính là vậy.</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Kiểm tra thật kỹ xem, may mắn thì biết đâu còn tìm được vết bánh xe hay dấu chân ấy chứ!</speak>
+	    <goto goto="40" change="#ffffff"/>
+    </scene>
+    <scene id="40" background="CG19-1.jpg">
+	    <bgm src="06_01_Tuluum.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">Cái này là……</speak>
+	    <speak chara="_Rita">Dấu chân to thật. Hướng đi là…… vùng đồi phía trước.</speak>
+	    <speak chara="_Bianka">Chúng ta đuổi theo đi! Chuỗi dấu chân này còn rất nguyên vẹn, chủ nhân của chúng chắc chưa đi xa đâu!</speak>
+	    <goto goto="50" clockwise="1"/>
+    </scene>
+    <scene id="50" background="roadGCuracao.jpg">
+	    <bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">Dấu chân…… hình như đến đây thì dừng lại một chút……</speak>
+	    <speak chara="_SwordDurandalQ">Oa! Cái gì thế này! Bianka, mau nhìn phía trước! Ngẩng đầu lên!</speak>
+	    <speak chara="_Bianka">……Ngẩng đầu?</speak>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="roadStatueCuracao.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">Đây, đây là…… tượng đá à? Sao, sao phong cách lại hiện đại thế?</speak>
+	    <speak chara="_SwordDurandalQ">Nhưng ghé sát lại nhìn thì thật ra nó phong hóa nặng lắm rồi!</speak>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="roadStatueCuracaoClose.jpg">
+	    <bgm src="01_18_tango.mp3" status="continue"></bgm>
+	    <speak chara="_Bianka">……Cái này có thể liên quan gì đến “đá quý” của cậu không?</speak>
+	    <speak chara="_SwordDurandalQ">Chắc là hoàn toàn không liên quan đâu nhỉ? Cả cảnh quan hòn đảo lẫn bản thân bức tượng đều khác hẳn cái “hình ảnh gợi ý” kia mà!</speak>
+	    <speak chara="_SwordDurandalQ">Sao nào, chẳng lẽ cô cứ thấy đảo hoang cộng tượng đá là cho rằng gần đó chôn đá quý à?</speak>
+	    <speak chara="_Bianka">Cái đồ thối mồm này…… Có tin tôi vặn cậu thành quẩy không?</speak>
+	    <speak chara="_SwordDurandalQ">Cứu, cứu với! Giết người —— không, giết kiếm —— không, giết người kiếm này!</speak>
+	    <goto goto="80" clockwise="1"/>
+    </scene>
+    <scene id="80" background="roadStatueCuracao.jpg">
+	    <bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">……Oa.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">(Khoan đã…… gương mặt này…… hình như mình từng thấy ở đâu rồi?)</speak>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">Xét về phong cách thì bức tượng này có vẻ chẳng liên quan gì đến đá quý của Dudu —— nhưng có khi nào nó là di tích của “quốc gia phương Nam” kia không?</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="durandalWhite" position="left"/>
+	    <speak chara="_SwordDurandalQ">Nhưng mà tôi phải nói này: nhìn mức độ phong hóa thì bức tượng đá này có khi cổ lắm rồi, không giống thứ mới bị bỏ hoang vài chục năm gần đây đâu.</speak>
+	    <show chara="durandalWhite" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Thật hay đùa đấy? Ngũ quan của tượng vẫn còn nguyên vẹn lắm mà?</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">……Không, Dudu nói đúng đấy. Nhìn mấy vết sơn còn lờ mờ ở phần bệ thì ban đầu bức tượng này có màu.</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Mọi người xem, bản thân lớp sơn thật ra rất tốt, mà loại đá này cũng không phải đá vôi dễ bị nước mưa ăn mòn —— không chừng bức tượng này còn cổ hơn cả Chichén Itzá mà chúng ta đã thấy.</speak>
+	    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Nói tóm lại, chắc bức tượng này cũng chẳng liên quan gì đến dấu chân chúng ta đang lần theo ——</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">—— dù nó quả là một mẫu vật khảo cổ rất thú vị.</speak>
+	    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……Trong cái thế giới bị “kẻ trôi dạt” quấy cho thời không hơi lộn xộn này á?</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Phụt, cô không thấy như thế mới thú vị hơn sao? Như bức tượng này chẳng hạn, trang phục của nó mang đậm nét châu Á ——</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">—— ta có thể hình dung, từ rất lâu rất lâu về trước, có lẽ một bậc thầy điêu khắc nào đó đã vô tình rơi xuống thế giới này.</speak>
+	    <show chara="champoSweatyClose" position="left"/>
+	    <speak chara="_Champollion">Tuy bất đồng ngôn ngữ với cư dân bản địa quanh đó, nhưng nhờ tay nghề của mình, ông ấy đã kiếm được miếng ăn, thậm chí còn truyền bá cả thần tượng mà quê mình tôn thờ đến nơi đây……</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">……Hoặc giả, người rơi xuống đây chính là nhân vật được bức tượng khắc họa: cô ấy là một người thầy thông tuệ, hay một chiến binh dũng mãnh, và người dân nơi này đã dựng tượng để tưởng nhớ cô ấy.</speak>
+	    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">……Hai giả thuyết này gần như trái ngược nhau hoàn toàn còn gì?</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Cô nói đúng. Nhưng cả hai đều có khả năng đã xảy ra, phải không?</speak>
+	    <show chara="champoNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">……Nhưng sự thật thì chỉ có một.</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Ha ha. Vậy sự thật nhất định phải tồn tại sao?</speak>
+	    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Ý cô là gì? Chẳng phải cô còn tự xưng là “thám tử” sao? Châm ngôn của thám tử chẳng phải là “sự thật chỉ có một” à?!</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="champoSweatyClose" position="left"/>
+	    <speak chara="_Champollion">Ấy, đừng giận, đừng giận.</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Đúng là thám tử có thể cho rằng “sự thật chỉ có một” —— bởi vì xét theo mọi nghĩa, sự việc xảy ra cách anh ta không xa.</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Nhưng ta thử giả định một tình huống mà nhà khảo cổ thường gặp phải nhé. Có một người cổ đại sống cách đây rất lâu rất lâu ——</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">—— ừm, cứ tạm giả sử người này tên là “Adam” đi. Hình như ông bà chúng ta đều gọi tổ tiên xa xưa của mình như thế.</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Vậy tôi xin hỏi:</speak>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Người tên “Adam” này sinh được mấy đứa con? Có mấy anh em? Thích ăn gì? Thích chơi gì?</speak>
+	    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Này này, tôi có quen người ta đâu, cô hỏi thì tôi cũng chịu, trả lời sao được?!</speak>
+	    <show chara="biankaDressSighClose" position="right" opacity="0.8"/>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Đúng vậy. Cô nói rất đúng. Vì chúng ta hoàn toàn không biết gì về “Adam” này, không có bất cứ thông tin nào về anh ta, nên chúng ta chẳng thể trả lời câu nào trong số đó.</speak>
+	    <show chara="champoColdClose" position="left"/>
+	    <speak chara="_Champollion">Đối với chúng ta, Adam có mấy con, mấy anh em, thích ăn gì, thích chơi gì —— tất cả đều là “sự thật đã mai một”. Là những điều không còn cách nào biết được đáp án.</speak>
+	    <show chara="champoColdClose" position="left"/>
+	    <speak chara="_Champollion">Trên đời đâu phải câu hỏi nào cũng có đáp án.</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Hãy tưởng tượng xem, trong lịch sử có lẽ đã có hàng trăm tỷ người ra đời: đại đa số họ đều như “Adam” này, chẳng ai trong chúng ta biết đến.</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Vậy những “sự thật” đã mai một, mà chúng ta không cách nào biết được đáp án ấy —— rốt cuộc tính là tồn tại, hay không tồn tại?</speak>
+	    <show chara="champoNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="right"/>
+	    <speak chara="_Bianka">Cái đó…… tất nhiên là vẫn tồn tại chứ! Chỉ là chúng ta không có cách nào biết được thôi!</speak>
+	    <show chara="biankaDressBiteClose" position="right" opacity="0.8"/>
+	    <show chara="champoSmileClose" position="left"/>
+	    <speak chara="_Champollion">Ừm, cô nói thế không sai. Nhưng thực ra kết luận của cô hoàn toàn có thể diễn đạt theo một cách khác ——</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">—— “Sự thật của quá khứ tồn tại trong quá khứ là tất yếu, sự thật của quá khứ tồn tại trong hiện tại là ngẫu nhiên.”</speak>
+	    <show chara="champoColdClose" position="left"/>
+	    <speak chara="_Champollion">Mỗi chúng ta đều sống ở hiện tại, chứ không phải quá khứ. Với những sự thật đã qua, thỉnh thoảng ta có thể “suy luận”, đôi khi ta có thể “suy đoán”.</speak>
+	    <show chara="champoNormalClose" position="left"/>
+	    <speak chara="_Champollion">Còn những thứ mà đến “suy đoán” ta cũng chẳng biết bắt đầu từ đâu, thì với tôi, chúng không khác gì “không tồn tại”.</speak>
+	    <show chara="champoNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Thế, thế thì cũng quá ——</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Có điều, với một nhà viết kịch như tôi thì ——</speak>
+	    <show chara="shakesCasualQuestionClose" position="left"/>
+	    <speak chara="_Shakespeare">—— điều tàn nhẫn nhất trên đời này không phải là “sự thật” bị chôn vùi, mà là “câu chuyện” thay thế nó lại chẳng có gì mới mẻ.</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Đi nào, cùng xem chuỗi dấu chân này sẽ đem lại cho chúng ta sự “thú vị” hay “nhạt nhẽo”!</speak>
+	    <goto goto="90" clockwise="1"/>
+    </scene>
+    <scene id="90" background="black">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>	
+	    <sound src="08_17_gun.mp3"/>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_SomeOneTalking">Lũ to gan dám bám đuôi Cận vệ quân số 3 kia! Các ngươi đã bị bao vây! Giơ tay lên!</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="mountCuracao.jpg">
+	    <bgm src="legion.mp3" status="start"></bgm>
+	    <show chara="soldierGarcilasoClose" position="left"/>
+	    <speak chara="_incaSoldierGarcilasoNoName">Giơ tay lên! Hợp tác kiểm tra! Chúng tôi phải khám người!</speak>
+	    <show chara="soldierGarcilasoClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Hả? Chúng tôi là Valkyrie cấp A, mắc gì phải để các người khám?</speak>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">—— “Cận vệ quân số 3” cái gì chứ, nói rõ các người là người nước nào trước đã!</speak>
+	    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+	    <show chara="soldierDeLaVegaClose" position="left"/>
+	    <speak chara="_incaSoldierDeLaVegaNoName">Không, không được nhúc nhích! Hợp tác kiểm tra!</speak>
+	    <show chara="soldierDeLaVegaClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Hừ, các người tưởng trốn trong hộp sắt là mạnh lắm à?</speak>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Tốt lắm, Dudu, cho họ biết tay nào!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="rolandArmorHelmetClose" position="center"/>
+	    <speak chara="_rolandIncaNoName">Khoan đã!</speak>
+	    <speak chara="_rolandIncaNoName">Garcilaso, de la Vega, hai cậu lui xuống trước đi.</speak>
+	    <hide position="center"></hide>
+	    <show chara="soldierDeLaVegaClose" position="left"/>
+	    <speak chara="_incaSoldierDeLaVegaNoName">Ơ…… rõ.</speak>
+	    <show chara="soldierDeLaVegaClose" position="left" opacity="0.8"/>
+	    <show chara="soldierGarcilasoClose" position="right"/>
+	    <speak chara="_incaSoldierGarcilasoNoName">……Tuân lệnh.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="rolandArmorHelmetClose" position="center"/>
+	    <speak chara="_rolandIncaNoName">Các vị tự xưng là “Valkyrie” sao?</speak>
+	    <show chara="rolandArmorHelmetClose" position="center"/>
+	    <speak chara="_rolandIncaNoName">Chắc không phải…… “Valkyrie” trong thần thoại đấy chứ?</speak>
+	    <speak chara="_SwordDurandalQ">(Khoan, giọng nói này, cả tín hiệu hồng ngoại của cơ thể nữa ——)</speak>
+	    <shake position="all" time="250"></shake>
+	    <speak chara="_SwordDurandalQ">Roland đại nhân? Ngài là Roland đại nhân đúng không?</speak>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="CG19-2.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <speak chara="_rolandIncaNoName">……</speak>
+	    <speak chara="_rolandIncaNoName">Phải, tôi là Roland Inca. Trung đoàn trưởng Trung đoàn Huấn luyện thuộc Cận vệ quân số 3, Cộng hòa Inca.</speak>
+	    <speak chara="_Roland">Còn thanh kiếm biết nói này…… quý danh là gì đây?</speak>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="mountCuracao.jpg">
+	    <bgm src="peerGynt.mp3" status="continue"></bgm>
+	    <show chara="durandalClose" position="left"/>
+	    <speak chara="_SwordDurandalQ">Roland đại nhân…… không nhớ tôi sao?</speak>
+	    <show chara="durandalOpen" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_SwordDurandalQ">Tôi từng là thanh kiếm riêng của ngài mà! “Durandal” đây!</speak>
+	    <show chara="durandalOpen" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">……Không nhớ. Có phải cậu nhầm tôi với ai đó trùng tên không?</speak>
+	    <show chara="rolandArmorEmbarrassClose" position="right" opacity="0.8"/>
+	    <show chara="durandalOutstretchOpen" position="left"/>
+	    <speak chara="_SwordDurandalQ">Sao, sao có thể thế được? Dù có bị tháo ra thành đống sắt vụn thì tôi cũng ——</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Xin lỗi, nếu cỗ máy chiến đấu tự hành của chúng tôi làm phiền ngài thì tôi xin thay mặt nó tạ lỗi với ngài.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">(Cô Rita, phần phiên dịch phiền cô nhé.)</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+			<show chara="ritaVestSquintClose" position="mostright"/>
+	    <speak chara="_Rita">(Không thành vấn đề, thưa thuyền trưởng.)</speak>
+	    <show chara="ritaVestSquintClose" position="mostright" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Tôi là thuyền trưởng tàu Caledonia, Marian William Shakespeare. Mấy vị đây đều là thuyền viên của tôi.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Chúng tôi đang trên hành trình vòng quanh thế giới —— mục đích là gom đủ tài nguyên để chống lại một bạo chúa đã nuốt chửng lục địa châu Âu.</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">—— Các vị đã nói thứ tiếng vốn thuộc về “châu Âu” thì hẳn cũng có hiểu biết ít nhiều về lục địa ấy chứ?</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorQuestionClose" position="right"/>
+	    <speak chara="_Roland">“Châu Âu”……</speak>
+	    <show chara="rolandArmorNormalClose" position="right"/>
+	    <speak chara="_Roland">À, ý cô là “lục địa Europa” ở phía bên kia mặt đất sao?</speak>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Ra là vậy, các vị định dựa vào đường biển để giáng cho kẻ địch một đòn chí mạng từ sau lưng?</speak>
+	    <show chara="rolandArmorSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……Sau lưng? Chẳng phải đi biển là cách duy nhất để tiếp cận châu Âu từ chính diện sao?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">……</speak>
+	    <show chara="rolandArmorLaughClose" position="right"/>
+	    <speak chara="_Roland">Sao…… lẽ nào các vị…… chưa từng nghe nói đến “Đường hầm Huaca”?</speak>
+	    <show chara="rolandArmorLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Chưa. Đó là cái gì?</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="rolandArmorLaughClose" position="right"/>
+	    <speak chara="_Roland">A ha ha…… Các vị đúng là đến từ một nơi rất xa xôi thật……</speak>
+	    <show chara="rolandArmorEmbarrassClose" position="right"/>
+	    <speak chara="_Roland">……Xin lỗi, tôi lỡ bật cười mất. Mong các vị thứ lỗi.</speak>
+	    <show chara="rolandArmorSmileClose" position="right"/>
+	    <speak chara="_Roland">Nói đơn giản thì đó là một hệ thống đường hầm xuyên qua tâm Trái Đất, thông sang mặt bên kia của địa cầu.</speak>
+	    <show chara="rolandArmorSeriousClose" position="right"/>
+	    <speak chara="_Roland">Và cũng là pháo đài mà chúng tôi phải canh giữ từng giờ từng phút kể từ ngày nền cộng hòa được thành lập.</speak>
+	    <end post="U2FsdGVkX19FVR4ZxHuHZIEkijw4"/>
+    </scene>
+  </story>
+</data>

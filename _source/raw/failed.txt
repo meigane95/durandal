@@ -1,0 +1,9 @@
+baseDurandal/resources/menu/fg.png  404
+baseDurandal/resources/expression/high.gif  404
+baseDurandal/resources/expression/middle.gif  404
+baseDurandal/resources/expression/low.gif  404
+baseDurandal/resources/expression/super.gif  404
+baseDurandal/resources/background/.jpg  404
+baseDurandal/resources/sound/11_22_Tiger.mp3.mp3  404
+baseDurandal/resources/achievement/end.png  404
+baseDurandal/resources/achievement/end_b.png  404

@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="libraryBasement.jpg">
+			<bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+ 			<text>Thư viện.</text>
+ 			<text>Với những người không có nền tảng tri thức tương ứng, từng dãy giá sách chẳng qua chỉ là nghĩa địa văn hóa xây nên từ những con chữ tẻ nhạt.</text>
+ 			<text>Còn với những ai hiểu chúng đang nói gì, thư viện lại là một Valhalla ồn ào náo nhiệt, là điện thờ anh linh nơi trí tuệ giao lưu xuyên qua thời gian và không gian.</text>
+			<text article="1">&lt;p class="article-text">“Tôi đề nghị xem xét câu hỏi: ‘Máy móc có biết suy nghĩ không?’”&lt;/p> &lt;p class="article-text">“Việc suy xét này nên bắt đầu từ chỗ định nghĩa xem hai thuật ngữ ‘máy móc’ và ‘suy nghĩ’ rốt cuộc có nghĩa là gì. Các định nghĩa ấy có thể sẽ được cố gắng đóng khung trong cách dùng thường ngày của những từ này —— nhưng thái độ đó thật ra rất nguy hiểm.”&lt;/p></text>
+			<text article="1">&lt;p class="article-text">“Nếu nội hàm của hai từ ‘máy móc’ và ‘suy nghĩ’ được xây dựng trên cách dùng thường ngày của chúng, ta sẽ rất khó thoát khỏi kết luận thế này: nội hàm và lời đáp của câu hỏi ‘Máy móc có biết suy nghĩ không’ chỉ có thể tìm trong những lựa chọn đã được định sẵn từ lâu, chẳng khác nào một cuộc ‘thăm dò dư luận’ của công ty khảo sát.”&lt;/p> &lt;p class="article-text">“Điều đó thật nực cười.”&lt;/p></text>
+			<text article="1">&lt;p class="article-text">“Thay vì cố đưa ra một định nghĩa như thế, tôi sẽ thay chính câu hỏi này bằng một câu hỏi khác —— liên quan mật thiết với nó, và tương đối mà nói thì có thể diễn đạt bằng ngôn từ không chút mập mờ.”&lt;/p> &lt;p class="article-text">“Hình thức mới của câu hỏi có thể được mô tả bằng một trò chơi, định nghĩa bởi những thuật ngữ rõ ràng ——”&lt;/p></text>
+ 			<text remark="next">“—— Chúng ta gọi nó là ‘trò chơi bắt chước’.”</text>
+			<remark post="U2FsdGVkX18PHNWizGemutQ7hqod">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đoạn văn này dịch từ bài báo “Máy tính và trí thông minh” (Computing Machinery and Intelligence) do Alan Turing (Alan Mathison Turing) công bố năm 1950.</p>
+				<p class="article-text">“Trò chơi bắt chước” ở đây (đời sau gọi là “phép thử Turing”) nghĩa là: một người (ký hiệu C) dùng thứ ngôn ngữ mà cả người ấy lẫn đối tượng thử nghiệm đều hiểu, đặt một chuỗi câu hỏi tùy ý cho hai đối tượng mà mình không thể trực tiếp quan sát (một cỗ máy, ký hiệu A; một người có tư duy bình thường, ký hiệu B) —— nếu sau một quá trình hỏi đáp đủ dài mà C vẫn không thể phán đoán chính xác giữa A và B ai là máy, ai là người, thì cỗ máy A được coi là đã thắng “trò chơi bắt chước” (tức “vượt qua phép thử Turing”).</p>
+				<p class="article-text">Giá trị lý thuyết của phép thử Turing nằm ở chỗ nó đưa ra một tiêu chuẩn đánh giá khả thi: nếu một cỗ máy có thể ổn định giành phần thắng trong “trò chơi bắt chước”, thì xét từ góc độ khách quan, “năng lực tâm trí” của cỗ máy đó không có gì khác biệt với “con người”.</p>
+			</remark>
+ 			<text>Bạn chăm chú nghiền ngẫm tập luận văn của Alan Turing, hoàn toàn không hay biết hai người đồng hành đã rời khỏi khu vực này.</text>
+ 			<text>Có điều, chuyện này cũng phải trách hai người họ suốt dọc đường cứ mải nói chuyện của mình —— ít nhất thì người không rõ đầu đuôi chắc chắn chẳng thể ngờ hai “vua chém gió” kia lại đúng là bạn đồng hành của bạn.</text>
+ 			<text>Có lẽ vì luận văn của thầy Turing này quá cao siêu, cơn buồn ngủ bắt đầu không ngừng ập lên não bạn.</text>
+ 			<text>Không được, dừng ở đây là đứt mạch suy nghĩ mất. Ít nhất đọc xong đoạn này rồi hẵng nghỉ.</text>
+ 			<text>Ơ? Có phải mình…… quên mất chuyện gì rất quan trọng không nhỉ……</text>
+ 			<text>Không xong rồi, mắt sắp không mở ra nổi nữa……</text>
+ 			<text>Buồn…… ngủ quá……</text>
+ 			<text>……</text>
+ 			<text>Trước khi mất đi ý thức, hình như bạn ngửi thấy một mùi nước hoa thoang thoảng.</text>
+ 			<goto goto="20" clockwise="1"/>	
+	  </scene>
+	  <scene id="20" background="libraryCenter.jpg">
+	  	<bgm src="noise.mp3" status="start"></bgm>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">Chuyện này là sao!?</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">Chẳng phải cô vừa nói chắc như đinh đóng cột rằng cậu ta nhất định vẫn còn ở cái “Phòng Tư liệu Khoa học Hậu hiện đại” này sao?!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">Kết quả thì sao? Đến trong nhà vệ sinh cũng chẳng có lấy một bóng người!!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Lạ thật, một con mọt sách thì chạy đi đâu được chứ……</speak>
+ 			<speak chara="_Thales">Lúc đó, chúng ta đi dọc theo hành lang từ đại sảnh đến tận đây…… Đúng là tôi đã đứng ở chỗ này giới thiệu cho 【cả hai】 bạn thế nào là “khoa học hậu hiện đại” —— tức là những tri thức của thế giới bên ngoài mà chúng tôi chưa nắm được một cách có hệ thống;</speak>
+ 			<speak chara="_Thales">Sau đó, chúng ta lên cầu thang tới sảnh cửa sau, ra khỏi tòa nhà, ngắm phong cảnh……</speak>
+ 			<speak chara="_Thales">Nếu cậu ấy lạc mất chúng ta thì khả năng lớn nhất đúng là “vẫn đang cắm đầu đọc sách ở đây” mà……</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Giờ còn phân tích mấy cái đó thì ích gì!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Phát loa tìm người! Phong tỏa cửa chính! Rà soát từng tầng!</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Chẳng phải cô nói lịch sử thành phố này đầy rẫy tội ác buôn bán người sao? Cái đồ nhát gan sợ phiền phức như cậu ta, tự mình thì chạy đi đâu được?!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Đây chắc chắn không phải đi lạc thông thường —— mà là dụ dỗ, là bắt cóc!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">……</speak>
+ 			<speak chara="_Thales">…………</speak>
+ 			<speak chara="_Thales">Tôi thừa nhận “tình huống xấu nhất” mà cô nói không phải là không thể xảy ra.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="right"/>
+ 			<speak chara="_Thales">Phát loa tìm người thì không cần thủ tục gì; nhưng hai biện pháp còn lại thuộc loại hành vi gây xáo trộn nghiêm trọng trật tự trong thư viện, phải được đích thân quản đốc phê duyệt mới có thể thực hiện.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">—— Vậy thì chúng ta đi tìm quản đốc! Đi ngay bây giờ!</speak>
+ 			<show chara="biankaShoutClose" position="left"/> 			
+ 			<speak chara="_Bianka">Nếu cậu ta thật sự mất tích trong cái thư viện này ——</speak>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">—— Các người, tất cả, đừng hòng yên thân!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesAngryClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Thales">Bình tĩnh!</speak>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Quản đốc của chúng tôi là người thấu tình đạt lý…… nhưng cô bây giờ thì chẳng khác nào chuyên đến để kiếm chuyện.</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Cô…… cô nói cái gì?!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Tôi biết cô đang sốt ruột vì không tìm thấy bạn đồng hành, nhưng việc gì cũng phải làm từng bước một. Cô không thể bỏ qua những bước cần thiết để đi gây phiền phức thẳng cho tất cả những người đang đọc sách ở đây.</speak>
+ 			<show chara="thalesAngryClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Thales">Chỉ khi mọi người đều tôn trọng quy tắc, quy tắc mới có thể phục vụ mọi người!</speak>
+ 			<show chara="thalesAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Ngoài ra…… nếu cô thấy đe dọa bạo lực là một thủ đoạn đáng ghét, thì trước khi sự việc được kết luận rõ ràng, xin hãy thu lại thái độ hùng hổ dọa người như vừa rồi.</speak>
+ 			<speak chara="_Thales">Đây là vấn đề tu dưỡng cá nhân.</speak>
+ 			<goto goto="30" clockwise="1"/>
+	  </scene>
+	  <scene id="30" background="libraryOfficeDavid.jpg">
+	  	<bgm src="bigTask.mp3" status="start"></bgm>
+	  	<sound src="01_18_knock_door.mp3"/>
+ 			<text>Cốc. Cốc.</text>
+ 			<show chara="micheArrogantClose" position="left"/>
+ 			<speak chara="_MichelNoName">Mời vào.</speak>
+ 			<show chara="micheArrogantClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="right"/>
+ 			<speak chara="_Thales">Thưa quản đốc. Vừa rồi chúng tôi có phát một thông báo tìm người trên loa —— chắc ngài cũng đã nghe thấy.</speak>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Chúng tôi đã chạy khắp mọi nơi có thể nghĩ ra nhưng vẫn không thu được gì, không có chút manh mối nào.</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Một người sống sờ sờ ra đó, đi lạc xong mà đến một nhân chứng cũng không tìm nổi! Ở chỗ các người phải báo cảnh sát thế nào? Ít nhất hãy để tôi báo cảnh sát!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Chúng ta đang báo cảnh sát rồi đây. Tôi nói rồi mà, bản thân Đại Thư viện chính là cơ quan chấp pháp.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="micheFocusClose" position="left"/>
+ 			<speak chara="_MichelNoName">……Thales. Ý các cô là có người mất tích trong thư viện của chúng ta —— mà không để lại dù chỉ một chút dấu vết?</speak>
+ 			<show chara="micheFocusClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Đúng vậy. Tôi vừa dùng chương trình tra cứu nhanh kiểm tra băng giám sát ở tất cả các lối ra, không có ai cùng vóc dáng với người mất tích rời khỏi thư viện cả.</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">Còn có cả băng giám sát à? Cũng phải, các người có mấy con robot tiên tiến đến thế cơ m ——</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="right"/>
+ 			<speak chara="_Thales">Đừng ngắt lời trình bày của tôi, cô Valkyrie.</speak>
+ 			<show chara="micheFocusClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">Thưa quản đốc, đã là theo camera giám sát thì người mất tích chưa hề rời đi —— vậy việc phát loa tìm người mà không nhận được phản hồi nào là vô cùng đáng ngờ.</speak>
+ 			<speak chara="_Thales">Tôi cho rằng cần lập tức phong tỏa toàn thư viện để tiến hành lục soát triệt để.</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="micheSeriousClose" position="left"/>
+ 			<speak chara="_MichelNoName">Hửm? Có cần phải làm đến mức ấy không?</speak>
+ 			<show chara="micheSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">……Có. Tôi nghi vụ mất tích này có liên quan đến “chuỗi vụ mất tích của người ngoài”.</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="micheFocusClose" position="left"/>
+ 			<speak chara="_MichelNoName">……！</speak>
+ 			<show chara="micheSeriousClose" position="left"/>
+ 			<speak chara="_MichelNoName">Cô có hướng suy luận nào à?</speak>
+ 			<show chara="micheSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="right"/>
+ 			<speak chara="_Thales">Nói thế này nhé. Khiến một người “biến mất không dấu vết” là chuyện rất khó —— thay vì giả định có hai nhóm tội phạm cùng sở hữu năng lực như nhau, coi chúng là cùng một nhóm sẽ hợp với xác suất hơn.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="right" opacity="0.8"/>
+ 			<show chara="micheSeriousClose" position="left"/>
+ 			<speak chara="_MichelNoName">……</speak>
+ 			<speak chara="_MichelNoName">Thế này đi. Thư viện tạm thời đóng cửa hai tiếng —— mọi người ra vào đều phải được sự đồng ý của chính tôi.</speak>
+ 			<speak chara="_MichelNoName">Trong thời gian đó, toàn thể thủ thư và mọi robot trong thư viện sẽ hỗ trợ cô dốc toàn lực tìm người mất tích —— thưa cô đương sự chưa rõ danh tính.</speak>
+ 			<show chara="micheSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Tên tôi là Bianka. Bianka Ataegina, Valkyrie cấp A.</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="micheArrogantClose" position="left"/>
+ 			<speak chara="_MichelNoName">Quản đốc thư viện, Caterina Michelangelo Buonarroti. Cứ gọi tôi là “Michelangelo” là được.</speak>
+ 			<show chara="micheFocusClose" position="left"/>
+ 			<speak chara="_Michel">Thales, mời cả vị “thám tử cố vấn” đó đến đây. Vụ án này không thể kéo dài thêm nữa, chúng ta nhất định phải phá được.</speak>
+ 			<goto goto="40" clockwise="1"/>
+	  </scene>
+	  <scene id="40" background="libraryCenter.jpg">
+	  	<bgm src="01_18_tango.mp3" status="start"></bgm>
+ 			<show chara="micheDrySmileClose" position="left"/>
+ 			<speak chara="_Michel">Thư viện của chúng tôi có tổng cộng 227 phòng đọc lớn nhỏ, 39 phòng thí nghiệm, 86 văn phòng thông thường và 45 kho kín. Lục soát hết một lượt sẽ tốn rất nhiều thời gian.</speak>
+ 			<show chara="micheDrySmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Thủ thư bình thường và đám robot đúng là đang chạy ngược chạy xuôi —— vậy mà giờ chúng ta lại thong dong ngồi đây ngẩn người? Thế có hợp lý không?</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="micheRelaxClose" position="left"/>
+ 			<speak chara="_Michel">Không phải “ngẩn người” mà là “chờ đợi”. Ví dụ như chờ vị đang trầm tư đằng kia đi đến kết luận.</speak>
+ 			<goto goto="50" change="0"/>
+	  </scene>
+	  <scene id="50" background="CG6-1.jpg">
+	  	<bgm src="01_18_tango.mp3" status="continue"></bgm>
+ 			<text>Theo hướng tay quản đốc chỉ, bạn phát hiện một người đang trầm tư, thu mình trong chiếc ghế tựa —— với tư thế suy nghĩ hệt như Sherlock Holmes.</text>
+ 			<speak chara="_ThinkerChampollion">Nếu mọi người đã sốt ruột rồi thì chúng ta bắt đầu suy luận trước vậy. Mặc dù trợ thủ then chốt vẫn còn đang trên đường tới.</speak>
+ 			<speak chara="_Bianka">Khoan khoan khoan —— cô là ai vậy?</speak>
+ 			<speak chara="_ThinkerChampollion">Tôi là một nhà khảo cổ học kiêm nhiệm thám tử cố vấn.</speak>
+ 			<speak chara="_ThinkerChampollion">……</speak>
+ 			<speak chara="_Bianka">……Hết rồi à?</speak>
+ 			<speak chara="_ThinkerChampollion">Hết rồi. Cô thấy thiếu gì à?</speak>
+ 			<speak chara="_Bianka">……</speak>
+ 			<speak chara="_Bianka">Này này, dĩ nhiên là thiếu cái tên rồi?! Cô không định tự giới thiệu một chút sao??</speak>
+ 			<speak chara="_ThinkerChampollion">……Haizz, rõ ràng là dù cô có biết tên tôi thì cũng chẳng có chuyện gì vì thế mà khác đi cả.</speak>
+ 			<speak chara="_ThinkerChampollion">……Cứ gọi tôi là “Champollion” đi. Jeanne-François Champollion, tiến sĩ khảo cổ học.</speak>
+ 			<goto goto="60" change="0"/>
+	  </scene>
+	  <scene id="60" background="libraryCenter.jpg">
+	  	<bgm src="01_18_tango.mp3" status="continue"></bgm>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Để tôi nói kết luận của mình trước nhé: người các cô cần tìm chắc không còn ở trong thư viện này.</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">Cái gì? Nhưng mà…… băng giám sát……</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Đây chỉ là phép phản chứng cơ bản thôi.</speak>
+ 			<speak chara="_Champollion">Giả sử người này vẫn còn trong thư viện. Vậy tại sao đến giờ cậu ta vẫn chưa xuất hiện? Vì cậu ta mà cả thư viện gần như loạn hết cả lên rồi đấy.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Thì, thì đương nhiên là bị kẻ khác khéo léo giấu đi rồi! Kẻ đó muốn đợi sóng yên biển lặng rồi mới chuyển cậu ta ra ngoài!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Nửa đầu thì có lý, nhưng nửa sau lại không ổn.</speak>
+ 			<speak chara="_Champollion">Rõ ràng đã khống chế được đối phương mà chẳng ai để ý, vậy sao còn muốn chịu áp lực chờ thêm một thời gian, cố cầm cự đến lúc “sóng yên biển lặng” chẳng biết bao giờ mới tới?</speak>
+ 			<speak chara="_Champollion">Hơn nữa, nếu bất đắc dĩ phải vội vã lẩn trốn, sao có thể lâu như vậy mà không bị phát hiện, không bị tìm ra chút dấu vết nào?</speak>
+ 			<speak chara="_Champollion">Còn nếu đã lên kế hoạch từ lâu, có mưu tính từ trước: cùng là mạo hiểm mang theo một con tin —— giữa “ngồi chờ chết” và “chuồn là thượng sách”, cô nghĩ thủ phạm sẽ thích cái nào hơn?</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">Chuyện này……</speak>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Nhưng camera giám sát đúng là không hề quay được cảnh Jimmy rời khỏi thư viện! Đến một người chiều cao tương tự cũng không có! Cô giải thích thế nào về chuyện đó?</speak>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">—— Chẳng, chẳng lẽ Jimmy thật ra đã……</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Đừng nghĩ linh tinh. Không thù không oán, cũng chẳng mang theo món tiền lớn nào, khó có ai lại đi lên kế hoạch ám sát một mục tiêu như thế.</speak>
+ 			<show chara="champoColdClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="left"/>
+ 			<speak chara="_Bianka">Vậy……</speak>
+ 			<show chara="biankaHesitateClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Đơn giản lắm. Cậu nhóc này bị người ta giấu trong một thứ gì đó rồi mang ra ngoài.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Vận chuyển sách ra ngoài theo lô phải qua kiểm tra rất nghiêm ngặt. Nếu định dùng thùng sách để chở một người sống thì chắc chắn sẽ bại lộ ngay.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">……Viện trưởng Thales, ai bảo phải dùng thùng sách?</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng mà…… bây giờ cũng không phải giờ dọn rác…… Ngoài thùng sách ra thì còn phương tiện vận chuyển nào giấu được một con người chứ? Hành lý cá nhân cỡ lớn đều phải gửi lại cả mà.</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">He he. Quả nhiên đây chính là cái gọi là “chân đèn thì tối” nhỉ?</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">……Ý cô là sao?</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Vì công cụ vận chuyển người lý tưởng nhất lại chính là “kết tinh trí tuệ” mà thư viện các cô tự hào nhất đấy.</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="left"/>
+ 			<speak chara="_Thales">Cô —— ý cô là ——</speak>
+ 			<show chara="thalesSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Thật ra quá rõ ràng rồi còn gì? Mấy con robot có cái bụng to đến mức chèo thuyền được trong đó chính là lựa chọn lý tưởng nhất để lén chở người.</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="left"/>
+ 			<speak chara="_Thales">Nhưng bên trong đó toàn là linh kiện điện tử, thật ra chẳng nhét nổi thứ gì khác ——</speak>
+ 			<show chara="thalesAngryClose" position="left"/>
+ 			<speak chara="_Thales">—— A!</speak>
+ 			<show chara="thalesAngryClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Xem ra cô cũng nhận ra rồi.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Tôi, tôi thì hoàn toàn không hiểu hai người đang nói gì!</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesSeriousClose" position="right"/>
+ 			<speak chara="_Thales">……Nếu tháo linh kiện tự động hóa ra, đổi thành điều khiển từ xa, bụng robot có thể trống ra đủ chỗ để nhét một người sống.</speak>
+ 			<show chara="thalesSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="micheSeriousClose" position="left"/>
+ 			<speak chara="_Michel">……Có bằng chứng nào chứng minh được suy đoán đó không?</speak>
+ 			<show chara="micheSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Tôi nghe nói robot của các cô có một hệ thống “nhịp tim”, định kỳ tự động gửi tín hiệu về tổng bộ.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="micheFocusClose" position="left"/>
+ 			<speak chara="_Michel">Đúng vậy, đó là để luôn nắm được và tối ưu hóa khu vực hoạt động của robot.</speak>
+ 			<show chara="micheFocusClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Cho nên nếu muốn lợi dụng robot để phạm tội, tôi nhất định sẽ tháo thiết bị phát tín hiệu này ra. Công cụ gây án mà lúc nào cũng có thể lộ hành tung thì nguy hiểm quá.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Lúc nãy tôi đã nhờ thủ thư quản lý hệ thống liên lạc đối chiếu dữ liệu “nhịp tim” của robot trong thư viện với dữ liệu ra vào từ camera ở cửa chính. Giờ chắc cũng sắp có kết quả rồi.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/> 			
+ 			<show chara="cowGirlLibrarian" position="left"/>
+ 			<speak chara="_Librarian">Tiến sĩ Champollion!</speak>
+ 			<speak chara="_Librarian">Số robot ra và vào thư viện trong video, so với con số cùng loại tính được từ dữ liệu nhịp tim, mỗi bên đều dư ra ba cỗ!</speak>
+ 			<show chara="cowGirlLibrarian" position="left" opacity="0.8"/> 					
+ 			<show chara="micheColdClose" position="right"/>
+ 			<speak chara="_Michel">……Ba cỗ?</speak>
+ 			<show chara="micheColdClose" position="left" opacity="0.8"/> 			
+ 			<show chara="champoColdClose" position="right"/>
+ 			<speak chara="_Champollion">Ừm. Vậy có lẽ còn những nạn nhân khác mà chúng ta chưa biết vì chưa có ai báo án.</speak>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Tất nhiên, cũng có thể chính thủ phạm cũng lợi dụng robot để tẩu thoát.</speak>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Dù thế nào đi nữa, chỉ cần lần ra tung tích của mấy con robot này thì chúng ta cũng chẳng còn cách lúc phá án bao xa.</speak>
+ 			<show chara="champoNormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">……Nghe có vẻ cô tự tin với cái việc mò kim đáy bể này lắm nhỉ?</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="champoNormalClose" position="right"/>
+ 			<speak chara="_Champollion">Vì tôi có một trợ thủ rất đáng tin cậy mà.</speak>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Ưm…… Tính theo thời gian thì cái đứa đó cũng phải đến rồi chứ —— đừng bảo là nhặt bừa được thứ gì bên đường rồi ngồi ăn luôn rồi nhé?</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……Có ổn thật không đấy, trợ thủ của cô ấy.</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Dù sao thì chúng ta cứ ra chỗ cửa đã hẹn trước đã.</speak>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Mọi thứ trong thư viện chẳng qua chỉ là cá nằm trong rọ: dù có cú lật ngược bất ngờ nào, tôi tin chỉ cần dựa vào các thủ thư cũng đủ xử lý ổn thỏa.</speak>
+ 			<goto goto="70" clockwise="1"/>
+	  </scene>
+	  <scene id="70" background="01_18_secretRoom.jpg">
+	  	<bgm src="01_18_horror.mp3" status="start"></bgm>
+ 			<text>Cùng lúc đó, tại một nơi nào đó trong cùng thành phố ——</text>
+ 			<speak chara="_ShadowA">Thuốc tỉnh táo tiêm rồi, lát nữa là họ sẽ tỉnh lại. Nhưng mà…… những người này sẽ thật lòng muốn giúp chúng ta chứ?</speak>
+ 			<speak chara="_ShadowB">Không vấn đề gì. Tuy phải chịu nỗi nhục bị bắt cóc…… nhưng loại mọt sách tốt bụng này sẽ không khoanh tay nhìn “Cỗ máy số 4” chết oan uổng đâu.</speak>
+ 			<speak chara="_ShadowA">……Haizz. Nếu không phải tiến sĩ xảy ra chuyện như thế, chúng ta việc gì phải gây thêm rắc rối vào đúng lúc này.</speak>
+ 			<speak chara="_ShadowA">Một lần cướp đi ba người nghiên cứu cùng một lĩnh vực…… ý đồ thật sự của chúng ta bị lộ cũng chỉ còn là vấn đề thời gian mà thôi.</speak>
+ 			<speak chara="_ShadowB">Không sao. Tuy tiến sĩ không thể giúp chúng ta được nữa…… nhưng “tài sản” ông ấy để lại đủ sức khiến thí nghiệm lần này thành công trọn vẹn.</speak>
+ 			<speak chara="_ShadowB">……Đến lúc đó, có bao nhiêu cái “Đại Thư viện” cũng không phải đối thủ của chúng ta.</speak>
+ 			<speak chara="_ShadowC">Đúng vậy. Huống hồ, chúng ta mới là bên chính nghĩa, vô số người mất tự do đang chờ chúng ta phất cờ khởi nghĩa.</speak>
+ 			<speak chara="_ShadowC">“Đại Thư viện” tự xưng là “ngọn hải đăng” của thành phố…… Giờ thì thời khắc nó lụi tắt sắp đến rồi.</speak>
+ 			<goto goto="80" clockwise="1"/>
+	  </scene>
+	  <scene id="80" background="alexandriaLibraryYard.jpg">
+	  	<bgm src="01_18_tango.mp3" status="start"></bgm>
+ 			<show chara="neithLaughClose" position="left"/>
+ 			<speak chara="_NeithNoName">Hây, tiến sĩ! Bánh kem của “Vườn Trái Cây Sông Nile” ngon không chịu nổi! Neith không nhịn được lại mua thêm một phần nữa!</speak>
+ 			<show chara="neithLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">……Ăn, ăn, ăn, suốt ngày chỉ biết ăn. Lỡ làm hỏng việc thì sao hả?</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="neithSmileClose" position="left"/>
+ 			<speak chara="_Neith">Hì hì, chẳng phải vừa kịp giờ đó sao……</speak>
+ 			<show chara="neithSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Vậy ra đây là “trợ thủ” của cô?</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Đúng thế. Tên của nhóc này là “Neith”. Trông thì có vẻ không đáng tin lắm, nhưng cái mũi đó thật ra còn thính hơn cả chó đấy.</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="neithComplainClose" position="left"/>
+ 			<speak chara="_Neith">Neith đâu có không đáng tin! Có trách thì chỉ trách mấy cái bánh kem đó ngửi thơm quá thôi!</speak>
+ 			<show chara="neithComplainClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="left"/>
+ 			<speak chara="_Bianka">Tức là, người này…… thật ra tương đương với chó nghiệp vụ của cô à?</speak>
+ 			<show chara="biankaSneerClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="right"/>
+ 			<speak chara="_Champollion">Ha ha, nói thế thì cũng không sai. Tóm lại là một báu vật tôi săn được ở chợ khế ước.</speak>
+ 			<show chara="champoSmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">Báu vật săn được? Cô, cô ấy chẳng lẽ là của cô ——</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="champoSweatyClose" position="right"/>
+ 			<speak chara="_Champollion">Việc không nên chậm trễ, dẫn chúng tôi đến phòng của người bạn mất tích đi. Neith cần xác nhận thật kỹ “mùi” của Jimmy.</speak>
+ 			<show chara="champoSweatyClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……Đáng ngờ quá, lại còn cố tình lái sang chuyện khác.</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="micheArrogantClose" position="right"/>
+ 			<speak chara="_Michel">Trước đây Neith từng giúp tôi tìm lại “Arthur” bỏ nhà đi —— chỉ xét riêng trình độ tìm kiếm thì cô ấy vẫn khá là lợi hại.</speak>
+ 			<show chara="micheArrogantClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">……“Arthur” là ai?</speak>
+ 			<show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="thalesEmbarrassedClose" position="right"/>
+ 			<speak chara="_Thales">Là con vẹt quản đốc nuôi ấy mà. Thật tình, cả đám người leo lên leo xuống trên cây, hại tôi rách luôn cả cái áo choàng lụa.</speak>
+ 			<show chara="thalesEmbarrassedClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSighClose" position="left" opacity="0.8"/>
+ 			<show chara="micheDrySmileClose" position="right"/>
+ 			<speak chara="_Michel">E hèm. Nếu muốn tranh thủ thời gian tìm người…… chẳng phải chúng ta nên hành động trước đã sao?</speak>
+ 			<show chara="micheDrySmileClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">……Đúng, đúng rồi! Đã, đã là các cô đều thấy cái người tên “Neith” này đáng tin thì mau theo tôi!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Vừa hay cậu Jimmy đó có khoang riêng trên tàu “Caledonia”!</speak>
+ 			<goto goto="90" clockwise="1"/>
+	  </scene>
+	  <scene id="90" background="alexandriaLighthouse.jpg">
+	  	<bgm src="noise.mp3" status="start"></bgm>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">Ơ? Bianka đại nhân?</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaQuestionClose" position="right"/>
+ 			<speak chara="_Lalla">Sao thế? Dẫn theo bao nhiêu là người, lại còn hớt ha hớt hải……</speak>
+ 			<show chara="lallaQuestionClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Jimmy mất tích rồi! Giờ chúng tôi phải dùng mùi của cậu ấy để đi tìm!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSeriousClose" position="right"/>
+ 			<speak chara="_Lalla">……？！</speak>
+ 			<show chara="lallaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="left"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Cô Lalla! Có phải thủy thủ trưởng cũng kiêm luôn việc quản gia không? Cô mở được khoang riêng của Jimmy chứ?</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="lallaSeriousClose" position="right"/>
+ 			<speak chara="_Lalla">……Không vấn đề gì. Mời các vị đi theo tôi.</speak>
+ 			<goto goto="100" change="#ffffff"/>
+	  </scene>
+	  <scene id="100" background="alexandriaLighthouse.jpg">
+	  	<bgm src="01_18_horror.mp3" status="start"></bgm>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">……Bianka đại nhân, xin dừng bước.</speak>
+ 			<show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="left"/>
+ 			<speak chara="_Bianka">—— Sao thế, Rita?</speak>
+ 			<show chara="biankaSurpriseClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">Ý ngài vừa rồi là cậu Jimmy đã mất tích…… Rốt cuộc đã xảy ra chuyện gì vậy?</speak>
+ 			<show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="left"/>
+ 			<speak chara="_Bianka">……Cũng phải, các chị vẫn chưa biết gì cả.</speak>
+ 			<show chara="biankaAngryClose" position="left"/>
+ 			<speak chara="_Bianka">Thật hết cách, để tôi giải thích sơ qua cho chị nhé.</speak>
+ 			<goto goto="110" clockwise="1"/>
+	  </scene>
+	  <scene id="110" background="alexandriaLighthouse.jpg">
+	  	<bgm src="01_18_horror.mp3" status="continue"></bgm>
+ 			<show chara="rita17HesitateClose" position="center"/>
+ 			<speak chara="_Rita">……Tình hình là như vậy sao.</speak>  
+ 			<show chara="rita17NormalClose" position="center"/>
+ 			<speak chara="_Rita">Việc tìm cậu Jimmy xin hãy để Rita đi. Có lẽ Bianka đại nhân thích hợp ở lại giữ tàu “Caledonia” hơn.</speak>
+ 			<hide position="center"></hide>
+ 			<show chara="rita17NormalClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="left"/>
+ 			<speak chara="_Bianka">……Này. Chị nói thế là có ý gì?</speak>
+ 			<show chara="biankaSeriousClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">Tôi biết Bianka đại nhân nóng lòng cứu người.</speak>
+ 			<speak chara="_Rita">Nhưng xét từ mục tiêu nhiệm vụ…… tôi cho rằng sự việc lần này không cần 【chúng ta】 ra mặt giải quyết. Nhất là 【ngài】.</speak>
+ 			<show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Chị có ý gì hả?</speak>
+ 			<shake position="left" time="250"></shake>
+ 			<speak chara="_Bianka">Không cho tôi ra mặt giải quyết một vấn đề có liên quan đến tôi? Chị điên rồi à?!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17AngryEmClose" position="right"/>
+ 			<speak chara="_Rita">……Dĩ nhiên là không, Bianka đại nhân.</speak>
+ 			<speak chara="_Rita">Rita chỉ muốn nhắc ngài lưu ý: can dự vào chuyện nội bộ của một thành phố lớn thế này thường mang đến cho mình những rủi ro không ngờ tới.</speak>
+ 			<speak chara="_Rita">Để phòng tình huống xấu nhất, ít nhất một người trong chúng ta nên ở lại giữ căn cứ, đề phòng bất trắc.</speak>
+ 			<show chara="rita17AngryEmClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">……Vậy thì cũng phải là tôi đi tìm, còn chị ở lại chứ? Jimmy được xếp cùng nhóm với tôi, chuyện cậu ấy mất tích tôi cũng phải chịu trách nhiệm!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17AngryClose" position="right"/>
+ 			<speak chara="_Rita">"There are five dangerous faults which may affect a general: (Cho nên bậc làm tướng có năm điều nguy:)</speak>
+ 			<speak chara="_Rita">"Recklessness, which leads to destruction; (Liều chết thì có thể bị giết,)</speak>
+ 			<speak chara="_Rita">"Cowardice, which leads to capture; (Tham sống thì có thể bị bắt,)</speak>
+ 			<speak chara="_Rita">"A hasty temper, which can be provoked by insults; (Nóng giận thì có thể bị khinh nhờn,)</speak>
+ 			<speak chara="_Rita">"A delicacy of honor which is sensitive to shame; (Liêm khiết thì có thể bị làm nhục,)</speak>
+ 			<speak chara="_Rita">"Over-solicitude for his men, which exposes him to worry and trouble. (Thương dân thì có thể bị phiền nhiễu.)</speak>
+ 			<speak chara="_Rita">"These are the five besetting sins of a general, ruinous to the conduct of war. (Năm điều ấy là lỗi của người làm tướng, là tai họa của việc dùng binh.)</speak>
+ 			<speak chara="_Rita" remark="next">"When an army is overthrown and its leader slain, the cause will surely be found among these five dangerous faults. Let them be a subject of meditation." (Quân bị diệt, tướng bị giết, ắt đều do năm điều nguy ấy, không thể không xét kỹ.)</speak>
+			<remark post="U2FsdGVkX1+jgMcjNXOIjAJdTnV6">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đoạn này là nội dung thiên thứ tám “Cửu biến” trong “Binh pháp Tôn Tử”. Phần tiếng Anh lấy từ bản dịch năm 1910 của Lionel Giles (ART OF WAR: THE OLDEST MILITARY TREATISE IN THE WORLD).</p>
+			</remark>	
+ 			<show chara="rita17AngryEmClose" position="right"/>
+ 			<speak chara="_Rita">Bianka đại nhân, xét theo lý luận quân sự, tính cách hiện giờ của ngài không có lợi cho nghề nghiệp của ngài.</speak>
+ 			<speak chara="_Rita">Trước những rủi ro vừa không cần thiết vừa không thể lường trước, Rita không thể tán thành bất kỳ cách làm nào liều lĩnh, hấp tấp.</speak>
+ 			<show chara="rita17AngryEmClose" position="right" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="left"/>
+ 			<speak chara="_Bianka">Đây không phải là hấp tấp! Để phụ tá gánh trách nhiệm thay mình —— một khi đã làm ra chuyện như thế, chủ tướng sau này còn uy tín gì để nói nữa?!</speak>
+ 			<show chara="biankaShoutClose" position="left"/>
+ 			<speak chara="_Bianka">Hơn nữa, chỉ là đi tóm một lũ bắt cóc thôi mà, nguy hiểm được đến đâu chứ?! Valkyrie cấp A mà lại đi thua mấy tên tội phạm cỏn con sao??</speak>
+ 			<show chara="biankaBiteClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<show chara="rita17AngryEmClose" position="right"/>
+ 			<speak chara="_Rita">Nếu Bianka đại nhân nhất quyết muốn đi, vậy ít nhất xin hãy gọi các đồng đội trên tàu “Caledonia” trở về trước ——</speak>
+ 			<show chara="rita17AngryEmClose" position="right" opacity="0.8"/>
+ 			<bgm src="01_18_tango.mp3" status="start"></bgm>
+ 			<show chara="neithLaughClose" position="left"/>
+ 			<speak chara="_Neith">Xong! Mũi của Neith đã sẵn sàng rồi!</speak>
+ 			<show chara="neithSmileClose" position="left"/>
+ 			<speak chara="_Neith">Ai muốn là người đầu tiên phát hiện ra hang ổ của thủ phạm thì đi theo Neith nào!</speak>
+ 			<show chara="neithSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Được! Chúng ta xuất phát!</speak>
+ 			<show chara="biankaShoutClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17AngryClose" position="right"/>
+ 			<speak chara="_Rita">Bianka đại nhân!</speak>
+ 			<show chara="rita17AngryClose" position="right" opacity="0.8"/>
+ 			<show chara="champoSmileClose" position="left"/>
+ 			<speak chara="_Champollion">Cô hầu gái không cần lo. Tôi sẽ để mắt giúp cô cái vị chủ nhân nóng nảy “toàn thân toàn những tính cách không phù hợp” này.</speak>
+ 			<show chara="champoSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="right"/>
+ 			<speak chara="_Rita">A…… Cảm ơn cô……</speak> 			
+ 			<show chara="rita17AngryEmClose" position="right"/>
+ 			<speak chara="_Rita">(Lạ thật…… Người này…… đã nghe lén được gì sao?)</speak>
+ 			<end post="U2FsdGVkX18Eo7yka2bZeNMg03Im"/>
+ 		</scene>
+	</story>
+</data>

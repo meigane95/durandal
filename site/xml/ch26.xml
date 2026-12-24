@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="11_15_gallery.jpg">
+	    <bgm src="11_16_themeOtto.mp3" status="start"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_OttoPapa">Rita. Lần đầu gặp Bianka, cô có cảm nghĩ gì?</speak>
+	    <speak chara="_Rita">……Tôi thấy cô ấy là một người rất đặc biệt.</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_OttoPapa">Nói tiếp đi.</speak>
+	    <speak chara="_Rita">Chỉ là trực giác thôi…… nhưng tôi có cảm giác cô ấy tuy còn nhỏ mà lại thuộc kiểu người “hoài cựu” đến bất ngờ.</speak>
+	    <speak chara="_Rita">Ý tôi là, một khi đã nhận định điều gì, cô ấy sẽ không dễ dàng thay đổi suy nghĩ và cách làm của mình.</speak>
+	    <speak chara="_Rita">Trên đời này có rất nhiều người tuyên bố rằng suy nghĩ của mình sẽ không dễ bị lay chuyển……</speak>
+	    <speak chara="_Rita">……Nhưng những hành vi sớm nắng chiều mưa đã tố cáo họ từ lâu.</speak>
+	    <speak chara="_Rita">Xét từ góc độ này, tôi cho rằng chỉ cần được bồi dưỡng đúng cách, tiểu thư Bianka tương lai nhất định sẽ trở thành trụ cột của Schicksal.</speak>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_OttoPapa">……Nhưng ngài Otto đang đứng đây đâu phải một lãnh đạo giỏi bồi dưỡng Valkyrie?</speak>
+	    <speak chara="_Rita">Giáo chủ nói đùa rồi.</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_OttoPapa">Không, ta không đùa đâu.</speak>
+	    <speak chara="_OttoPapa">Một tổ chức như Schicksal không thích hợp để cấp trung trưởng thành…… Dù sao thì mọi chuyện đều do một mình ta quyết.</speak>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_OttoPapa">Tất nhiên, làm vậy có cái lợi của nó, nên ta cũng không định thay đổi tận gốc.</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_OttoPapa">—— Nếu ta nói, dù là thế, ta vẫn muốn tạo ra cho thế giới này một siêu chiến binh có thể bảo vệ nó trong tương lai: cô nghĩ có khả thi không?</speak>
+	    <speak chara="_Rita">Ngài Giáo chủ…… ngài đang…… hỏi tôi sao?</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_OttoPapa">Ta cho rằng hiện giờ cô là người duy nhất đủ khả năng giúp ta làm việc này —— trong số những người có thân phận phù hợp.</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_OttoPapa">Sớm muộn gì cũng có ngày, giống như các tiền bối của mình, Bianka sẽ nhận ra vị giáo chủ của mình không phải kiểu người mà cô bé thấy ở bề ngoài —— trong xương tủy, ông ta thậm chí còn hoàn toàn trái ngược.</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_OttoPapa">Khi thời khắc ấy đến, liệu cô bé có còn giữ được đủ bình tĩnh hay không…… Việc này giao cho cô đấy, Rita Rossweisse.</speak>
+	    <goto goto="20" clockwise="1"/>
+    </scene>
+    <scene id="20" background="submarineDoctorRoom.jpg">
+	    <bgm src="11_16_themeOtto.mp3" status="continue"></bgm>
+	    <text>Lúc đầu, tôi gần như không hiểu ngài Giáo chủ đang nói gì.</text>
+	    <text>Ngài đưa cho tôi hồ sơ của mấy người hoàn toàn khác nhau:</text>
+	    <text>Eleanor, Ottavilla, Rhiannon, Theresa.</text>
+	    <text>Trong số họ, có người từ chối danh hiệu Valkyrie cấp S rồi rời khỏi tổng bộ;</text>
+	    <text>Có người bất hạnh biến thành quái thú Honkai trong một thí nghiệm cấp tiến, để rồi đồng đội chỉ còn cách hạ sát ngay tại chỗ;</text>
+	    <text>Thậm chí có người phản bội thẳng chính Schicksal, chết rồi còn bị phán quyết “xóa bỏ mọi ghi chép”.</text>
+	    <text>Còn ngoại lệ duy nhất sót lại…… thậm chí còn chẳng phải Valkyrie.</text>
+	    <text>Dường như dưới sự cai trị của Schicksal…… nếu muốn trưởng thành đến mức có thể một mình cứu cả thế giới, ta nhất định sẽ nảy sinh đủ loại xung đột không ngờ tới với chính tổ chức này.</text>
+	    <text>Vậy còn bản thân ngài Giáo chủ, công việc mà ngài thật sự mong tôi hoàn thành là gì đây……</text>
+	    <goto goto="30" change="#ffffff"/>
+    </scene>
+    <scene id="30" background="CG26-1.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">Ưm…… Cô Ragna……</speak>
+	    <speak chara="_Rita">(……Nói mớ sao?)</speak>
+	    <speak chara="_Bianka">Em…… có nhiều chỗ…… không giống các bạn ấy……</speak>
+	    <speak chara="_Bianka">Bản thân em thì chẳng sao cả……</speak>
+	    <speak chara="_Bianka">Nhưng đã có những người hâm mộ hoặc ghen tị với em, bắt đầu bắt chước em……</speak>
+	    <speak chara="_Bianka">Em nhìn ra được…… họ chỉ đang tự ép mình thôi……</speak>
+	    <speak chara="_Bianka">Nên rất vất vả…… mà lại chẳng nắm được mấu chốt……</speak>
+	    <speak chara="_Rita">（……）</speak>
+	    <speak chara="_Bianka">Cô ơi…… Em thấy Rita cũng rất mạnh…… Chị ấy làm thế nào mà được vậy?</speak>
+	    <speak chara="_Rita">（！）</speak>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_Bianka">Thế ạ, ra là vậy.</speak>
+	    <speak chara="_Bianka">Chuyện thường ngày của kẻ mạnh…… chính là sự lãng mạn của kẻ yếu…… ạ.</speak>
+	    <speak chara="_Bianka">Dù là niềm vui, hay nỗi đau…… đều là lãng mạn……</speak>
+	    <speak chara="_Bianka">……Nhưng mà, sẽ luôn có người không thể tận hưởng những “lãng mạn” ấy, đúng không? Họ phải làm sao đây?</speak>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_Bianka">Đúng nhỉ.</speak>
+	    <speak chara="_Bianka">Cô nói đúng…… Người không lãng mạn thì không thể nào làm Valkyrie mãi được……</speak>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_Bianka">Ơ?</speak>
+	    <speak chara="_Bianka">Rồi sẽ có một ngày…… các bạn ấy cũng sẽ dùng cách của riêng mình…… để bảo vệ em sao?</speak>
+	    <speak chara="_Rita">（……）</speak>
+	    <goto goto="40" clockwise="1"/>
+    </scene>
+    <scene id="40" background="submarineCabinBlur.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+	    <show chara="yukimuraTalkClose" position="left"/>
+	    <speak chara="_Yukimura">Cô Rita, tình hình…… giờ thế nào rồi?</speak>
+	    <show chara="yukimuraTalkClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Không sao đâu, cô ấy ngủ rất yên, thậm chí còn nói mớ một hồi nữa cơ.</speak>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Ngược lại là cô Yukimura…… Cô đã thức trắng cả đêm rồi phải không? Tuy “Tinh Ngữ Giả” thể chất cường tráng, nhưng cô cũng phải giữ gìn sức khỏe vừa mới hồi phục chứ.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="yukimuraColdClose" position="left"/>
+	    <speak chara="_Yukimura">Người Thần Châu xưa có câu: “Ơn một giọt nước, đền cả dòng suối” —— huống chi đây còn là ơn cứu mạng.</speak>
+	    <show chara="yukimuraSmileClose" position="left"/>
+	    <speak chara="_Yukimura">Vả lại, cô Rita —— thật ra cô cũng có nghỉ ngơi tử tế đâu?</speak>
+	    <show chara="yukimuraSmileClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Tôi là phụ tá của Bianka đại nhân. Đây là phận sự của tôi.</speak>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Tôi rất hiểu và cảm động trước tấm lòng muốn báo ơn của cô Yukimura…… nhưng cũng xin cô nhất định phải chăm sóc tốt cho bản thân.</speak>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Vài tiếng nữa thôi là Bianka đại nhân sẽ hồi phục hoàn toàn —— từ giờ đến lúc đó, nếu cô muốn tranh thủ nghỉ một lát, tôi có thể chuẩn bị cho cô ít thuốc ngủ.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="yukimuraTalkClose" position="left"/>
+	    <speak chara="_Yukimura">……</speak>
+	    <show chara="yukimuraSmileClose" position="left"/>
+	    <speak chara="_Yukimura">Cũng được, vậy thì tôi “cung kính không bằng tuân mệnh”.</speak>
+	    <goto goto="50" clockwise="1"/>
+    </scene>
+    <scene id="50" background="cafeAbyssAngel.jpg">
+	    <bgm src="12_29_street.mp3" status="start"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>Tiền bối Ragna từng nói, hầu gái là vô địch.</text>
+	    <text>Lúc đầu, tôi chỉ nghĩ đó là câu nói đùa, hoặc là sở thích cá nhân của tiền bối……</text>
+	    <text>Nhưng giờ đây, tôi dần hiểu ra hàm ý thật sự của câu nói ấy.</text>
+	    <text>Nó không có nghĩa là một người trở nên vô địch nhờ làm hầu gái; mà là một người chỉ có thể làm tốt vai trò hầu gái khi luôn ở trạng thái hoàn hảo nhất.</text>
+	    <text>—— Cũng giống như câu “người mẹ là vô địch” vậy.</text>
+	    <text>Nếu không có thể chất chỉ cần ngủ bốn tiếng là tỉnh táo được cả ngày, hẳn tôi cũng chẳng thể đóng tròn vai này.</text>
+	    <text>……Không hiểu sao, tôi lại nhớ đến một trang sách rời kẹp trong tập hồ sơ của các Valkyrie ấy.</text>
+	    <text>Nó được cắt ra từ một cuốn tiểu thuyết, mép cắt phẳng phiu, ngay ngắn ——</text>
+	    <text remark="next">“Trong đầu anh cứ hiện ra mãi một cảnh tượng, có cả một đám trẻ con chơi đùa trong một cánh đồng lúa mạch rộng lớn.”</text>
+	    <text remark="next">“Hàng nghìn hàng vạn đứa nhóc, xung quanh chẳng có lấy một người lớn, ý anh là —— ngoại trừ anh.”</text>
+	    <text remark="next">“Còn anh thì đứng ngay bên mép cái vực chết tiệt ấy; việc của anh là canh ở đó, hễ có đứa nào chạy về phía mép vực thì anh tóm nó lại ——”</text>
+	    <text remark="next">“Ý anh là bọn trẻ cứ chạy như điên, chẳng biết mình đang chạy đi đâu —— anh phải từ đâu đó nhảy ra mà tóm chúng lại.”</text>
+	    <text remark="next">“Cả ngày anh chỉ làm mỗi việc đó, anh chỉ muốn làm người bắt trẻ đồng xanh.”</text>
+	    <text remark="next">“Anh biết chuyện này điên rồ, nhưng đó cũng là việc duy nhất anh thật lòng muốn làm.”</text>
+			<remark post="U2FsdGVkX1837JTjrcOLdwgLDIYj">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Bắt trẻ đồng xanh” (The Catcher in the Rye) là tiểu thuyết của nhà văn Mỹ J.D. Salinger, xuất bản năm 1951.</p>
+				<p class="article-text">Khi “Bắt trẻ đồng xanh” mới ra mắt, nhiều trường học và thư viện đã liệt nó vào danh sách sách cấm; nhưng ngày nay, nó lại là sách đọc bắt buộc ở nhiều trường học Mỹ. Có nhà phê bình nói rằng cuốn sách đã “ảnh hưởng to lớn đến mấy thế hệ thanh niên Mỹ”.</p>
+			</remark>	
+	    <text>—— Chủ nhân của trang sách này, cuối cùng đã phản bội Schicksal.</text>
+	    <text>Trong tương lai, đường đời của tôi và người ấy nhiều khả năng sẽ chẳng có điểm nào giống nhau……</text>
+	    <text>……Nhưng cũng không phải là tôi không thể hiểu được tâm trạng ấy.</text>
+	    <text>Huống hồ, tuy là một kẻ phản bội, cô ấy cũng là một kẻ mạnh.</text>
+	    <text>Nếu như cô ấy còn sống đến thời đại này của chúng tôi ——</text>
+	    <text>Có lẽ Bianka đã không cô độc đến vậy.</text>
+	    <text>……Không, với đứa trẻ ấy, cô độc chưa bao giờ là một nỗi cô đơn.</text>
+	    <text>Thứ cô ấy cần không phải là cái mạnh có được nhờ so sánh ——</text>
+	    <text>—— Mà là sự thật rằng chính mình đang “không ngừng mạnh lên”.</text>
+	    <text>Cô ấy là một người đặc biệt như thế đấy.</text>
+	    <text>……</text>
+	    <goto goto="60" clockwise="1"/>
+    </scene>
+    <scene id="60" background="submarineDoctorRoom.jpg">
+	    <bgm src="theme.mp3" status="start"></bgm>
+	    <text>Hình như tôi đã mơ một giấc mơ rất dài.</text>
+	    <text>Vụn vỡ, hỗn loạn, loang loáng như đèn kéo quân…… nhưng chi tiết thì tôi chẳng nhớ nổi chút nào.</text>
+	    <text>Ánh nắng xuyên qua ô cửa tròn rọi vào phòng —— đây chắc là phòng y tế, còn các thủy thủ có lẽ đang nghỉ trưa.</text>
+	    <text>Đúng rồi, nỗ lực trước đó của tôi hẳn là đã thành công. Thế nên họ mới thong thả quay về như thế này.</text>
+	    <text>Nếu nói có gì lạ thì……</text>
+	    <text>Cứ như phép màu ——</text>
+	    <text>Lúc tôi tự tỉnh giấc, chăn vẫn còn đắp ngay ngắn trên người.</text>
+	    <text>……Ơ?</text>
+	    <goto goto="70" change="#ffffff"/>
+    </scene>
+    <scene id="70" background="CG26-2.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <text>Ngay khoảnh khắc ngồi dậy trên giường bệnh, tôi liền hiểu “phép màu” nhỏ bé ấy từ đâu mà có.</text>
+	    <text>……Chị ấy đang gục ngủ say bên cuối giường tôi.</text>
+	    <text>Không chút phòng bị, khiến người ta thấy vừa thân quen, lại vừa xa lạ.</text>
+	    <text>……</text>
+	    <text>Hồi đầu, nói thật, tôi chỉ coi chị ấy là một kẻ quái gở.</text>
+	    <text>Chẳng biết cái ông Otto kia lại giở trò gì, rõ ràng là nhiệm vụ quan trọng đến thế, vậy mà lại xếp cho tôi một phụ tá chẳng dính dáng gì tới hai chữ “nghiêm túc”.</text>
+	    <text>Về sau, tôi nhận ra người này cũng có sự kiên định của riêng mình…… So với bản thân nhiệm vụ, dường như chị ấy coi trọng sự tồn tại của 【con người】 “Bianka” này hơn.</text>
+	    <text>Tuy nghĩa vụ của phụ tá thường vẫn là thế……</text>
+	    <text>Nhưng sau đó chị ấy đã cứu tôi, cứu tất cả chúng tôi —— dù đó chỉ là một phương án đã được tính sẵn từ trước, và chỉ giấu mỗi mình tôi.</text>
+	    <text>……</text>
+	    <text>Lạ thật, sao tôi phải nghĩ về chuyện này chứ?</text>
+	    <text>Chẳng phải tất cả chỉ là công việc của chị ấy thôi sao?</text>
+	    <text>Bản ngã của chị ấy, điều chị ấy theo đuổi, thật ra tôi đâu nhất thiết phải truy hỏi cho đến cùng……</text>
+	    <text>Nhưng mà ——</text>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="submarineDoctorRoom.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left"/>
+	    <speak chara="_ShigureKira">Làm phiền nhé, chị vào ——</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">(Suỵt ——)</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">(Cứ để chị ấy ngủ một lát đi.)</speak>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">(Có gì mình ra ngoài nói.)</speak>
+	    <goto goto="90" change="#ffffff"/>
+    </scene>
+    <scene id="90" background="submarineCabinBlurSunset.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="left"/>
+	    <speak chara="_ShigureKira">Tuyệt quá, cuối cùng em cũng tỉnh rồi!</speak>
+	    <speak chara="_ShigureKira">Trong người có chỗ nào khó chịu không?</speak>
+	    <speak chara="_ShigureKira">Vẫn nhận ra mọi người là ai đấy chứ?</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Ưm……</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Khó chịu thì không, đúng hơn là tràn trề sinh lực hơn bao giờ hết ấy chứ?</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">Còn chị võ sĩ kia sau đó thế nào rồi? Người không sao chứ?</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Không sao, giờ cô ấy đang nhờ thuốc ngủ mà ngủ bù trong phòng thủy thủ rồi.</speak>、
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="left"/>
+	    <speak chara="_ShigureKira">Cô ấy lo cho em lắm, nghe nói tối qua đã canh ở ngoài này suốt cả đêm —— thậm chí còn vì em mà lấy nước biển làm “mizugori” nữa.</speak>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Đó là cái gì vậy?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">Là một kiểu cầu nguyện ở vùng Cực Đông thời xưa: cởi hết quần áo, dội nước lạnh khắp người để cầu phúc cho người khác.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Nhưng mà Tinh Ngữ Giả thì không bị cảm đâu, nên em cũng khỏi phải lo ngược lại cho cô ấy.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Phì. …… Thuyền trưởng đâu rồi?</speak>
+	    <show chara="biankaDressSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left"/>
+	    <speak chara="_ShigureKira">Ở ngoài đài chỉ huy. Em định lên tìm cô ấy à?</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Ừm. Cái phương án mà nghị trưởng nhắc đến hôm trước…… tôi muốn vì thế giới này mà thử một lần.</speak>
+	    <show chara="biankaDressSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="left"/>
+	    <speak chara="_ShigureKira">……Em không suy nghĩ thêm chút nữa sao? Người thực hiện kế hoạch đó sẽ phải mạo hiểm tính mạng không ít đâu.</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left"/>
+	    <speak chara="_ShigureKira">Em…… thật sự không phải đang ngủ mê đấy chứ?</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">……Tất nhiên là không rồi.</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Chị quên rồi à? Tôi và Rita đều đeo “Genius” mà.</speak>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Trong khoảng thời gian hai thế giới tiến lại gần nhau này, chúng tôi có thể rút về thế giới ban đầu bất cứ lúc nào, ở bất cứ đâu.</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">—— Chị nghĩ còn ai hợp để gánh loại rủi ro ấy hơn chúng tôi nữa?</speak>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Với lại, cứ xem tình hình từ hôm qua đến hôm nay thì sức kháng năng lượng Honkai của tôi cũng chắc chắn không có vấn đề gì, đúng không?</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">Em…… không lẽ cũng là để chứng minh điều đó nên mới……</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">À, không có gì. Chị nghĩ sang chuyện không liên quan thôi.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">(Nếu làm việc gì cũng nghĩ phức tạp đến thế thì đã chẳng phải là Bianka của bây giờ rồi…… Ha ha.)</speak>
+	    <goto goto="100" clockwise="1"/>
+    </scene>
+    <scene id="100" background="seaWaveSunset.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Chào. Cô đến rồi đấy à.</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, nghe tiếng leo thang vừa nãy là tôi biết chắc cô rồi.</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka">Thuyền trưởng ở đây ngắm cảnh à?</speak>
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Ừ.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">……Còn cô? Đến để báo tôi biết cô quyết định tham gia kế hoạch của nghị trưởng rồi à?</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">Ơ? Sao…… sao cô biết?</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha, bỏ quá cho tôi nhé, tôi ăn bánh mì nhiều hơn cô hai mươi năm mà.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Vừa nãy, lúc cô còn chưa tới —— tôi cứ nhớ lại mãi một cuốn sách ở Đại Thư viện.</speak>
+	    <speak chara="_Shakespeare">Nó mở đầu thế này:</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare" remark="next">“Ông là một ông già đơn độc trên chiếc thuyền nhỏ, câu cá giữa dòng Gulf Stream, và đã tám mươi tư ngày liền ông chẳng câu được con cá nào.”</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileAhClose" position="right"/>
+	    <speak chara="_Bianka" remark="next">…… “Con người có thể bị hủy diệt, nhưng không thể bị đánh bại?”</speak>
+			<remark post="U2FsdGVkX1+0S+Ev9NslvrDBBkgH">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Ông già và biển cả” (The Old Man and the Sea) là tác phẩm cuối cùng xuất bản lúc sinh thời và cũng là tác phẩm quan trọng nhất của Ernest Miller Hemingway: theo lời chính ông, đó là “tác phẩm hay nhất đời ông”.</p>
+				<p class="article-text">p.s. Hai đoạn dưới đây đều là tổng kết của chính tác giả, và chúng 【không hề mâu thuẫn】 ——</p>
+				<p class="article-text">“Chủ nghĩa tượng trưng là trò mới của mấy ông học giả. Chẳng có gì là tượng trưng cả. Biển là biển. Ông già là ông già. Cậu bé là cậu bé. Cá là cá. Cá mập thì toàn là cá mập, không tốt hơn cũng chẳng xấu hơn những con cá mập khác. Tất cả những thứ tượng trưng mà người ta nói đều là nhảm nhí.”</p>
+				<p class="article-text">“Tôi cố gắng viết về một ông già thật, một cậu bé thật, một vùng biển thật, một con cá thật và những con cá mập thật. Nhưng nếu tôi viết về họ đủ hay và đủ thật, họ có thể tượng trưng cho rất nhiều điều.”</p>
+			</remark>	
+	    <show chara="biankaDressSmileAhClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, người đến từ “tương lai” như cô quả nhiên rành tác phẩm này thật.</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">Có điều…… nếu ai đó chưa từng nghiêm túc nếm trải chuyện “bắt cá” —— thì với người đó, câu nói mang tính đúc kết này chẳng qua chỉ là một món đồ trang trí để tự lừa mình dối người thôi.</speak>
+	    <show chara="shakesCasualDislikeClose" position="left"/>
+	    <speak chara="_Shakespeare">Người trẻ dễ hô khẩu hiệu “không sợ thất bại” nhất…… nhưng không may là, người trẻ làm việc cũng thường dễ bỏ dở giữa chừng nhất.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">—— Thế nên cô mới là ngoại lệ trong những ngoại lệ. Nếu ai cũng có mục tiêu rõ ràng như cô, hẳn thế giới này sẽ vận hành hiệu quả hơn.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Nhưng mà, “không có nghị lực” cũng là quyền tự do của họ, đúng không?</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">Tuy tôi không biết người ta “ba lòng hai ý” kiểu gì…… nhưng tôi hiểu, đó cũng là một lối sống có thể khiến người ta vui vẻ tận hưởng.</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualMercyClose" position="left"/>
+	    <speak chara="_Shakespeare">“Một người phụ nữ nhìn xuống mặt nước, giữa đống lon bia rỗng và xác cá nhồng, thấy một bộ xương sống trắng, vừa to vừa dài,”</speak>
+	    <speak chara="_Shakespeare">“cuối bộ xương là một cái đuôi khổng lồ, cứ dập dềnh đong đưa theo con nước, trong khi ngọn gió đông mạnh mẽ không ngừng cuộn lên những đợt sóng lớn ngoài cửa vịnh.”</speak>
+	    <speak chara="_Shakespeare">“‘Cái gì thế kia?’ Cô chỉ vào bộ xương sống dài của con cá lớn mà hỏi một người bồi bàn. Bộ xương giờ đây chỉ còn là thứ rác rưởi chờ thủy triều cuốn đi.”</speak>
+	    <speak chara="_Shakespeare">“‘Cá mập,’ người bồi bàn nói, ‘Haiz, cá mập.’ Anh ta vốn định giải thích đầu đuôi câu chuyện.”</speak>
+	    <speak chara="_Shakespeare">“‘Ồ, tôi chưa từng biết cá mập lại có cái đuôi bề thế, dáng đẹp đến vậy đấy.’”</speak>
+	    <speak chara="_Shakespeare">“‘Anh cũng không biết.’ Người đàn ông đi cùng cô nói.”</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">—— Người ba lòng hai ý không nhìn thấy con cá. Họ chỉ thấy miếng thịt trên đĩa, và bộ hài cốt chẳng khác gì rác rưởi.</speak>
+	    <show chara="shakesCasualDislikeClose" position="left"/>
+	    <speak chara="_Shakespeare">Cô thấy dù số phận đã định những người đó chỉ có thể như vậy thì cũng chẳng sao à?</speak>
+	    <show chara="shakesCasualDislikeClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Chẳng sao cả.</speak>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">Cô nghĩ xem, trên đời này đâu thể ai cũng làm ngư dân được?</speak>
+	    <show chara="biankaDressSneerClose" position="right"/>
+	    <speak chara="_Bianka">Nghề ngư dân tồn tại, chẳng phải là để trên đĩa của mọi người có được miếng thịt ngon hiếm thấy, và để họ nhìn vào bộ xương, tiêu bản hay đoạn phim mà tưởng tượng ra con cá lớn trong lòng mình sao?</speak>
+	    <show chara="biankaDressSneerClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, nhưng đó làm sao mà là con 【cá】 thật được? Họ còn chưa thấy nó bao giờ cơ mà!</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="right"/>
+	    <speak chara="_Bianka">……Chuyện đó cũng đành chịu thôi. Dù sao thì ai cũng có giới hạn của mình mà.</speak>
+	    <show chara="biankaDressSmileClose" position="right"/>
+	    <speak chara="_Bianka">Hơn nữa, khi tôi một lòng một dạ đuổi theo mục tiêu, hẳn tôi cũng đã bỏ lỡ nhiều cảnh đẹp ở những lĩnh vực khác, đúng không?</speak>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Tuy người ta hay nói “đỉnh cao hiểm trở mới lắm phong quang”……</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">……Nhưng rốt cuộc, mỗi người cũng chỉ có thể chọn một tuyến tham quan mà mình có thể 【tự thân trải nghiệm】 thôi, phải không?</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualSeriousClose" position="left"/>
+	    <speak chara="_Shakespeare">……</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, cô nói đúng.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Chỉ là, lúc nào cũng có những kẻ tự cho mình là phi thường, cứ thích thử những việc mà xem chừng họ chẳng thể nào làm nổi.</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Đôi khi họ may mắn thành công; còn phần nhiều thì thua tan tác, chẳng ngoài dự đoán.</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="right"/>
+	    <speak chara="_Bianka">……Nhưng dù vậy, họ cũng giống như người ngư dân kia, ít nhất đã được thấy con cá lớn thật sự, tươi sống, đúng không?</speak>
+	    <show chara="biankaDressNormalClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha! Nói hay lắm!</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Là tôi tự coi nhẹ mình rồi. Đúng thật, đâu thể cứ lấy thành bại mà luận anh hùng.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Ngay cả tôi cũng phải tôn trọng quá khứ của chính mình mới được.</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……Hửm? Quá khứ của thuyền trưởng? Với tư cách nhà soạn kịch, chẳng phải cô đã ở tầm thế giới rồi sao?</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+	    <speak chara="_Shakespeare">……À. Không phải nói chuyện đó đâu.</speak>
+	    <show chara="shakesCasualNormalClose" position="left"/>
+	    <speak chara="_Shakespeare">Chẳng bao lâu nữa, chúng ta sẽ có dịp thật sự thích hợp để nói về nó.</speak>
+	    <show chara="shakesCasualNormalClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Không có gì. Còn lúc này, cô cứ tạm coi như là……</speak>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">…… “Ông già đang mơ về những con sư tử” đi!</speak>
+	    <goto goto="110" clockwise="1"/>
+    </scene>
+    <scene id="110" background="black">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+	    <text>Rạng sáng hôm sau. Ai Cập, cảng Alexandria, trung tâm điều khiển vệ tinh ——</text>
+	    <goto goto="120" change="#ffffff"/>
+    </scene>
+    <scene id="120" background="satelliteControlCenter.jpg">
+	    <bgm src="bigTask.mp3" status="start"></bgm>
+	    <show chara="micheDrySmileClose" position="left"/>
+	    <speak chara="_Michel">……Tốt lắm, mọi thứ đã sẵn sàng.</speak>
+	    <show chara="micheDrySmileClose" position="left" opacity="0.8"/>
+	    <show chara="shelleyBoredClose" position="right"/>
+	    <speak chara="_Shelley">Cô thật sự quyết định làm vậy à?</speak>
+	    <show chara="shelleyBoredClose" position="right" opacity="0.8"/>
+	    <show chara="micheFocusClose" position="left"/>
+	    <speak chara="_Michel">Tất nhiên. Sứ mệnh của “quản đốc” sắp kết thúc tại đây —— tôi đâu thể để lại cho các vị một mớ hỗn độn bỏng tay được?</speak>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">……Đây cũng là thứ duy nhất mà một kẻ tu hú chiếm tổ như tôi có thể bù đắp cho các vị.</speak>
+	    <show chara="micheArrogantClose" position="left" opacity="0.8"/>
+	    <show chara="thalesSeriousClose" position="right"/>
+	    <speak chara="_Thales">Cô cũng nhẫn tâm với chính mình thật đấy, quản đốc.</speak>
+	    <show chara="AliceSilentClose" position="right"/>
+	    <speak chara="_Alice">……</speak>
+	    <show chara="wattRelievedClose" position="right"/>
+	    <speak chara="_Watt">……Nhưng nói ngược lại, chúng tôi cũng có thể giúp cô mà, đúng không?</speak>
+	    <show chara="manfredSmileClose" position="right"/>
+	    <speak chara="_Manfred">Phải đấy. Theo lời cô thì đây là một hành động giải cứu thế giới cơ mà.</speak>
+	    <show chara="neithComplainClose" position="right"/>
+	    <speak chara="_Neith">Không cho chúng tôi giúp một tay là không được đâu nhé?</speak>
+	    <show chara="neithComplainClose" position="right" opacity="0.8"/>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">Phì. Tất nhiên rồi. Đúng hơn là tôi cũng đang cần các vị giúp đây.</speak>
+	    <show chara="micheDrySmileClose" position="left"/>
+	    <speak chara="_Michel">Chỉ có điều —— đừng để lại bằng chứng nào lộ liễu quá nhé? Trên danh nghĩa, các vị đều là “con tin” quý giá của tôi mà.</speak>
+	    <show chara="micheArrogantClose" position="left"/>
+	    <speak chara="_Michel">—— Các vị, hãy cùng chơi một ván cờ lớn chưa từng có trong lịch sử nào!</speak>
+	    <end post="U2FsdGVkX19Jw9hQNH6qmTwkbqDR"/>
+    </scene>
+  </story>
+</data>

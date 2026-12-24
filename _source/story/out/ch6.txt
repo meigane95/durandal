@@ -1,0 +1,189 @@
+6:0000|Thư viện.
+6:0001|Với những người không có nền tảng tri thức tương ứng, từng dãy giá sách chẳng qua chỉ là nghĩa địa văn hóa xây nên từ những con chữ tẻ nhạt.
+6:0002|Còn với những ai hiểu chúng đang nói gì, thư viện lại là một Valhalla ồn ào náo nhiệt, là điện thờ anh linh nơi trí tuệ giao lưu xuyên qua thời gian và không gian.
+6:0003|<p class="article-text">“Tôi đề nghị xem xét câu hỏi: ‘Máy móc có biết suy nghĩ không?’”</p> <p class="article-text">“Việc suy xét này nên bắt đầu từ chỗ định nghĩa xem hai thuật ngữ ‘máy móc’ và ‘suy nghĩ’ rốt cuộc có nghĩa là gì. Các định nghĩa ấy có thể sẽ được cố gắng đóng khung trong cách dùng thường ngày của những từ này——nhưng thái độ đó thật ra rất nguy hiểm.”</p>
+6:0004|<p class="article-text">“Nếu nội hàm của hai từ ‘máy móc’ và ‘suy nghĩ’ được xây dựng trên cách dùng thường ngày của chúng, ta sẽ rất khó thoát khỏi kết luận thế này: nội hàm và lời đáp của câu hỏi ‘Máy móc có biết suy nghĩ không’ chỉ có thể tìm trong những lựa chọn đã được định sẵn từ lâu, chẳng khác nào một cuộc ‘thăm dò dư luận’ của công ty khảo sát.”</p> <p class="article-text">“Điều đó thật nực cười.”</p>
+6:0005|<p class="article-text">“Thay vì cố đưa ra một định nghĩa như thế, tôi sẽ thay chính câu hỏi này bằng một câu hỏi khác——liên quan mật thiết với nó, và tương đối mà nói thì có thể diễn đạt bằng ngôn từ không chút mập mờ.”</p> <p class="article-text">“Hình thức mới của câu hỏi có thể được mô tả bằng một trò chơi, định nghĩa bởi những thuật ngữ rõ ràng——”</p>
+6:0006|“——Chúng ta gọi nó là ‘trò chơi bắt chước’.”
+6:0007|Chú thích:
+6:0008|Đoạn văn này dịch từ bài báo “Máy tính và trí thông minh” (Computing Machinery and Intelligence) do Alan Turing (Alan Mathison Turing) công bố năm 1950.
+6:0009|“Trò chơi bắt chước” ở đây (đời sau gọi là “phép thử Turing”) nghĩa là: một người (ký hiệu C) dùng thứ ngôn ngữ mà cả người ấy lẫn đối tượng thử nghiệm đều hiểu, đặt một chuỗi câu hỏi tùy ý cho hai đối tượng mà mình không thể trực tiếp quan sát (một cỗ máy, ký hiệu A; một người có tư duy bình thường, ký hiệu B)——nếu sau một quá trình hỏi đáp đủ dài mà C vẫn không thể phán đoán chính xác giữa A và B ai là máy, ai là người, thì cỗ máy A được coi là đã thắng “trò chơi bắt chước” (tức “vượt qua phép thử Turing”).
+6:0010|Giá trị lý thuyết của phép thử Turing nằm ở chỗ nó đưa ra một tiêu chuẩn đánh giá khả thi: nếu một cỗ máy có thể ổn định giành phần thắng trong “trò chơi bắt chước”, thì xét từ góc độ khách quan, “năng lực tâm trí” của cỗ máy đó không có gì khác biệt với “con người”.
+6:0011|Bạn chăm chú nghiền ngẫm tập luận văn của Alan Turing, hoàn toàn không hay biết hai người đồng hành đã rời khỏi khu vực này.
+6:0012|Có điều, chuyện này cũng phải trách hai người họ suốt dọc đường cứ mải nói chuyện của mình——ít nhất thì người không rõ đầu đuôi chắc chắn chẳng thể ngờ hai “vua chém gió” kia lại đúng là bạn đồng hành của bạn.
+6:0013|Có lẽ vì luận văn của thầy Turing này quá cao siêu, cơn buồn ngủ bắt đầu không ngừng ập lên não bạn.
+6:0014|Không được, dừng ở đây là đứt mạch suy nghĩ mất. Ít nhất đọc xong đoạn này rồi hẵng nghỉ.
+6:0015|Ơ? Có phải mình…… quên mất chuyện gì rất quan trọng không nhỉ……
+6:0016|Không xong rồi, mắt sắp không mở ra nổi nữa……
+6:0017|Buồn…… ngủ quá……
+6:0019|Trước khi mất đi ý thức, hình như bạn ngửi thấy một mùi nước hoa thoang thoảng.
+6:0020|Chuyện này là sao!?
+6:0021|Chẳng phải cô vừa nói chắc như đinh đóng cột rằng cậu ta nhất định vẫn còn ở cái “Phòng Tư liệu Khoa học Hậu hiện đại” này sao?!
+6:0022|Kết quả thì sao? Đến trong nhà vệ sinh cũng chẳng có lấy một bóng người!!
+6:0023|Lạ thật, một con mọt sách thì chạy đi đâu được chứ……
+6:0024|Lúc đó, chúng ta đi dọc theo hành lang từ đại sảnh đến tận đây…… Đúng là tôi đã đứng ở chỗ này giới thiệu cho 【cả hai】 bạn thế nào là “khoa học hậu hiện đại”——tức là những tri thức của thế giới bên ngoài mà chúng tôi chưa nắm được một cách có hệ thống;
+6:0025|Sau đó, chúng ta lên cầu thang tới sảnh cửa sau, ra khỏi tòa nhà, ngắm phong cảnh……
+6:0026|Nếu cậu ấy lạc mất chúng ta thì khả năng lớn nhất đúng là “vẫn đang cắm đầu đọc sách ở đây” mà……
+6:0027|Giờ còn phân tích mấy cái đó thì ích gì!
+6:0028|Phát loa tìm người! Phong tỏa cửa chính! Rà soát từng tầng!
+6:0029|Chẳng phải cô nói lịch sử thành phố này đầy rẫy tội ác buôn bán người sao? Cái đồ nhát gan sợ phiền phức như cậu ta, tự mình thì chạy đi đâu được?!
+6:0030|Đây chắc chắn không phải đi lạc thông thường——mà là dụ dỗ, là bắt cóc!
+6:0033|Tôi thừa nhận “tình huống xấu nhất” mà cô nói không phải là không thể xảy ra.
+6:0034|Phát loa tìm người thì không cần thủ tục gì; nhưng hai biện pháp còn lại thuộc loại hành vi gây xáo trộn nghiêm trọng trật tự trong thư viện, phải được đích thân quán trưởng phê duyệt mới có thể thực hiện.
+6:0035|——Vậy thì chúng ta đi tìm quán trưởng! Đi ngay bây giờ!
+6:0036|Nếu cậu ta thật sự mất tích trong cái thư viện này——
+6:0037|——Các người, tất cả, đừng hòng yên thân!
+6:0038|Bình tĩnh!
+6:0039|Quán trưởng của chúng tôi là người thấu tình đạt lý…… nhưng cô bây giờ thì chẳng khác nào chuyên đến để kiếm chuyện.
+6:0040|Cô…… cô nói cái gì?!
+6:0041|Tôi biết cô đang sốt ruột vì không tìm thấy bạn đồng hành, nhưng việc gì cũng phải làm từng bước một. Cô không thể bỏ qua những bước cần thiết để đi gây phiền phức thẳng cho tất cả những người đang đọc sách ở đây.
+6:0042|Chỉ khi mọi người đều tôn trọng quy tắc, quy tắc mới có thể phục vụ mọi người!
+6:0044|Ngoài ra…… nếu cô thấy đe dọa bạo lực là một thủ đoạn đáng ghét, thì trước khi sự việc được kết luận rõ ràng, xin hãy thu lại thái độ hùng hổ dọa người như vừa rồi.
+6:0045|Đây là vấn đề tu dưỡng cá nhân.
+6:0046|Cốc. Cốc.
+6:0047|Mời vào.
+6:0048|Thưa quán trưởng. Vừa rồi chúng tôi có phát một thông báo tìm người trên loa——chắc ngài cũng đã nghe thấy.
+6:0049|Chúng tôi đã chạy khắp mọi nơi có thể nghĩ ra nhưng vẫn không thu được gì, không có chút manh mối nào.
+6:0050|Một người sống sờ sờ ra đó, đi lạc xong mà đến một nhân chứng cũng không tìm nổi! Ở chỗ các người phải báo cảnh sát thế nào? Ít nhất hãy để tôi báo cảnh sát!
+6:0051|Chúng ta đang báo cảnh sát rồi đây. Tôi nói rồi mà, bản thân Đại Thư viện chính là cơ quan chấp pháp.
+6:0053|……Thales. Ý các cô là có người mất tích trong thư viện của chúng ta——mà không để lại dù chỉ một chút dấu vết?
+6:0054|Đúng vậy. Tôi vừa dùng chương trình tra cứu nhanh kiểm tra băng giám sát ở tất cả các lối ra, không có ai cùng vóc dáng với người mất tích rời khỏi thư viện cả.
+6:0055|Còn có cả băng giám sát à? Cũng phải, các người có mấy con robot tiên tiến đến thế cơ m——
+6:0056|Đừng ngắt lời trình bày của tôi, cô Valkyrie.
+6:0057|Thưa quán trưởng, đã là theo camera giám sát thì người mất tích chưa hề rời đi——vậy việc phát loa tìm người mà không nhận được phản hồi nào là vô cùng đáng ngờ.
+6:0058|Tôi cho rằng cần lập tức phong tỏa toàn thư viện để tiến hành lục soát triệt để.
+6:0059|Hửm? Có cần phải làm đến mức ấy không?
+6:0060|……Có. Tôi nghi vụ mất tích này có liên quan đến “chuỗi vụ mất tích của người ngoài”.
+6:0062|Cô có hướng suy luận nào à?
+6:0063|Nói thế này nhé. Khiến một người “biến mất không dấu vết” là chuyện rất khó——thay vì giả định có hai nhóm tội phạm cùng sở hữu năng lực như nhau, coi chúng là cùng một nhóm sẽ hợp với xác suất hơn.
+6:0065|Thế này đi. Thư viện tạm thời đóng cửa hai tiếng——mọi người ra vào đều phải được sự đồng ý của chính tôi.
+6:0066|Trong thời gian đó, toàn thể quán viên và mọi robot trong thư viện sẽ hỗ trợ cô dốc toàn lực tìm người mất tích——thưa cô đương sự chưa rõ danh tính.
+6:0067|Tên tôi là Bianka. Bianka Ataegina, Valkyrie cấp A.
+6:0068|Quán trưởng thư viện, Caterina Michelangelo Buonarroti. Cứ gọi tôi là “Michelangelo” là được.
+6:0069|Thales, mời cả vị “thám tử cố vấn” đó đến đây. Vụ án này không thể kéo dài thêm nữa, chúng ta nhất định phải phá được.
+6:0070|Thư viện của chúng tôi có tổng cộng 227 phòng đọc lớn nhỏ, 39 phòng thí nghiệm, 86 văn phòng thông thường và 45 kho kín. Lục soát hết một lượt sẽ tốn rất nhiều thời gian.
+6:0071|Quán viên bình thường và đám robot đúng là đang chạy ngược chạy xuôi——vậy mà giờ chúng ta lại thong dong ngồi đây ngẩn người? Thế có hợp lý không?
+6:0072|Không phải “ngẩn người” mà là “chờ đợi”. Ví dụ như chờ vị đang trầm tư đằng kia đi đến kết luận.
+6:0073|Theo hướng tay quán trưởng chỉ, bạn phát hiện một người đang trầm tư, thu mình trong chiếc ghế tựa——với tư thế suy nghĩ hệt như Sherlock Holmes.
+6:0074|Nếu mọi người đã sốt ruột rồi thì chúng ta bắt đầu suy luận trước vậy. Mặc dù trợ thủ then chốt vẫn còn đang trên đường tới.
+6:0075|Khoan khoan khoan——cô là ai vậy?
+6:0076|Tôi là một nhà khảo cổ học kiêm nhiệm thám tử cố vấn.
+6:0078|……Hết rồi à?
+6:0079|Hết rồi. Cô thấy thiếu gì à?
+6:0081|Này này, dĩ nhiên là thiếu cái tên rồi?! Cô không định tự giới thiệu một chút sao??
+6:0082|……Haizz, rõ ràng là dù cô có biết tên tôi thì cũng chẳng có chuyện gì vì thế mà khác đi cả.
+6:0083|……Cứ gọi tôi là “Champollion” đi. Jeanne-François Champollion, tiến sĩ khảo cổ học.
+6:0084|Để tôi nói kết luận của mình trước nhé: người các cô cần tìm chắc không còn ở trong thư viện này.
+6:0085|Cái gì? Nhưng mà…… băng giám sát……
+6:0086|Đây chỉ là phép phản chứng cơ bản thôi.
+6:0087|Giả sử người này vẫn còn trong thư viện. Vậy tại sao đến giờ cậu ta vẫn chưa xuất hiện? Vì cậu ta mà cả thư viện gần như loạn hết cả lên rồi đấy.
+6:0088|Thì, thì đương nhiên là bị kẻ khác khéo léo giấu đi rồi! Kẻ đó muốn đợi sóng yên biển lặng rồi mới chuyển cậu ta ra ngoài!
+6:0089|Nửa đầu thì có lý, nhưng nửa sau lại không ổn.
+6:0090|Rõ ràng đã khống chế được đối phương mà chẳng ai để ý, vậy sao còn muốn chịu áp lực chờ thêm một thời gian, cố cầm cự đến lúc “sóng yên biển lặng” chẳng biết bao giờ mới tới?
+6:0091|Hơn nữa, nếu bất đắc dĩ phải vội vã lẩn trốn, sao có thể lâu như vậy mà không bị phát hiện, không bị tìm ra chút dấu vết nào?
+6:0092|Còn nếu đã lên kế hoạch từ lâu, có mưu tính từ trước: cùng là mạo hiểm mang theo một con tin——giữa “ngồi chờ chết” và “chuồn là thượng sách”, cô nghĩ thủ phạm sẽ thích cái nào hơn?
+6:0093|Chuyện này……
+6:0094|Nhưng camera giám sát đúng là không hề quay được cảnh Jimmy rời khỏi thư viện! Đến một người chiều cao tương tự cũng không có! Cô giải thích thế nào về chuyện đó?
+6:0095|——Chẳng, chẳng lẽ Jimmy thật ra đã……
+6:0096|Đừng nghĩ linh tinh. Không thù không oán, cũng chẳng mang theo món tiền lớn nào, khó có ai lại đi lên kế hoạch ám sát một mục tiêu như thế.
+6:0097|Vậy……
+6:0098|Đơn giản lắm. Cậu nhóc này bị người ta giấu trong một thứ gì đó rồi mang ra ngoài.
+6:0099|Vận chuyển sách ra ngoài theo lô phải qua kiểm tra rất nghiêm ngặt. Nếu định dùng thùng sách để chở một người sống thì chắc chắn sẽ bại lộ ngay.
+6:0100|……Viện trưởng Thales, ai bảo phải dùng thùng sách?
+6:0101|Nhưng mà…… bây giờ cũng không phải giờ dọn rác…… Ngoài thùng sách ra thì còn phương tiện vận chuyển nào giấu được một con người chứ? Hành lý cá nhân cỡ lớn đều phải gửi lại cả mà.
+6:0102|He he. Quả nhiên đây chính là cái gọi là “chân đèn thì tối” nhỉ?
+6:0103|……Ý cô là sao?
+6:0104|Vì công cụ vận chuyển người lý tưởng nhất lại chính là “kết tinh trí tuệ” mà thư viện các cô tự hào nhất đấy.
+6:0105|Cô——ý cô là——
+6:0106|Thật ra quá rõ ràng rồi còn gì? Mấy con robot có cái bụng to đến mức chèo thuyền được trong đó chính là lựa chọn lý tưởng nhất để lén chở người.
+6:0107|Nhưng bên trong đó toàn là linh kiện điện tử, thật ra chẳng nhét nổi thứ gì khác——
+6:0108|——A!
+6:0109|Xem ra cô cũng nhận ra rồi.
+6:0110|Tôi, tôi thì hoàn toàn không hiểu hai người đang nói gì!
+6:0111|……Nếu tháo linh kiện tự động hóa ra, đổi thành điều khiển từ xa, bụng robot có thể trống ra đủ chỗ để nhét một người sống.
+6:0112|……Có bằng chứng nào chứng minh được suy đoán đó không?
+6:0113|Tôi nghe nói robot của các cô có một hệ thống “nhịp tim”, định kỳ tự động gửi tín hiệu về tổng bộ.
+6:0114|Đúng vậy, đó là để luôn nắm được và tối ưu hóa khu vực hoạt động của robot.
+6:0115|Cho nên nếu muốn lợi dụng robot để phạm tội, tôi nhất định sẽ tháo thiết bị phát tín hiệu này ra. Công cụ gây án mà lúc nào cũng có thể lộ hành tung thì nguy hiểm quá.
+6:0116|Lúc nãy tôi đã nhờ quán viên quản lý hệ thống liên lạc đối chiếu dữ liệu “nhịp tim” của robot trong thư viện với dữ liệu ra vào từ camera ở cửa chính. Giờ chắc cũng sắp có kết quả rồi.
+6:0117|Tiến sĩ Champollion!
+6:0118|Số robot ra và vào thư viện trong video, so với con số cùng loại tính được từ dữ liệu nhịp tim, mỗi bên đều dư ra ba cỗ!
+6:0119|……Ba cỗ?
+6:0120|Ừm. Vậy có lẽ còn những nạn nhân khác mà chúng ta chưa biết vì chưa có ai báo án.
+6:0121|Tất nhiên, cũng có thể chính thủ phạm cũng lợi dụng robot để tẩu thoát.
+6:0122|Dù thế nào đi nữa, chỉ cần lần ra tung tích của mấy con robot này thì chúng ta cũng chẳng còn cách lúc phá án bao xa.
+6:0123|……Nghe có vẻ cô tự tin với cái việc mò kim đáy bể này lắm nhỉ?
+6:0124|Vì tôi có một trợ thủ rất đáng tin cậy mà.
+6:0125|Ưm…… Tính theo thời gian thì cái đứa đó cũng phải đến rồi chứ——đừng bảo là nhặt bừa được thứ gì bên đường rồi ngồi ăn luôn rồi nhé?
+6:0126|……Có ổn thật không đấy, trợ thủ của cô ấy.
+6:0127|Dù sao thì chúng ta cứ ra chỗ cửa đã hẹn trước đã.
+6:0128|Mọi thứ trong thư viện chẳng qua chỉ là cá nằm trong rọ: dù có cú lật ngược bất ngờ nào, tôi tin chỉ cần dựa vào các quán viên cũng đủ xử lý ổn thỏa.
+6:0129|Cùng lúc đó, tại một nơi nào đó trong cùng thành phố——
+6:0130|Thuốc tỉnh táo tiêm rồi, lát nữa là họ sẽ tỉnh lại. Nhưng mà…… những người này sẽ thật lòng muốn giúp chúng ta chứ?
+6:0131|Không vấn đề gì. Tuy phải chịu nỗi nhục bị bắt cóc…… nhưng loại mọt sách tốt bụng này sẽ không khoanh tay nhìn “Cỗ máy số 4” chết oan uổng đâu.
+6:0132|……Haizz. Nếu không phải tiến sĩ xảy ra chuyện như thế, chúng ta việc gì phải gây thêm rắc rối vào đúng lúc này.
+6:0133|Một lần cướp đi ba người nghiên cứu cùng một lĩnh vực…… ý đồ thật sự của chúng ta bị lộ cũng chỉ còn là vấn đề thời gian mà thôi.
+6:0134|Không sao. Tuy tiến sĩ không thể giúp chúng ta được nữa…… nhưng “tài sản” ông ấy để lại đủ sức khiến thí nghiệm lần này thành công trọn vẹn.
+6:0135|……Đến lúc đó, có bao nhiêu cái “Đại Thư viện” cũng không phải đối thủ của chúng ta.
+6:0136|Đúng vậy. Huống hồ, chúng ta mới là bên chính nghĩa, vô số người mất tự do đang chờ chúng ta phất cờ khởi nghĩa.
+6:0137|“Đại Thư viện” tự xưng là “ngọn hải đăng” của thành phố…… Giờ thì thời khắc nó lụi tắt sắp đến rồi.
+6:0138|Hây, tiến sĩ! Bánh kem của “Vườn Trái Cây Sông Nile” ngon không chịu nổi! Neith không nhịn được lại mua thêm một phần nữa!
+6:0139|……Ăn, ăn, ăn, suốt ngày chỉ biết ăn. Lỡ làm hỏng việc thì sao hả?
+6:0140|Hì hì, chẳng phải vừa kịp giờ đó sao……
+6:0142|Vậy ra đây là “trợ thủ” của cô?
+6:0143|Đúng thế. Tên của nhóc này là “Neith”. Trông thì có vẻ không đáng tin lắm, nhưng cái mũi đó thật ra còn thính hơn cả chó đấy.
+6:0144|Neith đâu có không đáng tin! Có trách thì chỉ trách mấy cái bánh kem đó ngửi thơm quá thôi!
+6:0146|Tức là, người này…… thật ra tương đương với chó nghiệp vụ của cô à?
+6:0147|Ha ha, nói thế thì cũng không sai. Tóm lại là một báu vật tôi săn được ở chợ khế ước.
+6:0148|Báu vật săn được? Cô, cô ấy chẳng lẽ là của cô——
+6:0149|Việc không nên chậm trễ, dẫn chúng tôi đến phòng của người bạn mất tích đi. Neith cần xác nhận thật kỹ “mùi” của Jimmy.
+6:0150|……Đáng ngờ quá, lại còn cố tình lái sang chuyện khác.
+6:0151|Trước đây Neith từng giúp tôi tìm lại “Arthur” bỏ nhà đi——chỉ xét riêng trình độ tìm kiếm thì cô ấy vẫn khá là lợi hại.
+6:0152|……“Arthur” là ai?
+6:0153|Là con vẹt quán trưởng nuôi ấy mà. Thật tình, cả đám người leo lên leo xuống trên cây, hại tôi rách luôn cả cái áo choàng lụa.
+6:0155|E hèm. Nếu muốn tranh thủ thời gian tìm người…… chẳng phải chúng ta nên hành động trước đã sao?
+6:0156|……Đúng, đúng rồi! Đã, đã là các cô đều thấy cái người tên “Neith” này đáng tin thì mau theo tôi!
+6:0157|Vừa hay cậu Jimmy đó có khoang riêng trên tàu “Caledonia”!
+6:0158|Ơ? Bianka đại nhân?
+6:0159|Sao thế? Dẫn theo bao nhiêu là người, lại còn hớt ha hớt hải……
+6:0160|Jimmy mất tích rồi! Giờ chúng tôi phải dùng mùi của cậu ấy để đi tìm!
+6:0163|Cô Lalla! Có phải thủy thủ trưởng cũng kiêm luôn việc quản gia không? Cô mở được khoang riêng của Jimmy chứ?
+6:0164|……Không vấn đề gì. Mời các vị đi theo tôi.
+6:0165|……Bianka đại nhân, xin dừng bước.
+6:0166|——Sao thế, Rita?
+6:0167|Ý ngài vừa rồi là cậu Jimmy đã mất tích…… Rốt cuộc đã xảy ra chuyện gì vậy?
+6:0168|……Cũng phải, các chị vẫn chưa biết gì cả.
+6:0169|Thật hết cách, để tôi giải thích sơ qua cho chị nhé.
+6:0170|……Tình hình là như vậy sao.
+6:0171|Việc tìm cậu Jimmy xin hãy để Rita đi. Có lẽ Bianka đại nhân thích hợp ở lại giữ tàu “Caledonia” hơn.
+6:0172|……Này. Chị nói thế là có ý gì?
+6:0173|Tôi biết Bianka đại nhân nóng lòng cứu người.
+6:0174|Nhưng xét từ mục tiêu nhiệm vụ…… tôi cho rằng sự việc lần này không cần 【chúng ta】 ra mặt giải quyết. Nhất là 【ngài】.
+6:0176|Chị có ý gì hả?
+6:0177|Không cho tôi ra mặt giải quyết một vấn đề có liên quan đến tôi? Chị điên rồi à?!
+6:0178|……Dĩ nhiên là không, Bianka đại nhân.
+6:0179|Rita chỉ muốn nhắc ngài lưu ý: can dự vào chuyện nội bộ của một thành phố lớn thế này thường mang đến cho mình những rủi ro không ngờ tới.
+6:0180|Để phòng tình huống xấu nhất, ít nhất một người trong chúng ta nên ở lại giữ căn cứ, đề phòng bất trắc.
+6:0181|……Vậy thì cũng phải là tôi đi tìm, còn chị ở lại chứ? Jimmy được xếp cùng nhóm với tôi, chuyện cậu ấy mất tích tôi cũng phải chịu trách nhiệm!
+6:0182|"There are five dangerous faults which may affect a general: (Cho nên bậc làm tướng có năm điều nguy:)
+6:0183|"Recklessness, which leads to destruction; (Liều chết thì có thể bị giết,)
+6:0184|"Cowardice, which leads to capture; (Tham sống thì có thể bị bắt,)
+6:0185|"A hasty temper, which can be provoked by insults; (Nóng giận thì có thể bị khinh nhờn,)
+6:0186|"A delicacy of honor which is sensitive to shame; (Liêm khiết thì có thể bị làm nhục,)
+6:0187|"Over-solicitude for his men, which exposes him to worry and trouble. (Thương dân thì có thể bị phiền nhiễu.)
+6:0188|"These are the five besetting sins of a general, ruinous to the conduct of war. (Năm điều ấy là lỗi của người làm tướng, là tai họa của việc dùng binh.)
+6:0189|"When an army is overthrown and its leader slain, the cause will surely be found among these five dangerous faults. Let them be a subject of meditation." (Quân bị diệt, tướng bị giết, ắt đều do năm điều nguy ấy, không thể không xét kỹ.)
+6:0190|Chú thích:
+6:0191|Đoạn này là nội dung thiên thứ tám “Cửu biến” trong “Binh pháp Tôn Tử”. Phần tiếng Anh lấy từ bản dịch năm 1910 của Lionel Giles (ART OF WAR: THE OLDEST MILITARY TREATISE IN THE WORLD).
+6:0192|Bianka đại nhân, xét theo lý luận quân sự, tính cách hiện giờ của ngài không có lợi cho nghề nghiệp của ngài.
+6:0193|Trước những rủi ro vừa không cần thiết vừa không thể lường trước, Rita không thể tán thành bất kỳ cách làm nào liều lĩnh, hấp tấp.
+6:0194|Đây không phải là hấp tấp! Để phụ tá gánh trách nhiệm thay mình——một khi đã làm ra chuyện như thế, chủ tướng sau này còn uy tín gì để nói nữa?!
+6:0195|Hơn nữa, chỉ là đi tóm một lũ bắt cóc thôi mà, nguy hiểm được đến đâu chứ?! Valkyrie cấp A mà lại đi thua mấy tên tội phạm cỏn con sao??
+6:0197|Nếu Bianka đại nhân nhất quyết muốn đi, vậy ít nhất xin hãy gọi các đồng đội trên tàu “Caledonia” trở về trước——
+6:0198|Xong! Mũi của Neith đã sẵn sàng rồi!
+6:0199|Ai muốn là người đầu tiên phát hiện ra hang ổ của thủ phạm thì đi theo Neith nào!
+6:0200|Được! Chúng ta xuất phát!
+6:0201|Bianka đại nhân!
+6:0202|Cô hầu gái không cần lo. Tôi sẽ để mắt giúp cô cái vị chủ nhân nóng nảy “toàn thân toàn những tính cách không phù hợp” này.
+6:0203|A…… Cảm ơn cô……
+6:0204|(Lạ thật…… Người này…… đã nghe lén được gì sao?)

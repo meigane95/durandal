@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="railwayStationL3.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ưm…… Chúng ta xác nhận lại lần nữa nhé……</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Trước hết đi tuyến L3 của Đường hầm Huaca, xuống ở ga P2-“Cajamarca”;</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Rồi đổi sang chuyến S17 của đường sắt miền núi trên mặt đất, ngủ một đêm trên tàu là tới ga cuối Quito —— toàn bộ hành trình dự kiến khoảng 12 tiếng.</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">Quito là một trong những thành phố xa “Mỏ Neo” nhất thế giới, chúng ta sẽ mất kha khá thời gian trên đường núi —— nhưng nghỉ ngơi trên tàu cũng có cái thú riêng mà!</speak>
+	    <show chara="ShigureKiraSunGlassesLaughClose" position="right"/>
+	    <speak chara="_ShigureKiraNoName">Dù gì thì S17 cũng là chuyến tàu hạng sang nổi tiếng đấy!</speak>
+	    <show chara="ShigureKiraSunGlassesLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Tàu hạng sang…… sao?</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">—— Khoan đã, sao, sao cô lại đi theo sau chúng tôi một cách tự nhiên thế hả, cô Shigure Kira?</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Chẳng lẽ cô cũng định đi Quito cùng chúng tôi?</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Đúng vậy.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Đằng nào mấy ngày tới tôi cũng chẳng có lịch gì —— được không? Để tôi thay mấy vị tướng quân đang bận việc quân làm hướng dẫn viên cho mọi người.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="left"/>
+	    <speak chara="_Shakespeare">Ưm, chắc chẳng có vấn đề gì đâu nhỉ?</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">……Sao cũng được. Hay đấy.</speak>
+	    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="left"/>
+	    <speak chara="_Champollion">Tôi thì đương nhiên không có ý kiến gì nhé?</speak>
+	    <show chara="champoBlanketLaughClose" position="left" opacity="0.8"/>
+	    <show chara="cervantesSmileClose" position="right"/>
+	    <speak chara="_Miguel" remark="next">Lão tuy là người Tây Ban Nha chính gốc, nhưng cũng chỉ mới nghe kể về “Cajamarca” và “Atahualpa” trong thế giới của mình thôi.</speak>
+			<remark post="U2FsdGVkX1+YqWZI3sy8AO4iBMvg">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Ngày 16 tháng 11 năm 1532, trận Cajamarca (Batalla de Cajamarca) nổ ra. Nhà chinh phục Tây Ban Nha Pizarro dẫn 168 thuộc hạ (106 bộ binh, 62 kỵ binh) tập kích đạo quân 8 vạn người của Atahualpa, kẻ soán ngôi Đế quốc Inca, bắt sống Atahualpa và giết hàng ngàn binh sĩ Inca trong lúc truy kích. Đế quốc Inca từ đó mất chủ quyền độc lập.</p>
+			</remark>
+	    <show chara="cervantesLaughClose" position="right"/>
+	    <speak chara="_Miguel">Nếu được thì xin nhất định chỉ giáo cho lão nhiều nhiều nhé! Lão rất hứng thú với một nước “Cộng hòa Inca” tự mình phát triển thành quốc gia hiện đại!</speak>
+	    <show chara="shakesCasualLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Ưm……</speak>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">Tôi cũng thấy là, được thì đương nhiên là được…… nhưng mà hơi xa xỉ. Hay nói đúng hơn là thấy tội lỗi.</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="left"/>
+	    <speak chara="_Rita">Phì. Xem ra Bianka đại nhân đã thành fan của Kira đại nhân mất rồi.</speak>
+	    <show chara="ritaVestSquintClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShoutClose" position="right"/>
+	    <speak chara="_Bianka">Này! Chị đừng có nói linh tinh!</speak>
+	    <show chara="biankaDressScreamClose" position="right"/>
+	    <speak chara="_Bianka">Tôi, tôi chỉ thấy người ta là ngôi sao thần tượng, thời gian cũng quý báu lắm thôi!</speak>
+	    <show chara="biankaDressScreamClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Ha ha, không sao đâu, không sao đâu.</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">Nói thế này có khi lại thành ra khách sáo, hoặc hơi kỳ kỳ ——</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="left"/>
+	    <speak chara="_ShigureKira">Nhưng số phận đã an bài: trong quãng thời gian trước mắt, các cô nhất định sẽ là “đối tác kinh doanh” quan trọng nhất của tôi!</speak>
+	    <speak chara="_ShigureKira">Mong chúng ta hợp tác vui vẻ!</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="right"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShockClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Hì hì. Với tư cách Valkyrie, tôi cũng rất kỳ vọng vào hai cô đấy nhé?</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="right"/>
+	    <speak chara="_Bianka">……！</speak>
+	    <show chara="biankaDressShyClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="left"/>
+	    <speak chara="_ShigureKira">—— Đi thôi! Đến Cajamarca bắt chuyến S17, yeah!</speak>
+	    <goto goto="20" clockwise="1"/>
+    </scene>
+    <scene id="20" background="trainBedroom.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">Oa…… Cái này…… cái này sang chẳng kém gì chuyên xa của Giáo chủ!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Chúng ta được đi tàu thế này thật sao? Đến phòng tắm cũng làm đẹp thế này cơ mà!</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">Giáo chủ?</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">A, cô nói Giáo chủ Otto à?</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">À, đúng vậy.</speak>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">Có điều tôi thấy người đó trông chẳng có chút uy nghiêm nào, suốt ngày cà lơ phất phơ…… nhìn kiểu gì cũng không giống một “Giáo chủ”.</speak>
+	    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ha ha, thế chứng tỏ ông ấy thật sự rất coi trọng cô đấy!</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Cô biết Theresa chứ? Theresa Apocalypse ấy.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ưm, coi như có nghe nói. Hình như cô ấy là “cháu gái” của Giáo chủ?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ừ. Giáo chủ Otto qua lời Theresa rất giống Giáo chủ Otto qua lời cô.</speak>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="right"/>
+	    <speak chara="_ShigureKira">Nhưng khi Giáo chủ ở cùng chúng tôi…… thì trong nụ cười tùy hứng của ông ấy lúc nào cũng có thêm chút gì đó khiến người ta lạnh sống lưng.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ha ha, nhưng chắc cô chưa từng có dịp thấy mặt khác của Giáo chủ đâu nhỉ?</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Chắc vậy…… Dù sao trước đây Rita cũng từng nói giống cô, rằng thái độ của Giáo chủ với tôi khác hẳn với những người khác.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">—— Nhưng tôi thấy chuyện đó chẳng quan trọng lắm.</speak>
+	    <speak chara="_Bianka">Đằng nào thì dù bản tính của ông ta ra sao, chuyện của mình tôi vẫn tự biết rất rõ.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Tôi cần phải mạnh hơn. Tôi bắt buộc phải mạnh hơn. Nếu không, tôi chẳng là gì cả.</speak>
+	    <speak chara="_Bianka">……Chí ít thì cũng không còn là “Valkyrie hạng A trẻ tuổi nhất” nữa.</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right"/>
+	    <speak chara="_ShigureKira">Này, cô hợp làm thần tượng thật đấy!</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Hả?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Hình tượng cá nhân không có vấn đề gì. Giọng cũng OK. Tính cách tuy không phải kiểu dễ được yêu mến nhất, nhưng cũng đủ cá tính riêng.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right"/>
+	    <speak chara="_ShigureKira">Và còn niềm tin này nữa! Thần tượng là thiên sứ lan tỏa tình yêu, chỉ trái tim “theo đuổi sự mạnh nhất” mới gánh nổi trọng trách ấy!</speak>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="right"/>
+	    <speak chara="_ShigureKira">Cô ấy phải rèn mình thành một người mà mọi người thật sự cần đến ——</speak>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="right"/>
+	    <speak chara="_ShigureKira">Phải đấu với những khuyết điểm và sự non nớt của mình, đấu với tư tâm tạp niệm của mình, đấu với định kiến thẩm mỹ của mình.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Hơn nữa, để đưa tình yêu đích thực vào trái tim từng người, cô ấy còn phải như viên kim cương, mãi mãi không bị tổn thương, mãi mãi tỏa sáng lấp lánh.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">……Sao mà thế được? Ai rồi chẳng có lúc bị tổn thương!</speak>
+	    <show chara="biankaDressScreamClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">Sư tử cũng bị thương, nhưng sư tử không dễ gì để người khác thấy cảnh mình liếm vết thương.</speak>
+	    <speak chara="_ShigureKira">Sư tử là sư tử.</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">A, rốt cuộc thì, một kẻ gian lận nhờ “đá quý Tình Yêu” như tôi…… thật ra là người không có tư cách nói câu đó nhất.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Chẳng qua chỉ là ba hoa trước mặt các cô thôi.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng mà…… dù thế nào đi nữa, chị vẫn trở thành ngôi sao sáng nhất trên sân khấu, không phải sao?</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Tôi là trẻ mồ côi. Tôi là người từng mất trí nhớ. Từ lâu lắm rồi tôi đã biết, thế giới này chỉ quan tâm đến kết quả.</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">Tôi không nói quá trình không quan trọng —— nhưng nó cũng giống một dãy số, thiếu số “1” ở ngoài cùng bên trái thì bên phải có thêm bao nhiêu số “0” cũng vô ích.</speak>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">Vì vậy…… từ tận đáy lòng, tôi thấy bất cứ ai thực hiện được ước mơ của mình đều rất, rất, rất đáng nể.</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Gian lận cũng được, may mắn cũng được —— “Shigure Kira” đích thực là thần tượng được rất nhiều, rất nhiều người yêu mến, đã mang đến cho họ tình yêu, mang đến ánh nắng cho cuộc sống của họ.</speak>
+	    <show chara="biankaDressSmileAhClose" position="left"/>
+	    <speak chara="_Bianka">Chỉ riêng điều đó đã rất vĩ đại rồi, không phải sao?</speak>
+	    <show chara="biankaDressSmileAhClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right"/>
+	    <speak chara="_ShigureKira">……！</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right"/>
+	    <speak chara="_ShigureKira">Cảm ơn cô!</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right"/>
+	    <speak chara="_ShigureKira">Cô…… thật sự rất biết cách động viên người khác đấy! Cứ y như Cecilia đại nhân vậy!</speak>
+	    <show chara="ShigureKiraSunGlassesOffSunshineClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">“Cecilia”? Là Cecilia “người giữ kỷ lục máy chơi game” đó hả?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right"/>
+	    <speak chara="_ShigureKira">……Hả?</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">“Người giữ kỷ lục máy chơi game”? Khoan đã —— Ấn, ấn tượng của cô về Cecilia đại nhân là thế á?</speak>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">A…… không…… tôi chỉ nghĩ gọi như thế thì chính cô ấy chắc sẽ thấy vui hơn.</speak>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Nếu có mạo phạm chị thì tôi xin lỗi.</speak>
+	    <show chara="biankaDressSorrowClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHateClose" position="left"/>
+	    <speak chara="_Bianka">Hầu như Valkyrie nào của Schicksal cũng biết —— Cecilia Schariac là một trong những Valkyrie hạng S mạnh nhất từ trước đến nay, là đại anh hùng lập công lao to lớn trong cuộc chiến “Honkai lần thứ hai”.</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">……Nhưng rốt cuộc cô ấy vẫn hy sinh trong trận chiến cuối cùng.</speak>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Tôi không có tư cách và cũng sẽ không bao giờ trách móc người đã khuất —— nhưng tôi nghĩ, là một Valkyrie lấy “mạnh nhất” làm mục tiêu, cô ấy không muốn hình ảnh của mình trong lòng mọi người là một “người hy sinh”.</speak>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Bởi vì từ ấy có nghĩa là…… người đó…… rõ ràng đã ở rất gần, rất gần với “mạnh nhất” thật sự……</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">……vậy mà vì số phận trêu ngươi đủ đường, cuối cùng vẫn không leo tới được đỉnh cao đích thực.</speak>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">Tôi thấy đó là một chuyện rất đáng buồn.</speak>
+	    <show chara="biankaDressSorrowClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">Cô……</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ừm, đó quả thật cũng là một kiểu lẽ sống.</speak>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right"/>
+	    <speak chara="_ShigureKira">Nhưng “mạnh nhất” có thật sự đáng để cô đánh đổi tất cả không? Cô…… mới có 12 tuổi thôi mà.</speak>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Nếu tính cả hy sinh lẫn giải ngũ, thì tuổi rời quân ngũ trung bình của Valkyrie chưa tới 30.</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">—— 12 tuổi đã là gần một nửa của con số đó rồi.</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">……Đến cả việc mình có thể không làm Valkyrie, cô cũng chưa từng nghĩ tới sao?</speak>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right"/>
+	    <speak chara="_ShigureKira">Cuộc sống của cô thật sự chỉ có chiến đấu thôi ư?!</speak>
+	    <show chara="ShigureKiraSunGlassesOffShockClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">……Tiền bối Kira cũng từng có đồng đội mà, phải không?</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">Nếu tôi không chiến đấu vì thế giới này…… thì chỉ cần nghĩ đến những người bạn đã hy sinh ở pháo đài Agra, chắc chắn tôi sẽ mất ngủ.</speak>
+	    <show chara="biankaDressSmileClose" position="left"/>
+	    <speak chara="_Bianka">—— Nếu cần, tôi sẽ nghĩ đến chuyện “sống thế nào” sau khi đã tiêu diệt Honkai.</speak>
+	    <show chara="biankaDressSmileClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesOffTalkingClose" position="right"/>
+	    <speak chara="_ShigureKira">……</speak>
+	    <show chara="ShigureKiraSunGlassesOffColdClose" position="right"/>
+	    <speak chara="_ShigureKira">Cô…… trong mắt người ngoài, hẳn sẽ phải sống rất vất vả đấy.</speak>
+	    <show chara="ShigureKiraSunGlassesOffConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Nhưng tôi từng gặp vài người giống cô —— tôi hiểu, sự vất vả trong mắt người ngoài ấy lại chính là con đường duy nhất giúp các cô có được hạnh phúc.</speak>
+	    <show chara="ShigureKiraSunGlassesOffSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ngày mai, cô nghị trưởng chắc chắn sẽ rất vui khi gặp cô. Vì cô ấy cũng thuộc về cái “thiểu số” giống như các cô.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <text>Cô thần tượng trong bộ thường phục dường như nhớ lại chuyện cũ nào đó.</text>
+	    <text>Cô chúc ngủ ngon, rồi có phần buồn bã rời khỏi khoang riêng của Bianka và Rita.</text>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Tôi…… quả nhiên đã nói quá nhiều điều kỳ quặc rồi.</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Không đâu. Bianka đại nhân.</speak>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Chính vì những lời của ngài vô cùng cao thượng nên mới gợi lại vài ký ức quý giá của vị tiền bối ấy đấy ạ.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">……Quả nhiên vẫn là chuyện của Cecilia sao?</speak>
+	    <show chara="biankaDressSorrowClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Tuy ngoài miệng không thừa nhận, nhưng thật ra Bianka đại nhân cũng rất ngưỡng mộ cô ấy, đúng không ạ?</speak>
+	    <show chara="ritaVestNaughtyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Ghét quá đi. Tự nhiên bị chị nói thế, giờ tôi thấy khắp người khó chịu rồi đây này.</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Phì. Vậy ngài có muốn chuẩn bị đi tắm không? Nếu cần kỳ lưng hay xoa bóp thì xin đừng khách sáo nhé.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <shake position="left" time="250"></shake>
+	    <speak chara="_Bianka">Không —— cần —— đâu!!!</speak>
+	    <goto goto="30" clockwise="1"/>
+    </scene>
+    <scene id="30" background="wildVolcano.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <text>Sáng sớm hôm sau.</text>
+	    <text remark="next">Đoàn tàu đã rời ga Latacunga, đang êm ả chạy trong thung lũng giữa dãy Cordillera Tây và Cordillera Trung tâm.</text>
+			<remark post="U2FsdGVkX1+H7Ox4ChPbGiArVaZ1">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Cordillera trong tiếng Tây Ban Nha vốn có nghĩa là “hệ thống núi”, về sau trở thành tên gọi cố định của “hệ thống núi Cordillera” chạy dọc châu Mỹ, bao gồm cả dãy Andes và dãy Rocky.</p>
+				<p class="article-text">Ở vùng Ecuador và Colombia, hệ thống núi này chia thành ba dãy song song, do đó có “Cordillera Tây” (Cordillera Occidental), “Cordillera Trung tâm” (Cordillera Real / Cordillera Central) và “Cordillera Đông” (Cordillera Oriental).</p>
+			</remark>
+	    <text>Còn chưa đầy một tiếng nữa là tới ga cuối Quito, phong cảnh núi cao bốn mùa như xuân của miền xích đạo hiện ra trước mắt hành khách như một cuộn tranh từ từ mở rộng.</text>
+	    <speak chara="_ShigureKira">Thời xưa, tức là thời vương quốc, chỉ những thung lũng giữa núi như thế này mới có nền văn minh tương đối phát triển —— địa hình này mưa thuận gió hòa, tưới tiêu tiện lợi, chi phí khai hoang cũng khá thấp.</speak>
+	    <speak chara="_ShigureKira">Các quốc vương hồi đó cứ chinh phục được một tỉnh, sau khi thiết lập quyền cai trị và ổn định cư dân, thì việc họ dốc sức nhất là mở rộng ruộng đất và đồng cỏ.</speak>
+	    <speak chara="_ShigureKira">Họ tập hợp thợ giỏi đào kênh dẫn nước, san phẳng đất đai, rồi đưa số dân dư thừa hoặc chạy nạn đến ở trong những ngôi làng mới này.</speak>
+	    <speak chara="_ShigureKira">Họ không chỉ làm thế ở đồng bằng dưới đáy thung lũng, mà còn chọn những ngọn đồi, sườn núi có chất đất tốt để làm ruộng bậc thang.</speak>
+	    <speak chara="_ShigureKira">Khi làm ruộng bậc thang, đầu tiên người ta dùng đá chắc xếp ba bức tường dọc theo thân núi, tường hơi nghiêng vào trong để chịu được sức nặng của đất; sau đó đổ đất vào trong tường, đổ đến khi cao bằng tường thì thôi.</speak>
+	    <speak chara="_ShigureKira">Làm xong một bậc, họ lại lấy đó làm nền để làm bậc nhỏ hơn, cứ thế lên đến tận đỉnh núi.</speak>
+	    <speak chara="_ShigureKira">Về sau, lãnh thổ vương quốc mở rộng tới vùng sa mạc ven biển, nơi quanh năm không mưa, cũng chẳng có sông ngòi để đào kênh; thế nhưng người ta vẫn nghĩ ra một cách kỳ diệu để khai hoang trồng trọt ——</speak>
+	    <speak chara="_ShigureKira">Họ dựng làng ở nơi gần biển, gạt lớp cát sỏi trên mặt đi, rồi tùy chỗ mà đào những hố lớn sâu bằng một hoặc hai thân người, đào tới tận mực nước biển thì thôi: nhờ cách đó mà cây trồng có đủ nước.</speak>
+	    <speak chara="_ShigureKira">Vì loại đất này thường rất cằn cỗi nên khi gieo hạt, người ta chôn đầu cá mòi xuống đất cùng với hạt giống.</speak>
+	    <speak chara="_ShigureKira">Vùng đó là nơi nhiều cá mòi, làm vậy vừa khéo biến đồ bỏ đi thành của quý.</speak>
+	    <speak chara="_Bianka">Ưm……</speak>
+	    <speak chara="_Bianka">Tiền bối Kira biết nhiều thật đấy.</speak>
+	    <speak chara="_ShigureKira">A ha ha…… Vì mấy năm trước tôi từng làm hướng dẫn viên du lịch một thời gian ngắn mà.</speak>
+	    <speak chara="_Bianka">Ơ? Hướng dẫn viên? Nghề đó thường phải người bản địa mới làm tốt được chứ?</speak>
+	    <speak chara="_ShigureKira">—— Chắc chính vì thế nên công ty đào tạo thần tượng mới cố ý sắp xếp cho tôi công việc ấy.</speak>
+	    <speak chara="_ShigureKira">Học đi đôi với hành về văn hóa bản địa? Làm quen với suy nghĩ của người bình thường? Ừ, đại khái là những mục đích đó.</speak>
+	    <speak chara="_Bianka">……Làm thần tượng vất vả thật nhỉ. Tiền bối Kira chưa từng nghĩ đến chuyện quay lại nghề cũ của mình sao?</speak>
+	    <speak chara="_ShigureKira">Hửm?</speak>
+	    <speak chara="_Bianka">Chị từng nói…… chị cũng là một “Tinh Ngữ Giả”, đúng không?</speak>
+	    <speak chara="_ShigureKira">……Đúng là có chuyện đó.</speak>
+	    <speak chara="_Bianka">Vậy…… chẳng lẽ chị không muốn giúp những người này cả trên chiến trường sao? Chắc chị khá yêu đất nước này, đúng không?</speak>
+	    <speak chara="_ShigureKira">Đúng thế, vì vậy tôi mới sẵn lòng làm nhiều hơn cho họ.</speak>
+	    <speak chara="_Bianka">Ơ? Nhưng mà……</speak>
+	    <speak chara="_ShigureKira">Cách chiến đấu tôi dùng được bây giờ đã hoàn toàn khác với thời còn là Valkyrie rồi.</speak>
+	    <speak chara="_ShigureKira">A —— nói thế không có nghĩa là tôi đã mất sức chiến đấu để trực tiếp chống lại Honkai. Chỉ là……</speak>
+	    <speak chara="_Bianka">Chỉ là?</speak>
+	    <speak chara="_ShigureKira">Chỉ là bây giờ “Shigure Kira” vẫn còn một bí mật nho nhỏ chưa thể nói với các cô.</speak>
+	    <speak chara="_Bianka">……？</speak>
+	    <speak chara="_ShigureKira">Đến khi thời cơ chín muồi, tự khắc cô sẽ hiểu.</speak>
+	    <goto goto="40" clockwise="1"/>
+    </scene>
+    <scene id="40" background="suburbsQuito.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="ShigureKiraSunGlassesLaughClose" position="left"/>
+	    <speak chara="_ShigureKira">Được rồi, thưa các vị —— chào mừng đến với thủ đô của nước Cộng hòa, thành phố núi cao trên xích đạo, Quito!</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">Nơi này cao khoảng 2800 mét so với mực nước biển, mọi người cẩn thận say độ cao nhé?</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualConfidentClose" position="right"/>
+	    <speak chara="_Shakespeare">Ngọn núi tuyết kia tên gì thế? Trông cao thật đấy!</speak>
+	    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesThinkClose" position="left"/>
+	    <speak chara="_ShigureKira">A, tên nó là “Cotopaxi”, băng tuyết trên đỉnh quanh năm không tan, trong văn hóa truyền thống được coi là nơi ở của thần mưa.</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Trở lại chuyện chính —— đích đến hôm nay của chúng ta là nghị viện nước Cộng hòa, dọc đường sẽ đi qua khu phố dân cư bình thường, tiện thể còn tham quan được “Đài kỷ niệm Xích đạo” nữa.</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">Quãng đường này chừng ba cây số, chúng ta có thể tản bộ tới đó. Không có vấn đề gì chứ?</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="right"/>
+	    <speak chara="_Champollion">Không vấn đề gì!</speak>
+	    <show chara="champoBlanketLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesLaughClose" position="left"/>
+	    <speak chara="_ShigureKira">Tốt, vậy ta xuất phát thôi!</speak>
+	    <goto goto="50" change="#ffffff"/>
+    </scene>
+    <scene id="50" background="streetEcuador.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">(Không được…… bận tâm quá……)</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">(“Bây giờ vẫn còn một bí mật nho nhỏ chưa thể nói với các cô”?)</speak>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">(Nói câu như thế xong rồi lại làm như chẳng có chuyện gì, đúng là quá xảo quyệt!)</speak>
+	    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Bianka đại nhân…… ngài có tâm sự gì sao?</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">A…… không……</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">Phải nói sao nhỉ……</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Ưm, khoảng cách này chắc người đằng trước không nghe thấy đâu……</speak>
+	    <goto goto="60" clockwise="1"/>
+    </scene>
+    <scene id="60" background="streetEcuador.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+			<show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Lúc đó cô ấy úp úp mở mở như thế rồi không chịu nói tiếp nữa.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">……</speak>
+	    <speak chara="_Rita">…………</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Tôi nhớ Giáo chủ Otto từng cho tôi xem một loạt hồ sơ kỳ lạ.</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Là…… của tiền bối Kira sao?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Không, là của đồng đội cô ấy, “Shub-Niggurath” đại nhân.</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">—— Đây đương nhiên là tên giả, vốn là tên một tà thần dưới ngòi bút của Lovecraft.</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Có điều, Valkyrie dùng tên giả hoặc mật danh cũng chẳng phải chuyện gì quá hiếm, nên đó không phải điểm thật sự kỳ lạ của hồ sơ ấy.</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHateClose" position="left"/>
+	    <speak chara="_Bianka">Vậy rốt cuộc là……</speak>
+	    <show chara="biankaDressHateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Chi bộ châu Phi vào đầu năm và cuối năm 1990, chi bộ Nam Mỹ vào năm 1992, chi bộ Cực Bắc vào năm 2000, tổng cộng bốn lần báo cáo “Shub-Niggurath” đã tử trận.</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Cái gì? Nếu ba lần đầu đều là báo nhầm thì số lần cũng nhiều quá rồi?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Tôi cũng từng nêu câu hỏi đó. Khi ấy Giáo chủ Otto trả lời là ——</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">“Trong nội bộ Valkyrie có một hai vị khách qua đường bí ẩn, ta nghĩ cũng là chuyện rất bình thường.”</speak>
+	    <speak chara="_Rita">“Không có gì, loại chuyện này thật ra không quan trọng, con phải học cách đừng chạy theo những thông tin chẳng liên quan đến đại cục.”</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Nhưng…… “khách qua đường”? Rốt cuộc Giáo chủ đang ám chỉ điều gì?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Tôi không biết. Nhưng Shigure Kira đại nhân đúng là Valkyrie từng sát cánh cùng “Shub-Niggurath” đại nhân lâu nhất.</speak>
+	    <speak chara="_Rita">Nếu không chỉ một người, mà cả hai đều mang theo bí mật nào đó……</speak>
+	    <show chara="ritaVestNormalClose" position="right"/>
+	    <speak chara="_Rita">Có lẽ cô ấy không cố tình khiến ngài tò mò đâu —— mà là sự thật quả thực phức tạp, không thích hợp để giải thích ở đây, vào lúc này.</speak>
+	    <show chara="ritaVestNormalClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Ưm…… Nhưng thay đổi “cách chiến đấu” thì phức tạp được đến mức nào chứ?</speak>
+	    <speak chara="_Bianka">Cho dù sau khi thành “Tinh Ngữ Giả” cô ấy có được “sóng điện từ bíp bíp của người ngoài hành tinh” đi nữa —— thì cũng giải thích được bằng một hai câu mà?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Phì. Bianka đại nhân đúng là thiếu kiên nhẫn thật đấy.</speak>
+	    <show chara="ritaVestNaughtyClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">……Ghét quá đi. Dù là hầu gái thì chị cũng đâu cần lần nào cũng phải lôi khuyết điểm của chủ nhân ra phơi như thế.</speak>
+	    <show chara="biankaDressAngryClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Ôi chao. Tôi xin lỗi ạ.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Thôi được rồi. Cái trò được đằng chân lân đằng đầu đó của chị, tôi quen đến mức chẳng thấy lạ nữa rồi.</speak>
+	    <goto goto="70" clockwise="1"/>
+    </scene>
+    <scene id="70" background="monumentEquador.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="continue"></bgm>
+	    <show chara="ShigureKiraSunGlassesLaughClose" position="left"/>
+	    <speak chara="_ShigureKira">Này, mọi người nhìn xem! Đây chính là thắng cảnh nổi tiếng nhất của thủ đô nước Cộng hòa —— Đài kỷ niệm Xích đạo vĩ đại!</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="left"/>
+	    <speak chara="_ShigureKira">Đài cao 30 mét, trên đỉnh là tượng quả địa cầu, đường màu vàng chạy xuyên qua phía dưới nó chính là xích đạo; bốn bệ trên phần nền tượng trưng cho “bốn phương thế giới”, cũng là ý nghĩa của “Tawantinsuyu”, tên cổ của nước Cộng hòa.</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="left"/>
+	    <speak chara="_ShigureKira">Cũng đáng nhắc tới là quảng trường này thật ra đã có từ thời cổ đại ——</speak>
+	    <speak chara="_ShigureKira">—— Quốc vương hồi đó để mừng hoàng tử chào đời đã đặc biệt ra lệnh đúc một sợi xích vàng phải hai trăm người mới khiêng nổi, rồi cho tất cả mọi người trong hoàng cung nắm lấy sợi xích mà nhảy múa ăn mừng trên quảng trường này!</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha, dù sao đi nữa thì trông nơi này cũng bề thế hơn nhiều so với mấy cái “tháp” âm u thiếu sức sống ở London!</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Thế à? Tôi thấy đây chỉ là một đài kỷ niệm khá bình thường thôi mà? Chẳng phải tòa nhà 42 (Tower 42) lợi hại hơn nó cả ngàn lần sao?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualEmbarrassedClose" position="right"/>
+	    <speak chara="_Shakespeare">Tháp số 42? Là công trình bí ẩn nào của tương lai à? Dùng để liên lạc với người ngoài hành tinh?</speak>
+	    <show chara="shakesCasualEmbarrassedClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Hả?</speak>
+	    <show chara="ritaVestSmileClose" position="left"/>
+	    <speak chara="_Rita" remark="next">Thưa ngài Shakespeare, tòa nhà 42 là một cao ốc thương mại ở London, chẳng liên quan gì đến người ngoài hành tinh cả.</speak>
+			<remark post="U2FsdGVkX18K5DpwbS5JGcPJ79Q+">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">“Tòa nhà 42” (Tower 42) vốn có tên là “Tháp National Westminster” (National Westminster Tower). Khi hoàn thành vào năm 1980, với chiều cao 183 mét (600 foot), nó trở thành tòa nhà cao nhất London và nước Anh (đến nay vẫn là công trình cao thứ 13 ở Đại London).</p>
+				<p class="article-text">Cái tên “tòa nhà 42” bắt nguồn từ số tầng của nó —— chứ không mang hàm ý sâu xa nào liên quan tới những câu hỏi tối hậu về sự sống, vũ trụ và vạn vật.</p>
+			</remark>
+	    <show chara="ritaVestSmileClose" position="left" opacity="0.8"/>
+	    <show chara="shakesCasualLaughClose" position="right"/>
+	    <speak chara="_Shakespeare">Ha ha ha ha, hóa ra là vậy à. Tôi cứ tưởng “42” thì thế nào cũng phải dính dáng tới nhà khoa học điên hay gì đó chứ.</speak>
+	    <show chara="shakesCasualLaughClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">……Ưm, “42” với Anti-Entropy thì khéo lại khá hợp nhau đấy.</speak>
+	    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">……Phì.</speak>
+	    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">Hửm? Cô, cô vừa mới…… cười một cách bình thường à? Tiến sĩ Schrödinger?</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="schroSmileClose" position="right"/>
+	    <speak chara="_Schrodinger">Phải. Dù sao thì ai cũng có những ký ức quý giá của riêng mình mà.</speak>
+	    <show chara="schroSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressNormalClose" position="left" opacity="0.8"/>
+	    <show chara="schroCalmClose" position="right"/>
+	    <speak chara="_Schrodinger">À, cô không cần để tâm. Không phải chuyện gì liên quan đến các cô hay đến hiện tại đâu.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="shakesCasualQuestionClose" position="left"/>
+	    <speak chara="_Shakespeare">Nói mới nhớ —— thành phố này quả thật đủ đặc biệt, nhưng một nước Cộng hòa vốn tự hào vì kiểm soát được “Mỏ Neo” sao lại đặt thủ đô ở “thành phố xa Mỏ Neo nhất” nhỉ?</speak>
+	    <speak chara="_Shakespeare">Họ chưa từng nghĩ tới chuyện dời đô lần nữa sao? Trong lịch sử cũng từng dời một lần rồi còn gì, từ cái “thành cổ Cusco” ấy?</speak>
+	    <show chara="shakesCasualQuestionClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesThinkClose" position="right"/>
+	    <speak chara="_ShigureKira">A, chuyện này đúng là có lý do đấy.</speak>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">Ban đầu, nước Cộng hòa đổi thủ đô sang Quito chỉ vì cân nhắc đến tỷ lệ ủng hộ; nhưng về sau, áp lực phòng thủ ở “Mỏ Neo” tăng lên, việc “xa Mỏ Neo nhất” lại thành một ưu thế về độ ổn định của thủ đô.</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">—— Ít nhất thì đa số nghị sĩ nghĩ như vậy.</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="right" opacity="0.8"/>
+	    <show chara="champoBlanketSmileClose" position="left"/>
+	    <speak chara="_Champollion">Ưm, quả là có lý. Tuy hơi thiếu chí tiến thủ, nhưng hoàn toàn có thể hiểu được.</speak>
+	    <show chara="champoBlanketLaughClose" position="left"/>
+	    <speak chara="_Champollion">Mọi người có biết về cổ sử vùng Viễn Đông không?</speak>
+	    <show chara="champoBlanketLaughClose" position="left" opacity="0.8"/>
+	    <show chara="biankaDressHesitateClose" position="right"/>
+	    <speak chara="_Bianka">Ý cô là…… Thần Châu?</speak>
+	    <show chara="biankaDressHesitateClose" position="right" opacity="0.8"/>
+	    <show chara="champoBlanketNormalClose" position="left"/>
+	    <speak chara="_Champollion">Đúng vậy. Trường An chú trọng phòng thủ, Lạc Dương nằm ở trung tâm, còn Khai Phong thì giao thông thuận tiện hơn —— nơi nào hợp làm thủ đô hơn cả, ở thời đó cũng là một đề tài tranh cãi không dứt.</speak>
+	    <show chara="champoBlanketEmbarrassClose" position="left"/>
+	    <speak chara="_Champollion">Tóm lại, loại câu hỏi này không có đáp án tất yếu: lựa chọn trong thực tế thường chỉ có thể dựa trên tâm lý của người dân, chứ không phải mớ lý thuyết suông của các nhà lý luận.</speak>
+	    <show chara="champoBlanketEmbarrassClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="right"/>
+	    <speak chara="_ShigureKira">Ha ha, cô Champollion tuy là nhà khảo cổ mà nói chuyện cứ như chính trị gia ấy nhỉ.</speak>
+	    <show chara="ShigureKiraSunGlassesSmileClose" position="right" opacity="0.8"/>
+	    <show chara="champoBlanketLaughClose" position="left"/>
+	    <speak chara="_Champollion">Ha ha ha ha, chẳng phải người ta vẫn bảo lịch sử với chính trị là một nhà đó sao.</speak>
+	    <show chara="champoBlanketSmileClose" position="left"/>
+	    <speak chara="_Champollion">Đi chứ? Đã đến lúc tới thăm chị nghị trưởng kia rồi nhỉ?</speak>
+	    <show chara="shakesCasualConfidentClose" position="left"/>
+	    <speak chara="_Shakespeare">Chắc cũng không còn xa nữa đâu nhỉ?</speak>
+	    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+	    <show chara="ShigureKiraSunGlassesConfidentClose" position="right"/>
+	    <speak chara="_ShigureKira">À, vâng. Hơn nữa chúng ta có hẹn trước, nên chắc sẽ sớm được gặp cô ấy thôi.</speak>
+	    <goto goto="80" clockwise="1"/>
+    </scene>
+    <scene id="80" background="palaceMeetingQuito.jpg">
+	    <bgm src="theme.mp3" status="start"></bgm>
+	    <text>Mười lăm phút sau</text>
+	    <text>Nghị viện nước Cộng hòa · Phòng trà Iberia</text>
+	    <speak chara="_ThoreauNoName">Đêm qua hẳn các vị đã nghỉ trên tàu hỏa nhỉ.</speak>
+	    <speak chara="_ThoreauNoName">Vậy xin thứ lỗi cho tôi được mở đầu bằng một câu hỏi triết học ——</speak>
+	    <goto goto="90" change="0"/>
+    </scene>
+    <scene id="90" background="CG23-1.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <speak chara="_Thoreau">Mỗi một lần, rốt cuộc là chúng ta đi trên đường sắt, hay đường sắt đi trên chúng ta?</speak>
+	    <speak chara="_Thoreau">Là các vị đang tìm đá quý, hay đá quý đang thúc đẩy các vị?</speak>
+	    <speak chara="_Thoreau">Hỡi những lữ khách phương xa, rốt cuộc các vị chiến đấu vì điều gì?</speak>
+	    <end post="U2FsdGVkX19sb2OZkGsm28ubiLsp"/>
+    </scene>
+  </story>
+</data>

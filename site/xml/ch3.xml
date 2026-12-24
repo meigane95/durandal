@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="deepWater.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+ 			<text>“Biển Lượng Tử” không phải là đại dương có thật.</text>
+ 			<text>Nó không thuộc về một hành tinh cụ thể nào, cũng không được tạo nên từ chất lỏng như nước.</text>
+ 			<text>Thực ra, các cô nên xem nó là một thứ “nền móng” không thuộc về bất kỳ “vũ trụ riêng lẻ” nào, một loại “môi trường” có thể chứa đựng đủ mọi thế giới khả dĩ.</text>
+ 			<text>Thẳng thắn mà nói, chúng ta không thể mô tả trọn vẹn cấu trúc của nó trong hệ thống toán học 3 chiều hay 4 chiều ——</text>
+ 			<text>Nhưng điều đó không ngăn chúng ta hình dung muôn vàn vũ trụ khác biệt, được triển khai từ những chiều và quy luật cơ bản giống hoặc khác nhau, như từng “bong bóng thế giới” một ——</text>
+ 			<text>—— Theo phép so sánh này, “Biển Lượng Tử” chính là “đại dương” chứa tất cả các “bong bóng thế giới” ấy.</text>
+ 			<text>……Ừm, thật ra nếu thích, các cô cũng có thể coi nó là một cái bồn tắm.</text>
+ 			<text>Bởi vì “Ether” cấu thành “Biển Lượng Tử” sẽ tự nhiên hình thành đủ loại “màng” trong lúc “thăng giáng”, và những “màng” này đều có cơ hội tiến hóa thành “bong bóng thế giới”.</text>
+ 			<text>Chúng ta đều biết, bong bóng xà phòng ba chiều sẽ tạo thành một mặt cầu gần như hai chiều;</text>
+ 			<text>Còn các “bong bóng thế giới” này, trong toàn bộ 11 chiều của “bồn tắm Ether”, mỗi cái cũng “chọn” kế thừa theo một cách riêng.</text>
+ 			<text>Ví dụ, “vũ trụ kia” mà chúng ta quen thuộc chính là loại “màng” có “4 chiều kéo dài vô hạn, 7 chiều cuộn lại hữu hạn, và các hằng số đều phù hợp với kinh nghiệm hằng ngày”.</text>
+ 			<text>Còn “Mỏ Neo” mà Giáo chủ Otto của các cô nhắc đến hẳn là chỉ những cơ duyên ngẫu nhiên hoặc cấu trúc đặc biệt có thể ổn định “màng” thành “bong bóng thế giới”.</text>
+ 			<text>Khi “khoảng cách tương đồng” giữa hai “màng” ổn định đủ nhỏ, chúng sẽ ảnh hưởng lẫn nhau —— chẳng hạn như trao đổi vật chất.</text>
+ 			<text>Thông thường, vật chất đi từ “màng nhỏ hơn” sang “màng lớn hơn” thì dễ, còn chiều ngược lại thì rất khó ——</text>
+ 			<text>—— Như vậy, “màng nhỏ hơn” rất dễ bị thoái hóa về cấu trúc, khiến nó chịu ảnh hưởng từ nhiều “màng” khác hơn nữa.</text>
+ 			<text>Kết quả cuối cùng là hình thành một loại “màng” đặc biệt gọi là “hình chiếu”:</text>
+ 			<text>Trên “hình chiếu”, chỉ những khu vực chịu ảnh hưởng ổn định của các “màng” khác là còn tồn tại —— phần không gian còn lại thì hoàn toàn tan biến vào hư vô.</text>
+ 			<text>Lấy ví dụ thực tế, “thế giới” mà tàu “Caledonia” đang ở hiện giờ chính là một “hình chiếu” được nhiều “màng” có tính chất tương tự cùng chia sẻ.</text>
+ 			<text>Cũng nhờ vậy mà các cô, những người đến từ một thế giới, mới trở thành khách của “thuyền trưởng Shakespeare” đến từ một thế giới khác.</text>		 					
+ 			<goto goto="20" change="#000000"/>	
+	  </scene>
+	  <scene id="20" background="CG3-1.jpg">
+ 			<bgm src="theme.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">……</speak>
+ 			<speak chara="_Bianka">…………</speak>
+ 			<speak chara="_Bianka">………………</speak>
+	  	<goto goto="30" change="0"/>	
+	  </scene>
+	  <scene id="30" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">Thiệt tình! Mình mò mẫm mấy thứ mây mù này làm gì không biết!</speak>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<speak chara="_Bianka">A……</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Hóa ra chị ở đây à, Rita.</speak>
+ 			<show chara="biankaConfidentClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">Những người tị nạn từ đảo lên đều đã được thu xếp ổn thỏa rồi ạ.</speak>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Đám hải tặc tuy luôn miệng càu nhàu nhưng vẫn hợp tác dọn chỗ cho mọi người nghỉ ngơi.</speak>
+ 			<show chara="rita17HesitateClose" position="left"/>
+ 			<speak chara="_Rita">……Nói vậy chứ ít nhất mấy đêm tới, phần lớn mọi người sẽ không được ngủ trên giường đâu.</speak>
+ 			<show chara="rita17HesitateClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">Không sao. Bên đi nhờ tàu cũng thế, bên đồng ý cứu người cũng thế, chắc chẳng có gì để phàn nàn cả.</speak>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">Với lại, có ông Miguel của chúng ta ở đó thì không khí chắc chắn không thể tệ đi đâu được, đúng không?</speak>
+ 			<show chara="biankaProudClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">A, cũng phải ạ.</speak>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<speak chara="_Rita">Nói thật, tôi rất khâm phục Bianka đại nhân ở điểm này.</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Hả? Chị phục tôi cái gì?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">Ngài luôn phán đoán sự việc rất nhanh, mà khi đã làm thì cũng rất dứt khoát.</speak>
+ 			<show chara="rita17SmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Ờ……</speak>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Chị biết không, hồi còn ở cô nhi viện, từng có giáo viên phụ đạo mắng tôi thế này ——</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">“Trời ơi! Đồ ngốc này! Em không chịu động não chút nào à?!”</speak>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Còn nữa ——</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">“Đừng có tin nhanh thế chứ! Nghĩ một chút rồi hẵng làm không được sao?!”</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">—— Chuyện nhìn kiểu gì cũng là khuyết điểm, sao vào miệng chị lại lột xác thành ưu điểm đáng quý thế?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SmileClose" position="left"/>
+ 			<speak chara="_Rita">Hì hì. Đâu có “lột xác” gì đâu ạ.</speak>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">Nói thật lòng, tôi thấy —— liều lĩnh vừa phải vẫn tốt hơn nhiều so với chần chừ do dự, thiếu quyết đoán, thậm chí vì trốn tránh trách nhiệm mà chẳng làm gì cả.</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<speak chara="_Bianka">……Này này, mấy cái chị nói ở đoạn sau ấy —— làm gì có Valkyrie nào tệ đến thế chứ? Không lẽ là chính chị à?</speak>
+ 			<show chara="biankaSneerClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Phụt, tôi chỉ muốn nghiêm túc tâng bốc Bianka đại nhân một chút thôi mà.</speak>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">T-tâng bốc cái gì chứ……</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+ 			<speak chara="_Bianka">……Thế này chẳng phải chị giành trước mất rồi sao!</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Ngược rồi, ngược rồi, ngược hết cả rồi!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">……Ngược ạ?</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+	  	<goto goto="40" change="0"/>	
+	  </scene> 			
+	  <scene id="40" background="CG3-2.jpg">
+	  	<bgm src="11_29_themeTesla.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">Này, cái này…… tặng chị.</speak>
+ 			<speak chara="_Bianka">Cái đó……</speak>
+ 			<speak chara="_Bianka">……Chúc mừng sinh nhật 17 tuổi, cô phụ tá.</speak>
+ 			<speak chara="_Rita">……A. C-cảm ơn ngài.</speak>
+ 			<speak chara="_Bianka">Là món đồ nhỏ tôi khắc bừa…… từ răng của “Leviathan” thôi.</speak>
+ 			<speak chara="_Bianka">……N-nếu thấy kỳ cục thì cứ vứt đi là được. Dù sao cũng chẳng đáng tiền.</speak>
+ 			<speak chara="_Bianka">V-vốn định tối nay lúc nghỉ ngơi mới tặng chị…… cũng coi như quà đáp lễ vì hôm nay chị muốn ra trận thay tôi……</speak>
+ 			<speak chara="_Bianka">……Nh-nhưng sớm mấy tiếng thì cũng thế cả thôi đúng không? Đúng không!</speak>
+	  	<show chara="black" position="back" opacity="0.6"/>
+	  	<show chara="ritaSpecialRightSquint" position="center"/>
+ 			<speak chara="_Rita">……</speak>
+ 			<show chara="ritaSpecialRightSmile" position="center"/> 			
+ 			<speak chara="_Rita">Tất nhiên rồi ạ. Quà của Bianka đại nhân, nhất định tôi sẽ trân trọng cất giữ.</speak>
+ 			<hide position="back"></hide>
+ 			<hide position="center"></hide>
+	  	<goto goto="60" change="0"/>	
+	  </scene>
+	  <scene id="60" background="submarineCabinBlurDeep.jpg">
+	  	<bgm src="11_29_lab.mp3" status="start"></bgm>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<show chara="rita17SquintClose" position="left" opacity="0.8"/>
+ 			<shake position="right" time="250"></shake>		  	
+	  	<speak chara="_Bianka">C-cất giữ thì không cần đâu!</speak>
+	  	<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+	  	<show chara="rita17NaughtyClose" position="left"/>
+ 			<speak chara="_Rita">Hì hì…… Đừng ngại mà, Bianka đại nhân.</speak>
+ 			<show chara="rita17NaughtyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>
+	  	<speak chara="_Bianka">A-ai ngại chứ!</speak>
+ 			<show chara="biancaShyClose" position="right"/>
+	  	<speak chara="_Bianka">Ờ…… xin lỗi, t-tôi không cố ý quát chị đâu……</speak>
+	  	<show chara="biancaShyClose" position="right" opacity="0.8"/>
+	  	<show chara="rita17SquintClose" position="left"/>
+ 			<speak chara="_Rita">Hì hì, tôi biết mà, Bianka đại nhân.</speak>	  	
+ 			<show chara="rita17NormalClose" position="left"/>
+ 			<speak chara="_Rita">Nhưng mà, nhắc mới nhớ……</speak>
+ 			<speak chara="_Rita">……Sao ngài biết sinh nhật tôi là ngày mai…… ngày 1 tháng 3 ạ?</speak>
+ 			<speak chara="_Rita">……Hình như tôi…… chưa từng nhắc với ai mà?</speak>
+ 			<show chara="rita17NormalClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaProudClose" position="right"/>
+ 			<speak chara="_Bianka">……Ha ha ha ha, dĩ nhiên là ngài Giáo chủ đã “bán đứng” chị rồi.</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Rita Rossweisse, sinh ngày 1 tháng 3 năm 1995 tại ——</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">A.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Hình như tôi vừa cắt ngang chuyện tốt gì thì phải.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biancaShyClose" position="right"/>
+ 			<speak chara="_Bianka">Ch-chuyện tốt? L-làm gì có chuyện tốt nào……</speak>
+ 			<show chara="biancaShyClose" position="right" opacity="0.8"/>
+ 			<bgm src="11_15_shakespeareTheme.mp3" status="start"></bgm>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Khụ khụ.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tóm lại, lúc giới thiệu tình hình tôi đã nói với các cô rồi, ở thế giới này, “châu Âu” đang trong tình trạng “bị phong tỏa”.</speak>
+ 			<show chara="shakesColdClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">Ừ, các cô còn nói, người tị nạn trôi dạt từ các thế giới khác đến ngày một đông, nhiều khả năng cũng có liên quan đến kẻ thống trị “châu Âu”.</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đúng vậy. Lúc đó tôi bảo sẽ cho các cô xem “bằng chứng trực tiếp” của luận điểm này ——</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— và bây giờ chúng ta vừa hay đến đúng địa điểm quan sát thích hợp nhất.</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……？</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Cột trụ Hercules”, “Ngọn núi của Tariq”, “Tận cùng thế giới”, mảnh đất bé như viên đạn mang bao nhiêu danh xưng ——</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— Gibraltar.</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="right"/>
+ 			<speak chara="_Rita">……？！</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">……Gibraltar??</speak>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Nơi chúng ta xuất phát, chẳng phải cô bảo là ở Đại Tây Dương, giữa quần đảo Canary và đảo Madeira sao?</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đúng thế mà. Tôi có lừa các cô đâu.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Vậy thì từ lúc khởi hành đến giờ mới có 4 tiếng, theo lời cô, chúng ta đã tới một nơi cách đó hàng nghìn cây số ——</speak>
+ 			<show chara="biankaSneerClose" position="right"/>
+ 			<shake position="right" time="250"></shake>	
+ 			<speak chara="_Bianka">—— bằng cái tàu ngầm đồ cổ này? Phóng với tốc độ hơn 100 hải lý một giờ?</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Có chia đôi rồi lại chia đôi nữa, 25 hải lý, chưa đến 50 cây số một giờ —— e là vẫn cứ như chuyện nghìn lẻ một đêm!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha! Valkyrie các cô chẳng lẽ còn là chuyên gia địa lý giao thông nữa sao?</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đúng là hiện giờ tàu “Caledonia” chỉ lặn với công suất ứng với 5 hải lý một giờ —— nói chung thì cũng chỉ ngang tốc độ chạy bộ của người thường thôi.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Vậy mà cô còn mặt mũi nào ——</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Bình tĩnh, bình tĩnh nào.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tốc độ hành trình của tàu “Caledonia” tuy không nhanh, nhưng thế không có nghĩa là chúng tôi không có đường tắt.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……Ý cô là sao?</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Các cô còn nhớ những gì “ngài” đại phó đã giảng không? Cô ấy cho rằng mọi thứ ở đây đều có thể coi là “hình chiếu” của thế giới bên ngoài.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng “hình chiếu” không thể tái hiện “bản thể” một trăm phần trăm. Chẳng hạn, thế giới này không hề có “con người” bản địa.</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Đổi góc nhìn một chút, ta cũng có thể cho rằng, ở thế giới này đương nhiên sẽ có một số hiện tượng tự nhiên khác với bên ngoài.</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……Rốt cuộc cô muốn nói gì?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Trong quá trình đi biển thực tế, chúng tôi phát hiện các dòng hải lưu siêu tốc dưới biển sâu phân bố khắp nơi, chúng có thể giúp tàu “Caledonia” lao vun vút dưới nước.</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Cô cứ tưởng tượng con tàu của chúng ta là tấm ván buồm lướt sóng dưới đáy biển, như thế sẽ dễ hiểu hơn.</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17NormalClose" position="right"/>
+ 			<speak chara="_Rita">Hải lưu siêu tốc dưới biển sâu…… Tại sao lại có thứ như vậy?</speak>
+ 			<show chara="rita17NormalClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Không biết. Cô mà trông chờ ngư dân giảng được nguyên lý của bão thì đúng là làm khó người ta quá.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Dù sao thì theo lời “ngài” đại phó, chúng là hiện tượng tự nhiên chỉ có ở thế giới này, đằng sau có thể ẩn giấu “nguyên lý sâu xa”.</speak> 
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nói gì thì nói, khối đá khổng lồ biểu tượng của Gibraltar không biết lừa người đâu.</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tàu “Caledonia” sắp nổi lên mặt nước rồi —— mở to mắt ra mà nhìn nhé.</speak>
+	  	<goto goto="70" clockwise="1"/>	
+	  </scene>
+	  <scene id="70" background="wallGibraltar.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Đúng là Gibraltar thật……</speak>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">Nhưng mà —— bức tường đó, cái vách năng lượng đó, đó là cái quái gì vậy?!</speak>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Nó vây kín cả đường bờ biển sao?!</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— Nói chính xác thì nó vây kín cả lục địa châu Âu.</speak>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Bức Tường Asgard”…… những người chạy nạn đến Bắc Phi gọi con quái vật ấy như thế.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nghe nói loại vách năng lượng này bắt đầu xuất hiện từ hơn một trăm năm trước, ban đầu chỉ bao quanh một thành phố thất lạc nào đó mà thôi.</speak>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng từ đó trở đi, nó không ngừng lan ra ngoài từng giờ từng phút, chậm rãi mà liên tục sinh ra những bức vách mới, vòng qua núi, băng qua sông, tạo thêm những vùng đất không người.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare" remark="next">Chẳng bao nhiêu năm nữa, có lẽ Địa Trung Hải sẽ bị cắt đứt khỏi Đại Tây Dương.</speak>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare" remark="next">Dù nước ở eo biển Gibraltar chảy xiết hơn eo biển Manche nhiều…… nhưng chuyện bị bức tường khổng lồ đó chặn ngang cũng chỉ là vấn đề thời gian.</speak>
+			<remark post="U2FsdGVkX18uSb9H1ND0T3Wb7jFr">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Sự kiện eo biển bị chặn, Địa Trung Hải bị cắt đứt khỏi Đại Tây Dương từng thật sự xảy ra trong lịch sử địa chất. Nội dung dưới đây trích từ cuốn “Biển cổ hoang mạc: Phát hiện lớn trong lịch sử khoa học” (Kenneth J. Hsü viết, Zhu Wenhuan dịch, NXB SDX Joint Publishing và NXB Commonwealth Publishing ấn hành):</p>
+				<br />
+				<p class="article-text">***Lịch sử bãi bể nương dâu của Địa Trung Hải***</p>
+				<p class="article-text">Hãy hình dung: 20 triệu năm trước, Địa Trung Hải là một tuyến biển rộng nối liền Ấn Độ Dương và Đại Tây Dương. Khoảng 15 triệu năm trước, cùng với sự va chạm giữa châu Phi và lục địa Á - Âu và quá trình tạo núi ở Trung Đông, đường biển nối Địa Trung Hải cổ với Ấn Độ Dương bị cắt đứt. Khi đó, lối thông giữa Địa Trung Hải cổ và Đại Tây Dương cũng chỉ còn lại hai eo biển hẹp —— eo biển Betic ở miền nam Tây Ban Nha và eo biển Riphian ở Bắc Phi. Qua các lõi khoan, chúng tôi thấy rõ môi trường Địa Trung Hải đã xấu đi từng bước —— dòng chảy của nước biển dần ngưng trệ, sinh vật đáy không tránh khỏi chết hàng loạt, các quần thể phù du sống lay lắt, còn những loài chịu mặn may mắn thoát khỏi khủng hoảng độ mặn thì tiến hóa và sinh sôi. Khi hai eo biển cuối cùng cũng khép lại, vùng biển nội địa này biến thành những hồ muối khổng lồ. Hồ muối không ngừng cạn kiệt, khiến động thực vật trên đáy “thung lũng chết” thế Miocen, nằm sâu 3000 mét dưới mực nước biển này, bị xóa sạch không còn dấu vết. Eo đất Gibraltar là một con đê dài đơn độc, chắn ngang yết hầu giữa Địa Trung Hải khô cạn và Đại Tây Dương, ngăn nước Đại Tây Dương tràn vào. 5 triệu năm trước, vào đầu thế Pliocen, con đê này vỡ, nước biển phá đê cuồn cuộn đổ vào, xối qua chỗ vỡ và tạo thành một thác nước khổng lồ. Lưu lượng của đại thác Gibraltar này vào khoảng 40 nghìn kilômét khối mỗi năm, hùng vĩ gấp trăm lần thác Victoria, dữ dội gấp nghìn lần thác Niagara. Nhưng dù là thác nước lớn đến vậy cũng phải mất hơn một trăm năm mới đổ đầy lại được Địa Trung Hải khô cạn. Đó hẳn là một cảnh tượng tráng lệ biết nhường nào!</p>
+				<p class="article-text">Trong thời kỳ khủng hoảng độ mặn Messina, mỗi khi nước biển tràn qua eo đất, động vật cũng ùa vào theo; rồi mỗi khi các ion hòa tan kết tủa thành muối, chúng lại chết sạch. Thế nhưng, sau mỗi trận đại hồng thủy lại có một vương triều động vật mới được dựng nên. Đầu thế Pliocen, eo biển Gibraltar vừa hẹp vừa sâu, nước lạnh từ Đại Tây Dương có thể chảy thông suốt vào Địa Trung Hải mới ra đời. Nhưng các lõi khoan đã cho chúng ta biết rằng lịch sử sẽ lặp lại. Hiện nay, eo biển Gibraltar đang nông dần và trở thành một ngưỡng biển. Có thể hình dung rằng sẽ có ngày eo biển Gibraltar lại biến thành một eo đất ngăn cách Đại Tây Dương với sa mạc Địa Trung Hải.</p>
+				<p class="article-text">Câu chuyện này quả thật quá đỗi ly kỳ, nhưng Ryan, Cita và tôi đã suy ra nó từ các dữ liệu phân tích lõi khoan, có thể nói là chứng cứ rành rành. Kiến giải táo bạo này của chúng tôi dĩ nhiên bị nhiều người hoài nghi. Có người chất vấn, cũng không thiếu người phê phán. Nhưng mỗi hiệp hỏi vặn và biện giải ấy, rốt cuộc lại chỉ giúp chúng tôi lật thêm được vài mảnh mới trong trò chơi ghép hình này mà thôi.</p>
+			</remark> 
+ 			<show chara="lallaSighClose" position="left"/>
+ 			<speak chara="_Lalla">Gibraltar trước kia là một cứ điểm giao thương rất quan trọng. Không ngờ lại bị bỏ hoang như vậy.</speak>
+ 			<show chara="lallaSeriousClose" position="left"/>
+ 			<speak chara="_Lalla">Còn Tangier, Ceuta và Tétouan ở bờ bên kia, chẳng biết trụ được bao lâu nữa.</speak>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare">Thành Tétouan là quê hương của Lalla.</speak>
+ 			<show chara="shakesPityClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Tôi hỏi một câu được không?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tất nhiên.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">“Bức Tường Asgard”…… được tạo thành từ năng lượng Honkai phải không?</speak>
+ 			<show chara="biankaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Theo đo đạc của “ngài” đại phó thì chắc là vậy.</speak>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Mật độ năng lượng trung bình trên mặt cắt vào khoảng 1000 HW mỗi mét vuông, tiếp xúc trực tiếp sẽ tử vong ngay lập tức” — mấy thuật ngữ cô ấy dùng tôi không hiểu lắm, nhưng tóm lại là nghe có vẻ đáng sợ.</speak>
+ 			<show chara="shakesSweatyClose" position="left" opacity="0.8"/>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">……Nhưng dù vậy vẫn không khiến “quái thú Honkai” xuất hiện sao?</speak>
+ 			<show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="left"/>
+ 			<speak chara="_Shakespeare">QUAITHUHONKAI? Đó là gì?</speak>
+ 			<show chara="shakesQuestionClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Là thứ “ma vật” mà cái người vỏ sắt kia kể cho cô đấy.</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Gần “bức tường” quả nhiên không có thứ đó lảng vảng sao?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Không có.</speak>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng chạm trực tiếp vào “Bức Tường Asgard” thì vẫn chết người…… Một số người tị nạn nặng lòng với cố hương đã chứng minh điều đó bằng việc chính mình tan thành tro bụi.</speak>
+ 			<show chara="shakesPityClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Tan thành tro bụi……</speak>
+ 			<show chara="rita17HesitateClose" position="right"/>
+ 			<speak chara="_Rita">Xem ra không chỉ có năng lượng Honkai nồng độ cao, mà còn có các dạng năng lượng khác cùng tác động nữa……</speak>
+ 			<show chara="rita17HesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesPityClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Đã có lúc tôi tưởng mình nắm được vài thủ đoạn trong tay, bèn thử ra tay thay đổi tất cả chuyện này.</speak>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Có điều, tôi khi ấy đã đánh giá quá cao vận may của mình, cho nên ——</speak>
+	  	<goto goto="80" change="0"/>	
+	  </scene>
+	  <scene id="80" background="CG3-3-1.jpg">
+	  	<bgm src="11_29_themeTesla.mp3" status="start"></bgm>
+ 			<speak chara="_Shakespeare">—— món vũ khí này mới ra nông nỗi thế này đây.</speak>
+ 			<speak chara="_Bianka">Đây là…… bảo kiếm sao?</speak>
+ 			<speak chara="_Bianka">……Trông có hỏng gì đâu?</speak>
+ 			<speak chara="_Shakespeare">……Đó là vì cô chưa thấy dáng vẻ thật sự của nó.</speak>
+	  	<goto goto="90" change="0"/>	
+	  </scene>
+	  <scene id="90" background="CG3-3-2.jpg">
+	  	<bgm src="11_29_themeTesla.mp3" status="continue"></bgm>
+ 			<speak chara="_Shakespeare">“Ôi, thanh gươm dũng cảm, ngươi bất hạnh biết bao!”</speak>
+ 			<speak chara="_Shakespeare">“Giờ đây ngươi tuy đã vô dụng, nhưng người đời vẫn yêu ngươi như thuở ban đầu.”</speak>
+ 			<speak chara="_Shakespeare">“Các dũng sĩ thời xưa đã cùng ngươi thắng bao nhiêu trận, mong rằng lớp người mới chúng ta không phải lũ hèn nhát lâm trận bỏ chạy!”</speak>
+ 			<speak chara="_Shakespeare">“Ôi, dưới ánh mặt trời, ngươi rực rỡ biết bao, đẹp đẽ và thiêng liêng!”</speak>
+ 			<speak chara="_Shakespeare">“Chuôi kiếm bảy màu của ngươi nạm đầy những thánh vật mà ai ai cũng khát khao ——”</speak>
+ 			<speak chara="_Shakespeare">“Sắc đỏ của dũng cảm, sắc cam của tự tin, sắc vàng của bác ái, sắc lục của lương thiện, sắc lam ngọc của sức sống, sắc lam của điềm tĩnh, sắc tím của cao quý!”</speak>
+ 			<speak chara="_Shakespeare">“Ngươi là lưỡi gươm sắc bén nhất cõi đời, có thể đẩy mọi ô uế xuống vực sâu hủy diệt.”</speak>
+ 			<speak chara="_Shakespeare">“—— Đúng như tên của ngươi, ‘Durindana’, không gì phá nổi, không ai địch nổi.”</speak>
+	  	<goto goto="100" change="0"/>	
+	  </scene>
+	  <scene id="100" background="CG3-3-1.jpg">
+	  	<bgm src="11_29_themeTesla.mp3" status="continue"></bgm>
+ 			<speak chara="_Shakespeare">Tóm lại, thanh kiếm này bị tôi dùng hỏng mất rồi, nên đành phải tặng cho cô thôi!</speak>
+ 			<speak chara="_Bianka">Khoan khoan khoan khoan!</speak>
+ 			<speak chara="_Bianka">Mắc gì cô lại quẳng cái đồ dùng hỏng cho tôi chứ?!</speak>
+ 			<speak chara="_Bianka">Tuy cái tên “Durindana” tôi cứ thấy quen quen…… nhưng cô lẩm nhẩm như đọc thần chú thế kia, nhìn là thấy đáng ngờ rồi được không?!</speak> 			
+	  	<goto goto="110" change="0"/>	
+	  </scene>
+	  <scene id="110" background="wallGibraltar.jpg">
+	  	<bgm src="legion.mp3" status="start"></bgm>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nói sao nhỉ……</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Tôi chỉ là cố ép dùng nó một lần……</speak>
+ 			<speak chara="_Shakespeare">Kết quả hình như vi phạm khế ước gì đó, làm sức mạnh đặc biệt của nó tiêu tán sạch luôn!</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">Cô……</speak>
+ 			<speak chara="_Bianka">……Không phải là cô định mượn tay bọn tôi để tìm lại những sức mạnh đó đấy chứ.</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Đúng rồi, chính là thế.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Này! Sao cô lại nghĩ bọn tôi sẽ nhận lời một chuyện viển vông như thế hả?!</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Vì theo hiểu biết của “ngài” đại phó về “Valkyrie”, cô hoặc Rita rất có thể chính là “người may mắn thật sự” đấy.</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">……Ý cô là sao?</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Khi phát huy uy lực thật sự, thanh “Durindana” này sẽ kiểm tra xem phẩm chất của “chủ nhân” có đúng như nó mong đợi hay không.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Dũng cảm, tự tin, bác ái, lương thiện, sức sống, điềm tĩnh, cao quý.</speak>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Trong bảy phương diện ấy, chỉ cần một cái không được nó công nhận, sức mạnh của cả thanh kiếm sẽ tản đi tứ phía, hóa thành bảy viên đá quý rơi khắp chân trời góc bể.</speak>
+ 			<show chara="shakesSweatyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……Truyện cổ tích ở đâu ra vậy.</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng nếu tôi nói thế này thì sao ——</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Thuyền trưởng tàu “Caledonia” vừa đi một chuyến đến cực tây lục địa châu Phi, thu hồi thành công “đá quý Dũng Khí” ở cửa sông Saloum, nhờ đó vòng trang sức màu đỏ kia đã hiện lại trên chuôi kiếm ——</speak>			
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— Cô vẫn thấy đây là truyện cổ tích chứ?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Hãy nắm lấy nó. Để chính nó nói cho cô biết, sáu viên đá quý còn lại đã lưu lạc đến những nơi nào.</speak>
+	  	<goto goto="120" clockwise="1"/>	
+	  </scene>
+	  <scene id="120" background="wallGibraltar.jpg">
+	  	<bgm src="seaAndSky.mp3" status="start"></bgm>
+	  	<show chara="memoryLoading" position="back"/>
+	  	<show chara="swordRedClose-up" position="center"/>
+ 			<text>Ngay khoảnh khắc vừa đón lấy chuôi kiếm, cô cảm thấy một trực giác khác thường thoắt ẩn thoắt hiện trong đầu.</text>
+ 			<text>Trong lúc kinh ngạc, cô nhắm mắt lại, thử chặn hết các giác quan để nắm bắt thêm nhiều hình ảnh hơn.</text>
+	  	<goto goto="130" change="0"/>	
+	  </scene>
+	  <scene id="130" background="black">
+			<bgm src="seaAndSky.mp3" status="continue"></bgm>
+			<text>Cô cảm nhận được tổng cộng sáu cảnh tượng ——</text>
+ 			<text>Đóa hoa tươi nở rộ giữa trời tuyết lớn.</text>
+ 			<text>Thần tượng tỏa sáng rực rỡ trên sân khấu.</text>		
+ 			<text>Đô thị kỳ lạ nằm giữa vòng vây của núi lửa và núi tuyết.</text>
+ 			<text>Trung tâm vũ trụ với những giàn phóng cao vút bên rìa sa mạc.</text>
+ 			<text>Hang nước xanh thẳm sâu không thấy đáy, tựa viên ngọc giữa rừng mưa.</text>
+ 			<text>Hòn đảo nhỏ hoang vu, những pho tượng đá đổ nghiêng đứng chơ vơ bên bờ.</text>
+ 			<text>—— Hơn nữa, chẳng liên quan gì đến những cảnh tượng ấy……</text>
+ 			<text>……cô bắt đầu tin chắc một cách vô cớ, rằng lưỡi kiếm hoàn chỉnh cuối cùng sẽ là thứ sắc bén nhất trên đời:</text>
+ 			<text>Bất kể đối tượng là gì cũng sẽ bị nó xẻ ra dễ dàng như cắt bánh ngọt.</text>
+ 			<text>……Không.</text>
+ 			<text>……Tuyệt đối không phải vô cớ.</text>	
+ 			<text>……Có một thoáng, cô thật sự đã nếm trải được tâm cảnh của một chiến binh vô địch đầy tự tin trên chiến trường.</text>
+ 			<text>Cô hiểu rất rõ, đó tuyệt đối không phải thứ mà mình của hiện tại có thể với tới.</text>
+ 			<text>Da thịt căng lên.</text>
+ 			<text>Lông tóc dựng đứng.</text>
+ 			<text>Mồ hôi lạnh không ngừng tuôn xuống.</text>	
+	  	<goto goto="140" change="#000000"/>
+	  </scene>
+	  <scene id="140" background="wallGibraltar.jpg">
+			<bgm src="legion.mp3" status="start"></bgm>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Tôi…… quả thật đã cảm nhận được những “cảnh tượng” kỳ lạ.</speak>
+ 			<speak chara="_Bianka">Và…… cả thứ uy lực khổng lồ…… khó tả…… đang ẩn giấu ấy nữa.</speak>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……Nếu thật sự thức tỉnh được, chắc chắn nó có thể phá “bức tường” kia dễ như cắt đậu phụ.</speak>
+ 			<show chara="biankaAngryClose" position="right"/>
+ 			<speak chara="_Bianka">Nhưng mà, cái gọi là “Durindana” này —— một món thần binh có thể đạt tới cấp “Thần Chi Khóa” —— rốt cuộc các cô kiếm được bằng cách nào vậy?</speak>
+ 			<show chara="biankaAngryClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhặt được.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">……Hả?</speak>
+ 			<show chara="biankaBiteClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhặt được.</speak> 			
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">Lúc tôi gặp Lalla ở thành Tétouan thì vừa đúng lúc có động đất.</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Cục cưng này lăn thẳng từ vách núi xuống cùng với đất đá —— tôi khá may mắn, là người đầu tiên phát hiện ra nó.</speak>
+ 			<show chara="shakesLaughClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSighClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaSighClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">……Dù cô nghĩ sao thì cái tên “Durindana” cũng không phải do tôi tự đặt bừa đâu.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Lần đầu tiên cầm món vũ khí có những vòng trang sức sắc cầu vồng này lên, tôi đã nhìn thấy ảo ảnh của một nữ kỵ sĩ trẻ.</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Dưới huy hiệu đại bàng của nhà Caroling, cô ấy cùng hơn chục người bạn thân thiết chinh chiến bốn phương, chu du thế giới, chống lại quái thú và ma nhân tà ác —— thậm chí còn lên tận Mặt Trăng.</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">Chuyện này……</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="left"/>
+ 			<speak chara="_Shakespeare">Những sự tích ấy hoàn toàn khớp với đặc điểm của một nhân vật lịch sử.</speak>
+ 			<show chara="shakesColdClose" position="left"/>
+ 			<speak chara="_Shakespeare">Kỵ sĩ trong truyền thuyết, mãnh tướng số một dưới trướng Charlemagne Đại đế —— Roland.</speak>
+ 			<show chara="shakesSweatyClose" position="left"/>
+ 			<speak chara="_Shakespeare">Vấn đề duy nhất là…… trong lịch sử mà tôi biết, Roland không nghi ngờ gì là đàn ông. Kiểu đàn ông lực lưỡng, cơ bắp sắp tràn cả lên não ấy.</speak>
+ 			<show chara="shakesSweatyClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaShoutClose" position="right"/>
+ 			<speak chara="_Bianka">……Đàn ông?!</speak>
+ 			<show chara="biankaShoutClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesDisgustedClose" position="left"/>
+ 			<speak chara="_Shakespeare">Phải, có gì mà ——</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">A. Tôi hiểu rồi. Trong lịch sử mà cô biết, Roland đích thực là phụ nữ. Đúng không?</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……</speak>
+ 			<show chara="biankaConfidentClose" position="right"/>
+ 			<speak chara="_Bianka">Đúng vậy. Cô ấy là đại anh hùng chống Honkai nổi tiếng trong lịch sử —— tuy không phải Valkyrie, nhưng không Valkyrie nào không biết đến cô ấy.</speak> 			
+ 			<show chara="biankaBiteClose" position="right"/>
+ 			<speak chara="_Bianka">Nhưng rốt cuộc thì “Durindana” có liên quan gì đến Roland? Bảo kiếm của cô ấy rõ ràng tên là “Durandal” ——</speak>
+ 			<show chara="biankaSurpriseClose" position="right"/>
+ 			<speak chara="_Bianka">A.</speak>
+ 			<show chara="biankaSurpriseClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Ha ha ha ha! Cô cũng nhận ra rồi sao?</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Để cho chắc, tôi hỏi thêm một câu ——</speak>
+ 			<show chara="shakesConfidentClose" position="left"/>
+ 			<speak chara="_Shakespeare">“Durandal”, thanh kiếm của Roland ở thế giới các cô, có phải đến cuối truyền thuyết thì không rõ tung tích không?</speak>
+ 			<show chara="shakesConfidentClose" position="left" opacity="0.8"/>
+ 			<show chara="biankaSeriousClose" position="right"/>
+ 			<speak chara="_Bianka">……Phải.</speak>
+ 			<show chara="biankaHesitateClose" position="right"/>
+ 			<speak chara="_Bianka">Sau khi cô ấy hy sinh, “Durandal” đã biến mất một cách bí ẩn. Dù cũng có thuyết nói rằng một kẻ phản bội nào đó đã đánh cắp nó trước khi khai chiến ——</speak>
+ 			<show chara="biankaHesitateClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">Nhưng cũng có thể là ——</speak>
+ 			<show chara="shakesSmileClose" position="left" opacity="0.8"/>
+ 			<bgm src="noise.mp3" status="start"></bgm>
+ 			<show chara="lallaSeriousClose" position="right"/>
+ 			<speak chara="_Lalla">Thuyền trưởng! Phát hiện một người trôi dạt trên mặt biển! Ngay trên hướng đi của tàu “Caledonia”!</speak>
+ 			<show chara="lallaSeriousClose" position="right" opacity="0.8"/>
+ 			<show chara="shakesQuestionClose" position="left"/>
+ 			<speak chara="_Shakespeare">Chậc. Đang trò chuyện vui vẻ thì ——</speak>
+ 			<show chara="shakesSmileClose" position="left"/>
+ 			<speak chara="_Shakespeare">—— nhưng cứu người là trên hết!</speak>
+ 			<show chara="shakesLaughClose" position="left"/>
+ 			<speak chara="_Shakespeare">Các vị, hình như chúng ta lại chiêu mộ được thủy thủ mới rồi! Ha ha ha ha!</speak>
+ 			<speak chara="_Shakespeare">Mọi người theo tôi!</speak>
+	  	<end post="U2FsdGVkX19LI5+XVKTLDbEhVqlH"/>
+	  </scene>	  	  	  	  	  	  	      	  
+	</story>
+</data>

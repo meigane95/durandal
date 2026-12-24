@@ -1,0 +1,204 @@
+2:0000|Biển cả có ma lực.
+2:0001|Ở nơi đây, dù là ồn ào náo động đến đâu cũng chỉ thoáng qua trong chớp mắt ——
+2:0002|Thứ duy nhất vĩnh hằng bất biến là nỗi cô độc có thể nuốt chửng tất cả, nằm giữa sóng nước và bọt biển.
+2:0003|<p class="article-text">Chiếc tàu ngầm bí ẩn rẽ sóng vọt lên, sau khi dội cho ba người một già hai trẻ trên thuyền sậy ướt sũng từ đầu đến chân, lúc này đang lặng lẽ nổi trên mặt biển.</p> <p class="article-text">Dưới vòm trời, chỉ còn con quái vật “Leviathan” đáng thương đang rên rỉ hấp hối.</p>
+2:0004|Ngài không sao chứ, Bianka đại nhân?
+2:0005|T-tất nhiên. Có ai mà chưa từng ướt như chuột lột đâu.
+2:0006|—— Ưm, cảm ơn chị vì cái khăn.
+2:0007|Trời đất ơi! Thứ, thứ này……
+2:0008|Sao thế? Ông biết gì à, ông Miguel?
+2:0009|…… Không. Nói thẳng ra, cả đời ta chưa từng thấy thứ gì như vậy.
+2:0010|Toàn thân bằng kim loại, rạch bụng “Leviathan” như xé giấy, lại còn chui từ dưới nước lên nữa ——
+2:0011|—— Tàu thuyền ở thời bốn trăm năm sau của các cháu đều lợi hại thế này sao?
+2:0013|Ông ơi, ông đúng là “chuyện bé xé ra to” rồi.
+2:0014|Ông biết không —— chỉ riêng tàu vận tải “Hestia” của bọn cháu thôi cũng mạnh gấp vạn lần cái thùng sắt gỉ trước mặt này!
+2:0015|…… Tuy là chúng tôi không có cách nào lái bất kỳ chiến hạm nào trong số đó vào thế giới này.
+2:0016|Không sao đâu ông! Dù bọn họ đến với ý đồ xấu, chúng ta cũng có thừa cách đối phó!
+2:0017|(Ơ? Thanh năng lượng của thánh di vật…… lại chẳng hồi phục chút nào?)
+2:0018|Nhìn kìa! Có người từ trong tàu ngầm đi ra!
+2:0019|…… Họ kéo cờ lên rồi?
+2:0020|Đ-đó là ——
+2:0021|…… Cờ hải tặc?
+2:0022|Con quái vật thép treo cờ hải tặc thả xuống bốn chiếc xuồng nhỏ.
+2:0023|Ba chiếc vây quanh xác “Leviathan”, có vẻ đang tiến hành công việc cắt xẻ gì đó;
+2:0024|Chiếc còn lại thì chạy thẳng về phía thuyền sậy của ba người.
+2:0025|Nếu có điều gì khiến họ cảm thấy những kẻ đang tới không phải hải tặc “bình thường” ——
+2:0026|—— thì đó là cậu thiếu niên dẫn đầu phía bên kia, trông cậu ta căng thẳng cứ như chính mình mới là người gặp phải hải tặc.
+2:0027|Ch-chào mọi người.
+2:0028|…… Chào cậu.
+2:0029|Ch-chuyện là……
+2:0030|Vô cùng xin lỗi……
+2:0031|…… Hả?
+2:0032|Th-thì là……
+2:0033|Hình như bọn tôi đã cướp mất con mồi của mọi người……
+2:0034|…… Thật sự rất xin lỗi.
+2:0036|Vậy là cậu cất công đến đây chỉ để xin lỗi bọn tôi thôi à? Thuyền trưởng nhí?
+2:0037|A —— không không không, tôi không phải thuyền trưởng.
+2:0039|Thôi, hay là chị giải thích đi, chị Lalla.
+2:0040|Haiz……
+2:0041|…… Em trai à, mấy chuyện thế này em đúng là vô dụng thật đấy.
+2:0042|Thưa các vị, chúng tôi là thủy thủ của thiết giáp hạm lưỡng cư “Caledonia”.
+2:0043|Tôi là thủy thủ trưởng Lalla, còn cậu ấy là thợ máy Jimmy —— như các vị thấy, đều là hải tặc cả.
+2:0044|Thế nên, dù rất xin lỗi vì đã cướp con mồi của các vị, nhưng con vật khổng lồ kia chúng tôi xin nhận nhé. Để đền bù ——
+2:0045|Thuyền trưởng nhà chúng tôi muốn mời các vị tham quan tàu “Caledonia”……
+2:0046|…… Không biết ý các vị thế nào?
+2:0048|Bóng đèn sợi đốt vàng vọt, lớp sơn phai màu, những con ốc hoen gỉ, dây cáp bọc cao su đã cũ nhưng được bảo dưỡng khá tốt.
+2:0049|Với Bianka Ataegina và Rita Rossweisse, tàu “Caledonia” là một viên nang thời gian khổng lồ ——
+2:0050|—— khiến người đứng bên trong ngỡ như mình đã bước vào “thời đại điện khí” dưới ngòi bút Jules Verne.
+2:0051|Thiết kế cơ khí cuối thế kỷ 19, đầu thế kỷ 20……
+2:0052|…… Các người kiếm đâu ra chiếc “thiết giáp hạm lưỡng cư” này vậy?
+2:0053|Cô…… đang hỏi tôi sao?
+2:0054|Chứ còn ai vào đây nữa. Thợ máy của các người nói còn không nên câu, tôi hỏi cậu ta làm gì?
+2:0055|Phụt…… Thật ra Jimmy hay chuyện lắm đấy —— chỉ là cậu ấy chưa quen các vị thôi, đúng không?
+2:0056|Ưm…… ừm. Ch-chắc vậy.
+2:0057|…… Vậy rốt cuộc các người kiếm chiếc tàu ngầm này ở đâu ra?
+2:0058|Nhìn cách ăn mặc thì các người thật sự chẳng giống người thế kỷ 20 chút nào?!
+2:0059|Đúng là không phải.
+2:0060|Có điều, các vị cũng không cần sốt ruột thế đâu ——
+2:0061|Lát nữa thuyền trưởng sẽ đích thân giải đáp thắc mắc của các vị —— tôi không cần phải nói leo ở đây làm gì.
+2:0063|Đi thôi, thuyền trưởng đang chờ chúng ta trên đài chỉ huy rồi.
+2:0064|Hỡi các vị đến từ thế kỷ 20…… không, có lẽ là thế kỷ 21 ——
+2:0065|Chào mừng đến với tàu “Caledonia”!
+2:0066|Thuyền trưởng “Barbarossa”, thay mặt toàn thể thủy thủ đoàn, xin gửi lời chào đến các vị!
+2:0067|Chậc. Rõ ràng là một đám hải tặc mà lại làm bộ làm tịch như diễn viên.
+2:0068|“King's Men” xin cảm ơn lời khen của cô.
+2:0070|…… Đoàn kịch “King's Men”? Của Shakespeare đó sao?
+2:0071|Chính xác.
+2:0072|Còn tại hạ, người thủ vai thuyền trưởng hải tặc “Barbarossa” ——
+2:0073|—— chính là “William Shakespeare” bằng xương bằng thịt.
+2:0075|Ưm. Nếu cô không thích vở này, tôi cũng có thể đóng vai “thuyền trưởng Nemo”.
+2:0076|Dù là…… tôi chẳng biết gì về sự tích của vị thuyền trưởng này, chỉ nhặt được một con tàu nát mà ông ta bỏ lại thôi.
+2:0077|Nhặt được?
+2:0078|Đúng thế.
+2:0079|Một buổi sáng trời trong gió nhẹ, vị trưởng đoàn đang đứng trước biển luyện thanh ——
+2:0080|bỗng thấy một con quái vật thép, “rầm” một tiếng, vọt ra từ xoáy nước vực sâu ——
+2:0081|Bên trong chẳng có lấy một bóng người, đến nhật ký hải trình cũng rách nát, mất trang.
+2:0082|…… Với tôi, “thuyền trưởng Nemo” và tàu “Nautilus” của ông ta là một câu chuyện kỳ quặc không đầu không đuôi như vậy đấy.
+2:0083|…… Cô đang đùa đấy à?
+2:0084|Đùa?
+2:0085|A, phải rồi, đây đúng là một trò đùa không lớn không nhỏ trong vở kịch mang tên “số phận”.
+2:0086|Nhưng cô phải thừa nhận —— lật đổ trật tự, thay đổi số phận, thay trời hành đạo —— tất cả những chuyện đó quả thật rất thú vị.
+2:0087|…… Trong cái dị giới trông chẳng có chút trật tự nào này ấy hả?
+2:0088|Ưm, xem ra cô rất coi trọng trật tự nhỉ, cô “kỵ sĩ” vô danh.
+2:0089|…… Vậy sao chúng ta không giữ đúng lễ nghi, tự giới thiệu trước một chút nhỉ?
+2:0090|…… Hả?
+2:0091|(Làm thế nào mà cô ta nhảy thẳng từ chủ đề vừa rồi sang tự giới thiệu được vậy?)
+2:0092|Tôi là Marian William Shakespeare, thuyền trưởng tàu “Caledonia”, đến từ nước Anh thế kỷ 16.
+2:0093|Nếu thấy cái tên “Marian” ngốc quá, các vị cũng có thể gọi thẳng tôi là “William” hoặc “Shakespeare”. Sao cũng được.
+2:0094|(Thế kỷ 16, tức là sau năm 1500…… Ơ?)
+2:0095|Vị này là Lalla Sayyida al-Hurra, thủy thủ trưởng, đến từ Maroc cùng thời với tôi.
+2:0096|Còn đây là James “Jimmy” Watt, thợ máy, đến từ Scotland thế kỷ 18. Cái tên “Caledonia” là do cậu ấy đặt giúp chúng tôi ——
+2:0097|Chú thích:
+2:0098|Caledonia là địa danh tiếng Latin thời La Mã cổ đại, tức vùng Scotland ngày nay.
+2:0099|(…… James Watt? Cái ông máy hơi nước ấy hả? Sao trông còn nhỏ tuổi hơn cả mình?)
+2:0100|—— Tuy cứ gọi là “Nautilus” như cũ cũng hay, nhưng các thủy thủ nhất trí rằng chúng tôi phải tôn trọng công lao tu sửa cả con tàu của cậu thiếu niên Scotland này.
+2:0101|…… Này nhé, rõ ràng lúc đó là chính cô muốn đổi tên mà?
+2:0102|Với lại, tôi thật sự cũng có làm được gì to tát đâu. Chỉ là cứ theo bản vẽ mà làm thôi.
+2:0104|A, phải rồi.
+2:0105|Vị này là “Người Mặt Sắt”, đại phó.
+2:0106|…… Mong được giúp đỡ.
+2:0107|Chúng tôi tôn trọng mong muốn giấu tên của cô ấy, nên mong các vị cũng đừng dò hỏi những chuyện riêng tư không cần thiết.
+2:0108|…… Này này, thế này thì đáng ngờ quá rồi còn gì?
+2:0109|Ưm, với những người lạ như các vị, tôi lại thấy cô ấy là người thành thật và đáng tin nhất trong chúng tôi đấy.
+2:0111|Thôi bỏ đi. Mặc kệ cái “Người Vỏ Sắt” này rốt cuộc ra sao ——
+2:0112|—— Thuyền trưởng đã giới thiệu lai lịch của mình, thì để công bằng, bọn tôi cũng phải nói về mình rồi.
+2:0113|Tôi là Bianka Ataegina, chị ấy là phụ tá Rita Rossweisse; bọn tôi là Valkyrie, phụng mệnh Schicksal đến thế giới này thám hiểm.
+2:0117|…… “Schicksal”? “Valkyrie”? Mấy thứ đó là cái quái gì vậy?
+2:0118|…… Hả?
+2:0119|Ha ha ha ha ha ha ha ha!
+2:0121|Quả nhiên cô nói không sai chút nào, hỡi “ngài” đại phó thân mến của tôi!
+2:0122|Ha ha ha ha ha ha ha ha!
+2:0123|…… Trưởng đoàn, ngài thất thố rồi.
+2:0124|Này!
+2:0125|Rốt cuộc cô đang giở trò bí hiểm gì vậy hả, đồ lùn đỏ?!
+2:0126|Chậc. Chửi người khác là không tốt đâu nhé, cô bé.
+2:0127|…… Để tôi nói thế này nhé.
+2:0128|Ban đầu, tôi hoàn toàn không biết cái “Schicksal” mà cô nói là gì cả.
+2:0129|…… Cái gì?
+2:0130|—— Nhưng “Người Mặt Sắt” đây đã kể cho tôi nghe.
+2:0131|Cô ấy nói, trong một số dị giới, có một loại năng lượng tên là “Honkai” dồi dào đến bất thường.
+2:0132|Ừm…… đại khái là giống như thế giới phép thuật vậy.
+2:0133|Đặc biệt, do ảnh hưởng của “Honkai”, có một thế giới bị ma vật hoành hành, phải gánh chịu khổ nạn vô cùng nặng nề ——
+2:0134|—— Và trước những khổ nạn ấy, một tổ chức tên là “Schicksal” đã đứng lên đầu tiên.
+2:0135|Ở thế giới đó, “Schicksal” không ai không biết, không người không hay.
+2:0136|Tổ chức này tuyển chọn trong các cô gái những siêu chiến binh có thể chống lại ma vật, gọi họ là “Valkyrie”.
+2:0137|Các “Valkyrie” này có thể kháng lại sự xâm thực của “Honkai”, rồi dùng ngược chính nó để chiến đấu vì nhân loại.
+2:0138|—— Hỡi hai người tự xưng là “Valkyrie”, những truyền thuyết trên đây, phải chăng là lịch sử có thật ở thế giới của hai cô?
+2:0141|Nghe cô kể thì có hơi kỳ quặc……
+2:0142|Nhưng đúng vậy. Những gì cô nói…… đều có thật.
+2:0143|Vậy thì, hai vị —— lời khuyên chân thành sau đây của tôi chắc là có chút ý nghĩa rồi.
+2:0144|…… “Lời khuyên chân thành”?
+2:0145|A, thật ra là chuyện rất cơ bản thôi.
+2:0146|Nói gọn một câu —— muốn sống sót ở thế giới này, từ nay các cô phải tiết kiệm đạn dược cho kỹ vào.
+2:0148|Không có gì ghê gớm đâu. Dù sao thì các cô cũng không phải là không được bổ sung năng lượng, mà là tốc độ bổ sung chậm đi mấy trăm lần.
+2:0149|Giống như tàu “Caledonia” của chúng tôi, dù đã cải tạo quy mô lớn cũng chỉ mang được sáu quả ngư lôi thôi.
+2:0150|…… Hay là, quá trình huấn luyện chiến đấu từ bé đến lớn đã khiến các cô không thể rời khỏi thứ “Honkai” này nữa rồi?
+2:0151|Này, đừng có mà coi thường người khác!
+2:0152|Nói nãy giờ…… chính cô có dám tỉ thí với tôi không? Tôi đảm bảo không dùng năng lượng Honkai!
+2:0153|Ha ha ha ha ha!
+2:0154|Tỉ thí cái gì? Võ cận chiến à?
+2:0155|Đại phó, cô có hứng đấu vài chiêu với con bé ngông cuồng này không?
+2:0156|…… Tôi từ chối.
+2:0157|Thấy chưa? Đến người của cô cũng chẳng ưa nổi cô kìa!
+2:0158|—— Nhưng nếu tháng này trưởng đoàn phát thêm tiền thưởng cho tôi…… thì tôi có thể cân nhắc.
+2:0159|Hả? Cô là lính đánh thuê chắc?
+2:0160|Ha ha ha ha ha!
+2:0161|Dễ thôi, dễ thôi! Ông bầu mà quỵt tiền tăng ca thì đâu phải thuyền trưởng tốt!
+2:0164|Đã vậy, Rita Rossweisse này có một thỉnh cầu mạo muội.
+2:0166|Nếu thuyền trưởng Shakespeare chọn cử phụ tá của mình ra tỉ thí ——
+2:0167|—— thì cùng là phụ tá, Rita mong được thay Bianka đại nhân ra trận.
+2:0168|Dù sao thì tỉ võ cũng phải môn đăng hộ đối, đúng không ạ?
+2:0169|Ha ha ha! Thú vị!
+2:0170|…… Hay là thế này đi.
+2:0171|Tôi với cô Bianka, cô Rita với “Người Mặt Sắt” ——
+2:0172|—— hai bên bắt cặp, mỗi cặp đấu một trận, thấy sao?
+2:0173|Phù…… phù……
+2:0174|Mạnh quá……
+2:0175|Không không không, các cô mới là những chiến binh thật sự đáng nể.
+2:0176|Không được dùng vũ khí và kỹ thuật quen thuộc mà vẫn thể hiện xuất sắc đến thế. Đáng kính phục.
+2:0177|…… Chỉ cần duy trì luyện tập, nhất định các cô sẽ vượt xa chúng tôi về mặt cận chiến.
+2:0178|Tóm lại, đã xả hết cảm xúc nhờ vận động rồi ——
+2:0179|—— thì chúng ta hãy trao đổi những thông tin thật sự nào.
+2:0181|【Mục tiêu thám hiểm của các cô rốt cuộc là gì.】
+2:0182|Đổi lại, chúng tôi cũng sẽ cho các cô biết mục đích chuyến viễn dương của tàu “Caledonia”.
+2:0184|“Miễn bình luận” sao?
+2:0185|Vậy thì các cô sẽ bỏ lỡ cơ hội trở thành hành khách của tàu “Caledonia” đấy nhé?
+2:0187|Chậc.
+2:0188|…… Ưm. Nếu các cháu có chuyện gì không muốn cho ta biết ——
+2:0189|Ông cứ ở lại đây!
+2:0191|…… Không sao đâu ạ.
+2:0192|Tóm lại, ông có ơn với bọn cháu…… nên ông tuyệt đối đừng coi mình là người ngoài.
+2:0193|Trở lại chuyện chính ——
+2:0194|Rita, chị giải thích cho mọi người đi.
+2:0195|Rốt cuộc chúng ta đến đây để làm gì.
+2:0196|…… Vâng, thưa Bianka đại nhân.
+2:0197|Trước tiên —— các vị đã từng nghe đến cái tên “Biển Lượng Tử” chưa ạ?
+2:0198|Nói ngắn gọn, nhiệm vụ của các con là lần theo một bình diện dị thứ nguyên có tên “Biển Lượng Tử”, tìm kiếm một loại cấu trúc đặc biệt gọi là “Mỏ Neo Ether”.
+2:0199|Khái quát về mặt toán học, “Biển Lượng Tử” không thuộc không - thời gian bốn chiều mà ta đã biết, nó là cả một lớp “bình diện gấp” tồn tại song song với chúng ta;
+2:0200|Còn “Mỏ Neo Ether” là một dạng biến đổi tô-pô giữa các “đa tạp bình diện”, thực thể của nó có thể là một cấu trúc tự nhiên nào đó, thậm chí là máy móc nhân tạo.
+2:0201|Chú thích:
+2:0202|Đa tạp (Manifolds) là không gian mang tính chất Euclid ở mức cục bộ, là sự mở rộng của các khái niệm đường cong, mặt cong trong không gian Euclid. Một đa tạp thông thường có thể tạo thành bằng cách “uốn cong” rồi “dán” nhiều “mảnh” phẳng lại với nhau.
+2:0203|Riemann (Bernhard Riemann) là nhà toán học đầu tiên triển khai rộng rãi “công việc thực sự đòi hỏi phải mở rộng đa tạp lên nhiều chiều”. Trên thực tế, chính danh từ "Manifolds" bắt nguồn từ thuật ngữ tiếng Đức "Mannigfaltigkeit" của Riemann (còn tên gọi “lưu hình” trong tiếng Trung là sáng kiến của ông Khương Trạch Hàm).
+2:0204|Khác với “không - thời gian cổ điển” mà chúng ta đang sống, “Biển Lượng Tử” ở thang lớn có thể nói là “tan vỡ rời rạc” ——
+2:0205|Ngay cả những tham số vật lý cơ bản cũng không ngừng thay đổi theo độ lệch tọa độ, các thế giới chẳng khác nào bong bóng xà phòng, không có chút ổn định nào ——
+2:0206|—— nhưng chính giữa sự tan vỡ ấy, vẫn có vô số “đảo ổn định” được “Mỏ Neo Ether” “neo” lại;
+2:0207|Những thế giới ở đó cũng giống như nơi này của chúng ta, tự có một bộ quy luật cố định.
+2:0208|Thôi, ta nói luôn kết luận vậy:
+2:0209|“Hình chiếu” của Hệ Mặt Trời trên “Biển Lượng Tử” nằm cực kỳ gần “hồng tâm” của một “Mỏ Neo Ether”.
+2:0210|Điều đó có nghĩa là, nếu chúng ta có thể theo đúng cách mà “hình chiếu” này được tạo ra để dịch chuyển sang phía “Biển Lượng Tử”……
+2:0211|…… có lẽ chúng ta sẽ thấy một “Trái Đất nhân bản” gần như y hệt.
+2:0212|—— Như thế thì rất đáng để thám hiểm rồi.
+2:0213|May mắn là, nhờ gợi ý từ một số tư liệu kỹ thuật của nền văn minh trước, chúng ta đã chế tạo được vài thiết bị thí nghiệm có thể đưa các con đi về “Biển Lượng Tử” ——
+2:0214|—— “Genius”.
+2:0215|Có điều, tuy về lý thuyết, “Genius” đúng là có thể giúp chúng ta trở về từ “thế giới hình chiếu” đó bất cứ lúc nào ——
+2:0216|Nhưng nếu muốn xuất phát từ phía “hiện thực”, thì do hạn chế kỹ thuật, chỉ khi xuất hiện một “cửa sổ không - thời gian” cực kỳ hiếm gặp mới dùng được chúng.
+2:0217|“Cửa sổ” gần chúng ta nhất sẽ xuất hiện vào một lúc nào đó trong khoảng 11 giờ 15 ~ 12 giờ 15 ngày 29 tháng 2, gần vịnh hẹp số 1054 thuộc Vườn quốc gia Đông Bắc Greenland, kéo dài chừng 100 giây.
+2:0218|Cơ hội tự nhiên này còn hiếm hơn cả hiện tượng “Sao Kim đi qua Mặt Trời” —— để chờ “cửa sổ” tương tự tiếp theo, không chừng chúng ta lại phải đợi thêm mấy thế kỷ.
+2:0219|—— Thế nào, có thấy hăng hái hẳn lên không?
+2:0220|…… Nói đơn giản thì là như vậy ạ.
+2:0221|Nhiệm vụ của chúng tôi là tìm kiếm “Mỏ Neo Ether” —— về thứ này, mọi người có nghĩ ra manh mối nào không ạ?
+2:0222|Ta thì chịu rồi…… Cái đầu tội nghiệp này đã bị xoay cho mù mịt cả rồi, ha ha ha ha.
+2:0223|…… Người Mặt Sắt, cái này hình như cũng na ná mấy thứ cô từng kể? Đa vũ trụ gì gì đó.
+2:0224|…… Có lẽ vậy.
+2:0225|Dù thế nào…… vị “Giáo chủ” này của họ quả là có tài.
+2:0226|Vậy thì…… tiếp theo, để tôi giảng giải về tình hình cơ bản bên trong “Biển Lượng Tử”.

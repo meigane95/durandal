@@ -1,0 +1,206 @@
+21:0000|Đây là mộ liệt sĩ vô danh của nước Cộng hòa.
+21:0001|Mỗi cái tên khắc ở mặt sau đài tưởng niệm đều ứng với một chiến sĩ mà chúng tôi không thể đưa thi thể trở về.
+21:0002|Và cả…… những Tinh Ngữ Giả không thể để lại thi thể.
+21:0003|……Không thể để lại thi thể? Là, là đúng theo nghĩa đen sao?
+21:0004|Phải. Nếu Tinh Ngữ Giả bị thương chí mạng, vật chất tạo nên cơ thể sẽ phân rã cực nhanh…… rồi cứ thế tan biến như cát vậy.
+21:0006|A ha ha…… Hình như tôi lỡ miệng nói ra chuyện đáng sợ lắm thì phải……
+21:0007|Đừng bận tâm mấy chuyện không thay đổi được ấy! Kiểu “da ngựa bọc thây” mới là làm phiền người khác chứ nhỉ? Ha ha ha ha.
+21:0009|Nói mới nhớ —— các vị có để ý thứ tôi vừa gắn lên vai không?
+21:0010|Đây là…… quân hàm à?
+21:0011|Đúng rồi, là “chỉ huy cấp phó quân đoàn” đấy nhé? Mỗi khi đến pháo đài, tôi đều đeo chúng theo quy định.
+21:0012|Có điều, mang thứ cứng ngắc này bên trong giáp động lực thì…… một lúc còn được, chứ lâu là khó chịu lắm.
+21:0013|Thế nên tôi với binh sĩ thường tháo hết ra cất đi! Ha ha ha ha.
+21:0014|Ưm……
+21:0015|Thật ra…… nhắc đến giáp động lực, tôi có một thắc mắc nhỏ……
+21:0016|Nếu bản thân cô Roland đã có thiên phú kháng năng lượng Honkai —— thì cô đâu cần mặc bộ đồ bảo hộ nặng nề thế này làm gì?
+21:0017|Phì…… Chỉ xét về khả năng vận động thì đúng là vậy thật……
+21:0018|Nhưng cá nhân tôi nghĩ —— binh sĩ ngày nào cũng phải điều khiển thứ máy móc nặng nề này, thì tôi cũng đâu nên tự cho mình đặc quyền?
+21:0019|Nếu lúc làm nhiệm vụ thường ngày mà không hiểu được cái khó của binh sĩ, thì đến khi ra chiến trường, nơi thật sự cần cơ động linh hoạt, tôi sẽ rất khó ra lệnh cho đúng.
+21:0020|……Bất cứ ai, đã làm chỉ huy quân sự thì từng giờ từng phút —— đều có thể chỉ bằng một mệnh lệnh mà định đoạt sống chết của vô số người.
+21:0021|Mọi quân nhân đều phải luôn kính sợ điều đó.
+21:0023|A…… thật tình, sao tôi lại lái sang chuyện nặng nề nữa rồi.
+21:0024|Đi thôi! Chúng ta sang phía bên kia thung lũng —— đến đường hầm và pháo đài nào!
+21:0025|Đây là…… đường sắt? Loại đường sắt cho tàu hỏa chạy ấy hả?
+21:0026|Đúng thế! Dù là quân đoàn hay vật tư chiến đấu, chỉ cần không gấp thì đều chở tới đây bằng đường sắt trước.
+21:0027|Dù sao thì bên này cũng là lối vào chính của đường hầm mà, băng thông khá lớn.
+21:0028|……Băng thông? Kiểu của mạng Internet ấy à?
+21:0029|Có gì lạ đâu? Năng lực vận chuyển của kênh thông tin thì đương nhiên phải tính bằng “băng thông” rồi.
+21:0030|……Ủa, trước đó tôi chưa nhắc tới sao? “Đường hầm Huaca” nối được các địa điểm khác nhau trên mặt đất qua tâm Trái Đất chính là vì nó có thể biến vật chất thành thông tin, rồi lại biến thông tin thành vật chất đấy.
+21:0031|Chuyện…… chuyện này chẳng phải giống hệt nguyên lý của Genius sao!
+21:0032|A. Hóa ra thứ đưa các vị tới đây cũng là công nghệ tương tự à? Hì hì, vậy thì những gì ta sắp trải qua chắc chắn sẽ khiến các vị thấy quen quen cho xem!
+21:0033|Ái chà. Một nhà ga cổ điển quá nhỉ!
+21:0034|Chuyện đó…… vì bức tường này là di tích cổ hàng thật giá thật mà.
+21:0035|Người xưa vì tín ngưỡng thờ thiên nhiên mà dựng đền thần ở đây —— bức tường đá sừng sững hơn ngàn năm này chính là minh chứng cho tấm lòng thành kính của họ.
+21:0036|Kể cả người đi bằng tàu chở quân cũng phải xuống ở ga này, rồi xuống lòng đất đổi sang tuyến chuyên dụng bên trong đường hầm.
+21:0037|Mọi người chờ ở sân ga một lát nhé, giờ tôi đi làm các thủ tục cần thiết.
+21:0038|Ồ ồ, vất vả cho cô rồi!
+21:0039|Nữ kỵ sĩ điều khiển bộ giáp động lực nặng nề bước vào một chốt gác trông như trạm kiểm soát. Đằng xa vang lên tiếng còi tàu hỏa gợi bao hoài niệm.
+21:0040|Làn gió thu mát lạnh của miền vĩ độ cao lướt qua mái tóc hơi rối, khiến Bianka bất giác nhớ lại mấy ngày từng ở Arkhangelsk.
+21:0041|<p class="article-text">Архангельск —— viết bằng chữ Latin là Arkh-angel-sk, “Thành phố của Tổng lãnh thiên thần”. Người phụ trách khu vực này của chi bộ Cực Bắc là một Valkyrie hạng D tên “Misha”. Tuy chỉ là nhân viên văn phòng, nhưng một mình cô ấy đã thu xếp mọi việc của cả tỉnh đâu ra đấy.</p>
+21:0042|<p class="article-text">Misha từng nói, nếu cơ quan nào của Schicksal cũng vắng như chùa bà Đanh giống chỗ cô, nếu mọi việc của Schicksal đều đơn giản như các Valkyrie nhận nhiệm vụ rồi đi diệt quái thú Honkai —— thì thế giới này hẳn sẽ vô cùng tươi đẹp. Bởi điều đó có nghĩa là ai ai cũng được sống trong hòa bình.</p>
+21:0043|Tiếng còi tàu mỗi lúc một gần. Chắc là chở thêm vật tư hoặc quân số mới đến cho pháo đài.
+21:0044|Roland từ chốt gác bước ra, tay vẫy vẫy thứ gì đó trông như giấy tờ tạm thời.
+21:0045|Hình như cô đã gửi lại bộ giáp động lực nặng nề kia —— trông cô giờ nhỏ nhắn đáng yêu y như Misha.
+21:0046|Bianka chạy về phía cô đang vẫy gọi ——
+21:0047|—— thầm cầu nguyện hòa bình cho thế giới này.
+21:0048|Phù…… Leo xuống cái cầu thang dài thế này, tôi thấy hai đầu gối mình sắp hỏng đến nơi rồi.
+21:0049|Mà này —— đây là thứ xe chúng ta sắp ngồi đấy à? Nói sao nhỉ…… cũng dễ thương đấy chứ?
+21:0050|A ha ha, thật ra là cải tạo từ xe goòng mỏ hạng nhẹ bình thường thôi.
+21:0051|Chi phí đào bên trong “Đường hầm Huaca” rất cao, nên chúng tôi chọn phương án thiết kế nhẹ nhất cho tuyến này.
+21:0052|Hừm, nếu toàn con gái ngồi thì thật ra vừa khít nhỉ? Chỉ có ông lão đằng kia là phải chịu khó một chút thôi!
+21:0053|Ha ha ha, các cháu nhìn mấy anh lính đằng kia đi, người ta mặc nguyên giáp động lực mà vẫn ngồi vào đấy thôi! So với họ thì chúng ta cúi đầu khom lưng một chút có đáng gì đâu?
+21:0054|Mà sao lại “toàn con gái ngồi thì vừa khít” chứ…… Đứng lại so với nhau thì người cao nhất trong nhóm lại là tôi đây này? Hắt xì!
+21:0055|Nhưng cô còn trẻ mà! Hay là do ngày nào cũng ngồi văn phòng thám tử nên cột sống của cô đã thành ra như ông lão rồi?
+21:0056|Hèn gì trong nhóm chỉ có mỗi cô bị cảm.
+21:0057|Dù sao thì cơ hội hiếm có, chúng ta mau thử xem nào!
+21:0058|Nó làm ta nhớ tới khoang chèo trên chiến thuyền Galleass —— chỉ khác là lần này chẳng phải góp chút sức cơ bắp nào, ha ha ha ha!
+21:0059|Oa, khoang chèo sao? Đó đúng là nơi hội tụ mùi hôi nồng nặc của hormone nam giới nhỉ! Rất giàu kịch tính, tuyệt lắm!
+21:0060|Ha ha, tuy có một từ dù nghe dịch rồi ta vẫn chẳng hiểu —— nhưng ta đồng ý với cô! Mồ hôi là một trong những thứ vừa xấu xí nhất vừa tuyệt diệu nhất trên đời!
+21:0061|……Sở thích của các đại văn hào đúng là người thường khó mà hiểu nổi.
+21:0062|Nếu suy nghĩ của nghệ sĩ lúc nào cũng dễ hiểu thì bản thân nghệ thuật cũng đâu còn chiều sâu gì để nói nữa, phải không ạ?
+21:0063|Hừ…… Chính vì quá nuông chiều họ nên mới có người lật ngược cái bồn tiểu lại rồi tuyên bố đó là tác phẩm nghệ thuật đấy chứ?
+21:0064|Chú thích:
+21:0065|“Đài phun nước” (Fountain) là tác phẩm ra đời năm 1917 của Marcel Duchamp (Henri-Robert-Marcel Duchamp, 1887-1968), nghệ sĩ Mỹ gốc Pháp, bậc thầy của trường phái Dada. Trong tác phẩm này, Duchamp dùng một bồn tiểu bằng sứ kiểu Bedfordshire mua tại cửa hàng của xưởng sắt J. L. Mott ở số 118 Đại lộ số 5, New York, đặt lộn ngược nó lại, đặt tên là “Đài phun nước” và ký tên “R. Mutt 1917” bằng kiểu chữ vẽ nguệch ngoạc.
+21:0066|Gì cơ gì cơ? Bên thế giới các cô còn có tác phẩm tiên phong đến vậy à? Tôi cứ tưởng “Trong khi chờ Godot” đã là đỉnh cao của sự phi lý rồi chứ!
+21:0067|Hừ hừ…… Biết đâu chính vì loại người này cứ mọc ra không ngớt nên “năng lượng Honkai” ở thế giới chúng tôi mới nhiều đến mức bùng nổ đấy?
+21:0068|Này, đùa kiểu đó là cô bé hơi hẹp hòi rồi nhé? Xã hội loài người có ý nghĩa chính là nhờ nó muôn màu muôn vẻ mà!
+21:0069|Giá mà đám người nào đó ở phía bên kia Trái Đất cũng có được khiếu thẩm mỹ như vậy, thì giờ chúng ta đâu cần đi giải quyết mối đe dọa từ bức tường năng lượng nào nữa!
+21:0070|Chẳng biết nên coi là tinh ý hay vô duyên, đúng lúc Bianka cảm thấy thế giới quan của mình lung lay thì chuông xe “tít tít tít” đồng loạt vang lên.
+21:0071|Theo hướng dẫn của Roland, cả nhóm khẩn trương nối đuôi nhau lên xe —— và ngay sau đó, tiếng động cơ gầm rú đã át hết mọi giọng nói bình thường.
+21:0072|Bức tường xi măng ngoài cửa sổ lùi vùn vụt, đoàn xe lao vào bóng tối như một chuyến tàu điện ngầm.
+21:0073|Đúng lúc Bianka nghĩ bụng “cũng chỉ đến thế thôi” thì ——
+21:0074|—— Thứ ánh sáng kỳ diệu ngoài cửa sổ đã hút hồn tất cả những người lần đầu tới đây.
+21:0075|Oa! Đây chính là “gáy sách” của thế giới sao?
+21:0076|Đẹp quá……
+21:0077|Đúng không? Cứ như phiên bản đời thực của đường sắt ngân hà vậy!
+21:0078|A…… Các vị có biết “Đêm trên đường sắt ngân hà” không? Nghe nói đó là một cuốn truyện cổ tích mà ngay ở thế giới gốc cũng chưa được viết xong……
+21:0079|Chú thích:
+21:0080|“Đêm trên đường sắt ngân hà” là tác phẩm đồng thoại nổi tiếng của nhà văn Nhật Bản Miyazawa Kenji (1896-1933), xuất bản năm 1934. Khi tác giả qua đời, toàn bộ cuốn sách vẫn còn ở dạng bản thảo, nên tác phẩm hiện tồn tại 4 phiên bản, khác nhau khá nhiều. Dù vậy, nhờ những ý tưởng kỳ diệu đậm chất duy mỹ, tác phẩm vẫn được đông đảo độc giả yêu mến —— bản thân Miyazawa Kenji, nhiều năm sau khi mất, còn được tôn vinh là nhà văn “tầm cỡ quốc dân” của Nhật Bản.
+21:0081|Ưm…… Hình như có nghe qua…… mà hình như cũng không……
+21:0082|Rita có biết truyện này không?
+21:0083|Vâng. Đường sắt ngân hà là chuyến tàu linh hồn nối liền mặt đất với thiên quốc…… Trong giấc mơ, ta sẽ cùng người bạn thân nhất ngồi trên đó dạo quanh bầu trời sao.
+21:0084|……Truyện gì mà buồn quá vậy.
+21:0085|Truyện cổ tích xưa nay vẫn luôn tìm một điểm cân bằng tinh tế giữa nỗi buồn bất lực và sự ấm áp lòng người mà.
+21:0086|Hơn nữa…… nghe nói khi bắt đầu viết câu chuyện này, em gái của tác giả vừa mới qua đời.
+21:0087|Chuyện này……
+21:0088|Xin lỗi. Tôi không nên dùng từ “buồn” để nói về một tác phẩm dũng cảm như thế.
+21:0089|Ha ha ha ha, Valkyrie các cô nghiêm túc quá rồi. Đời người vốn dĩ có chuyến đi nào làm lại được đâu, trân trọng “ichi-go ichi-e” mới là sự lãng mạn mộc mạc nhất chứ!
+21:0090|“Ichi-go ichi-e”?
+21:0091|Nghĩa là “cả đời chỉ có một lần” ạ.
+21:0092|Dù nhiều năm sau có gặp lại nhau, thì cả đối phương lẫn chính mình cũng chẳng còn tâm cảnh của ngày ấy nữa.
+21:0093|Nhưng đó cũng đâu phải chuyện xấu? Cái từ mà ta gọi là “lãng mạn”, chính vì khó lặp lại nên mới càng quyến rũ chứ!
+21:0094|“Ôi Romeo, Romeo! Cớ sao chàng lại là Romeo!”
+21:0095|—— Nếu các cô chưa xem vở kịch của tôi thì câu này cũng đâu thể khiến các cô thắt lòng đến thế, đúng không?
+21:0096|……Tôi hoàn toàn chẳng hiểu cô đang nói gì.
+21:0097|Xin Bianka đại nhân cứ yên tâm, dù tên tôi có đổi thành Brünnhilde hay Ortlinde thì Rita vẫn mãi là người hầu trung thành của ngài.
+21:0098|Này……! Chị, chị có biết thế này là công khai trêu ghẹo cấp trên không hả?!
+21:0099|Ái chà, Roland, xem ra cô với các Valkyrie hợp nhau quá nhỉ.
+21:0100|Xin tự giới thiệu: tôi là bộ trưởng Bộ Quốc phòng của nước Cộng hòa, cũng là tư lệnh pháo đài này —— Anna Charles Darwin.
+21:0101|Mời các vị ngồi xuống cùng thưởng thức trà mate.
+21:0102|Chú thích:
+21:0103|Trà mate (yerba mate) là một loại trà thảo mộc truyền thống của Nam Mỹ, giàu caffeine, làm từ lá sấy khô của cây nhựa ruồi Paraguay. Ở Argentina, nó được mệnh danh là “quốc trà”.
+21:0104|<p class="article-text">—— Xuống xe ở ga “Trung tâm Chỉ huy”, đi qua mấy lớp cửa đều có người chuyên phụ trách đóng mở, nhóm Bianka đã gặp được bộ trưởng Quốc phòng Darwin, người chờ họ từ lâu.</p> <br /> <p class="article-text">Đối phương tự giới thiệu ngắn gọn, còn Roland cũng lần lượt giới thiệu thân phận từng người trong nhóm Bianka.</p>
+21:0105|Màn chào hỏi như công văn hành chính này khiến Bianka, người đã nén một câu hỏi từ nãy đến giờ, bứt rứt vô cùng.
+21:0106|Ừm…… Giờ tôi hỏi được rồi chứ?
+21:0107|Lúc nào cô hỏi cũng được mà. Cô muốn hỏi gì nào?
+21:0108|Vừa rồi…… ngài nói mình họ “Darwin” phải không? Chẳng, chẳng lẽ là vị viết “Nguồn gốc các loài”……
+21:0109|A ha ha, cô nói cha tôi à? Lúc tôi rời thế giới ấy, đúng là ông đang dự định viết một tác phẩm mang tính đảo lộn như vậy.
+21:0110|Tôi rất vui khi biết rằng suốt hơn một trăm năm, cuốn sách ấy đã thay đổi cách nhìn thế giới của bao nhiêu người.
+21:0111|A…… Hóa ra là “con gái” sao?
+21:0112|Nhưng nếu vậy thì…… cuốn “Nguồn gốc các loài” mà ngài đọc hẳn là tác phẩm của cụ Charles ở một thế giới khác chứ?
+21:0113|Không đâu. Theo tôi được biết, một Darwin là nam giới, vừa xuất bản thành công “Nguồn gốc các loài” vừa cưới vợ sinh con —— thì trong mọi thế giới đã biết, chỉ có duy nhất cha tôi mà thôi.
+21:0114|……Hả?
+21:0115|Vậy, vậy là ngài cũng giống “đại tư tế” ở Yucatán, đã trải qua một thời gian rất dài trong Biển Lượng Tử dưới dạng thông tin, nên xét về kết quả thì coi như nhảy đến tương lai sao?
+21:0116|……Tôi nghĩ, về bản chất thì không phải thế.
+21:0117|Nhưng mà…… trường hợp của ngài đâu thể giải thích bằng “điểm khởi đầu hoặc tốc độ trôi của thời gian giữa các bong bóng thế giới khác nhau” được?
+21:0118|Ừ, đúng là không phải trường hợp đó đâu nhé? Mà tôi cũng không giống “con rắn” các vị từng gặp, biến thành một tồn tại trường sinh bất lão.
+21:0119|Những chuyện tôi kể có mâu thuẫn về thời gian, đó chỉ là vì ——
+21:0120|—— Tôi là Tinh Ngữ Giả sinh ra từ cái chết. Là bản sao của người khác.
+21:0121|……“Sinh ra từ cái chết”? “Bản sao”? Ngài, rốt cuộc ngài đang nói gì vậy?
+21:0122|“Anna Charles Darwin” thật đã qua đời vì bệnh từ năm 10 tuổi.
+21:0123|Còn người đang đứng trước mặt các vị đây —— cô ấy chỉ thừa kế một tàn ảnh trong Biển Lượng Tử mà thôi.
+21:0125|Đừng hiểu lầm, nói vậy không có nghĩa tôi là hồn ma hay linh thể gì cả. Đây chỉ là kết quả của việc áp dụng năng lực “sao chép thế giới” của Mỏ Neo Ether lên “con người” thôi.
+21:0126|Dù là thành tựu văn minh hay sinh mệnh có trí tuệ, chúng đều là biểu tượng trực quan của “entropy âm”. Các vị có thể coi “Mỏ Neo Ether” như một “môi trường nuôi cấy” để “cố định” entropy âm……
+21:0127|……Mà entropy âm thì luôn sinh ra song hành với nội năng ảo —— tức là năng lượng Honkai.
+21:0128|Về lý thuyết, đúng là ta có thể làm ngược lại, dùng năng lượng Honkai kiểm soát được để tạo ra “entropy âm” mới.
+21:0129|—— Đó chính là nguyên lý cơ bản nhất của “Ngai Vàng Ánh Trăng”.
+21:0130|Phì. Quả không hổ là tiến sĩ Schrödinger, người đề ra khái niệm “entropy âm” —— xem ra ngài đã hiểu rõ đầu đuôi rồi.
+21:0131|Ờ…… Rốt cuộc hai người đang nói gì thế?
+21:0133|Các cô Valkyrie này, các cô có biết năng lực của “Herrscher thứ nhất” không?
+21:0134|Ý cô là “Minh chủ” của Anti-Entropy à? Ông ta có thể sao chép từ hư không đủ loại máy móc, thánh di vật, thậm chí cả Thần Chi Khóa, đúng không?
+21:0135|Ừ, tóm tắt khá đấy. Có điều…… nếu bắt bẻ câu chữ thì ông ta không sao chép những thứ đó “từ hư không”.
+21:0136|Ông ta điều khiển năng lượng Honkai tích tụ trong cơ thể để kiến tạo trật tự theo chiều ngược lại, làm ra những vật phẩm tương đương với “entropy âm” ấy.
+21:0137|Thông thường, năng lượng Honkai khó kiểm soát như ngựa hoang đứt cương —— nhưng người đó là Herrscher, một kẻ siêu năng lực có thể hoàn toàn phá vỡ mọi lẽ thường ở một phương diện nào đó.
+21:0138|Cô Darwin…… “Mỏ Neo Ether” của các cô cũng có sức mạnh tương tự…… chỉ là các cô không thể tùy ý điều khiển nó…… phải vậy không?
+21:0139|Ưm…… Nói chính xác thì bản thân “Mỏ Neo Ether” cũng hoàn toàn không có thứ siêu năng lực muốn gì được nấy đó.
+21:0140|Nó chỉ có thể “vớt” từ Biển Lượng Tử —— từ đại dương thông tin mênh mông này —— một chút thông tin mà nó đủ khả năng tái hiện thôi.
+21:0141|Hai vị Valkyrie đến được đây hẳn đều đã trải qua quá trình vật chất của bản thân bị biến thành thông tin, rồi thông tin ấy lại được biến trở về vật chất.
+21:0142|—— Đó chính là một kiểu “vớt” đặc biệt, có định hướng.
+21:0143|Kiểu “vớt” này luôn được giữ ở “thì hiện tại tiếp diễn”, tinh thần và ý chí của hai vị là liên tục —— vì thế, dù đã vượt qua thế giới, hai vị vẫn là chính mình.
+21:0144|Còn toàn bộ thông tin về “Anna Charles Darwin” thì đã ở “thì quá khứ hoàn thành” từ lâu. Mỏ Neo Ether chỉ tình cờ đọc được đoạn thông tin sắp tan biến ấy trong Biển Lượng Tử rồi biểu đạt nó ra lần nữa mà thôi.
+21:0145|……Đó là lý do tôi hiểu rất rõ mình chỉ là bản sao của một nhân vật lịch sử nào đó.
+21:0146|Có lẽ tồn tại một cơ chế khác phức tạp hơn, có thể khiến người chết sống lại thật sự —— nhưng rõ ràng “Mỏ Neo” của thế giới này không có năng lực đó.
+21:0148|Cảm ơn sự thẳng thắn của ngài, cô Darwin.
+21:0149|Ngài cố ý đi thẳng vào vấn đề, kể cho chúng tôi những chuyện có thể gọi là cơ mật này —— cũng có nghĩa là nước “Cộng hòa” đang rất cần “tàu Caledonia” chúng tôi giúp đỡ, phải không?
+21:0150|Ha ha ha ha! Không hổ là nữ thuyền trưởng tóc đỏ tung hoành bảy biển, nói câu nào trúng câu đó! Suýt nữa là tôi yêu cô từ cái nhìn đầu tiên rồi đấy nhé?
+21:0151|Này, Ilona, không được tự nhiên xông vào rồi còn trêu chọc khách như vậy chứ!
+21:0152|Hừ hừ, Anna, cô lên tới bộ trưởng Quốc phòng rồi mà vẫn khó tính như xưa.
+21:0153|Tôi là Ilona Drăculești, tư lệnh Cận vệ quân số 1 —— các vị cũng có thể gọi tôi bằng biệt danh “Dracula”.
+21:0154|Khác với cô nàng xinh đẹp “khó tính” đứng cạnh đây, tôi là một Tinh Ngữ Giả có thể tồn tại độc lập, không cần đến “Mỏ Neo Ether” ——
+21:0155|—— Nói cách khác là tôi đã sống từ năm trăm năm trước cho tới tận hôm nay đấy! Sao nào, “ma cà rồng” có lợi hại không?
+21:0156|Phì, vậy để tôi phiên dịch cho nhé: “Tôi chìm nổi trong Biển Lượng Tử suốt năm trăm năm, từ lâu đã chẳng còn bận tâm mình là người hay quái vật nữa. Các vị cũng đừng truy cứu làm gì nhé?”
+21:0157|Ilona, ý là vậy, không sai chứ?
+21:0158|……Được rồi, đáng lẽ tôi phải nhận ra từ lâu, cái đồ đáng ghét nhà cô lần nào cũng phá hỏng hình tượng hoàn hảo của tôi.
+21:0159|Này các bạn của Roland, có phải các vị cũng thấy cô Darwin này vụng ăn nói đến không ngờ, lúc nào cũng khiến người ta khó mà trò chuyện tiếp được không?
+21:0160|Ờ…… Ngược lại, tôi thấy mình khá thích kiểu nói thẳng nói thật này? Ít ra còn đỡ hơn nhiều so với vị Giáo chủ suốt ngày thần thần bí bí của chúng tôi.
+21:0161|……Mà người đó cũng coi như có ơn cứu mạng tôi, tôi nói xấu ông ta thế này hình như cũng hơi kỳ.
+21:0162|……Tạm gác chuyện của thế giới kia lại đã.
+21:0163|Thưa các vị của “Cộng hòa Inca” —— mục tiêu quân sự quan trọng duy nhất của các vị là tiêu diệt đế quốc ở phía bên kia Trái Đất —— tôi tóm tắt như vậy hẳn là không sai chứ?
+21:0164|Ái chà, đây là tiến sĩ Schrödinger lừng danh đấy ư?
+21:0165|Ngài nói đúng. Bản thân nước Cộng hòa này, ý nghĩa tồn tại của nó, chính là để chống chọi với thứ “thiên tai” như thế.
+21:0166|……Tuy là dạo gần đây có hơi giật gấu vá vai.
+21:0167|Vậy, ngài cố ý kéo câu chuyện về với thực tế cơ bản nhất —— là vì đã sẵn có một phương pháp để “đạt được mục tiêu” rồi sao?
+21:0168|Hà hà, các vị có thể nghĩ như thế. Nhưng trước hết tôi phải hỏi một câu nghe rất chẳng liên quan ——
+21:0169|Ở nước Cộng hòa này có nghề nào kiểu như “thần tượng biểu diễn” không?
+21:0170|……Hả?
+21:0171|Tự dưng cô hỏi chuyện đó làm g ——
+21:0172|—— A.
+21:0173|……Sao thế? “Thần tượng biểu diễn” có quan hệ đặc biệt gì với các vị à?
+21:0174|Nói đơn giản thì chúng tôi đang lắp ráp một món vũ khí cực mạnh đã thất truyền từ lâu.
+21:0175|—— Mà một linh kiện của món vũ khí đó có thể đang nằm trên người một “thần tượng biểu diễn”.
+21:0176|Ha ha ha ha, các vị đang đùa hay nói thật vậy?
+21:0177|Cô Bianka, có phải các vị đang nói đến những viên đá quý giúp khôi phục sức mạnh của thánh kiếm “Durandal” không?
+21:0178|Đúng vậy. Nhờ mối liên hệ giữa nó và mấy viên đá quý, Dudu đã cung cấp một số hình ảnh làm manh mối tìm kiếm ——
+21:0179|—— Đến rồi! Bianka đại nhân, đến rồi đến rồi!
+21:0180|Này! Đừng có tự nhiên ngắt lời người khác, cái đồ ngốc này! Cái gì “đến rồi” cơ?
+21:0181|Đương nhiên là “đá quý Tình Yêu” màu vàng rồi!
+21:0182|Tôi cảm nhận được nó đột nhiên xuất hiện ở khoảng không gian quanh đây! Cứ như vừa nhảy qua thời không vậy!
+21:0183|Hả?
+21:0184|……A.
+21:0185|Có lẽ người mang viên đá cũng đã dùng “Đường hầm Huaca”. Chẳng phải họ bảo nguyên lý của nó giống như “liên kết siêu không gian” sao?
+21:0186|—— Cô Darwin, hôm nay trong pháo đài có lịch trình gì đặc biệt không?
+21:0187|Vào khoảng giờ này à? Một tiếng nữa có buổi biểu diễn úy lạo ——
+21:0188|—— Khoan đã, chẳng lẽ 【cô】 ngôi sao ấy chính là “thần tượng mang đá quý” mà các vị đang tìm?!
+21:0189|Giờ này…… đúng là cô ấy hẳn vừa mới tới pháo đài!
+21:0190|“Cô ngôi sao”?
+21:0191|……Có phải cô ấy buộc tóc đuôi ngựa dài, màu xanh nhạt không? Trông tràn đầy sức sống, đúng không?
+21:0192|Ái chà, các vị quen cô ấy thật à?
+21:0193|A…… không, phải nói sao nhỉ ——
+21:0194|Được rồi được rồi, thế chúng ta còn lề mề ở đây làm gì? Mau đến thẳng hiện trường thôi!
+21:0195|Các vị muốn hỏi chuyện cô ấy trước buổi diễn chứ gì? Đi nào đi nào! Kế hoạch chiến lược gì đó thì lát nữa từ từ trao đổi cũng được mà!
+21:0196|A —— Đừng, đừng có đẩy tôi! Tôi tự biết đi mà!
+21:0197|Có lẽ vì chưa cho khán giả vào nên hội trường của pháo đài yên tĩnh hơn nhiều so với dự đoán.
+21:0198|Bianka đang định xông thẳng vào hậu trường ——
+21:0199|—— thì bỗng tiếng nhạc đệm khẽ vang lên, một cô gái đáng yêu trong trang phục biểu diễn bước ra sân khấu và bắt đầu thử giọng.
+21:0200|Tiếng hát của em ♬ anh có nghe thấy không ♪
+21:0201|Nụ cười của anh ♬ là nắng ấm sau cơn mưa ♪
+21:0202|Thiên thần giáng xuống trần gian ♪
+21:0203|Cầu vồng là điệu múa của mây ♪
+21:0204|Dã thú dịu dàng lao đi cuồng dại ♬
+21:0205|Hồng gai kịch độc hoang dại vươn mình ♬
+21:0206|Vì có anh ♪ em trân quý vô ngần số mệnh ♬
+21:0207|Vì có anh ♪ em gắng học cách kiên cường ♬
+21:0208|Hai tâm hồn từ lâu đã hòa làm một ♬
+21:0209|Em chỉ mong bóng hình thôi xa cách ♪
+21:0210|Đầu ngón tay từng khẽ chạm vào nhau ♬
+21:0211|Em chỉ mong ký ức mãi rạng ngời ♪

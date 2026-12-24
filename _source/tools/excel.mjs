@@ -1,0 +1,18 @@
+// node _source/tools/excel.mjs export|import [file.xlsx]    Chỉ cột "Tiếng Việt" được đọc khi import. Không đổi cột Mã.
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {execFileSync} from 'node:child_process';import ExcelJS from 'exceljs';
+const S=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');const[cmd,f]=process.argv.slice(2);const FILE=f||path.join(path.dirname(S),'ban-dich.xlsx');
+const J=p=>JSON.parse(fs.readFileSync(path.join(S,p),'utf8')),R=p=>fs.readFileSync(path.join(S,p),'utf8').split(/\r?\n/).filter(Boolean).map(l=>l.split('|')),W=(p,t)=>fs.writeFileSync(path.join(S,p),t);
+const txt=v=>v==null?'':typeof v==='object'?(v.richText?v.richText.map(t=>t.text).join(''):String(v.text??v.result??'')):String(v);
+if(cmd==='export'){const wb=new ExcelJS.Workbook();const add=(n,cols,rows)=>{const ws=wb.addWorksheet(n,{views:[{state:'frozen',ySplit:1}]});ws.columns=cols.map(([header,key,width])=>({header,key,width}));rows.forEach(r=>ws.addRow(r));const v=cols.findIndex(c=>c[1]==='vi')+1;ws.eachRow((r,i)=>{if(i===1){r.font={bold:true,color:{argb:'FFFFFFFF'}};r.fill={type:'pattern',pattern:'solid',fgColor:{argb:'FF2B3A55'}}}else{r.alignment={wrapText:true,vertical:'top'};r.getCell(v).fill={type:'pattern',pattern:'solid',fgColor:{argb:'FFFFF8E1'}}}});ws.autoFilter={from:{row:1,column:1},to:{row:1,column:cols.length}}};
+ const names=J('vi-names.json'),vi=J('story/vi.json'),T={speak:'Thoại',text:'Dẫn truyện',p:'Chú thích'};
+ add('Truyện',[['Mã','key',10],['Chương','ch',8],['Cảnh','scene',7],['Loại','type',11],['Nhân vật','who',20],['Tiếng Trung','zh',55],['Tiếng Việt','vi',75]],J('story/segments.json').map(s=>({...s,type:T[s.type],who:names[s.speaker]||(s.type==='speak'?s.speaker:''),vi:vi[s.key]||''})));
+ const zq={};for(const m of fs.readFileSync(path.join(S,'raw/catalog_list.xml'),'utf8').matchAll(/<log ([^>]*)>ch(\d+)/g))['One','Two','Three'].forEach((k,i)=>{const q=m[1].match(new RegExp(`quotation${k}="([^"]*)"`));if(q)zq[m[2]+'|'+(i+1)]=q[1]});
+ add('Mục lục',[['Mã','key',10],['Tiếng Trung','zh',60],['Tiếng Việt','vi',80]],R('vi-quotes.txt').map(r=>({key:r[0]+'-'+r[1],zh:zq[r[0]+'|'+r[1]],vi:r[2]})));
+ const za=Object.fromEntries([...fs.readFileSync(path.join(S,'raw/exhibition_list.xml'),'utf8').matchAll(/<log id="(\d+)"[^>]*>([^<]*)/g)].map(m=>[m[1],m[2]]));
+ add('Thành tựu',[['Mã','key',10],['Tiếng Trung','zh',40],['Tiếng Việt','vi',50],['Chú thích về','about',40]],R('vi-achievements.txt').map(r=>({key:r[0],zh:za[r[0]],vi:r[1],about:r[2]})));
+ add('Tên nhân vật',[['Tiếng Trung','zh',28],['Tiếng Việt','vi',36]],Object.entries(names).map(([zh,vi])=>({zh,vi})));await wb.xlsx.writeFile(FILE);console.log('đã xuất',FILE)}
+else if(cmd==='import'){const wb=new ExcelJS.Workbook();await wb.xlsx.readFile(FILE);const rows=n=>{const ws=wb.getWorksheet(n);if(!ws)throw Error('thiếu trang '+n);const h=[];ws.getRow(1).eachCell((c,i)=>h[i]=txt(c.value));const o=[];ws.eachRow((r,i)=>{if(i>1){const x={};h.forEach((k,c)=>x[k]=txt(r.getCell(c).value).replace(/\r?\n/g,' ').trim());o.push(x)}});return o};
+ const vi={};for(const r of rows('Truyện'))if(r['Mã']&&r['Tiếng Việt'])vi[r['Mã']]=r['Tiếng Việt'];const q=rows('Mục lục'),a=rows('Thành tựu'),n=rows('Tên nhân vật');
+ W('story/vi.json',JSON.stringify(vi,null,1));W('vi-quotes.txt',q.map(r=>r['Mã'].replace('-','|')+'|'+r['Tiếng Việt']).join('\n')+'\n');W('vi-achievements.txt',a.map(r=>[r['Mã'],r['Tiếng Việt'],r['Chú thích về']].join('|')).join('\n')+'\n');W('vi-names.json',JSON.stringify(Object.fromEntries(n.map(r=>[r['Tiếng Trung'],r['Tiếng Việt']])),null,1));
+ execFileSync(process.execPath,[path.join(S,'tools/build.mjs')],{stdio:'inherit'})}
+else console.log('export | import');

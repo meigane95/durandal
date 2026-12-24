@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+    	<bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+    	<cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+    	<goto goto="10" change="#000000"/>		
+	  </scene>
+	  <scene id="10" background="CG13-6.jpg">
+	  	<bgm src="noise.mp3" status="start"></bgm>
+    <text>Đầu óc Valkyrie lúc này hoàn toàn trống rỗng.</text>
+    <text>Đó không phải vì những cảm xúc như phẫn nộ hay bàng hoàng đã chi phối suy nghĩ của cô ——</text>
+    <text>—— mà là tiềm thức hình thành qua những năm tháng huấn luyện đang điều khiển đôi tay cô, cố giành thêm thời gian cho sinh mạng trước mắt.</text>
+    <text>Đối tượng vẫn còn mạch đập yếu ớt.</text>
+    <text>Có lẽ vẫn còn khả năng cứu được.</text>
+    <text>Bình oxy và thuốc mê dùng cho chiến thuật vừa hay có đất dụng võ.</text>
+    <text>Tiếp theo là truyền máu, trước khi mở vết thương phải tìm được nhóm máu tương thích đã ——</text>
+	  	<goto goto="20" change="0"/>
+	  </scene>	  
+	  <scene id="20" background="starNight.jpg">
+	  	<bgm src="noise.mp3" status="continue"></bgm>
+    <text>—— Bất chấp mọi thứ xung quanh, Valkyrie điên cuồng chạy dưới bầu trời đêm.</text>
+    <speak chara="_Bianka">(Mau ra kết quả đi, giấy thử máu!)</speak>
+    <speak chara="_Bianka">(Mau nói cho tôi biết là tôi hoặc Rita có thể truyền máu cho người ấy đi!)</speak>
+    <speak chara="_Bianka">(Ngoài hai chúng tôi ra, chẳng ai chịu nổi lượng máu phải truyền cho một ca mổ tim ——)</speak>
+    <speak chara="_Bianka">(—— Xin mày đấy, giấy thử! Nói cho tôi biết chúng tôi vẫn còn cách cứu cô ấy đi! Dù hy vọng chỉ là một phần vạn!)</speak>
+    <speak chara="_Bianka">(Xin mày đấy, giấy thử, ít nhất cũng hiện cho tôi một màu xanh lam đi chứ!)</speak>
+	  	<goto goto="30" change="#ffffff"/>
+	  </scene>	  
+	  <scene id="30" background="submarinePipe.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+    <text>……</text>
+    <text>Valkyrie thở hồng hộc, rũ rượi ngồi sụp xuống sàn khoang trong của tàu ngầm.</text>
+    <text>Hai ô quan sát trên giấy thử máu, không ô nào ngoại lệ, vẫn giữ nguyên màu nâu đỏ của mẫu máu.</text>
+    <text>Lúc này đã ba phút trôi qua kể từ khi lấy mẫu: gấp sáu lần thời gian phản ứng của giấy thử. Kết quả như vậy nghĩa là mẫu máu này, không còn nghi ngờ gì nữa, là ——</text>
+    <text>—— nhóm máu O.</text>
+    <text>Huyết thanh của nhóm máu này vừa làm ngưng kết hồng cầu nhóm A, vừa làm ngưng kết hồng cầu nhóm B.</text>
+    <text>Nói cách khác, người nhóm máu O chỉ có thể nhận máu nhóm O từ bên ngoài.</text>
+    <text>……Mà không may thay, dù là cô hay Rita, chẳng ai thuộc nhóm máu mà cứ mười người thì có ít nhất ba, bốn người mang này.</text>
+    <text>……Tờ giấy thử nhỏ bé ấy, về mặt lý thuyết, đã bật thẳng đèn đỏ cho mọi ca phẫu thuật có thể nghĩ tới.</text>
+    <text>Valkyrie nhận ra rằng, ngoài thanh Thần Chi Khóa đang ngủ say ở tổng bộ Schicksal nơi chân trời xa xôi kia, Hắc Uyên Bạch Hoa ——</text>
+    <text>—— thì đã không còn bất cứ phương pháp nào mà cô hay những người khác trên tàu biết tới có thể cứu được mạng sống của cô gái này nữa.</text>
+    <text>Điều duy nhất Valkyrie có thể làm chỉ là…… lo liệu tang lễ cho cô gái ấy.</text>
+	  	<goto goto="40" clockwise="1"/>
+	  </scene>	  
+	  <scene id="40" background="starNight.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+    <speak chara="_Rita">……Tiếp theo đây, theo lời nhờ cậy của Tazumal đại nhân, tôi sẽ đọc cho mọi người nghe “thần dụ cuối cùng” mà Eikenal đại nhân để lại.</speak>
+	  	<goto goto="50" change="0"/>
+	  </scene> 
+	  <scene id="50" background="CG14-1.jpg">
+	  	<bgm src="12_14_fadeAway.mp3" status="continue"></bgm>
+    <speak chara="_Rita">“Thần nói, baktun thứ mười ba là khởi đầu của một kỷ nguyên hoàn toàn mới.”</speak>
+    <speak chara="_Rita">“Vào ngày cuối cùng của baktun thứ mười hai, thế giới của thần sẽ hoàn toàn tách rời khỏi thế giới của con người.”</speak>
+    <speak chara="_Rita">“Thần sẽ không còn ban phúc cho chúng ta, nhưng cũng sẽ không nguyền rủa chúng ta nữa. Mọi điều trong tương lai đều sẽ là vòng tuần hoàn thật sự, đích thực của tự nhiên.”</speak>
+    <speak chara="_Rita">“Và trước lúc đó, thần muốn đưa những hóa thân chân chính, thuần khiết, có thể sống yên bình trong lãnh địa của thần, đến thiên giới rực rỡ hoàn toàn khác với nơi này.”</speak>
+    <speak chara="_Rita">“Hỡi các vị, hỡi tất cả những người tôi yêu thương từ tận đáy lòng, mọi người không cần phẫn nộ, không cần ghen tị, không cần đau buồn ——”</speak>
+    <speak chara="_Rita">“Bởi ngài Ix Tab đã nói cho tôi biết: sau khi thiên giới tách khỏi nhân giới, thế giới loài người chúng ta cũng có thể trở nên rực rỡ, huy hoàng như thiên giới của thần linh.”</speak>
+    <speak chara="_Rita">“Trong thời đại sắp đến ấy, phàm nhân cũng có thể nhờ nỗ lực, dùng chính đôi tay mình tạo nên muôn vàn kỳ tích sánh ngang với thần linh.”</speak>
+	  	<goto goto="60" clockwise="1"/>
+	  </scene>
+	  <scene id="60" background="mayanBeachMorning.jpg">
+	  	<bgm src="morning.mp3" status="start"></bgm>
+    <show chara="shakesCasualMercyClose" position="center"/>
+    <speak chara="_Shakespeare">……</speak>
+    <show chara="shakesCasualSeriousClose" position="center"/>
+    <speak chara="_Shakespeare">Hóa thân thuần khiết nhất của thần linh đã đến được bến bờ bên kia của mình. Các vị, chúng ta đi thôi.</speak>
+    <hide position="center"></hide>
+    <show chara="champoSweatyClose" position="left"/>
+    <speak chara="_Champollion">Có hơi…… thảm hại nhỉ.</speak>
+    <show chara="champoSweatyClose" position="left" opacity="0.8"/>
+    <show chara="cervantesSailorUnhappyClose" position="right"/>
+    <speak chara="_Miguel">……Bản thân chúng ta có thảm hại hay không, chắc cũng chẳng quan trọng.</speak>
+    <show chara="cervantesSailorUnhappyClose" position="right" opacity="0.8"/>
+    <show chara="schroMemoryClose" position="left"/>
+    <speak chara="_Schrodinger">……Dù thế nào đi nữa, ít nhất trông những người dân làng kia sẽ thành kính tuân theo “thần dụ” mà cô ấy để lại.</speak>
+    <show chara="schroMemoryClose" position="left" opacity="0.8"/>
+    <show chara="lallaSeriousClose" position="right"/>
+    <speak chara="_Lalla">Chắc chắn có cách tốt hơn để làm được tất cả những điều này…… Nhưng thời gian thì mãi mãi không thể quay ngược.</speak>
+    <show chara="lallaSeriousClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestHesitateClose" position="left"/>
+    <speak chara="_Rita">……</speak>
+    <show chara="ritaVestHesitateClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressNormalClose" position="right"/>
+    <speak chara="_Bianka">Phải. Vậy nên đi thôi.</speak>
+    <show chara="biankaDressHateClose" position="right"/>
+    <speak chara="_Bianka">Đi về phía nam, đến địa bàn của cái “Liên bang” kia.</speak>
+    <show chara="biankaDressBiteClose" position="right"/>
+    <speak chara="_Bianka">……Chúng ta nên làm gì đó cho người ấy, cho ngôi làng này.</speak>
+	  	<goto goto="70" clockwise="1"/>
+	  </scene>	  
+	  <scene id="70" background="yamTuluum.jpg">
+	  	<bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+    <show chara="Warrior2PClose" position="left"/>
+    <speak chara="_Warrior2PNoNameShort">……N-ngài “Nacom” tới rồi!</speak>
+    <show chara="Warrior2PClose" position="left" opacity="0.8"/>
+    <show chara="Warrior3PClose" position="right"/>
+    <speak chara="_Warrior3PNoNameShort">M-mau, mau đi báo với chỉ huy, ngài “Nacom” tới rồi!</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <show chara="biankaDressShockClose" position="left"/>
+    <speak chara="_Bianka">……Chuyện gì vậy? Đây chẳng phải là doanh trại sao? Sao bọn họ chạy sạch rồi?</speak>
+    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualSeriousClose" position="right"/>
+    <speak chara="_Shakespeare">……Có lẽ là vì hôm qua đã bị dọa cho vỡ mật rồi.</speak>
+    <show chara="shakesCasualNormalClose" position="right"/>
+    <speak chara="_Shakespeare">Nhưng thật ra đây là chuyện không thể tốt hơn.</speak>
+    <show chara="shakesCasualSeriousClose" position="right"/>
+    <speak chara="_Shakespeare">Trong ngôn ngữ cơ thể của mấy người lính ấy chỉ có sợ hãi, không có lấy một chút ý muốn chống đối nào.</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Có lẽ đã đến lúc để cô đóng vai một hải tặc thực thụ rồi, cô Valkyrie ạ.</speak>
+    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">……？</speak>
+    <show chara="biankaDressSighClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualNormalClose" position="right"/>
+    <speak chara="_Shakespeare">Đừng lo, chỉ là tận dụng thái độ của họ một chút thôi mà, đơn giản lắm.</speak>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Huống hồ, với mức độ họ sợ cô như vừa rồi thì cứ “có gì nói thẳng” chắc cũng đủ giải quyết hết mọi vấn đề.</speak>
+	  	<goto goto="80" clockwise="1"/>
+	  </scene>
+	  <scene id="80" background="yamTuluum.jpg">
+	  	<bgm src="06_01_Tuluum.mp3" status="continue"></bgm>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2PNoNameShort">Để ngài phải đợi lâu, thưa ngài “Nacom”. Đây là pháo đài Tulum, tôi là sĩ quan phụ trách phòng vệ nơi này, tên là Cauac.</speak>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Hôm qua quân nhân “Liên bang” chúng tôi có mắt như mù, đã mạo phạm uy nghiêm của ngài, mong ngài thứ tội.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressBiteClose" position="left"/>
+    <speak chara="_Bianka">Khoan khoan khoan? Mấy lời này của anh…… nói lại lần nữa đi, tôi tiêu hóa hơi không kịp.</speak>
+    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Hôm qua quân nhân “Liên bang” chúng tôi có mắt như mù, đã mạo phạm uy nghiêm của ngài, mong ngài thứ tội.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressSneerClose" position="left"/>
+    <speak chara="_Bianka">Này các anh, trở mặt thế này cũng nhanh quá rồi đấy? Cái bộ dạng vênh váo hống hách hồi ở “El Rey” biến đi đâu rồi?</speak>
+    <show chara="biankaDressSneerClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Xin ngài thứ tội. Ngài là ngài “Nacom”, mọi quân nhân Liên bang đều không được phép vô lễ với ngài “Nacom”.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressShoutClose" position="left"/>
+    <speak chara="_Bianka">……“Nacom” là cái gì? Sao tôi lại thành “Nacom” rồi?</speak>
+    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">“Nacom” là “Siêu Nhân”. Là người anh hùng vượt lên trên chúng sinh, trung thành với mặt đất chứ không phải với trời cao.</speak>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Đại tư tế dạy chúng tôi rằng: “Ta dạy mỗi người các ngươi làm Siêu Nhân. Khi các ngươi còn chưa trở thành Siêu Nhân, các ngươi phải dành sự tôn kính lớn nhất cho những Siêu Nhân đích thực.”</speak>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">“Họ là biển cả, còn các ngươi chỉ là hạt cát: sự khinh miệt lớn nhất của các ngươi rồi cũng chỉ chìm nghỉm dưới chân họ mà thôi.”</speak>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Xin ngài hiểu cho, chúng tôi đang tuân theo lời dạy của đại tư tế chứ không phải trước thì ngạo mạn, sau lại khúm núm với ngài. Dĩ nhiên, nếu có chỗ nào khiến ngài khó xử thì cũng mong ngài thứ tội.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressHateClose" position="left"/>
+    <speak chara="_Bianka">Vậy nếu tôi cấm các anh tuyên bố chủ quyền với “El Rey” thì các anh sẽ buông tha cho ngôi làng đó chứ?</speak>
+    <show chara="biankaDressHateClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Vâng. Chỉ cần chính đại tư tế không bác bỏ ý của ngài, chúng tôi sẽ tuân theo nó như tuân theo pháp luật.</speak>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Chúng tôi sẽ đối xử với “El Rey” như một quốc gia độc lập và bất khả can thiệp —— nếu đó là điều ngài mong muốn.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressAngryClose" position="left"/>
+    <speak chara="_Bianka">Được thôi, đã vậy thì tôi cứ coi như mình là cái vị “Nacom” này vậy.</speak>
+    <show chara="biankaDressHateClose" position="left"/>
+    <speak chara="_Bianka">Có điều, đồng đội của tôi, thuyền trưởng của tôi, họ cũng đều là “Nacom” cả, không có vấn đề gì chứ?</speak>
+    <show chara="biankaDressHateClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Vâng. Tôi nhìn ra được họ đều có thực lực chiến đấu và phẩm cách tinh thần mạnh mẽ.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressSmileClose" position="left"/>
+    <speak chara="_Bianka">Vậy thì dễ rồi.</speak>
+    <show chara="biankaDressSneerClose" position="left"/>
+    <speak chara="_Bianka">“Nacom” ta đây muốn các anh sắp xếp một cuộc gặp —— giữa tôi cùng đồng đội của tôi với “đại tư tế” của các anh.</speak>
+    <show chara="biankaDressHateClose" position="left"/>
+    <speak chara="_Bianka">Làm được không?</speak>
+    <show chara="biankaDressHateClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Rõ. Tôi sẽ lập tức cử người đi hết tốc lực tới thành Chichén Itzá, báo trước cho ngài đại tư tế.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualSeriousClose" position="left"/>
+    <speak chara="_Shakespeare">Người đưa tin kiểu này phải mất bao lâu trên đường?</speak>
+    <show chara="shakesCasualSeriousClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Chạy bộ tiếp sức qua các trạm dịch, mất khoảng một ngày rưỡi là đưa được tin tới nơi.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualDislikeClose" position="left"/>
+    <speak chara="_Shakespeare">Chạy bộ? Các anh cũng nguyên thủy thật đấy.</speak>
+    <show chara="shakesCasualQuestionClose" position="left"/>
+    <speak chara="_Shakespeare">Nhưng đã có trạm dịch thì…… chắc đường sá của các anh cũng tạm ổn nhỉ?</speak>
+    <show chara="shakesCasualQuestionClose" position="left" opacity="0.8"/>
+    <show chara="Officer2PClose" position="right"/>
+    <speak chara="_Officer2P">Hằng năm quân nhân Liên bang đều dành riêng một khoảng thời gian để san sửa đường.</speak>
+    <show chara="Officer2PClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="left"/>
+    <speak chara="_Shakespeare">Vậy thì tốt quá. Thế này đi, anh chọn ra một người dẫn đường lanh lợi một chút. Chúng tôi có thể dạy cho cậu ta một cách hay, vừa nhanh hơn vừa đỡ tốn sức hơn chạy bộ.</speak>
+    <show chara="shakesCasualConfidentClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose" position="right"/>
+    <speak chara="_Bianka">（……？）</speak>
+	  	<goto goto="90" clockwise="1"/>
+	  </scene>
+	  <scene id="90" background="mayanRoad.jpg">
+	  	<bgm src="bigTask.mp3" status="start"></bgm>
+    <show chara="speedLine" position="back"/>
+    <show chara="vilagerManSmileClose-up" position="center"/>
+    <speak chara="_vilagerGuide">Oa! Kích thích quá đi! Đã quá, đã quá! Ngài Nacom muôn năm!</speak>
+    <hide position="center"></hide>
+    <show chara="biankaDressSighClose-up" position="left"/>
+    <speak chara="_Bianka">……Này, Rita.</speak>
+    <show chara="biankaDressHesitateClose-up" position="left"/>
+    <speak chara="_Bianka">Đi xe đạp là chuyện khiến người ta vui đến vậy sao?</speak>
+    <show chara="biankaDressHesitateClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestNormalClose-up" position="right"/>
+    <speak chara="_Rita">Đúng vậy đấy ạ, Bianka đại nhân.</speak>
+    <show chara="ritaVestSquintClose-up" position="right"/>
+    <speak chara="_Rita">Đây là lần đầu tiên trong đời, anh dẫn đường này được đích thân trải nghiệm một tốc độ nhanh hơn cả chạy bộ mà, phải không ạ?</speak>
+    <show chara="ritaVestSquintClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……Ừ nhỉ, ở đây làm gì có ngựa.</speak>
+    <show chara="biankaDressShockClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSmileClose-up" position="right"/>
+    <speak chara="_Rita">Thế nên với anh ấy, niềm phấn khích lúc này chắc chắn không thua gì mấy cậu choai choai mê xe rú ga ầm ĩ lúc nửa đêm đâu ạ.</speak>
+    <show chara="ritaVestSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="left"/>
+    <speak chara="_Bianka">……Mấy cậu choai choai mê xe? Là gì vậy?</speak>
+    <show chara="biankaDressHesitateClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestNaughtyClose-up" position="right"/>
+    <speak chara="_Rita">Là những cậu con trai thích phóng mô tô thật nhanh ấy ạ. Thỉnh thoảng cũng có cả con gái nữa.</speak>
+    <show chara="ritaVestNaughtyClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressSighClose-up" position="left"/>
+    <speak chara="_Bianka">……À, cái loại du côn đó hả.</speak>
+    <show chara="biankaDressSighClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSmileClose-up" position="right"/>
+    <speak chara="_Rita">Phụt. Bianka đại nhân, tuy đúng là có nhiều kẻ du côn thích đua xe, nhưng không có nghĩa thiếu niên thiếu nữ nào mê nó cũng là du côn đâu ạ?</speak>
+    <show chara="ritaVestSquintClose-up" position="right"/>
+    <speak chara="_Rita">Lần tới nếu có dịp, ngài có muốn để tôi đưa đi hóng gió một vòng Naples lúc đêm khuya không?</speak>
+    <show chara="ritaVestSquintClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="left"/>
+    <speak chara="_Bianka">Ưm…… nếu có dịp……</speak>
+    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+    <show chara="biankaDressSorrowClose-up" position="left"/>
+    <speak chara="_Bianka">Xin lỗi, hôm nay tôi không có hứng cho lắm.</speak>
+    <show chara="biankaDressSorrowClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">……</speak>
+    <show chara="ritaVestHesitateClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressAngryClose-up" position="left"/>
+    <speak chara="_Bianka">Chúng ta…… thật sự vô dụng quá.</speak>
+    <show chara="biankaDressAngryClose-up" position="left"/>
+    <speak chara="_Bianka">Để người ấy làm một chuyện quá đáng như thế với chính mình.</speak>
+    <show chara="biankaDressNormalClose-up" position="left"/>
+    <speak chara="_Bianka">Rồi chỉ biết trơ mắt nhìn cô ấy mất máu đến chết.</speak>
+    <show chara="biankaDressSorrowClose-up" position="left"/>
+    <speak chara="_Bianka">Chuyện như vậy…… rõ ràng chắc chắn phải có…… cách giải quyết tốt hơn……</speak>
+    <show chara="biankaDressSorrowClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">……</speak>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">Có lẽ…… đời người là thế, Bianka đại nhân.</speak>
+    <show chara="ritaVestNormalClose-up" position="right"/>
+    <speak chara="_Rita">Có thể ngài đã từng nghe nói, ở ngoại ô Naples có một di tích bị chôn vùi dưới lớp tro núi lửa dày đặc, nơi thời gian mãi mãi dừng lại ở “năm 79 sau Công nguyên” —— Pompeii.</speak>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">Khi núi lửa bắt đầu phun trào, những nạn nhân ở Pompeii thật ra cũng từng có cơ hội chạy thoát.</speak>
+    <speak chara="_Rita">Nhưng khi trận động đất ban đầu ngừng lại, không nhận ra tro núi lửa đang ập tới, họ đã chọn quay về nhà để bảo vệ tài sản của mình.</speak>
+    <show chara="ritaVestAngryClose-up" position="right"/>
+    <speak chara="_Rita">—— Phải, xem ra phần lớn bọn họ không hề thừa cơ hỗn loạn đi cướp vàng bạc châu báu của người khác.</speak>
+    <speak chara="_Rita">Họ chẳng qua chỉ định mau chóng sửa lại nhà cửa đổ nát, dọn đi những vật dụng chưa hư hỏng, chỉ vậy mà thôi.</speak>
+    <show chara="ritaVestAngryClose-up" position="right"/>
+    <speak chara="_Rita">Thế nhưng thời gian vô tình cũng đã bị lãng phí như thế. Cuối cùng, những con người bất hạnh ấy bị tro núi lửa nóng hàng trăm độ cuồn cuộn đổ xuống chôn vùi hết lớp này đến lớp khác…… chẳng bao giờ còn cơ hội dùng đến của cải của mình nữa.</speak>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">—— Nhưng họ có lỗi gì đâu?</speak>
+    <show chara="ritaVestAngryClose-up" position="right"/>
+    <speak chara="_Rita">Ở thời đại đó, họ có cơ hội nào để hiểu được quy luật hoạt động của núi lửa, để vạch sẵn kế hoạch thoát thân cho mình không?</speak>
+    <show chara="ritaVestAngryClose-up" position="right"/>
+    <speak chara="_Rita">……Dĩ nhiên là không thể. Chẳng ai toàn tri toàn năng cả.</speak>
+    <show chara="ritaVestHesitateClose-up" position="right"/>
+    <speak chara="_Rita">Lấy hiện tại để phê phán quá khứ là chuyện ai cũng làm được; từ hiện tại mà đoán trước tương lai lại là chuyện ai cũng khó lòng làm nổi.</speak>
+    <show chara="ritaVestHesitateClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressSorrowClose-up" position="left"/>
+    <speak chara="_Bianka">Chị nói…… không sai. Nhưng mà…… tôi…… thật sự không thể……</speak>
+    <show chara="biankaDressSorrowClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestTearClose-up" position="right"/>
+    <speak chara="_Rita">Không sao đâu, ngài không cần nói tiếp nữa. Tôi hiểu mà, Bianka đại nhân.</speak>
+    <show chara="ritaVestTearClose-up" position="right"/>
+    <speak chara="_Rita">Bởi vì, ngài…… có một trái tim thuần khiết và nhân hậu.</speak>
+    <show chara="ritaVestTearClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose-up" position="left"/>
+    <speak chara="_Bianka">……</speak>
+    <show chara="biankaDressBiteClose-up" position="left"/>
+    <speak chara="_Bianka">Này!!! Nói lời ngốc nghếch gì vậy hả! Mau lau nước mắt đi, chị là đồ ngốc!!</speak>
+    <show chara="biankaDressBiteClose-up" position="left" opacity="0.8"/>
+    <show chara="ritaVestSquintClose-up" position="right"/>
+    <speak chara="_Rita">Phụt. Quả nhiên là Bianka đại nhân, đáng yêu thật.</speak>
+    <show chara="ritaVestSquintClose-up" position="right" opacity="0.8"/>
+    <show chara="biankaDressScreamClose-up" position="left"/>
+    <speak chara="_Bianka">Này!!! Cái chị này cũng sến súa phát gớm lên được!?</speak>
+	  	<goto goto="100" clockwise="1"/>
+	  </scene>
+	  <scene id="100" background="mayanRoad.jpg">
+	  	<bgm src="peerGynt.mp3" status="start"></bgm>
+    <show chara="vilagerManSmileClose-up" position="left"/>
+    <speak chara="_vilagerGuide">Thưa các vị đại nhân, chúng ta đã đi qua trạm dịch Xcalacoop, phía sau cánh rừng rậm trước mặt chính là thành Chichén Itzá.</speak>
+    <show chara="vilagerManSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="shakesCasualNormalClose-up" position="right"/>
+    <speak chara="_Shakespeare">Đó là một thành phố rất lớn sao?</speak>
+    <show chara="shakesCasualNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="vilagerManSmileClose-up" position="left"/>
+    <speak chara="_vilagerGuide">So với những “đô thị lớn” mà các vị đại nhân nhắc tới lúc nãy thì Chichén Itzá phải nói là “rất nhỏ”. Từ một góc thành đi đến góc đối diện, khoảng cách chừng ba nghìn bước.</speak>
+    <show chara="vilagerManSmileClose-up" position="left" opacity="0.8"/>
+    <show chara="champoSmileClose-up" position="right"/>
+    <speak chara="_Champollion">Ưm, vậy chắc diện tích cũng xêm xêm Ajaccio (AJACCIO) nhỉ.</speak>
+    <show chara="champoSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose-up" position="left"/>
+    <speak chara="_Shakespeare">Ha ha, tiến sĩ khảo cổ ơi, ví von kiểu cô thì có mấy ai hiểu nổi. AJACCIO? Là thị trấn nhỏ nào ở Ý à?</speak>
+    <show chara="shakesCasualConfidentClose-up" position="left" opacity="0.8"/>
+    <show chara="champoSweatyClose-up" position="right"/>
+    <speak chara="_Champollion">Không, là thủ phủ của Corse. Thuộc về Pháp.</speak>
+    <show chara="champoSweatyClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose-up" position="left"/>
+    <speak chara="_Shakespeare">A, vậy sao. Corse thuộc về Pháp rồi à? Lịch sử đúng là thú vị thật.</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose-up" position="right"/>
+    <speak chara="_Bianka">Nhưng với thuyền trưởng thì cái đó phải tính là “tương lai” mới đúng chứ?</speak>
+    <show chara="biankaDressHesitateClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, nói thì nói vậy, nhưng một khi tôi đã biết “tương lai” sẽ ra sao thì tôi phải tìm đủ mọi cách để “nhảy qua” nó thôi!</speak>
+    <show chara="shakesCasualLaughClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressNormalClose-up" position="right"/>
+    <speak chara="_Bianka">……Vì cô ghét “thuyết định mệnh” à?</speak>
+    <show chara="biankaDressNormalClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose-up" position="left"/>
+    <speak chara="_Shakespeare">Ưm, đúng là cũng có phần đó. Nhưng quan trọng nhất vẫn là “độ thoải mái kỳ vọng” ấy!</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="left"/>
+    <speak chara="_Shakespeare">Lấy ví dụ thì…… một người đã quen dùng bồn cầu xả nước sẽ rất khó cam tâm tình nguyện ngày ngày ngồi xổm hố xí —— đại khái là đạo lý như vậy.</speak>
+    <show chara="shakesCasualEmbarrassedClose-up" position="left" opacity="0.8"/>
+    <show chara="biankaDressAngryClose-up" position="right"/>
+    <speak chara="_Bianka">Này, cô đổi ví dụ khác được không…… Nghe tởm quá đi.</speak>
+    <show chara="biankaDressAngryClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualLaughClose-up" position="left"/>
+    <speak chara="_Shakespeare">Ha ha ha ha, chính câu vừa rồi của cô là một đặc trưng tiêu biểu của “thế giới phát triển” đấy nhé? Nó đủ sức nuôi dạy mỗi người thành kẻ “cuồng sạch sẽ” trong mắt “thế giới kém phát triển”.</speak>
+    <show chara="shakesCasualDislikeClose-up" position="left"/>
+    <speak chara="_Shakespeare">Cô có tưởng tượng nổi không? Ở châu Âu thế kỷ 13, 14, đến quý tộc cũng hiếm khi tắm. Ngay cả thời đại tôi từng sống cũng chẳng có bác sĩ nào biết rằng lúc phẫu thuật phải khử trùng cho cả mình lẫn bệnh nhân.</speak>
+    <show chara="shakesCasualQuestionClose-up" position="left"/>
+    <speak chara="_Shakespeare">Có người bảo những thời đại ấy đậm chất nhân văn ư? Hoang đường hết chỗ nói, toàn bộ đầu sách trên thế giới hồi đó còn chẳng đủ cho Đại Thư viện bây giờ dính răng nữa là.</speak>
+    <show chara="shakesCasualConfidentClose-up" position="left"/>
+    <speak chara="_Shakespeare">Hơn nữa, nếu không may mắn được “gặp” tương lai ở đây, làm sao tôi nghe được những bản nhạc tuyệt vời của Mozart hay Beethoven?</speak>
+    <show chara="shakesCasualNormalClose-up" position="left"/>
+    <speak chara="_Shakespeare">Về bản chất, con người là loài động vật tham lam vô độ. Thành thật đối diện với thứ ham muốn ấy thì ngày mai mới có thể tốt đẹp hơn.</speak>
+    <show chara="shakesCasualLaughClose-up" position="left"/>
+    <speak chara="_Shakespeare">—— Có phải không nào, anh dẫn đường đằng kia? Có khi anh phải mất nhiều năm mới dùng vật liệu quanh mình chế ra được một chiếc xe đạp “cây nhà lá vườn”: nhưng dù vậy, anh vẫn sẵn lòng cố gắng vì nó, đúng không?</speak>
+    <show chara="shakesCasualLaughClose-up" position="left" opacity="0.8"/>
+    <show chara="vilagerManSmileClose-up" position="right"/>
+    <speak chara="_vilagerGuide">……Đại nhân, ngài có gì căn dặn ạ?</speak>
+    <show chara="vilagerManSmileClose-up" position="right" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose-up" position="left"/>
+    <speak chara="_Shakespeare">A. Tôi quên mất là phải có người dịch thì anh ta mới hiểu chúng ta đang tán gẫu cái gì.</speak>
+	  	<goto goto="110" clockwise="1"/>
+	  </scene>
+	  <scene id="110" background="highTempleChichenItza.jpg">
+	  	<bgm src="06_01_ChichenItza.mp3" status="start"></bgm>
+    <show chara="biankaDressShockClose" position="left"/>
+    <speak chara="_Bianka">Oa! Ngôi đền cao quá!</speak>
+    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+    <show chara="ritaVestSmileClose" position="right"/>
+    <speak chara="_Rita">Xem ra nó có lịch sử lâu đời lắm rồi, phải không anh dẫn đường?</speak>
+    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">Vâng, nghe nói đây là công trình từ gần một nghìn năm trước.</speak>
+    <show chara="vilagerSmileClose" position="left" opacity="0.8"/>
+    <show chara="biankaDressShoutClose" position="right"/>
+    <speak chara="_Bianka">M-một nghìn năm?</speak>
+    <show chara="biankaDressShoutClose" position="right" opacity="0.8"/>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">Vâng, thưa ngài Nacom. Đại tư tế nói chúng tôi phải dốc hết sức bảo vệ những dấu tích mà lịch sử để lại.</speak>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">Để bảo vệ những ngôi đền cổ xưa này, đồng thời giúp chúng có được công năng thực tế của một công trình, đại tư tế đã quy hoạch rất nhiều dự án cải tạo từ bên trong.</speak>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">Nếu ngài ấy mời ngài vào trong đó làm khách thì ngài nhìn là hiểu ngay.</speak>
+	  	<goto goto="120" change="#ffffff"/>
+	  </scene>
+	  <scene id="120" background="castilloChichenItza.jpg">
+	  	<bgm src="06_01_ChichenItza.mp3" status="continue"></bgm>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">……Còn nói đến công trình hùng vĩ nhất Chichén Itzá, thưa các vị đại nhân, thì chính là ngôi đền Kukulkan này đây!</speak>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">Kukulkan là tên của một vị cựu thần, có nghĩa là “con rắn mang lông vũ” ——</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <speak chara="_Shakespeare">Được rồi được rồi, tôi biết ngôi đền này rất hùng vĩ; nhưng cái ở phía sau ngôi đền kia…… là gì vậy? Quả cầu sắt lớn à?</speak>
+    <show chara="vilagerSeriousClose" position="left"/>
+    <speak chara="_vilagerGuide">……“Quả cầu sắt lớn”?</speak>
+    <show chara="vilagerSmileClose" position="left"/>
+    <speak chara="_vilagerGuide">A! Đại nhân nói “Trái Tim Kukulkan” phải không ạ! Khối thiên thạch ở đằng xa kia?</speak>
+    <show chara="vilagerSmileClose" position="left" opacity="0.8"/>
+    <show chara="shakesCasualConfidentClose" position="right"/>
+    <speak chara="_Shakespeare">Ồ? Hóa ra cái đó là thiên thạch sao?</speak>
+    <show chara="shakesCasualConfidentClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressHesitateClose" position="left"/>
+    <speak chara="_Bianka">Trông cũng hơi giống khối đá khổng lồ Uluru ở Úc……</speak>
+    <hide position="left"></hide>
+    <hide position="right"></hide>
+    <speak chara="_ZarathustraDaughterNoNameZero" remark="next">Ha ha, hỡi những vị khách tham quan từ phương xa, đó là lõi sao được đặc biệt đào lên từ Chicxulub, khách ngoài trời hàng thật giá thật đấy nhé?</speak>
+			<remark post="U2FsdGVkX18+S4v9CKiWAD46NKkM">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Hố thiên thạch Chicxulub (tiếng Maya nghĩa là “đuôi của ác quỷ”) nằm ở tây bắc bán đảo Yucatán, là một hố va chạm thiên thạch vùi dưới mặt đất, có đường kính khoảng 150~180 km. Đây cũng là một trong những địa hình va chạm lớn nhất trên bề mặt Trái Đất.</p>
+				<p class="article-text">Ngày 5 tháng 3 năm 2010, một báo cáo nghiên cứu trên tạp chí “Science” xác nhận rằng vụ va chạm tiểu hành tinh tạo nên hố Chicxulub 65 triệu năm trước là nguyên nhân hàng đầu gây ra cuộc đại tuyệt chủng của khủng long.</p>
+				<p class="article-text">Tái bút: Vụ nổ sinh ra khi thiên thạch này va chạm tương đương với việc kích nổ cùng lúc một triệu quả “Tsar Bomba” —— quả bom khinh khí mạnh nhất lịch sử loài người; vì vậy trên thực tế, tiểu hành tinh có đường kính hơn 10 km này đã hóa hơi hoàn toàn ngay khoảnh khắc va chạm.</p>
+			</remark>
+    <speak chara="_vilagerGuide">A! Đại tư tế bệ hạ! Tiểu dân thất kính!</speak>
+	  	<goto goto="140" change="0"/>
+	  </scene>
+	  <scene id="140" background="CG14-2.jpg">
+	  	<bgm src="06_01_ChichenItza.mp3" status="continue"></bgm>
+    <speak chara="_ZarathustraDaughterNoName">Được rồi được rồi, ngươi đứng lên đi.</speak>
+    <speak chara="_ZarathustraDaughterNoName">Các vị khách từ phương xa —— các vì sao và chim trời đã báo trước việc các vị tới đây.</speak>
+    <speak chara="_ZarathustraDaughterNoName">Ta là đại tư tế của “Liên bang Bán đảo”, Esther Zarathustra. Ta cho phép các vị gọi ta bằng cái tên “Esther”.</speak>
+    <speak chara="_ZarathustraDaughter">Các vị khách, hẳn các vị đã qua nhiều nguồn khác nhau mà biết được đôi điều cơ bản về Liên bang chúng ta.</speak>
+    <speak chara="_ZarathustraDaughter">Nhưng để cho trang trọng, ta vẫn muốn giới thiệu sơ lược với các vị về đất nước do một tay ta dựng nên này.</speak>
+	  	<goto goto="150" change="0"/>
+	  </scene>
+	  <scene id="150" background="castilloChichenItza.jpg">
+	  	<bgm src="06_01_ChichenItza.mp3" status="continue"></bgm>
+    <show chara="ZarathustraSmileClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Chắc các vị đã nghe nói, lịch Đếm Dài trên bán đảo Yucatán sắp bước sang “baktun” thứ 13.</speak>
+    <show chara="ZarathustraNormalClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Nếu cho rằng bộ “lịch Đếm Dài” này được phát minh để kỷ niệm một ngày đặc biệt nào đó, thì điều này có nghĩa là xã hội văn minh của người Maya đã tồn tại trên mảnh đất này gần năm nghìn năm.</speak>
+    <show chara="ZarathustraSorrowClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Thế nhưng, như các vị thấy, công cụ họ dùng vẫn hết sức nguyên thủy. Thậm chí đến gia súc để cày ruộng cũng không có.</speak>
+    <show chara="ZarathustraThinkClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Khi mới đặt chân đến đây, ta cũng như nhiều “người trôi dạt” khác, không hiểu nổi vì sao trên đời lại có thể tồn tại một nền văn minh dị dạng đến vậy.</speak>
+    <show chara="ZarathustraNormalClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Nhưng ta có thể nói rõ với các vị: đây không phải là vấn đề ở “con người”. Bán đảo Yucatán này, xét về địa lý, vốn đã là một nơi “khỉ ho cò gáy”.</speak>
+    <show chara="ZarathustraAngerClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Không có gia súc cày ruộng? Vì vốn chẳng có loài vật nào phù hợp để thuần hóa. Không biết luyện kim loại? Vì trên bán đảo vốn chẳng có mỏ nào ra hồn, mạch khoáng gần nhất cũng nằm tận sâu trong cao nguyên Mexico xa xôi.</speak>
+    <show chara="ZarathustraSorrowClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Con người đời đời kiếp kiếp cần cù lao động trên mảnh đất này, vậy mà cuộc sống của họ hầu như chẳng khá hơn được bao nhiêu. Nếu không biết lịch pháp nơi đây lâu đời thế nào, có khi ta còn tưởng mình đã trôi dạt “về phía trước”, tới tận thời thượng cổ.</speak>
+    <show chara="ZarathustraSmileClose" position="center"/>
+    <speak chara="_ZarathustraDaughter">Các vị khách, ta vốn sống ở thời đại của Cyrus Đại đế, “Vua của các vị vua” —— theo lời những người trôi dạt khác thì đó là “thời thượng cổ” cách nay hai nghìn năm trăm năm.</speak>
+    <hide position="center"></hide>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose" position="left"/>
+    <speak chara="_Bianka">……Hả?</speak>
+    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Sao, cô ngạc nhiên lắm à, cô gái?</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressBiteClose" position="left"/>
+    <speak chara="_Bianka">Đương nhiên rồi! Đã vậy thì s-sao cô lại nói tiếng Tây Ban Nha thành thạo thế được?</speak>
+    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraNormalClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Về ngôn ngữ thì chẳng phải nên nhập gia tùy tục sao? Khi phần lớn người trôi dạt ở đây đều nói cùng một thứ tiếng, việc gì cô phải khăng khăng nói thứ tiếng quê nhà chẳng ai hiểu của mình?</speak>
+    <show chara="ZarathustraNormalClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressBiteClose" position="left"/>
+    <speak chara="_Bianka">Nh-nhưng người bản địa thật sự vốn dùng loại chữ tượng hình kia mà? Sao các cô không “nhập gia tùy tục”?</speak>
+    <show chara="biankaDressBiteClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSorrowClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Ngôn ngữ đó thiếu từ vựng để mô tả kỹ thuật tiên tiến. Thay vì bắt những người trôi dạt vất vả phiên dịch, chi bằng ngược lại, dạy những người khác nói tiếng Tây Ban Nha cho tiện.</speak>
+    <show chara="ZarathustraSorrowClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressShoutClose" position="left"/>
+    <speak chara="_Bianka">……H-hóa ra chỉ vì lý do như vậy?</speak>
+    <show chara="biankaDressShoutClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraAngerClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Có gì lạ đâu? Thứ gì thiếu giá trị thì nên chủ động đào thải, đó là đạo lý ta đã học được từ cha từ năm mười tuổi.</speak>
+    <show chara="ZarathustraAngerClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestNormalClose" position="left"/>
+    <speak chara="_Rita">“Zarathustra”……</speak>
+    <show chara="ritaVestNormalClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Ừ, đó là tên của cha ta. Và “Liên bang” mà ta dốc hết tâm huyết dựng nên này cũng vận hành theo đúng lý tưởng của người.</speak>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">……Thế này đi. Để giải đáp thêm thắc mắc của các vị, chúng ta có thể vào trong “Trái Tim Kukulkan” kia, ngồi xuống từ từ nói chuyện.</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="biankaDressShockClose" position="left"/>
+    <speak chara="_Bianka">……Cái gì? Vào trong thiên thạch?</speak>
+	  	<goto goto="160" clockwise="1"/>
+	  </scene>
+	  <scene id="160" background="hallOfPriestChichenItza.jpg">
+	  	<bgm src="06_01_Tuluum.mp3" status="start"></bgm>
+    <show chara="biankaDressHesitateClose" position="left"/>
+    <speak chara="_Bianka">Cái này…… Sao lại xây một công trình xa hoa thế này ở bên trong thiên thạch chứ?</speak>
+    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Ha ha, chẳng qua là tận dụng lại mấy đường hầm khai khoáng bỏ đi thôi.</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="ritaVestSquintClose" position="left"/>
+    <speak chara="_Rita">Rất có cảm giác thần bí, vô cùng hợp để làm nơi ở của Esther đại nhân.</speak>
+    <show chara="ritaVestSquintClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Cảm ơn. Có điều, nói đây là “nơi ở của đại tư tế” thì chi bằng nói là “phòng thí nghiệm của đại tư tế” thì đúng hơn.</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="champoSmileClose" position="left"/>
+    <speak chara="_Champollion">Ồ? Đại tư tế bệ hạ hứng thú với những loại thí nghiệm nào vậy?</speak>
+    <show chara="champoSmileClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraThinkClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Trước khi nói rõ những chuyện đó…… Các vị khách, xin cho phép ta hỏi trước một câu mà sau này không thể nào né tránh.</speak>
+    <show chara="ZarathustraNormalClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Các vị đã từng nghe chuyện về cha ta chưa?</speak>
+    <show chara="ZarathustraNormalClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualEmbarrassedClose" position="left"/>
+    <speak chara="_Shakespeare">“Zarathustra”? Là nhà tiên tri Ba Tư mà người Hy Lạp gọi là “Zoroaster” phải không?</speak>
+    <show chara="shakesCasualEmbarrassedClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraNormalClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Đúng vậy, người cũng là một đại tư tế.</speak>
+    <show chara="ZarathustraAngerClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Và ta buộc phải đính chính với cô —— “Ba Tư” là cách gọi sai của người Hy Lạp dành cho chúng ta, tên đúng phải là “Iran”.</speak>
+    <show chara="ZarathustraAngerClose" position="right" opacity="0.8"/>
+    <show chara="champoNormalClose" position="left"/>
+    <speak chara="_Champollion">Nhưng dù sao đi nữa, cha của ngài đã sáng lập Bái Hỏa giáo, giúp các dân tộc Iran hình thành một hệ giá trị thống nhất. Nhờ đó mà ông có được không ít người sùng bái trong lịch sử về sau.</speak>
+    <show chara="champoNormalClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSorrowClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">……Quả có những người trôi dạt đánh giá người như vậy. Dù trong đó chứa đủ thứ hiểu lầm.</speak>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">—— Các vị còn biết gì nữa không?</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorSmileClose" position="left"/>
+    <speak chara="_Miguel">Lão chỉ biết bộ “Avesta” do ông ấy biên soạn rất giàu tính gợi mở về mặt văn chương huyền bí……</speak>
+    <show chara="cervantesSailorNormalClose" position="left"/>
+    <speak chara="_Miguel">Nhưng tiếc quá, hai phần ba nội dung bộ sách ấy về sau đã bị Alexander Đại đế đốt mất.</speak>
+    <show chara="cervantesSailorNormalClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Ha ha, đứng ở góc độ của cha ta thì chắc người chẳng thấy có gì đáng tiếc đâu.</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="cervantesSailorUnhappyClose" position="left"/>
+    <speak chara="_Miguel">……Cái gì?</speak>
+    <show chara="cervantesSailorUnhappyClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraNormalClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Đơn giản thôi, vì cha ta lúc sinh thời chưa bao giờ biên soạn một cuốn kinh điển tôn giáo nào như vậy.</speak>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Huống hồ, xét theo phiên bản mà ta từng nghe —— cái gọi là “Hỏa giáo Zoroaster” cũng đã bị những kẻ đến sau sửa đổi đến mức chẳng còn nhận ra nổi từ lâu rồi.</speak>
+    <show chara="ZarathustraSmileClose" position="right" opacity="0.8"/>
+    <show chara="shakesCasualSeriousClose" position="left"/>
+    <speak chara="_Shakespeare">……Đoạn lịch sử này hẳn là có liên quan tới “thí nghiệm” mà ban nãy ngài không muốn nói thẳng, phải không?</speak>
+    <show chara="shakesCasualSeriousClose" position="left" opacity="0.8"/>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Dĩ nhiên, cô thuyền trưởng.</speak>
+    <show chara="ZarathustraNormalClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Và tất cả những điều này…… lại đều có trăm mối ràng buộc với vị “Xà Vương” trong truyền thuyết kia.</speak>
+    <show chara="ZarathustraSmileClose" position="right"/>
+    <speak chara="_ZarathustraDaughter">Nào, chúng ta ngồi xuống rồi từ từ nói.</speak>
+	  	<end post="U2FsdGVkX1+unOFloVQ674ElPqfG"/>
+	  </scene>	  
+	</story>
+</data>

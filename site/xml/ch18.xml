@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="chichenItzaNightLight.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="start"></bgm>
+	    <text>Mặt trời lặn dần, sao dần mọc. Sân bóng vẫn tưng bừng náo nhiệt, đền đài cổ tích cũng khoác lên mình tấm áo đèn màu.</text>
+	    <text>Chuyến hành trình như tàu lượn siêu tốc tạm khép lại một chặng; cuối cùng cũng được thả lỏng cả thân lẫn tâm, nữ Valkyrie lúc này mới nhận ra toàn thân mình nặng như đeo chì.</text>
+	    <show chara="biankaDressSorrowClose" position="left"/>
+	    <speak chara="_Bianka">A…… cảm giác bao nhiêu mệt mỏi đều dồn cả lên rồi.</speak>
+	    <show chara="biankaDressNormalClose" position="left"/>
+	    <speak chara="_Bianka">Có phải hai ngày một đêm rồi chúng ta chưa được nghỉ ngơi tử tế không?</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Muốn nằm lăn ra đây ngủ luôn quá.</speak>
+	    <show chara="biankaDressShyClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Ý hay đấy ạ. Không khí trong lành, mà thảm cỏ quanh đây cũng được chăm sóc rất tốt nữa.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">Này…… nằm xuống thật là ngủ một mạch đến sáng mai luôn đấy?</speak>
+	    <show chara="biankaDressScreamClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">Vậy…… ngài có cần tôi mang lều đến không? Như thế chắc là ổn rồi.</speak>
+	    <show chara="ritaVestSmileClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressBiteClose" position="left"/>
+	    <speak chara="_Bianka">Ổn cái gì mà ổn! Sao có nhà không ở mà lại phải ngủ ngoài trời chứ?</speak>
+	    <show chara="biankaDressAngryClose" position="left"/>
+	    <speak chara="_Bianka">……</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">……Nhưng mà nghỉ tại chỗ một lát thì đúng là cũng không tệ.</speak>
+	    <show chara="biankaDressShyClose" position="left"/>
+	    <speak chara="_Bianka">Từ đây đi bộ về chỗ ở tối nay…… còn xa phết.</speak>
+	    <goto goto="20" change="#000000"/>
+    </scene>
+    <scene id="20" background="starNight.jpg">
+	    <bgm src="12_14_Sonnet_18.mp3" status="continue"></bgm>
+	    <show chara="biankaHand" position="center"/>
+	    <speak chara="_Bianka">……Ánh sao đẹp thật đấy.</speak>
+	    <speak chara="_Bianka">Hai hôm nay trời sao rõ ràng đều rất tuyệt ——</speak>
+	    <speak chara="_Bianka">—— vậy mà sao cứ phải xảy ra những chuyện khiến người ta chẳng vui nổi nhỉ.</speak>
+	    <speak chara="_Bianka">Chuyện của Eikenal cũng vậy, chuyện của đại tư tế cũng vậy…… Xét về kết quả thì hình như đều tại chúng ta nên mới……</speak>
+	    <speak chara="_Rita">Bianka đại nhân……</speak>
+	    <speak chara="_Bianka">Không sao, Rita…… Tôi biết mà.</speak>
+	    <speak chara="_Bianka">Tôi biết nếu không có chúng ta, có thể Eikenal sẽ chết vì chiến tranh, còn Liên bang của đại tư tế có thể sẽ bị cô ta dẫn đến một nơi còn khó vãn hồi hơn……</speak>
+	    <speak chara="_Bianka">Tôi chỉ là…… ghét cái cảm giác bất lực này thôi.</speak>
+	    <speak chara="_Rita">Ngài không cần tự trách mình như vậy, Bianka đại nhân. Thế này chẳng giống ngài thường ngày chút nào.</speak>
+	    <speak chara="_Rita">Tuy trên đời đúng là có câu “năng lực càng lớn, trách nhiệm càng cao”……</speak>
+	    <speak chara="_Rita">……nhưng người mạnh đến đâu cũng không thể là thần. Ngay cả ngài Giáo chủ cũng không thể khiến từng bộ phận trong tổ chức đều vận hành vừa vặn được.</speak>
+	    <speak chara="_Bianka">Chuyện đó…… tôi biết chứ.</speak>
+	    <speak chara="_Bianka">Nói sao nhỉ…… chị cứ coi như tôi mắc chứng ám ảnh cưỡng chế nào đó đi.</speak>
+	    <speak chara="_Bianka">Việc qua tay tôi mà không được làm tốt nhất có thể thì tôi sẽ rất khó chịu ——</speak>
+	    <speak chara="_Bianka">—— A, tôi ghét phải giải thích về mình thế này.</speak>
+	    <speak chara="_Bianka">Tôi cũng biết tính mình ít nhiều có vấn đề, tôi cũng hình dung được năm năm, mười năm nữa, có khi vì thế mà tôi sẽ thành một người khá tẻ nhạt……</speak>
+	    <speak chara="_Bianka">……Nhưng đó là cách duy nhất tôi biết để khiến mình mạnh lên.</speak>
+	    <speak chara="_Rita">……</speak>
+	    <speak chara="_Bianka">Tôi cần phải mạnh lên. Mạnh thật mạnh.</speak>
+	    <speak chara="_Bianka">Người thân của tôi, thầy cô của tôi, các Valkyrie cùng khóa với tôi…… rất nhiều người trong số họ đã không còn nữa.</speak>
+	    <speak chara="_Bianka">Cuộc đời của ai trong họ cũng đứt đoạn giữa chừng, cứ như bị một ý chí tà ác nào đó ở bên trên thế giới này phá nát, nhẹ nhàng như xé một tờ giấy vụn.</speak>
+	    <speak chara="_Bianka">Tôi ghét như thế. Nên những việc họ không làm được —— tôi đều muốn cố hết sức làm cho thật tốt.</speak>
+	    <speak chara="_Bianka">……Thật ra cũng gần giống tâm trạng của chị khi cứ nhất quyết phải làm hầu gái, đúng không?</speak>
+	    <speak chara="_Rita">Dạ?</speak>
+	    <goto goto="30" change="0"/>
+    </scene>
+    <scene id="30" background="chichenItzaNightLight.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+	    <show chara="biankaDressSneerClose" position="left"/>
+	    <speak chara="_Bianka">……Sao, chẳng lẽ không phải à?</speak>
+	    <show chara="biankaDressSighClose" position="left"/>
+	    <speak chara="_Bianka">Rita Rossweisse, Valkyrie cấp A —— sao cứ nhất quyết phải làm hầu gái?</speak>
+	    <show chara="biankaDressHesitateClose" position="left"/>
+	    <speak chara="_Bianka">Theo hồ sơ của chị thì đợt thực tập bên chỗ Giáo chủ đã kết thúc từ lâu rồi mà?</speak>
+	    <show chara="biankaDressHesitateClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">Phụt, hóa ra Bianka đại nhân nắm rõ chuyện của tôi đến thế. Vui quá.</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressScreamClose" position="left"/>
+	    <speak chara="_Bianka">Này! Đấy chỉ là một phần cần thiết để hiểu cấp dưới của mình thôi nhé? Sao, tôi động đến chuyện riêng tư ghê gớm gì à?</speak>
+	    <show chara="biankaDressScreamClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestNaughtyClose" position="right"/>
+	    <speak chara="_Rita">Hì hì. Cái đó thì không.</speak>
+	    <show chara="ritaVestHesitateClose" position="right"/>
+	    <speak chara="_Rita">Chỉ là…… chuyện này có lẽ không thể nói rõ trong một hai câu……</speak>
+	    <show chara="ritaVestSquintClose" position="right"/>
+	    <speak chara="_Rita">……Thế này đi. Bianka đại nhân có muốn nghe tôi kể một câu chuyện không?</speak>
+	    <show chara="ritaVestSquintClose" position="right" opacity="0.8"/>
+	    <show chara="biankaDressShockClose" position="left"/>
+	    <speak chara="_Bianka">……？</speak>
+	    <show chara="biankaDressShockClose" position="left" opacity="0.8"/>
+	    <show chara="ritaVestSmileClose" position="right"/>
+	    <speak chara="_Rita">—— Câu chuyện xảy ra giữa một nữ Valkyrie và một thiếu nữ.</speak>
+	    <goto goto="40" change="#000000"/>
+    </scene>
+    <scene id="40" background="black">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+	    <text>Năm 2007 ——</text>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="buildingBangInside.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+			<sound src="08_03_smash.mp3"/>
+	    <text>—— Manchester, nước Anh.</text>
+	    <goto goto="60" change="0"/>
+    </scene>
+    <scene id="60" background="buildingBangInsideInverted.jpg">
+	    <bgm src="12_14_fadeAway.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Năm năm trước, quê của thiếu nữ xảy ra một vụ Honkai.</speak>
+	    <speak chara="_Rita">Dưới góc độ tin tức, đó chỉ là một vụ nhỏ không có người thiệt mạng; đến nay e là chẳng còn mấy ai nhớ đến nó nữa.</speak>
+	    <speak chara="_Rita">Thế nhưng, chính vụ việc ấy là cơ duyên —— để một cô gái bình thường sinh ra trong gia đình trồng hoa hạ quyết tâm rời khỏi cánh đồng hoa, chịu huấn luyện để trở thành Valkyrie.</speak>
+	    <speak chara="_Rita">Thiếu nữ vẫn nhớ, lúc vụ việc xảy ra, tiếng la hét hoảng loạn nổi lên khắp nơi, du khách hốt hoảng nháo nhào bên đường, quái thú từ tòa nhà cao tầng lao ra phố mặc sức phá phách ——</speak>
+	    <speak chara="_Rita">—— và khi cô hiểu ra nguyên nhân của cảnh hỗn loạn, con quái thú đã xông đến rất gần sạp hoa mà cô trông coi.</speak>
+	    <speak chara="_Rita">Thiếu nữ chỉ là một cô học sinh cấp hai năm nhất bình thường, chỉ biết tuyệt vọng ôm đầu nấp giữa những giá hoa, cầu nguyện cho mình đừng bị quái thú phát hiện.</speak>
+	    <speak chara="_Rita">Nhưng có lẽ chính lời cầu nguyện của thiếu nữ đã thật sự linh nghiệm chăng ——</speak>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="buildingBangInside.jpg">
+	    <bgm src="theme.mp3" status="start"></bgm>
+	    <speak chara="_Rita">Đúng vào lúc cô đã tuyệt vọng, vị cứu tinh tựa thiên thần…… giáng xuống.</speak>
+	    <goto goto="80" change="0"/>
+    </scene>
+    <scene id="80" background="CG-18-0.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <speak chara="_RagnaNoName">Tiểu chủ nhân, ngài không bị thương chứ?</speak>
+	    <goto goto="90" change="#ffffff"/>
+    </scene>
+    <scene id="90" background="12_12_cloudSky.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <text>Thiên thần điểm đầy ren nhẹ nhàng nhảy lượn, né tránh ngay trước mắt thiếu nữ; trận chiến giữa cô ấy và quái thú Honkai cứ như một màn trình diễn nghệ thuật.</text>
+	    <text>Khi vũ khí hạng nặng cuối cùng cũng đến được hiện trường và con quái thú Honkai bị tiêu diệt hoàn toàn, thiếu nữ mới hoàn hồn, phát hiện toàn thân mình đã nhũn ra từ lúc nào, đến sức để đứng dậy cũng chẳng còn.</text>
+	    <text>Đúng lúc cô đang không biết phải làm sao ——</text>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="CG-18-1.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <speak chara="_RitaChildNoName">……！</speak>
+	    <speak chara="_RagnaNoName">Đừng ngại mà!</speak>
+	    <speak chara="_RagnaNoName">Những lúc thế này thì cứ yên tâm dựa vào chị một chút nhé?</speak>
+	    <goto goto="110" change="0"/>
+    </scene>
+    <scene id="110" background="CG-18-1.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <text>Từ hiện trường đến khu vực an toàn thật ra không xa, nên thời gian cô ấy bế tôi chắc chưa đến một phút.</text>
+	    <text>Thế nhưng, trong ký ức của tôi, quãng đường ngắn ngủi ấy lại chan chứa ánh nắng vĩnh hằng, vương vấn mùi hương say đắm lòng người. Thời gian đã biến mất.</text>
+	    <text>Thuần khiết, thanh nhã, ấm áp, mạnh mẽ. Ở cô ấy, tôi cảm nhận được mọi điều tốt đẹp mà con người hằng theo đuổi.</text>
+	    <text>……Dù khi ấy tôi còn rất vụng ăn nói, không cách nào kể trực tiếp những cảm nhận đó cho cô ấy nghe.</text>
+	    <goto goto="120" change="0"/>
+    </scene>
+    <scene id="120" background="canalStreetManchester.jpg">
+	    <bgm src="theme.mp3" status="continue"></bgm>
+	    <show chara="ragnaMaidNormalClose" position="right"/>
+	    <speak chara="_RagnaNoName">Ừm, đến đây chắc là an toàn rồi. Hiện trường có thể sập tiếp bất cứ lúc nào, đừng lại gần quá nhé?</speak>
+	    <show chara="ragnaMaidNormalClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyClose" position="left"/>
+	    <speak chara="_RitaChildNoName">A…… cái đó……</speak>
+	    <show chara="ritaChildShyClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidCareClose" position="right"/>
+	    <speak chara="_RagnaNoName">Hửm? Tiểu chủ nhân lo cho mấy bông hoa kia sao?</speak>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_RagnaNoName">Tôi nghĩ công ty bảo hiểm sẽ đền cho ngài gấp mấy lần giá cơ đấy? Không cần lo đâu ạ.</speak>
+	    <show chara="ragnaMaidLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Không, không phải chuyện đó……</speak>
+	    <show chara="ritaChildShyClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidSmileClose" position="right"/>
+	    <speak chara="_RagnaNoName">Hửm?</speak>
+	    <show chara="ragnaMaidSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyMoreClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Cái, cái đó…… là, là……</speak>
+	    <show chara="ritaChildAwkwardClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……Cảm ơn chị ạ.</speak>
+	    <show chara="ritaChildAwkwardClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_RagnaNoName">Không có gì. Nếu tiểu chủ nhân muốn cảm ơn thì hay là mai đến quán của tôi chơi nhé?</speak>
+	    <show chara="ragnaMaidSmileClose" position="right"/>
+	    <speak chara="_RagnaNoName">Đây, danh thiếp của tôi.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <speak chara="_Rita">Thiên thần đặt thiếu nữ ngồi yên trên chiếc ghế dài ven đường, rồi quay người đi thật phóng khoáng.</speak>
+	    <speak chara="_Rita">……Thiếu nữ đành chăm chú nghiên cứu tấm thiệp nhỏ thiên thần đưa cho mình.</speak>
+	    <speak chara="_Rita">Thiên thần nói đó là danh thiếp —— nhưng thật ra nó chỉ là tờ quảng cáo của một quán cà phê.</speak>
+	    <text>“ABYSS ANGEL (Thiên Thần Vực Thẳm), số 243 đường Liverpool”</text>
+	    <text>A…… chị ấy bảo mình đến ủng hộ chỗ chị ấy làm thêm sao?</text>
+	    <speak chara="_Rita">—— Thiếu nữ không khỏi nghĩ vậy.</speak>
+	    <speak chara="_Rita">Thế là hôm sau, cô chọn bó hoa mà mình cho là hợp với thiên thần nhất, rồi đến quán “ABYSS ANGEL” ấy ngay khi quán vừa mở cửa buổi chiều.</speak>
+	    <goto goto="130" change="#ffffff"/>
+    </scene>
+    <scene id="130" background="cafeAbyssAngel.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="start"></bgm>
+	    <show chara="ritaChildAwkwardClose" position="center"/>
+	    <speak chara="_RitaChildNoName">Dạ…… cho em hỏi……</speak>
+	    <hide position="center"></hide>
+	    <text>Lời vừa buột ra khỏi miệng, thiếu nữ mới nhận ra mình hấp tấp đến mức nào —— cô chuẩn bị sẵn cả bó hoa, vậy mà đến tên của thiên thần cũng không biết!</text>
+	    <text>Nhưng có lẽ vì quán không lớn, vị thiên thần mà thiếu nữ mong gặp rất nhanh đã nhận ra cô.</text>
+	    <show chara="ragnaMaidLaughClose" position="center"/>
+	    <speak chara="_RagnaNoName">Chào buổi trưa, tiểu chủ nhân. Quả nhiên ngài đã đến quán của chúng tôi. Tôi vui quá!</speak>
+	    <hide position="center"></hide>
+	    <speak chara="_NPCMaidNoName">Aslaug, tiểu chủ nhân này là người quen của cậu à?</speak>
+	    <show chara="ragnaMaidNormalClose" position="center"/>
+	    <speak chara="_RagnaFalseName">Đúng thế, bọn mình vừa gặp nhau hôm qua xong.</speak>
+	    <goto goto="140" change="0"/>
+    </scene>
+    <scene id="140" background="CG-18-2.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_RitaChildNoName">Dạ…… cái đó……</speak>
+	    <speak chara="_RitaChildNoName">Cảm ơn chị hôm qua đã cứu em! Đây là chút lòng thành của em, em nghĩ hoa hướng dương nhất định rất hợp với chị!</speak>
+	    <speak chara="_RagnaFalseName">Ôi chao, đẹp quá! Cảm ơn ngài rất nhiều, tiểu chủ nhân.</speak>
+	    <speak chara="_RagnaFalseName">Tôi gọi cho ngài một ly cappuccino được không? Tôi mời.</speak>
+	    <goto goto="150" change="#ffffff"/>
+    </scene>
+    <scene id="150" background="cafeAbyssAngel.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <show chara="ritaChildFunClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Oa! Cà phê chị pha ngon thật đấy!</speak>
+	    <show chara="ritaChildFunClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidNormalClose" position="right"/>
+	    <speak chara="_RagnaFalseName">Được ngài khen tôi vui lắm, tiểu chủ nhân.</speak>
+	    <show chara="ragnaMaidNormalClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Cái, cái đó…… chị không cần gọi em là “tiểu chủ nhân” đâu ạ……</speak>
+	    <show chara="ritaChildAwkwardClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Tuy em biết đấy là một phần của dịch vụ…… nhưng, nhưng…… ngại lắm ạ.</speak>
+	    <show chara="ritaChildSeriousClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Tên em là “Rita Rossweisse”! Chị, chị cứ gọi em là “Rita” là được ạ!</speak>
+	    <show chara="ritaChildSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_RagnaFalseName">“Rita” —— “Rita” viết là R·I·T·A phải không? Tên đẹp thật đấy.</speak>
+	    <show chara="ragnaMaidNormalClose" position="right"/>
+	    <speak chara="_RagnaFalseName">Tôi là “Ragna” —— “Ragna Lothbrok”. Rất vui được làm quen nhé.</speak>
+	    <show chara="ragnaMaidNormalClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Ơ? Chẳng phải mọi người đều gọi chị là “Aslaug” sao?</speak>
+	    <show chara="ritaChildPuzzledClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidHoweverClose" position="right"/>
+	    <speak chara="_Ragna">À, đó là “nghệ danh” họ đặt cho tôi thôi. Họ bảo cái tên “Ragna” nghe dữ quá, chi bằng đổi sang “Aslaug” có cùng nguồn gốc cho đáng yêu.</speak>
+	    <show chara="ragnaMaidHoweverClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">“Ragna”…… “Aslaug”…… cùng nguồn gốc?</speak>
+	    <show chara="ritaChildNormalClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……A! Là vị đại anh hùng của người Viking đúng không ạ! “Aslaug” là vợ của người đó!</speak>
+	    <show chara="ritaChildNormalClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">Ha ha, đúng rồi, chính là “Ragna” ấy.</speak>
+	    <show chara="ragnaMaidCareClose" position="right"/>
+	    <speak chara="_Ragna">Từ nhỏ mẹ đã muốn nuôi dạy tôi thành chiến binh —— thế là đặt cho cái tên kỳ cục này. Ai bảo nhà tôi lại đúng họ “Lothbrok” cơ chứ?</speak>
+	    <show chara="ragnaMaidCareClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……Mẹ, mẹ của chị ạ? Em cứ tưởng mấy chuyện này nhất định phải là bố ——</speak>
+	    <show chara="ritaChildPuzzledClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">Ha ha, ai bảo mẹ tôi lại đúng là một Valkyrie cơ chứ? Đành chịu thôi nhỉ?</speak>
+	    <show chara="ragnaMaidLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyMoreClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Val, Valkyrie? Chẳng lẽ là những người trong tổ chức Schicksal, giống như thần tượng ấy ——</speak>
+	    <show chara="ritaChildShyMoreClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidHoweverClose" position="right"/>
+	    <speak chara="_Ragna">Không…… chúng tôi đâu phải “thần tượng” gì, mà là “quân nhân” hàng thật giá thật đấy.</speak>
+	    <show chara="ragnaMaidSmileClose" position="right"/>
+	    <speak chara="_Ragna">Chống lại những thảm họa Honkai như hôm qua là thiên chức của chúng tôi.</speak>
+	    <show chara="ragnaMaidSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildExcitingClose" position="left"/>
+	    <speak chara="_RitaChildNoName">A! Ra là vậy! Hèn gì chị đấu lại được con quái thú đó!</speak>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Ơ…… khoan khoan……</speak>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Nói vậy thì…… sao chị Valkyrie…… lại đi làm thêm ở quán cà phê ạ?</speak>
+	    <show chara="ritaChildAwkwardClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Mà lại còn là kiểu quán…… nói sao nhỉ……</speak>
+	    <show chara="ritaChildAwkwardClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">Ha ha, để ngài chê cười rồi.</speak>
+	    <show chara="ragnaMaidNormalClose" position="right"/>
+	    <speak chara="_Ragna">Đây là đợt thực tế xã hội tôi xin đi, kéo dài hai tuần. Nói thật thì ngày mai tôi phải rời Manchester rồi.</speak>
+	    <show chara="ragnaMaidNormalClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildShyClose" position="left"/>
+	    <speak chara="_RitaChildNoName">A…… vậy ạ……</speak>
+	    <show chara="ritaChildSeriousClose" position="left"/>
+	    <speak chara="_RitaChildNoName">“Thực tế xã hội”…… Vâng vâng, em hiểu rồi.</speak>
+	    <show chara="ritaChildSeriousClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidHoweverClose" position="right"/>
+	    <speak chara="_Ragna">Nhắc mới nhớ……</speak>
+	    <show chara="ragnaMaidSmileClose" position="right"/>
+	    <speak chara="_Ragna">Tiểu chủ nhân này, ngài có biết khi giao tiếp với người khác, người phục vụ có lợi thế gì không?</speak>
+	    <show chara="ragnaMaidSmileClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildPuzzledClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……Lợi thế? Chẳng lẽ là đánh cắp tin tình báo gì đó ạ?</speak>
+	    <show chara="ritaChildPuzzledClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">Ha ha, Valkyrie chúng tôi có phải đặc vụ đâu, ít có dịp làm việc đó lắm.</speak>
+	    <show chara="ragnaMaidHoweverClose" position="right"/>
+	    <speak chara="_Ragna">Nhưng thật ra hướng suy nghĩ của ngài không sai —— làm người phục vụ, chúng tôi dễ tiếp xúc với “con người thật” hơn.</speak>
+	    <show chara="ragnaMaidHoweverClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildNormalClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……Ý chị là khách sẽ không giả vờ giả vịt trước người phục vụ, phải không ạ?</speak>
+	    <show chara="ritaChildNormalClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidSmileClose" position="right"/>
+	    <speak chara="_Ragna">Ngài hiểu nhanh thật đấy.</speak>
+	    <show chara="ragnaMaidCareClose" position="right"/>
+	    <speak chara="_Ragna">Trên đời này, rất nhiều người đã quen sống dưới hết lớp mặt nạ này đến lớp mặt nạ khác —— nhất là ở đất nước ẩm ướt này.</speak>
+	    <show chara="ragnaMaidThinkClose" position="right"/>
+	    <speak chara="_Ragna">Họ hay nói quan hệ giữa người với người giống như loài nhím, chúng rúc vào nhau để sưởi ấm, nhưng lại gần quá thì lại đâm phải nhau.</speak>
+	    <show chara="ragnaMaidHoweverClose" position="right"/>
+	    <speak chara="_Ragna">Thế nhưng, khi ta tự đặt mình ở một vị thế rất thấp, và “rành rành” là không thể làm tổn thương ai ——</speak>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">bản năng phòng bị đồng loại của người ta sẽ vô thức yếu đi. Ta sẽ dễ lắng nghe được tiếng lòng của người khác hơn. Biết được mọi người trong xã hội này thật sự nghĩ gì.</speak>
+	    <show chara="ragnaMaidLaughClose" position="right" opacity="0.8"/>
+	    <show chara="ritaChildNormalClose" position="left"/>
+	    <speak chara="_RitaChildNoName">……</speak>
+	    <show chara="ritaChildShyMoreClose" position="left"/>
+	    <speak chara="_RitaChildNoName">Nhưng, nhưng mà —— hỏi thế này thì hơi thất lễ, nhưng lúc mới bắt đầu làm thêm việc này, chị Ragna không thấy ngại ạ?</speak>
+	    <show chara="ritaChildShyMoreClose" position="left" opacity="0.8"/>
+	    <show chara="ragnaMaidLaughClose" position="right"/>
+	    <speak chara="_Ragna">Ha ha, tất nhiên là có chứ?</speak>
+	    <show chara="ragnaMaidNormalClose" position="right"/>
+	    <speak chara="_Ragna">Nhưng nghĩ theo hướng khác —— đây cũng là một lần rèn luyện hiếm có trong đời, phải không nào?</speak>
+	    <goto goto="160" change="#ffffff"/>
+    </scene>
+    <scene id="160" background="starNight.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <speak chara="_Rita">Hôm ấy, thiên thần trò chuyện với thiếu nữ rất lâu…… đủ thứ chuyện trên trời dưới biển, chẳng thiếu chuyện gì.</speak>
+	    <speak chara="_Rita">Có điều, còn việc về sau chính thiếu nữ cũng làm hầu gái thì hoàn toàn là một sự trùng hợp thú vị thôi ——</speak>
+	    <goto goto="170" change="0"/>
+    </scene>
+    <scene id="170" background="chichenItzaNightLight.jpg">
+	    <bgm src="08_03_ScarboroughFair.mp3" status="continue"></bgm>
+	    <show chara="ritaVestNormalClose" position="center"/>
+	    <speak chara="_Rita">A.</speak>
+	    <show chara="ritaVestSmileClose" position="center"/>
+	    <speak chara="_Rita">Ngủ mất rồi…… Bianka đại nhân.</speak>
+	    <show chara="ritaVestNaughtyClose" position="center"/>
+	    <speak chara="_Rita">Vậy là quả nhiên ngài không nghe thấy tên của Ragna đại nhân rồi……</speak>
+	    <show chara="ritaVestSquintClose" position="center"/>
+	    <speak chara="_Rita">Rõ ràng…… tôi đã phải hạ một chút quyết tâm nho nhỏ rồi cơ đấy……</speak>
+	    <goto goto="180" clockwise="1"/>
+    </scene>
+    <scene id="180" background="libraryDay.jpg">
+	    <bgm src="11_16_themeOtto.mp3" status="start"></bgm>
+			<show chara="memoryLoading" position="center" opacity="0.6"/>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_Otto">Rita, con đến đúng lúc lắm. Ta có một công việc mới, không ai ngoài con đảm đương nổi.</speak>
+	    <speak chara="_Rita">Xin tuân lệnh, thưa ngài Giáo chủ. Rita Rossweisse vô cùng vinh hạnh.</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_Otto">Xem tập tài liệu này trước đã. Công việc này đòi hỏi trong mọi tình huống, con đều phải lấy việc bảo vệ sự “trưởng thành” của người này làm tiền đề.</speak>
+	    <speak chara="_Rita">Bianka Ataegina…… Valkyrie cấp A…… 12 tuổi……</speak>
+	    <speak chara="_Rita">…… 12 tuổi?</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_Otto">Đúng vậy. 12 tuổi. Valkyrie cấp A trẻ nhất từ trước đến nay.</speak>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_Otto">Nhắc mới nhớ…… Rita, con được Ragna tiến cử đến tổng bộ huấn luyện năm 13 tuổi phải không?</speak>
+	    <speak chara="_Rita">Vâng. Đội ơn ngài Giáo chủ đã bận tâm.</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_Otto">Con không cần giữ lễ. Tình hình của từng Valkyrie cấp A ta đều nắm rất rõ.</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_Otto">Chẳng hạn như người tiến cử con, cô Ragna, khi đó đã là một Valkyrie có thể một mình gánh vác một phương. Cũng như con bây giờ vậy.</speak>
+	    <speak chara="_Otto">……Sự hy sinh của cô ấy là mất mát của tất cả chúng ta.</speak>
+	    <speak chara="_Rita">……</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_Otto">Rita Rossweisse ——</speak>
+	    <speak chara="_Otto">Con là người xuất sắc nhất trong số đông đảo học viên được liệt sĩ Ragna Lothbrok tiến cử ——</speak>
+	    <show chara="ottoSuitsSad" position="back"/>
+	    <speak chara="_Otto">Ta mong con có thể chăm sóc tốt cho đứa trẻ vì sự hy sinh của cô Ragna mà quyết định trở thành Valkyrie này.</speak>
+	    <speak chara="_Rita">Xin tuân lệnh, thưa ngài Giáo chủ.</speak>
+	    <speak chara="_Rita">Có điều, xin thứ cho tôi mạo muội…… Đối với ngài Giáo chủ, cô Bianka này…… rốt cuộc là “mẫu vật”, hay là “con người” ạ?</speak>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_Otto">Ha ha ha ha, quả không hổ là sát thủ được huấn luyện chuyên biệt.</speak>
+	    <show chara="ottoSuitsConfident" position="back"/>
+	    <speak chara="_Otto">Nói thế này đi, Rita: quả thật ta có đôi chút kỳ vọng đặc biệt ở đứa trẻ này.</speak>
+	    <speak chara="_Otto">Đó chẳng phải chuyện gì khuất tất —— nhưng hiện giờ chúng ta còn thiếu tiền đề cần thiết để bàn về nó.</speak>
+	    <show chara="ottoSuitsFun" position="back"/>
+	    <speak chara="_Otto">Hà hà, có lẽ lúc này ta có thể mượn câu thoại tiểu thuyết nổi tiếng ấy chăng?</speak>
+	    <speak chara="_Otto">—— “Hãy chờ đợi và hy vọng.”</speak>
+	    <end post="U2FsdGVkX19th95bB+i68vEiFyrB"/>
+    </scene>
+  </story>
+</data>

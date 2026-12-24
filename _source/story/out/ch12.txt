@@ -1,0 +1,210 @@
+12:0000|Khi nhóm Shakespeare từ “hiện trường tang lễ” trở về, thủy thủ trưởng Lalla đã chỉ huy mọi người dựng xong một bục diễn thuyết tạm ngay tại chỗ tàu ngầm Caledonia cập bờ.
+12:0001|Vị thuyền trưởng tóc đỏ gọi thuộc hạ của mình tụ lại, ra hiệu rằng mình sắp có đôi lời phát biểu.
+12:0002|E hèm.
+12:0003|Mọi người đều biết, thuyền trưởng của các vị không thích kiểu diễn thuyết làm màu.
+12:0004|Đúng là cô ấy từng để Antony trong vở kịch chỉ nhờ ba tấc lưỡi mà báo được thù cho Caesar——
+12:0005|——nhưng các vị cũng biết đấy, so với vị độc tài quan vinh quang kia, hay những kẻ ám sát vinh quang kia, gã này chẳng qua chỉ là một thằng hề buộc phải gánh lấy cái ác của lịch sử mà thôi.
+12:0006|Vậy nên, trở lại chuyện chính. Trước hết, thuyền trưởng của các vị sẽ nói thật rõ ràng cho các vị biết:
+12:0007|Đích đến hiện tại của chúng ta là bán đảo Yucatán. Chúng ta tới đó để tìm lại một viên đá quý, hay nói đúng hơn là một linh kiện, dùng để lắp ráp món vũ khí có thể cứu cả thế giới này.
+12:0008|Vẫn như mọi khi, thuyền trưởng của các vị sẽ tìm cho các vị cách phát tài thật ngon lành trong chuyến đi——
+12:0009|——ở Tân Thế Giới, nơi người thường không tài nào tự mình đặt chân tới, cơ hội kiếm tiền của mọi người chỉ có nhiều hơn chứ không ít đi.
+12:0010|……Thế nhưng, hôm nay, vào thời khắc chúng ta sắp rời khỏi Cựu Thế Giới quen thuộc này——
+12:0011|——với tư cách thuyền trưởng, tôi thấy cần phải để các vị biết rõ ràng không kém một chuyện nữa:
+12:0012|Rằng vì sao trong thời gian tới, chúng ta phải thực hiện một chuyến hải trình dài chưa từng có trong lịch sử.
+12:0013|Phải: chúng ta không chỉ đi dọc Đại Tây Dương mà còn băng ngang Thái Bình Dương, dấu chân chúng ta sẽ in trên những mảnh đất khác nhau của bốn, năm châu lục.
+12:0014|……Mà bản thân ý nghĩa của việc này tuyệt đối vượt xa mọi thứ mà tiền bạc và danh vọng có thể đem lại cho bất cứ ai.
+12:0015|Mọi người biết đấy, thuyền trưởng của các vị lúc nào cũng nhấn mạnh rằng các vị không chỉ là hải tặc của tàu Caledonia, mà còn là diễn viên của đoàn kịch King's Men.
+12:0016|——Các anh em, đó không phải vì thuyền trưởng của các vị nhớ nghề cũ, muốn một ngày nào đó trong tương lai bắt mọi người tập kịch rồi lên sân khấu biểu diễn đâu.
+12:0017|——Các anh em, thuyền trưởng của các vị muốn nói thế này:
+12:0018|Thế giới chính là một sân khấu lớn, và mỗi người sống một đời rực rỡ đều là diễn viên xuất sắc nhất trên sân khấu ấy!
+12:0019|Chúng ta là hải tặc. Giá trị quan của hải tặc rất đơn giản, chỉ gói gọn trong hai chữ: tự do.
+12:0020|Trên đại dương, ở nơi chẳng có thứ luật pháp phiền toái nào trói buộc, chúng ta cướp đoạt mọi thứ, chia sẻ mọi thứ, muốn sống thế nào thì sống thế ấy.
+12:0021|——Nhưng e rằng những ngày như vậy sẽ mỗi lúc một ít đi.
+12:0022|Vì sao ư? Vì có một sợi thòng lọng đã quàng vào cổ chúng ta từ lâu, và từng giờ từng khắc nó đều đang siết chặt lên trên!
+12:0023|Sợi thòng lọng vô hình này đã treo cổ biết bao vị thần hộ mệnh nơi đất khách——
+12:0024|Tên của họ gồm có:
+12:0025|England,
+12:0026|Scotland,
+12:0027|Ireland,
+12:0028|Pháp,
+12:0029|Hà Lan,
+12:0030|Đức,
+12:0031|Scandinavia,
+12:0032|Ba Lan,
+12:0033|Bohemia,
+12:0034|Hungary,
+12:0035|Wallachia,
+12:0036|Bulgaria,
+12:0037|Serbia,
+12:0038|Albania,
+12:0039|Hy Lạp,
+12:0040|Ý,
+12:0041|và cả Iberia.
+12:0042|……Phải, hẳn một số người trong các vị từng nghe nói, bên trên những cái tên muôn hình muôn vẻ ấy, họ còn có một cái tên chung:
+12:0043|“Europa”.
+12:0044|Đã có một thời, dưới sự chở che của những vị thần lớn nhỏ ấy, người dân Europa sống tự do, sung túc, an cư lạc nghiệp:
+12:0045|Có thể nói, đó là chốn đào nguyên đích thực, là miền đất vàng rải khắp nơi.
+12:0046|——Nhưng còn bây giờ?
+12:0047|Đúng như những gì ta vẫn luôn thấy mỗi khi đi trên Địa Trung Hải—— vùng đất bao la ấy đang hoang tàn thê thảm sau bức tường cao, không ai có thể đặt chân tới, càng không ai có thể sinh sống.
+12:0048|Và khởi đầu của toàn bộ bi kịch này đều đến từ một truyền thuyết——
+12:0049|“Vào ngày thu phân, Hoàng đế đã lên bờ ở Amsterdam.”
+12:0050|Ngày nay, chúng ta không còn cách nào kiểm chứng “Hoàng đế” này rốt cuộc là ai. Nhưng rõ ràng, thủ đoạn mà hắn dựa vào để thống trị hoàn toàn khác với bất cứ quốc vương, thị trưởng hay tư tế nào chúng ta từng biết.
+12:0051|Các cụ già kể rằng: “Vị Hoàng đế xứ lạ dẫn theo đám tôi tớ xứ lạ, diễu võ giương oai giữa phố lớn. Rồi chuyện kỳ quái xảy ra.”
+12:0052|“Trong số những người nhìn thấy đoàn người ấy, có một nửa bất giác nhập bọn cùng họ, cứ như thể sinh ra đã là tôi tớ của Hoàng đế.”
+12:0053|“Tôi tớ của Hoàng đế không ăn không uống, cũng chẳng bao giờ ngủ: họ chỉ vây quanh Hoàng đế của mình, vừa hát bằng thứ ngôn ngữ chúng ta không hiểu, vừa kiên định hành quân về phía trước.”
+12:0054|“Cứ như thế, họ vượt núi, băng sông, tới tận phế tích của tòa thành cổ nằm giữa lòng đại lục.”
+12:0055|“Chúng ta không biết Hoàng đế đã làm gì. Nhưng phế tích ấy dường như bỗng được rót đầy năng lượng, những bức tường của nó lớp lớp mọc lên như gương soi trong gương.”
+12:0056|“Những bức tường ấy như cuốn theo mọi ngọn lửa và sấm sét trên đời: bất kể con người, loài vật hay cả cỏ cây, hễ chạm vào là bốc hơi, là hóa thành tro bụi trắng bệch.”
+12:0057|——Đó là chuyện mà chính ông bà tổ tiên của các vị đã trải qua.
+12:0058|Một thế kỷ sau, bức tường tưởng chừng bất khả chiến bại này đã gặm nhấm trọn đất đai của cả một châu lục——
+12:0059|——nhất là năm năm trước, các vị đều đã nghe về thảm kịch Gibraltar bị nuốt chửng.
+12:0060|Không ai biết sắp tới chúng ta còn phải đối mặt với tai ương thế nào nữa……
+12:0061|……trừ phi có người đứng lên, đi phá hủy thứ thiên tai hủy diệt tất cả kia, đi giành lại cả thế giới của chúng ta từ tay gã “Hoàng đế” đó.
+12:0062|Các vị! Cướp cả một thế giới! Là đạo tặc trên biển lớn, còn mục tiêu nào khiến người ta sôi máu hơn thế nữa không?
+12:0063|Đến khi chúng ta già yếu, cứ để con con cháu cháu tha hồ mà ghen tị với chuyến phiêu lưu này của chúng ta đi!
+12:0064|……Các vị, thuyền trưởng của các vị tuy xưa nay vẫn cợt nhả, nhưng tuyệt đối không bao giờ đánh một trận mà không chuẩn bị.
+12:0065|Điều tôi muốn nói với các vị là: ngay lúc này, chúng ta đang có một cơ hội tuyệt vời để giành lấy món vũ khí có thể tái tạo lại cả thế giới!
+12:0066|Nào, hỡi lữ khách ẩn mình sau mặt sắt, hỡi vị tiến sĩ đến từ dị giới! Đã đến lúc kể cho mọi người nghe về chuyến nhảy vọt chiều không gian huyền thoại của cô ba mươi năm trước rồi!
+12:0067|Theo hướng tay thuyền trưởng chỉ, “Người Mặt Sắt” đã tháo mặt nạ, lần đầu tiên xuất hiện trước mặt toàn thể thủy thủ đoàn.
+12:0068|Thanh kiếm Durandal trong tay cô cũng phối hợp giữ nguyên hình dạng vũ khí vốn có.
+12:0069|Chào mọi người.
+12:0070|Tên tôi là Erwin Rhiannon Schrödinger. Rất xin lỗi vì trước đây, do một số nguyên nhân, tôi không thể cho mọi người biết thân phận thật của mình.
+12:0071|Có điều, thuyền trưởng đã bảo tôi giới thiệu về quá khứ của mình, vậy tôi cũng nhân dịp này nói rõ luôn——
+12:0072|——khác với phần lớn các vị, tôi rời bỏ thế giới và vũ trụ mình từng sống bằng chính ý chí của bản thân.
+12:0073|Phải, giống như hai vị Valkyrie vừa gia nhập với chúng ta đang đứng dưới kia.
+12:0074|Nói chính xác thì tôi và họ đến từ cùng một thế giới, từng phục vụ cho cùng một tổ chức.
+12:0075|……Có điều, đó cũng là chuyện của mấy chục năm trước rồi.
+12:0076|Khi ấy, tôi bị cuốn vào một cuộc khủng hoảng bất ngờ.
+12:0077|Trong cuộc khủng hoảng đó, vì hàng loạt sự cố, tôi đã đánh mất “tính ổn định” để tồn tại như một thực thể vật lý.
+12:0078|Nội năng ảo bạo tẩu, hạt mất đi tính unita——
+12:0079|Người ở thế giới đó gọi hiện tượng hiếm gặp này là:
+12:0080|“Lượng tử hóa”.
+12:0081|Thực thể phai dần, ý thức mơ hồ, để rồi cuối cùng rơi xuống đáy “Biển Lượng Tử”, bị giam cầm trong khe hẹp giữa các thế giới, nơi có mức năng lượng thấp nhất……
+12:0082|……Đáng lẽ mọi chuyện phải là như vậy.
+12:0083|Thế nhưng, vô cùng may mắn, trong lúc chầm chậm chìm xuống vực thẳm bên ngoài thế giới ấy, tôi đã tình cờ chạm vào thanh thánh kiếm có một không hai này.
+12:0084|Khi đó, nó là một khối kim loại đã đánh mất linh hồn; còn tôi là một hồn ma vất vưởng đã mất đi thân xác.
+12:0085|Tôi nhờ nó mà ổn định được sự tồn tại của mình; nó dựa vào tôi mà tìm lại được sức mạnh vốn có.
+12:0086|Cuối cùng, chúng tôi gom đủ năng lượng để thực hiện một “cú nhảy” đủ sức thoát khỏi vực thẳm đó.
+12:0087|Chỉ có điều, lúc ấy chúng tôi đã rời xa thế giới ban đầu của mình quá lâu——
+12:0088|——lâu đến mức bên ngoài chẳng còn “cột mốc tín hiệu” nào để định vị, chúng tôi hoàn toàn không thể chỉ định sau “cú nhảy” mình sẽ xuất hiện ở 【đâu】.
+12:0089|……Nhưng kết quả thì như các vị đã thấy: chúng tôi, không còn nguyên vẹn, đã đến được 【nơi này】.
+12:0090|Tuy tôi không phải người theo thuyết định mệnh, nhưng tôi tin rằng trong thế giới dị dạng mà chúng ta đang sống, thanh kiếm này có nhiệm vụ của riêng nó phải hoàn thành——
+12:0091|——đó là chém đứt bức tường tai ương đang đe dọa tất cả chúng ta.
+12:0092|……Thuyền trưởng, có thể cho tôi mượn “Ngôi sao châu Phi” của cô một lát không?
+12:0093|Chú thích:
+12:0094|“Ngôi sao châu Phi” là một tên gọi khác của kim cương Cullinan (Cullinan Diamond). Đây là viên kim cương thô tự nhiên lớn nhất mà con người từng phát hiện cho đến nay, nặng 3106 carat (tương đương khoảng 621 gam).
+12:0095|Sau khi có được viên kim cương vào năm 1907, chính phủ Đế quốc Anh đã lệnh cho thợ kim hoàn cắt nó thành 9 viên lớn (cùng nhiều viên nhỏ) để tiện chế tác tiếp. Viên lớn nhất (530,2 carat) được gắn trên đỉnh quyền trượng hoàng gia, viên lớn thứ hai (317,4 carat) được gắn ở mặt trước vương miện Đế quốc.
+12:0096|Hả? Không phải cô định dùng nó để…… thử kiếm thật đấy chứ?
+12:0097|……Đằng nào cô cũng có đem nó đi bán lấy tiền đâu, đúng không?
+12:0099|……Thôi được, dù sao đá thô có đẹp đến mấy thì rốt cuộc cũng là để đem ra cắt.
+12:0100|Cắt cho tôi đẹp đẹp một chút nhé?
+12:0101|Mười phút sau, viên kim cương thô to cỡ quả cà tím được mang ra từ phòng thuyền trưởng.
+12:0102|Thứ này tuy kích cỡ đáng kinh ngạc, nhưng bề mặt thô ráp không chút ánh sáng của nó cứ khiến người ta ngờ rằng nó chỉ là một cục thủy tinh.
+12:0103|——Có điều, ai từng tận tay chạm vào sẽ cảm nhận được rõ ràng, qua cái chất cảm nhẹ tênh như “tan chảy” ngay tức khắc bởi hơi ấm lòng bàn tay, rằng đây đích thực là thứ tinh thể “thuần khiết nhất” trên đời.
+12:0104|Trong lúc mọi người chuyền tay nhau ngắm viên kim cương, tiến sĩ Schrödinger nhẹ nhàng cắm ngược thanh thánh kiếm vào giữa một tảng đá ngầm.
+12:0105|Bàn tay phải đang nắm chuôi kiếm của cô tỏa ra ánh huỳnh quang tím, dường như đang truyền năng lượng cho món vũ khí kỳ lạ này.
+12:0106|“Xong rồi.” Tiến sĩ vẫn giữ cái giọng lạnh nhạt thường ngày, chìa tay trái ra sau. “Đưa kim cương cho tôi đi.”
+12:0107|Cô nhẹ nhàng cầm lấy món báu vật hiếm có trên đời, như người thợ mộc với chiếc bào, lại như người thợ gốm với đất sét——
+12:0108|——rồi áp sát nó vào một bên lưỡi thánh kiếm, khẽ khàng, vững vàng lướt qua. Hệt như phết bơ lên bánh mì.
+12:0109|……Khi tiến sĩ lại giơ viên đá lên cho mọi người chiêm ngưỡng, chỗ vừa “phết bơ” đã thành một mặt cắt tinh thể phẳng mịn, sáng trong lấp lánh.
+12:0110|Giữa nỗi kinh ngạc đến gần như nghẹt thở của thủy thủ đoàn, tiến sĩ thản nhiên lật rồi xoay viên đá hết lần này tới lần khác như gọt khoai tây, để thánh kiếm dọn sạch từng tì vết trên bề mặt nó.
+12:0111|Cuối cùng, cô bình thản trả viên đá đã gọt xong cho thuyền trưởng:
+12:0112|“Tôi không phải thợ kim hoàn chuyên nghiệp, chỉ biết cố giữ lại kích thước của viên đá hết mức có thể.”
+12:0113|“……Mong là nó không bị mất giá.”
+12:0114|Tiến sĩ rút thánh kiếm ra khỏi tảng đá ngầm với gương mặt không chút biểu cảm, rồi tắt đi ánh huỳnh quang trên bề mặt nó.
+12:0115|Cô đi xuyên qua đám đông tự động dạt sang hai bên, giẫm lên những con sóng vỡ vụn như hoa tuyết, trở về đài chỉ huy của tàu Caledonia.
+12:0116|Ái chà, tiến sĩ Schrödinger, màn biểu diễn vừa rồi đúng là đặc sắc quá đi mất!
+12:0117|Lúc nãy tôi còn lo “Ngôi sao châu Phi” sẽ bị bổ làm đôi ấy chứ!
+12:0118|Ha ha, nếu cô hứa sau đó không đòi tôi bồi thường thì tôi cũng khá muốn làm dứt khoát gọn gàng như vậy đấy.
+12:0119|……Mà này, hai vị Valkyrie đằng kia—— từ nãy đến giờ, trông hai cô rành rành là có điều muốn nói mà cứ ngập ngừng nhỉ?
+12:0120|Chúng ta thẳng thắn nói chuyện một chút, thế nào?
+12:0122|Chuyện đó……
+12:0123|C-chẳng lẽ cô chính là cái người siêu nổi tiếng, “vừa sống vừa chết”, “Schrödinger” ấy à?
+12:0124|……Hả?
+12:0125|……Chắc Bianka đại nhân muốn nói “con mèo vừa sống vừa chết”.
+12:0126|……À, cái đó à.
+12:0127|Sao đây, với các cô, thành tích nổi tiếng nhất của tôi lại là một thí nghiệm tưởng tượng nhàm chán đến thế à?
+12:0128|……Hả?
+12:0129|N-nhàm chán á? Nhưng “con mèo của Schrödinger” thật sự là một phép ví von rất thịnh hành mà?
+12:0130|Nói sao nhỉ…… Đó chẳng qua là một nghịch lý hoang đường được dựng lên từ cái gọi là “cố tình dùng sai” mà thôi.
+12:0131|Haizz. Tôi cũng không phải không hiểu vì sao nó lại thịnh hành.
+12:0134|Thôi vậy, bây giờ cũng chẳng phải lúc thích hợp để kể chuyện ngày xưa cho các cô.
+12:0135|Chuyện đã qua thì các cô muốn hiểu thế nào cũng được, quan trọng thật sự lúc này là giải quyết vấn đề của thế giới này.
+12:0137|……Có một chuyện tôi mới chỉ nghi ngờ thôi: nhưng có lẽ cho các cô biết tôi đang nghi ngờ như vậy thì tốt hơn.
+12:0139|Tôi ngờ rằng loại “bong bóng thế giới” như nơi chúng ta đang ở thật ra có tuổi thọ—— hơn nữa còn ngắn hơn nhiều so với những vũ trụ “chính quy”.
+12:0140|Nếu sự thật đúng là thế thì chúng ta phải hành động càng sớm càng tốt.
+12:0141|Nhìn vào thái độ phớt lờ thế giới bên ngoài của chủ nhân “bức tường”…… không chừng họ vốn cho rằng thế giới bên ngoài có hay không cũng chẳng sao.
+12:0142|Chuyện này……
+12:0143|Tất nhiên, đây chỉ là trực giác thôi—— không có bằng chứng ủng hộ, cũng chẳng có bằng chứng phản bác.
+12:0144|Biết đâu chúng ta lại bất ngờ phát hiện ra người bên trong “bức tường” thật ra cũng len lỏi khắp mọi ngóc ngách của thế giới bên ngoài?
+12:0145|……Ha ha ha ha! Thế nên mới nói, thay vì bàn mấy chuyện không đâu này, chi bằng quan tâm đến thời tiết bên ngoài chút đi nhé?
+12:0146|Thời tiết? Chẳng lẽ sắp có bão sao?
+12:0147|À không không không, không phải ý đó đâu.
+12:0148|Ý tôi là, điểm đến lần này của chúng ta là vùng nhiệt đới đấy nhé? Tới nơi rồi, mọi người đâu thể cứ mặc lớp trong lớp ngoài kín mít thế này được, đúng không?
+12:0149|Nhưng đừng lo, thuyền trưởng của các vị đã chuẩn bị sẵn cho các vị rồi——
+12:0150|——nào, cùng thử quần áo mới thôi!
+12:0152|Khoan khoan khoan, đừng có tự tiện ném quần áo sang đây chứ? Chẳng lẽ lại thay ngay tại đây à? Mà bộ đồ này——
+12:0153|Có sao đâu nào? Đuổi hết đám con trai ra ngoài là được chứ gì?
+12:0155|Đừng lo, Bianka đại nhân. Tôi sẽ che người giúp ngài.
+12:0156|……Rita! Vấn đề không phải ở chỗ đó!!
+12:0157|Này…… c-cỡ của cái áo này thật sự không có vấn đề gì chứ?
+12:0158|Ơ? Kiểu này rõ ràng rất hợp với Bianka đại nhân mà……
+12:0159|……Rita thì thôi không nói. Cái người đằng kia! Bộ đồ mới của chính cô có khác gì mấy so với bộ cũ đâu hả!
+12:0160|Tôi á? Tôi là thuyền trưởng mà, khác nhiều quá thì thủy thủ đoàn không quen mất, phải không?
+12:0161|À, có điều những lúc trong tàu nóng quá thì mọi người đều phải mặc đồ bơi mà làm việc đấy nhé?
+12:0162|……Này!
+12:0163|Nói trước, tôi là ngoại lệ.
+12:0164|Thừa lời, tiến sĩ thì đến điều hòa thân nhiệt còn chẳng cần nữa là.
+12:0165|——Tóm lại, dáng đẹp chẳng phải là để khoe cho mọi người ngắm sao? Các cô đã là “Valkyrie” thì chẳng phải nên thử những bộ đồ xinh nhất, đáng yêu nhất à?
+12:0166|C-cô đánh tráo khái niệm! Với lại cô có hiểu lầm gì về Valkyrie—— A! Rita! Ư, ưm……
+12:0167|Ừm, cỡ quả nhiên không có vấn đề gì. Vậy thì tiếp theo là váy……
+12:0168|Oa. Vừa như in đấy chứ!
+12:0169|……C-c-có không?
+12:0170|Vâng. Nhất là phần nơ bướm, đáng yêu lắm đấy ạ?
+12:0172|Tốt, mọi người đều hài lòng rồi thì hay là chúng ta làm một buổi “truyền hình trực tiếp” đi?
+12:0173|……T-t-truyền hình trực tiếp?
+12:0174|……Tôi nghĩ ý cô ấy là liên lạc bằng video không dây.
+12:0175|Trước đây cô ấy có nhờ tôi thiết lập kênh liên lạc giữa tàu Caledonia và Alexandria——
+12:0176|——như thế này đây.
+12:0177|Tút—— tút—— tút——
+12:0178|Có phải…… tiến sĩ Schrödinger không ạ? Mọi người đã ra tới Đại Tây Dương rồi sao?
+12:0179|Phải. Cô Shelley có bận không?
+12:0180|Vâng, cô ấy đang ở trong thư phòng. Có cần tôi mời cô ấy qua đây không?
+12:0181|Không cần đâu, chẳng có chuyện gì quan trọng cả. Gọi Jimmy ra là được——
+12:0182|——để cậu ấy thẩm định xem trong mấy người chúng tôi, đồ mới của ai đáng yêu nhất.
+12:0183|……Này!
+12:0184|……Phụt. Được ạ. Xin chờ một lát.
+12:0185|……Jimmy! Thuyền trưởng tìm cậu này!
+12:0186|Tương truyền, vào một ngày nọ của thế kỷ 13 trước Công nguyên, trên núi Ida ngoại ô thành Troy, thiên hậu Hera, nữ thần trí tuệ và chiến tranh Athena, cùng nữ thần tình yêu Aphrodite đã trao cho hoàng tử Paris một quả táo vàng khắc dòng chữ “Tặng nữ thần đẹp nhất”.
+12:0187|“Hỡi hoàng tử Jimmy Paris tuấn tú, xin hãy nói cho chúng ta biết, ai mới xứng đáng có được quả táo vàng to lớn, lộng lẫy, đáng giá liên thành này?”
+12:0188|“Ta là Hera Shakespeare, nếu chàng trao quả táo vàng cho ta, ta bảo đảm chàng sẽ trở thành người đàn ông giàu có nhất thế gian.”
+12:0189|“Paris đại nhân, tôi là Aphrodite Rossweisse, nếu ngài trao quả táo vàng cho tôi, tôi sẽ phù hộ cho ngài và người yêu đời đời kiếp kiếp không chia lìa.”
+12:0190|“Hừ, tên ngốc đờ đẫn nhà ngươi, cứ đưa quả táo vàng cho Athena Ataegina ta là đúng rồi! Ta sẽ truyền cho ngươi những vũ khí và kỹ thuật chiến đấu tiên tiến nhất, biến ngươi thành đại anh hùng vô địch thiên hạ!”
+12:0191|——E hèm, tất cả những điều trên đều là nói nhảm.
+12:0192|Dù gì thì hiện giờ đã là ngày 5 tháng 3 năm 2012 ở thế giới bên ngoài—— cho dù là trong một bong bóng nào đó giữa Biển Lượng Tử, các nữ thần cũng sẽ chẳng vì ghen tuông mà bắt đầu khai chiến đâu.
+12:0193|……Thế nhưng, khi sao dời vật đổi, khi mặt trời lại nhô lên từ mặt biển: thủy thủ đoàn tàu Caledonia sẽ thật sự bị cuốn vào một cuộc tranh chấp liên quan đến tính mạng của người khác.
+12:0194|Ngày hôm sau, 12.19.19.17.18 theo lịch Đếm Dài Yucatán, 2-Đá Lửa——
+12:0195|Chú thích:
+12:0196|Nói một cách chặt chẽ, nửa đầu của ngày này (12.19.19.17.18) thuộc lịch Đếm Dài, còn nửa sau (2-Đá Lửa) thuộc “lịch Tzolk'in” (Tzolk'in, tương tự hệ thống can chi), xoay vòng theo chu kỳ 260 ngày.
+12:0197|Lịch Đếm Dài của người Maya dùng một chuỗi chữ số nhớ dần lên hàng trước để biểu thị ngày tháng và năm, đại thể lấy cơ số 20. Đơn vị ngày gọi là kin (k'in), 20 kin là 1 winal (winal hoặc uinal), 18 winal là 1 tun (tun, 360 ngày, khoảng 1 năm), 20 tun là 1 katun (k'atun, khoảng 19,7 năm), 20 katun là 1 baktun (bak'tun, khoảng 394,3 năm). Bốn đơn vị cao hơn “baktun” nhưng cực kỳ ít được dùng lần lượt là piktun (Pictun, khoảng 7885 năm), kalabtun (Calabtun, khoảng 157703 năm), kinchiltun (Kinchiltun, khoảng 3154069 năm) và alautun (Alautun, khoảng 63081377 năm).
+12:0198|Tái bút: Trong thế giới của chúng ta, ngày 21 tháng 12 năm 2012 ứng với dãy số trong lịch Đếm Dài là: 13.0.0.0.0. (Điều này khiến nó mang cái ý nghĩa gọi là “ngày tận thế”.)
+12:0199|Hôm nay ta đến để khuyên nhủ lần cuối.
+12:0200|Nếu lũ mọi rợ không chịu khai hóa các ngươi cứ khăng khăng cố chấp, nhất quyết ăn mừng “kỷ nguyên mới” theo lối man rợ của mình——
+12:0201|——thì đừng trách bọn ta không tuân thủ giao ước đình chiến ngày lễ thiêng, phải dùng vũ lực ép các ngươi tiếp nhận nền văn hóa tiến bộ!
+12:0202|Hừ. Lũ yêu quái Liên bang các ngươi, đồ không có đức tin!
+12:0203|Còn dám nói “giao ước đình chiến ngày lễ thiêng”—— Những thứ tổ tiên truyền lại, e là các ngươi đã quên sạch từ lâu rồi chứ gì?
+12:0204|Không được vô lễ! Chỉ là lũ man di, không chịu chuyên tâm học tập tư tưởng của đại tư tế, vậy mà còn dám——
+12:0205|——Không cần nhiều lời.
+12:0206|Bọn chúng đã quyết như vậy thì chúng ta cũng đành phải ra tay.
+12:0207|Hãy để phong tục man rợ của các ngươi bị chư thần Sao Kim nguyền rủa muôn đời đi!
+12:0208|Khoan đã, xin đừng khai chiến lúc này, thưa bà, thưa tướng quân Liên bang!
+12:0209|……Hửm?
+12:0210|……Con bé ngốc. Đã đến nước này rồi, cháu tưởng chỉ dăm ba câu là đuổi được đám người này về sao?
+12:0211|Hừ.
+12:0212|……Kẻ nào?
+12:0213|Hừ hừ, không biết chứ gì——
+12:0214|——Ta chính là Valkyrie chuyên dùng bạo lực để trừng trị mọi thứ bạo lực!
+12:0215|Còn thuyền trưởng của ta, bây giờ có lời muốn nói!
+12:0216|E hèm. Tục ngữ có câu: dĩ hòa vi quý, hòa khí sinh tài—— cho nên xin các vị hãy bớt giận.
+12:0217|Ý trời đã khiến hạm đội của chúng tôi cập bờ đúng vào lúc này——
+12:0218|——vậy thì hai bên chi bằng nể mặt tôi một chút, tạm thời bãi binh đình chiến, thế nào?

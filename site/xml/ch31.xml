@@ -1,0 +1,1318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <story>
+    <scene id="0" background="bg.jpg">
+	    <bgm src="11_12_mid-lude.mp3" status="start"></bgm>
+	    <cg src="11_12_newChapter.png" bg="bg.jpg"></cg>
+	    <goto goto="10" change="#000000"/>
+    </scene>
+    <scene id="10" background="chileIceMountain.jpg">
+	    <bgm src="peerGynt.mp3" status="start"></bgm>
+	    <text remark="next">“Tít trên miền cao nguyên cực Bắc, ở một xứ sở mang tên ‘Svithjod’, có một ngọn núi hùng vĩ.”</text>
+	    <text remark="next">“Ngọn núi ấy dài một trăm dặm, cao một trăm dặm ——”</text>
+	    <text remark="next">“Cứ một nghìn năm một lần, có một chú chim nhỏ bay lên đỉnh núi, mài chiếc mỏ của mình vào vách đá cho sắc.”</text>
+	    <text remark="next">“Và đến khi cả ngọn núi đã bị chú chim nhỏ mài phẳng như thế, tờ lịch của vĩnh hằng mới rốt cuộc lật qua được một trang mỏng manh.”</text>
+			<remark post="U2FsdGVkX1+IG6e9RXnWjaMPClT3">
+				<p class="article-text-h">Chú thích:</p>
+				<p class="article-text">Đoạn văn trên trích từ tác phẩm “Lịch sử loài người” (The Story of Mankind) của Hendrik Willem van Loon. Nguyên văn như sau:</p>
+				<br />
+				<p class="article-text">High in the North in a land called Svithjod there is a mountain.</p>
+				<p class="article-text">It is a hundred miles long and a hundred miles high</p>
+				<p class="article-text">and once every thousand years a little bird comes to this mountain to sharpen its beak.</p>
+				<p class="article-text">When the mountain has thus been worn away a single day of eternity will have passed.</p>
+				<br />
+				<p class="article-text">p.s. “Svithjod” là một tên cổ của Thụy Điển, mang sắc thái tiếng Bắc Âu cổ.</p>
+			</remark>	
+	    <text>Người anh hùng đã đi xa. Vết thương dần khép miệng.</text>
+	    <text>Cuộc sống lại trở về với những điều vụn vặt, như những vì sao vĩnh hằng ngày qua ngày mọc đằng đông, lặn đằng tây.</text>
+	    <text>Cứ thế, mười năm đã trôi qua trong bong bóng thế giới.</text>
+	    <goto goto="20" change="#ffffff"/>
+    </scene>
+    <scene id="20" background="alexandriaPalace.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DogeNormal" position="left"/>
+	    <speak chara="_CervantesVenice">Antonio đã tới chưa?</speak>
+	    <show chara="DogeNormal" position="left" opacity="0.8"/>
+	    <show chara="AntonioNormal" position="right"/>
+	    <speak chara="_ThalesVenice">Có tôi, thưa điện hạ.</speak>
+	    <show chara="AntonioNormal" position="right" opacity="0.8"/>
+	    <show chara="DogeSad" position="left"/>
+	    <speak chara="_CervantesVenice">Ta lấy làm buồn thay cho ngươi.</speak>
+	    <show chara="DogeSad" position="left"/>
+	    <speak chara="_CervantesVenice">Hôm nay ngươi phải ra trước tòa đối chất với một địch thủ lòng dạ sắt đá: một tên ác nhân chẳng biết xót thương, không mảy may từ tâm, chẳng còn chút tình người.</speak>
+	    <show chara="DogeSad" position="left" opacity="0.8"/>
+	    <show chara="AntonioHelpless" position="right"/>
+	    <speak chara="_ThalesVenice">Tôi nghe nói điện hạ đã tốn bao lời lẽ khuyên hắn chớ nên làm quá tay; nhưng hắn khăng khăng một mực, không chịu nhượng bộ dù chỉ một ly. Đã không còn cách hợp pháp nào giúp tôi thoát khỏi nanh vuốt của hắn, vậy thì……</speak>
+	    <show chara="AntonioShout" position="right"/>
+	    <speak chara="_ThalesVenice">……Vậy thì tục ngữ nói chí phải: không bùng nổ trong im lặng, thì diệt vong trong im lặng! Tôi ——</speak>
+	    <show chara="AntonioDismay" position="right"/>
+	    <speak chara="_ThalesVenice">Tôi……</speak>
+	    <show chara="AntonioHelpless" position="right"/>
+	    <speak chara="_ThalesVenice">Nói ra thật hổ thẹn, xưa nay tôi chưa từng có gan làm chuyện gì quá phận, nên hôm nay cũng đành im lặng đứng đây đón nhận số phận bi thảm của mình thôi.</speak>
+	    <goto goto="30" change="0"/>
+    </scene>
+    <scene id="30" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">……Ơ?</speak>
+	    <show chara="BassanioDissatisfied" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">Thales cô ấy…… những gì cô ấy vừa nói hoàn toàn không phải lời thoại trong kịch bản đúng không, thuyền trưởng?</speak>
+	    <show chara="BassanioDissatisfied" position="left" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ha ha ha ha, thế thì có sao đâu nào?</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">Diễn viên quên thoại là chuyện thường ấy mà —— chỉ cần thuận theo tình thế mà nói tiếp là được, câu chuyện vẫn sẽ diễn tiến bình thường thôi.</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">À phải rồi. Ở đây cô phải gọi tôi là “trưởng đoàn”, chứ không phải “thuyền trưởng” —— người phương Đông nói hay lắm: “Danh không chính thì lời chẳng thuận”.</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioPrudish" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">……A, xin lỗi. Trước giờ gọi quen miệng rồi, ngại quá.</speak>
+	    <show chara="BassanioPrudish" position="left" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ha ha. Cô cũng đừng tự dưng khách sáo thế chứ.</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">Khiêm tốn, chững chạc tuy chẳng phải chuyện xấu, nhưng quả nhiên tôi vẫn thích cô của cái hồi phóng khoáng hơn cơ.</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioHelpless" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">……Ưm. Thỉnh thoảng Rita cũng nói tôi như vậy.</speak>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">Nhưng mà, đây chính là cái gọi là “trưởng thành” nhỉ? Trải qua thật nhiều chuyện, có mất mát, cũng có nhận lại ——</speak>
+	    <show chara="BassanioConfident" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">Rốt cuộc, có thể bề ngoài ta đã khác xưa rất nhiều; nhưng ta biết, tận sâu trong lòng, ta vẫn giữ gìn được báu vật quan trọng nhất của mình trên đời này:</speak>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVeniceNoName">Chính là con người chân thật nhất của mình, từ rất nhiều năm về trước.</speak>
+	    <show chara="BassanioSmile" position="left" opacity="0.8"/>
+	    <show chara="ShylockPleased" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">……Cô thật sự lớn rồi đấy, Bianka.</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceNoName">Tuy ở phía các cô, thời gian trôi chậm hơn không ít; nhưng so với mười năm của chúng tôi bên này, quả nhiên……</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="SolanioSmile" position="center"/>
+	    <speak chara="_ManfredVeniceNoName">Trưởng đoàn! Tiếp theo là đến cảnh của chính cô đấy!</speak>
+	    <hide position="center"></hide>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ái chà. Đến lượt tôi lên sân khấu rồi. Bianka, nhớ để ý đối thoại với tôi nhé?</speak>
+	    <show chara="ShylockSmile" position="left" opacity="0.8"/>
+	    <show chara="BassanioSmile" position="right"/>
+	    <speak chara="_BiankaVeniceNoName">Vâng.</speak>
+	    <goto goto="40" change="#ffffff"/>
+    </scene>
+    <scene id="40" background="alexandriaPalace.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DogeSerious" position="left"/>
+	    <speak chara="_CervantesVenice">Chủ nợ kia, hãy bước lên đây! Tất cả chúng ta đều đang chờ ngươi hồi tâm chuyển ý, thôi đừng cắt một cân thịt trên mình người thương nhân bất hạnh này nữa.</speak>
+	    <show chara="DogeSerious" position="left" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Thưa Công tước điện hạ tôn kính, tôi đã bẩm rõ ý mình với ngài rồi:</speak>
+	    <speak chara="_ShakespeareVeniceFather">Tôi đã thề có trời cao chứng giám, nhất định phải thi hành hình phạt đúng theo giấy trắng mực đen trong giao kèo.</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Thưa điện hạ, luật pháp Venice rành rành đứng về phía thỉnh cầu của tôi.</speak>
+	    <show chara="ShylockLaugh" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Còn nếu ngài cứ nhất quyết hỏi vì sao tôi không chịu nhận ba nghìn đồng vàng, mà chỉ muốn lấy một miếng thịt thối rồi sẽ rữa nát ——</speak>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">—— thì tôi chỉ có thể thưa rằng tôi thích thế, vậy đã tính là một câu trả lời chưa?</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Ví như trong nhà tôi có chuột, tôi cao hứng bỏ ra một vạn đồng vàng thuê người đuổi chúng đi —— lẽ nào ngài cấm được tôi sao?</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Có người chẳng ưa con lợn kêu ụt ịt, có người vừa thấy mèo là dựng hết cả tóc gáy, lại có người hễ nghe tiếng sáo là không nhịn được muốn chạy đi nhà xí ——</speak>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">—— Ngài xem, tình cảm của ta hoàn toàn bị lòng yêu ghét chi phối, kỳ thực chẳng ai làm chủ nổi chính mình.</speak>
+	    <show chara="ShylockHelplessSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Bởi vậy, nếu ngài nhất định phải hỏi cho ra ngọn ngành, thì tôi cũng chỉ biết thưa rằng:</speak>
+	    <show chara="ShylockNormal" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Một khi lòng yêu ghét bị khơi dậy, chẳng cần cái gọi là “lý do xác đáng” nào, ai ai cũng sẽ bất giác phơi bày bộ mặt xấu xí của mình.</speak>
+	    <show chara="ShylockHelplessSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Còn riêng phần tôi, chính vì giữa tôi và Antonio có mối thù hằn sâu nặng, nên tôi mới nuốt không trôi cục tức này, mới phát đơn kiện hắn trong một vụ kiện chẳng đem lại cho tôi chút lợi lộc nào.</speak>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">—— Ngài đòi tôi trả lời, thì đây chính là câu trả lời của tôi.</speak>
+	    <show chara="ShylockProvocative" position="right" opacity="0.8"/>
+	    <show chara="BassanioScold" position="left"/>
+	    <speak chara="_BiankaVenice">Ngươi, ngươi thật là kẻ máu lạnh vô tình!</speak>
+	    <show chara="BassanioTeeth" position="left"/>
+	    <speak chara="_BiankaVenice">Một câu trả lời táng tận lương tâm như thế, chính là lời chú giải rõ nhất cho bản tính tàn nhẫn của ngươi!</speak>
+	    <show chara="BassanioTeeth" position="left" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Ta vốn dĩ đâu có đứng đây để lấy lòng ngươi.</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioTeeth" position="left"/>
+	    <speak chara="_BiankaVenice">Đồ điên!</speak>
+	    <show chara="BassanioScold" position="left"/>
+	    <speak chara="_BiankaVenice">Lẽ nào hễ không ưa ai, là người ta nhất định phải dồn kẻ ấy vào chỗ chết mới hả dạ sao?</speak>
+	    <show chara="BassanioScold" position="left" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Hừ hừ. Có ai lại thật lòng căm ghét một thứ mà chính mình chẳng muốn giết đi?</speak>
+	    <show chara="ShylockProvocative" position="right" opacity="0.8"/>
+	    <show chara="BassanioFindOthersUnreasonable" position="left"/>
+	    <speak chara="_BiankaVenice">Mới xúc phạm một lần đã coi là thù hận? Trên đời làm gì có cái lý ấy?</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left" opacity="0.8"/>
+	    <show chara="ShylockFalseShock" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Cái gì?! Một lần còn chưa đủ, ngươi còn muốn để rắn độc cắn thêm lần thứ hai ư?</speak>
+	    <show chara="AntonioHelpless" position="right"/>
+	    <speak chara="_ThalesVenice">Bạn của tôi ơi, giờ anh nói lý lẽ với con người lòng dạ sắt đá này, thì có khác nào đứng trên bãi biển, đòi sóng dữ ngoài khơi tự dẹp yên cái uy lực đang gầm thét của nó;</speak>
+	    <show chara="AntonioDismay" position="right"/>
+	    <speak chara="_ThalesVenice">có khác nào chất vấn loài lang sói, hỏi vì sao nó nỡ khiến cừu mẹ phải than khóc vì mất con;</speak>
+	    <show chara="AntonioHelpless" position="right"/>
+	    <speak chara="_ThalesVenice">hay là bảo rặng tùng bách trên núi kia, khi gió lớn thổi qua thì chớ có nghiêng ngả, chớ có phát ra những tiếng “xào xạc” đáng sợ.</speak>
+	    <show chara="AntonioDisheartened" position="right"/>
+	    <speak chara="_ThalesVenice">Vậy nên, bạn của tôi, xin anh đừng thương lượng điều kiện gì với hắn nữa, cũng đừng tìm cách gì giúp tôi nữa ——</speak>	    
+	    <speak chara="_ThalesVenice">Hãy để tôi sảng khoái nhận bản án, để kẻ man rợ này được thỏa lòng mong ước đi.</speak>
+	    <show chara="AntonioDisheartened" position="right" opacity="0.8"/>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVenice">Anh, sao anh có thể tự mình buông xuôi như thế?</speak>
+	    <show chara="BassanioHelpless" position="left"/>
+	    <speak chara="_BiankaVenice">Vị lão tiên sinh kia, xin ông cũng rủ lòng thương: anh ấy vay ông ba nghìn đồng, nay chúng tôi trả ông sáu nghìn có được không?</speak>
+	    <show chara="BassanioHelpless" position="left" opacity="0.8"/>
+	    <show chara="ShylockFalseShock" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Ta vừa nói ngần ấy lời, vậy mà ngươi coi như gió thoảng bên tai cả sao?!</speak>
+	    <show chara="ShylockNormal" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Nghe cho rõ đây, thằng nhãi ranh. Dẫu mỗi đồng vàng trong sáu nghìn đồng ấy đều chia được thành sáu phần, và mỗi phần trong sáu phần ấy lại biến được thành ba nghìn đồng tiền vốn kia ——</speak>
+	    <show chara="ShylockCold" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">—— thì ta cũng chẳng cần đống tiền tài đó: ta chỉ cần thi hành hình phạt đúng theo giấy trắng mực đen trong giao kèo.</speak>
+	    <show chara="ShylockCold" position="right" opacity="0.8"/>
+	    <show chara="DogeSad" position="left"/>
+	    <speak chara="_CervantesVenice">Ngươi…… Ngươi chẳng có lấy một chút từ tâm như thế, thì mai sau còn mong gì người khác rủ lòng từ bi với ngươi giữa chốn công đường này?</speak>
+	    <show chara="DogeSad" position="left" opacity="0.8"/>
+	    <show chara="ShylockFalseShock" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Rốt cuộc ngài đang ám chỉ điều gì, Công tước điện hạ? Cả đời tôi không làm điều sai quấy, cớ gì phải sợ hình phạt?</speak>
+	    <show chara="ShylockNormal" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Các ngài, những kẻ gọi là quý tộc, mua về bao nhiêu nô lệ, đối xử với họ như súc vật, bắt họ làm đủ thứ việc vừa bẩn thỉu vừa cực nhọc ——</speak>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi có thể nói với các ngài rằng: đừng bận tâm số tiền đã bỏ ra nữa, hãy trả tự do cho họ, để họ tùy ý kết hôn với con cái các ngài hay chăng?</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Rằng hãy để giường của họ cũng êm ái như giường các ngài, để đầu lưỡi họ cũng được nếm những món ngon các ngài vẫn hưởng ——</speak>
+	    <speak chara="_ShakespeareVeniceFather">—— Khi tôi hỏi như vậy, thì lòng từ bi của các ngài ở nơi đâu?</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Các ngài đã đáp rằng “đám nô lệ này là tài sản riêng của chúng ta” ——</speak>
+	    <speak chara="_ShakespeareVeniceFather">thì tôi cũng có thể nói y như thế: một cân thịt trên người hắn, cũng là thứ tôi tốn bao tiền của mới mua được, tôi nhất định phải đường đường chính chính lấy cho bằng được.</speak>
+	    <show chara="ShylockLaugh" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Nếu đến thế mà ngài vẫn khước từ tôi, thì luật pháp Venice cũng chỉ là mớ giấy lộn để tô điểm mặt tiền cho cung điện này mà thôi!</speak>
+	    <show chara="ShylockLaugh" position="right" opacity="0.8"/>
+	    <show chara="DogeAngry" position="left"/>
+	    <speak chara="_CervantesVenice">Hỗn xược!</speak>
+	    <show chara="DogeAngry" position="left" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Thưa Công tước điện hạ tôn kính, tôi đang chờ phán quyết đây. Xin mau trả lời: rốt cuộc tôi có được lấy một cân thịt này hay không?</speak>
+	    <show chara="ShylockProvocative" position="right" opacity="0.8"/>
+	    <show chara="DogeHelpless" position="left"/>
+	    <speak chara="_CervantesVenice">……Ta đã sai người đi mời Bel Quixote, một vị tiến sĩ học rộng tài cao, đến thay chúng ta xét xử vụ án này.</speak>
+	    <show chara="DogeHelpless" position="left"/>
+	    <speak chara="_CervantesVenice">Nếu hôm nay ông ấy không tới, ta có quyền tuyên bố hoãn phiên xử.</speak>
+	    <goto goto="50" change="0"/>
+    </scene>
+    <scene id="50" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Kh-Khoan đã?</speak>
+	    <show chara="BassanioDissatisfied" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Tên của vị “tiến sĩ” này từng xuất hiện một lần rồi, chắc không thể thuận miệng thay bừa được đâu nhỉ?</speak>
+	    <show chara="BassanioDissatisfied" position="left" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ừm, lần này Bianka nói đúng. Chi tiết của câu chuyện thì có thể để diễn viên tùy cơ ứng biến, nhưng logic của cả bộ khung thì không tùy tiện sửa được.</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">“Bellario” là anh họ của nữ chính “Portia”, chuyện này đã được nhắc tới trong lời thoại của “Portia” ở hồi ba.</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="DogeHelpless" position="left"/>
+	    <speak chara="_CervantesVeniceSelf">Haizz…… Có tuổi rồi, đầu óc đúng là không còn minh mẫn nữa.</speak>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVeniceSelf">Vừa nãy nhất thời không nhớ ra tên vị tiến sĩ ấy, lão đành ghép luôn “Don Quixote” vào.</speak>
+	    <show chara="DogeSmile" position="left" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha, vậy thử cách này xem sao nhé?</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Chỗ này ta thêm cho Bassanio một câu thoại, để anh ta bổ sung tên của tiến sĩ.</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Tức là để tôi nhắc ấy hả?</speak>
+	    <show chara="BassanioShock" position="left" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ừm. Công tước cứ kéo dài giọng, khoan nói tên ra: “Ta đã sai người đi mời……”</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Cô liền bổ sung ngay: “Tiến sĩ Bellario, thưa điện hạ.”</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Thế là Công tước nói tiếp được rồi: “Phải, phải…… Tiến sĩ Bellario, một bậc học rộng tài cao —— chúng ta mời ông ấy đến xét xử vụ án này.”</speak>
+	    <show chara="ShylockConfident" position="right" opacity="0.8"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVeniceSelf">Ồ ồ, cách này hay đấy!</speak>
+	    <show chara="DogeSmile" position="left" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Vậy ta cứ thế mà tiếp tục nhé?</speak>
+	    <goto goto="60" change="#ffffff"/>
+    </scene>
+    <scene id="60" background="alexandriaPalace.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DogeHelpless" position="left"/>
+	    <speak chara="_CervantesVenice">E hèm. Ta đã sai người đi mời…… mời……</speak>
+	    <show chara="DogeHelpless" position="left" opacity="0.8"/>
+	    <show chara="BassanioHelpless" position="right"/>
+	    <speak chara="_BiankaVenice">Tiến sĩ Bellario, thưa điện hạ.</speak>
+	    <show chara="BassanioHelpless" position="right" opacity="0.8"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVenice">Phải, phải…… Tiến sĩ Bellario, một bậc học rộng tài cao —— chúng ta mời ông ấy đến xét xử vụ án này.</speak>
+	    <show chara="DogeHelpless" position="left"/>
+	    <speak chara="_CervantesVenice">Nếu hôm nay ông ấy không tới, ta có quyền tuyên bố hoãn phiên xử.</speak>
+	    <show chara="DogeHelpless" position="left" opacity="0.8"/>
+	    <show chara="SolanioNormal" position="right"/>
+	    <speak chara="_ManfredVenice">Khải bẩm Công tước điện hạ.</speak>
+	    <show chara="SolanioNormal" position="right" opacity="0.8"/>
+	    <show chara="DogeNormal" position="left"/>
+	    <speak chara="_CervantesVenice">Hửm? Có tin gì chăng?</speak>
+	    <show chara="DogeNormal" position="left" opacity="0.8"/>
+	    <show chara="SolanioNormal" position="right"/>
+	    <speak chara="_ManfredVenice">Bên ngoài có một sứ giả từ Padua tới, nói là mang theo thư của tiến sĩ Bellario.</speak>
+	    <show chara="SolanioNormal" position="right" opacity="0.8"/>
+	    <show chara="DogeSerious" position="left"/>
+	    <speak chara="_CervantesVenice">Đúng lúc lắm. Đem thư lại đây cho ta, và truyền sứ giả ấy vào.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BassanioConfident" position="left"/>
+	    <speak chara="_BiankaVenice">Vui lên đi, Antonio!</speak>
+	    <show chara="BassanioInspireOthers" position="left"/>
+	    <speak chara="_BiankaVenice">Anh bạn già của tôi, anh chớ có vội nản lòng thoái chí!</speak>
+	    <show chara="BassanioTeeth" position="left"/>
+	    <speak chara="_BiankaVenice">Kẻ man rợ này có thể lấy da tôi, thịt tôi, xương tôi, lấy hết thảy những gì tôi có —— nhưng tôi quyết không để anh phải vì tôi mà đổ một giọt máu.</speak>
+	    <show chara="BassanioTeeth" position="left" opacity="0.8"/>
+	    <show chara="AntonioDismay" position="right"/>
+	    <speak chara="_ThalesVenice">Haizz…… Tôi chính là con cừu bệnh vô dụng nhất trong đàn, bị đem ra giết thịt là số mệnh của tôi;</speak>
+	    <speak chara="_ThalesVenice">người ta thường nói, “quả mềm nhất rụng xuống đất trước tiên”: hãy để tôi cứ thế mà qua loa khép lại cuộc đời lỡ vận này đi.</speak>
+	    <show chara="AntonioDisheartened" position="right"/>
+	    <speak chara="_ThalesVenice">Bassanio, chỉ cần anh sống tiếp, mai này viết cho tôi được một bài văn bia, thì tôi đã cảm kích khôn cùng rồi.</speak>
+	    <show chara="AntonioDisheartened" position="right" opacity="0.8"/>
+	    <show chara="BassanioFindOthersUnreasonable" position="left"/>
+	    <speak chara="_BiankaVenice">Này! Anh đừng nói những lời buông xuôi ấy nữa! Trông kìa, vị sứ giả đã tới rồi.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Xin bái kiến Công tước điện hạ.</speak>
+	    <show chara="NerissaSmile" position="right" opacity="0.8"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVenice">Ngươi là sứ giả của vị tiến sĩ kia ư?</speak>
+	    <show chara="DogeSmile" position="left" opacity="0.8"/>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Vâng, thưa điện hạ. Ngài Bellario nhờ tôi thay mặt gửi lời vấn an ngài.</speak>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Đây là thư do chính tay ông ấy viết, xin ngài xem qua.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <speak chara="_NarrationVenice">Xoẹt —— xoẹt ——</speak>
+	    <speak chara="_NarrationVenice">Xoẹt —— xoẹt —— xoẹt ——</speak>
+	    <show chara="BassanioScold" position="left"/>
+	    <speak chara="_BiankaVenice">Này! Ồn chết đi được! Tên kia, ngươi mài dao mạnh tay như thế để làm gì?</speak>
+	    <show chara="BassanioScold" position="left" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Dĩ nhiên là để cắt từ trên mình kẻ phá sản kia một cân thịt thuộc về ta rồi?</speak>
+	    <show chara="ShylockProvocative" position="right" opacity="0.8"/>
+	    <show chara="GratianoAngry" position="left"/>
+	    <speak chara="_WattVenice">Ngươi…… Ngươi là đồ tiểu nhân độc ác, ngươi đâu có mài dao trên gót giày, ngươi, ngươi đang mài dao trên chính trái tim sắt đá của ngươi!</speak>
+	    <show chara="GratianoTeeth" position="left"/>
+	    <speak chara="_WattVenice">Kh-Không có thứ thép nào, đ-đến cả lưỡi đao chém đầu của đao phủ, cũng chẳng cứng bằng một nửa tấm lòng ngươi!</speak>
+	    <show chara="GratianoFindOthersUnreasonable" position="left"/>
+	    <speak chara="_WattVenice">L-Lẽ —— lẽ nào không lời van xin nào lay động nổi ngươi sao?</speak>
+	    <goto goto="70" change="0"/>
+    </scene>
+    <scene id="70" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioDissatisfied" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">……Jimmy à, sao lúc nào cậu cũng căng thẳng thế nhỉ.</speak>
+	    <show chara="BassanioDissatisfied" position="left" opacity="0.8"/>
+	    <show chara="GratianoSorry" position="right"/>
+	    <speak chara="_WattVeniceSelf">X-Xin lỗi…… T-Tôi cứ nghĩ đây là đoạn lên án nhân vật phản diện, là lại……</speak>
+	    <show chara="GratianoSorry" position="right" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha, tôi thấy thế cũng có gì không hay đâu?</speak>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Một “Gratiano” nhát gan sợ chuyện, nhưng trong xương tủy vẫn muốn giữ lấy cái quan niệm chính nghĩa mộc mạc của mình, chẳng phải cũng rất thú vị sao?</speak>
+	    <show chara="ShylockConfident" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">A…… Xin lỗi……</speak>
+	    <show chara="BassanioHelpless" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Chỉ là cứ thấy kiểu người như vậy, tôi lại không nhịn được mà sốt ruột thay.</speak>
+	    <show chara="BassanioHelpless" position="right" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha ha ha. Dù sao mọi người đều chỉ là khách mời lâm thời, nên chắc chắn phải để nhân vật đi theo bản tính của chính mình, như vậy mới chắc ăn mà diễn cho hay được.</speak>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Vậy thì —— ta tập tiếp nhé?</speak>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Dù gì buổi diễn ngày mai cũng được phát sóng trực tiếp cho cả thế giới xem đấy nhé?</speak>
+	    <goto goto="80" change="#ffffff"/>
+    </scene>
+    <scene id="80" background="alexandriaPalace.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="ShylockCold" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">……Không thể. Dù ngươi, hay các ngươi, có nói tha thiết đến đâu, cũng vô ích thôi.</speak>
+	    <show chara="ShylockCold" position="right" opacity="0.8"/>
+	    <show chara="GratianoTeeth" position="left"/>
+	    <speak chara="_WattVenice">Ngươi, ngươi là con rắn độc đáng sa xuống địa ngục!</speak>
+	    <show chara="GratianoTeeth" position="left" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Hừ hừ, trừ phi ngươi chửi bay được con dấu của ta trên tờ khế ước này; bằng không, ngươi có gào thét oán trời trách đất, thì cũng chỉ tổ rước bực vào thân —— tội gì phải thế?</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">Bé ngoan, ta khuyên ngươi hãy bình tĩnh lại, đừng tiếp tục bêu xấu mình ở đây, kẻo lại gây ra chuyện gì không thể cứu vãn cho bản thân hay cho kẻ khác.</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">—— Thưa Công tước điện hạ, tôi chỉ xin lời phân xử công minh nhất của luật pháp.</speak>
+	    <show chara="ShylockConfident" position="right" opacity="0.8"/>
+	    <show chara="DogeSerious" position="left"/>
+	    <speak chara="_CervantesVenice">……Trong thư viết rằng tiến sĩ không thể đích thân hầu tòa, nhưng ông ấy đã tiến cử một đồng nghiệp tuổi trẻ tài cao đến gánh vác trọng trách này.</speak>
+	    <show chara="DogeNormal" position="left"/>
+	    <speak chara="_CervantesVenice">Sứ giả, người trẻ tuổi ấy cũng cùng ngươi tới đây chứ?</speak>
+	    <show chara="DogeNormal" position="left" opacity="0.8"/>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Chính vậy. Ngài ấy đang chờ câu trả lời của ngài ở bên ngoài —— chẳng hay điện hạ có cho phép ngài ấy vào chăng.</speak>
+	    <show chara="NerissaSmile" position="right" opacity="0.8"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVenice">Vô cùng hoan nghênh. Mau, ba bốn người các ngươi hãy ra cung kính mời ngài ấy vào đây.</speak>
+	    <goto goto="90" clockwise="1"/>
+    </scene>
+    <scene id="90" background="alexandriaPalace.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVenice">Hỡi người trẻ tuổi. Ngài từ chỗ tiến sĩ tới đây phải chăng?</speak>
+	    <show chara="DogeSmile" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Chính vậy, thưa điện hạ.</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="DogeSmile" position="left"/>
+	    <speak chara="_CervantesVenice">Hoan nghênh, hoan nghênh. Xin mời ngồi ghế trên.</speak>
+	    <show chara="DogeSerious" position="left"/>
+	    <speak chara="_CervantesVenice">Ngài đã nắm được vụ án chúng ta xét xử tại đây hôm nay, và lập trường của đôi bên ra sao chưa?</speak>
+	    <show chara="DogeSerious" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Tình tiết của vụ án này tôi đã tường tận cả rồi.</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Trong các vị, ai là người thương nhân phá sản, còn ai là chủ nợ của người ấy?</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="DogeNormal" position="left"/>
+	    <speak chara="_CervantesVenice">Antonio, Shylock: cả hai ngươi hãy bước lại đây.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Tên ông là Shylock?</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Shylock chính là tên tôi.</speak>
+	    <show chara="ShylockSmile" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">Vụ kiện này của ông quả thật kỳ lạ. Song, chiếu theo luật pháp Venice, đơn kiện của ông có thể được chấp nhận.</speak>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Antonio, sự sống chết của ông giờ đang nằm trong tay người này, phải vậy không?</speak>
+	    <show chara="PortiaNormal" position="right" opacity="0.8"/>
+	    <show chara="AntonioDismay" position="left"/>
+	    <speak chara="_ThalesVenice">……Hắn nói như thế.</speak>
+	    <show chara="AntonioDismay" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy còn chính ông thì sao? Ông có thừa nhận tờ giao kèo này không?</speak>
+	    <show chara="PortiaNormal" position="right" opacity="0.8"/>
+	    <show chara="AntonioHelpless" position="left"/>
+	    <speak chara="_ThalesVenice">……Tôi chỉ có thể thừa nhận.</speak>
+	    <show chara="AntonioHelpless" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Bên kia đã nhận lỗi, vậy tôi đề nghị ngài chủ nợ đây hãy từ bi một chút.</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Sao các người cứ bảo tôi phải “từ bi một chút”? Ngài lại có lý lẽ gì mới chăng?</speak>
+	    <show chara="ShylockProvocative" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Tôi là một học giả, nên nếu lời tôi nghe có phần giống thuyết giáo thì xin ông lượng thứ.</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Từ bi là một đức hạnh. Bởi thế, nó quyết không đến từ sự miễn cưỡng, mà tựa như mưa lành từ trời cao rơi xuống, thấm nhuần khắp chúng sinh.</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Từ bi chẳng những ban hạnh phúc cho người được nhận, mà còn trao cho kẻ cho đi một niềm hạnh phúc khác: nó cao quý hơn mọi quyền lực và của cải, cũng an ủi được linh hồn ta hơn mọi quyền lực và của cải.</speak>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceM">Thưa ông, tôi nói những lời này là mong ông có thể nhượng bộ đôi chút từ lập trường nguyên cáo của mình; nhưng nếu ông vẫn giữ nguyên yêu cầu ban đầu, thì luật pháp vốn vô tư, chúng tôi cũng chỉ còn cách tuyên người thương nhân kia có tội.</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockCold" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi không nhượng bộ. Tôi chỉ xin luật pháp cho phép tôi thi hành hình phạt đúng theo giao kèo.</speak>
+	    <show chara="ShylockCold" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy thì: vị thương nhân này, có phải tuyệt không còn khả năng dùng việc buôn bán của mình để trả món nợ này đúng hẹn?</speak>
+	    <show chara="PortiaThink" position="right" opacity="0.8"/>
+	    <show chara="BassanioTeeth" position="left"/>
+	    <speak chara="_BiankaVenice">Không, tôi nguyện thay anh ấy trả hết ngay tại tòa, dẫu có phải trả gấp đôi cũng được.</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left"/>
+	    <speak chara="_BiankaVenice">Nếu vị chủ nợ kia vẫn chưa vừa lòng, tôi nguyện ký khế ước, trả gấp mười lần, lấy cái đầu và trái tim tôi làm vật thế chấp;</speak>
+	    <speak chara="_BiankaVenice">còn nếu đến thế cũng không khiến ông ta đổi ý, thì chỉ có thể nói rằng ông ta đã rắp tâm mưu sát bạn tôi.</speak>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVenice">Thưa ngài tiến sĩ, xin ngài hãy vận dụng quyền hạn cho hợp tình, châm chước luật pháp đôi chút ——</speak>
+	    <show chara="BassanioInspireOthers" position="left"/>
+	    <speak chara="_BiankaVenice">Hãy lấy một sai phạm nhỏ nhoi, đổi về một việc thiện lớn lao, đừng để dục vọng của con quỷ tàn nhẫn này được toại nguyện, đừng để cả nền luật pháp trở thành đồng lõa giết người của hắn.</speak>
+	    <show chara="BassanioInspireOthers" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Không thể được. Ở Venice, chẳng ai có quyền tùy tiện thay đổi luật pháp đã định ngay giữa tòa: một khi đã mở ra tiền lệ xấu ấy, luật pháp ắt sẽ thành tờ giấy lộn, việc ác nào cũng tìm được cớ để thoái thác.</speak>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceM">Chuyện này tuyệt đối không được.</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Nhìn xem, vị quan tòa mới chí công vô tư làm sao! Trí tuệ của chàng thanh niên này quả là hiếm có trên đời, tôi tán thành từng chữ ngài ấy nói!</speak>
+	    <show chara="ShylockLaugh" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">Thưa ngài chủ nợ, xin cho tôi xem lại tờ giấy nợ kia một lần nữa.</speak>
+	    <show chara="PortiaThink" position="right" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Nó ở ngay đây. Xin ngài xem qua, thưa ngài tiến sĩ đáng kính.</speak>
+	    <show chara="ShylockSmile" position="left" opacity="0.8"/>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceM">Thưa ngài chủ nợ, ông có cần suy xét thêm chăng? Họ bằng lòng trả ông gấp hơn ba lần, đó đâu phải một con số nhỏ.</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockFalseShock" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Không, không, tôi đã thề với trời cao từ lâu rằng phải trừng phạt kẻ bội ước này —— lẽ nào tôi lại để linh hồn mình mang tiếng xấu là kẻ phá bỏ lời thề?</speak>
+	    <show chara="ShylockCold" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Không, không, không! Dẫu các người có nhường cả thành Venice này cho tôi, tôi cũng không thể ưng thuận.</speak>
+	    <show chara="ShylockCold" position="left" opacity="0.8"/>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Được. Vậy chúng ta cứ theo giao kèo mà xử phạt.</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Chiếu theo luật pháp, vị chủ nợ này có quyền cắt một cân thịt từ trên ngực người thương nhân kia.</speak>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceM">Có điều…… ông Shylock, tôi khuyên ông lần cuối cùng: hãy mở lòng từ bi, nhận lấy số tiền gấp ba, rồi để tôi xé tờ giấy nợ này đi.</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockNormal" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Đợi hắn chịu phạt đúng theo điều khoản viết trên đó rồi, ngài xé cũng chưa muộn.</speak>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Ngài là một vị quan tòa rất giỏi, ngài hiểu được chân lý trong luật pháp!</speak>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Lời nào của ngài cũng chí lý đến thế, quả không hổ là ngôi sao mới đang lên của giới luật ——</speak>
+	    <speak chara="_ShakespeareVeniceFather">—— Bởi vậy, nay tôi nhân danh luật pháp khẩn cầu ngài, xin ngài lập tức tuyên án.</speak>
+	    <show chara="ShylockCold" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi chẳng cần hòa giải hay châm chước gì hết, tôi chỉ muốn thi hành điều khoản trừng phạt này.</speak>
+	    <show chara="AntonioDisheartened" position="left"/>
+	    <speak chara="_ThalesVenice">……Trái tim tuyệt vọng này của tôi, cũng xin ngài hãy tuyên án để chấm dứt nỗi giày vò của nó.</speak>
+	    <show chara="AntonioDisheartened" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">……Thôi được.</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy thì thế này: bị cáo Antonio, ông phải chuẩn bị để lưỡi dao của nguyên cáo Shylock đâm vào lồng ngực mình.</speak>
+	    <show chara="PortiaSerious" position="right" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Ha ha ha ha! Ngài là vị quan tòa vĩ đại nhất, chàng thanh niên ưu tú nhất!</speak>
+	    <show chara="ShylockLaugh" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">Sở dĩ tôi tuyên án như vậy, là bởi hình phạt ghi trong tờ giấy nợ này không hề trái với bất cứ điều luật nào của Venice.</speak>
+	    <show chara="PortiaThink" position="right" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Vô cùng chính xác! Hỡi vị quan tòa thông minh chính trực của tôi, trông ngài trẻ trung nhường ấy, mà làm việc lại lão luyện nhường này!</speak>
+	    <show chara="ShylockConfident" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">……Antonio. Hãy phanh ngực áo ra.</speak>
+	    <show chara="PortiaNormal" position="right" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Phải, “ngực của hắn”, “chỗ gần tim”! Giấy trắng mực đen ở đây, viết rành rành ra đó.</speak>
+	    <show chara="ShylockProvocative" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">……Đúng vậy. Nói thế, ông đã chuẩn bị sẵn cân để cân thịt chưa?</speak>
+	    <show chara="PortiaThink" position="right" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi mang theo bên mình đây.</speak>
+	    <show chara="ShylockSmile" position="left" opacity="0.8"/>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy tôi mong ông tự bỏ tiền túi, mời một thầy thuốc ngoại khoa đến lo liệu hậu quả, kẻo người này lại mất mạng vì mất máu.</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockFalseShock" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Trong khế ước tôi ký với hắn đâu có điều khoản nào như vậy?</speak>
+	    <show chara="ShylockFalseShock" position="left" opacity="0.8"/>
+	    <show chara="PortiaThink" position="right"/>
+	    <speak chara="_RitaVeniceM">Ừm. Nhưng thế thì có hề gì? Suy cho cùng đó vẫn là một việc thiện mà.</speak>
+	    <show chara="PortiaThink" position="right" opacity="0.8"/>
+	    <show chara="ShylockCold" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Xin lỗi, tôi chẳng tìm được thầy thuốc ngoại khoa nào cả. Vả lại, cũng chẳng ai có thể đòi hỏi tôi làm vậy.</speak>
+	    <show chara="ShylockCold" position="left" opacity="0.8"/>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">……Vậy, thương nhân Antonio, ông còn điều gì muốn nói không?</speak>
+	    <show chara="PortiaSerious" position="right" opacity="0.8"/>
+	    <show chara="AntonioDisheartened" position="left"/>
+	    <speak chara="_ThalesVenice">Tôi chẳng có gì để nói —— tôi đã sẵn sàng từ lâu rồi.</speak>
+	    <show chara="AntonioLaugh" position="left"/>
+	    <speak chara="_ThalesVenice">Bassanio, đưa tay anh cho tôi, để chúng ta từ biệt nhau cho trọn vẹn!</speak>
+	    <show chara="AntonioSmile" position="left"/>
+	    <speak chara="_ThalesVenice">Anh chớ có quy kết cục này của tôi về lỗi của mình: bất kể là ai, chỉ cần thật lòng yêu quý bạn mình, thì ắt cũng sẽ làm như tôi mà thôi.</speak>
+	    <show chara="AntonioSmileCloseEye" position="left"/>
+	    <speak chara="_ThalesVenice">Bassanio, hãy thay tôi gửi lời chào tới phu nhân của anh: kể cho nàng nghe kết cục của Antonio, kể cho nàng nghe Antonio yêu quý bạn mình biết nhường nào, kể cho nàng nghe Antonio đã ung dung đi vào cõi chết ra sao.</speak>
+	    <show chara="AntonioSmile" position="left"/>
+	    <speak chara="_ThalesVenice">Rồi khi đã kể xong câu chuyện của tôi, anh hãy hỏi nàng: có phải Bassanio từng có một người bạn thật lòng yêu quý chàng, có phải người bạn ấy tự đáy lòng thấy mình chết chẳng còn gì nuối tiếc.</speak>
+	    <show chara="AntonioLaugh" position="left"/>
+	    <speak chara="_ThalesVenice">Hãy nghĩ thoáng ra, Bassanio, chớ vì sắp mất một người bạn mà đau đớn chẳng thiết sống: chỉ cần kẻ kia đâm lưỡi dao sâu thêm một chút, là trong khoảnh khắc tôi sẽ trả sạch mọi món nợ trên mình.</speak>
+	    <show chara="AntonioLaugh" position="left" opacity="0.8"/>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Ôi, Antonio! Tôi yêu vợ tôi như yêu chính sinh mệnh mình; nhưng sinh mệnh tôi, vợ tôi, và cả thế gian này, trong mắt tôi đều chẳng quý giá hơn tính mạng của anh!</speak>
+	    <show chara="BassanioTeeth" position="right"/>
+	    <speak chara="_BiankaVenice">Tôi nguyện mất đi tất cả, đem hết thảy hiến tế cho ác quỷ —— chỉ để cứu lấy mạng anh!</speak>
+	    <show chara="BassanioTeeth" position="right" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">……E hèm. Nếu tôn phu nhân nghe được những lời cao luận này của ông, e rằng chưa chắc nàng đã cảm ơn ông đâu.</speak>
+	    <show chara="PortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVeniceQ">Không, Rita ——</speak>
+	    <goto goto="100" change="0"/>
+    </scene>
+    <scene id="100" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioHelpless" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">—— Ơ.</speak>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">……Xin lỗi, tôi nói lẫn thoại rồi.</speak>
+	    <show chara="BassanioShy" position="left" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Phụt.</speak>
+	    <show chara="ShylockLaugh" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha ha ha ha ha!</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">……Không sao không sao. Mấy chỗ dễ lẫn vai hay phì cười thế này, sau ta tập tăng cường thêm vài lần là được.</speak>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Mà nói đi cũng phải nói lại, bản thân đoạn này chỉ là lời dí dỏm trong truyện thôi, nên mọi người cứ tự do phát huy theo cách hiểu của mình.</speak>
+	    <show chara="ShylockSmile" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">—— Vậy ta tiếp tục nhé?</speak>
+	    <show chara="ShylockSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">……Được.</speak>
+	    <goto goto="110" change="#ffffff"/>
+    </scene>
+    <scene id="110" background="alexandriaPalace.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Nếu tôn phu nhân nghe được những lời cao luận này của ông, e rằng chưa chắc nàng đã cảm ơn ông đâu.</speak>
+	    <show chara="PortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">Không, thưa tiến sĩ, đó chỉ là cách nói ví von thôi, tôi đâu có thật sự muốn đem người nhà mình ra……</speak>
+	    <show chara="GratianoNervous" position="right"/>
+	    <speak chara="_WattVenice">Ph-Phải đấy. Tôi cũng có vợ, t-tôi xin thề là tôi yêu nàng ——</speak>
+	    <show chara="GratianoTeeth" position="right"/>
+	    <speak chara="_WattVenice">Nh-Nhưng trước tình cảnh này, t-tôi cũng khó tránh khỏi nảy ra vài ý nghĩ hoang đường: ví như ước gì giờ này nàng đang ở trên thiên đường, để nàng có thể trực tiếp cầu xin Thượng Đế xóa đi nỗi chấp niệm rợn người của kẻ kia.</speak>
+	    <show chara="GratianoTeeth" position="right" opacity="0.8"/>
+	    <show chara="NerissaDespise" position="left"/>
+	    <speak chara="_AliceVeniceM">……May mà ông nói những lời xằng bậy ấy sau lưng nàng đấy; bằng không, e là nhà ông phải cãi vã mấy ngày mấy đêm, gà chó chẳng yên mất.</speak>
+	    <show chara="NerissaDespise" position="left" opacity="0.8"/>
+	    <show chara="GratianoSorry" position="right"/>
+	    <speak chara="_WattVenice">Ơ……</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Nhìn mà xem, đây chính là “người chồng tốt” của cái đám gọi là “người văn minh” các ngươi!</speak>
+	    <show chara="ShylockNormal" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Ta có một đứa con gái, ta thà gả nó cho con cháu lũ hải tặc, còn hơn gả cho hạng cầm thú đội lốt người như các ngươi.</speak>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Chúng ta đừng phí thời gian nữa, xin mau tuyên án đi!</speak>
+	    <show chara="ShylockConfident" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Được.</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Một cân thịt trên mình thương nhân Antonio là của ông, Shylock —— luật pháp cho phép ông, tòa án phán cho ông.</speak>
+	    <show chara="PortiaSerious" position="right" opacity="0.8"/>
+	    <show chara="ShylockSmile" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Vị quan tòa chính trực, lời phán quyết công minh!</speak>
+	    <show chara="ShylockSmile" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Nguyên cáo, vì ông không chấp nhận bất cứ phương án dàn xếp nào mà bị cáo đưa ra, nên ông buộc phải cắt một cân thịt này từ trên ngực người ấy. Tòa án phán cho ông, luật pháp đòi hỏi ông.</speak>
+	    <show chara="PortiaNormal" position="right" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Phán hay lắm, vị quan tòa học rộng tài cao! Nào, các vị!</speak>
+	    <show chara="ShylockConfident" position="left" opacity="0.8"/>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Khoan đã.</speak>
+	    <show chara="PortiaSerious" position="right" opacity="0.8"/>
+	    <show chara="ShylockProvocative" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">……Còn việc gì nữa chăng, thưa ngài quan tòa?</speak>
+	    <show chara="ShylockProvocative" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Dĩ nhiên.</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Nguyên cáo, khế ước này không hề cho phép ông lấy của người ấy một giọt máu nào, mà chỉ ghi rõ “một cân thịt”; vậy ông có thể chiếu theo điều khoản này mà lấy đi một cân thịt ——</speak>
+	    <speak chara="_RitaVeniceM">Nhưng trong lúc cắt thịt, hễ ông để bị cáo chảy dù chỉ một giọt máu, thì đất đai và tài sản của ông, chiếu theo luật pháp Venice, sẽ bị sung công toàn bộ.</speak>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">……Ơ?</speak>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">Th-Thấy chưa?! Ngươi, ngươi là con quỷ hút máu đáng ghét, đây mới thật là vị quan tòa công bằng công chính! V-Vị quan tòa học rộng tài cao!</speak>
+	    <show chara="GratianoExcited" position="right" opacity="0.8"/>
+	    <show chara="ShylockShock" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">……Luật pháp nói như vậy sao?!</speak>
+	    <show chara="ShylockShock" position="left" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Ông có thể tự mình đi tra cho rõ.</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Ông đã đòi công lý, thì tôi trao cho ông công lý —— mà còn đúng mực hơn cả điều ông đòi hỏi.</speak>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">“Vị quan tòa học rộng tài cao!”</speak>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">“Vị quan tòa chính trực, lời phán quyết công minh!”</speak>
+	    <show chara="GratianoExcited" position="right" opacity="0.8"/>
+	    <show chara="ShylockDissatisfied" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">……Thế thì thôi vậy. Tôi bằng lòng nhận tiền trả quá hạn, cứ trả gấp ba con số trên khế ước này là được.</speak>
+	    <show chara="ShylockDissatisfied" position="left" opacity="0.8"/>
+	    <show chara="BassanioConfident" position="right"/>
+	    <speak chara="_BiankaVenice">Tiền ở ngay đây.</speak>
+	    <show chara="BassanioConfident" position="right" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Khoan vội, vị bằng hữu của bị cáo.</speak>
+	    <show chara="PortiaNormal" position="left"/>
+	    <speak chara="_RitaVeniceM">Tôi vừa tuyên án rồi: vì nguyên cáo không chấp nhận bất cứ phương án dàn xếp nào mà bị cáo đưa ra, nên ông ta buộc phải cắt một cân thịt kia từ trên ngực bị cáo.</speak>
+	    <show chara="PortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Ông ta không còn được nhận bất cứ phương án thay thế nào nữa.</speak>
+	    <show chara="PortiaSerious" position="left" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">C-Cả thế gian này chẳng còn ai công chính hơn ngài, thưa ngài quan tòa!</speak>
+	    <show chara="GratianoExcited" position="right" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Vậy nên, ông Shylock, mời ông ra tay cắt thịt ngay bây giờ đi.</speak>
+	    <show chara="PortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Ông không được để người ấy chảy một giọt máu, cũng không được cắt quá hay thiếu một cân ——</speak>
+	    <speak chara="_RitaVeniceM">—— Bằng không, dẫu chỉ chênh lệch một ly một hào, ông cũng phải đền mạng, và tài sản của ông cũng sẽ bị sung công toàn bộ.</speak>
+	    <show chara="PortiaSerious" position="left" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">“Nhìn xem, vị quan tòa mới chí công vô tư làm sao! Trí tuệ của chàng thanh niên này quả là hiếm có trên đời, tôi tán thành từng chữ ngài ấy nói!”</speak>
+	    <show chara="GratianoExcited" position="right" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Nguyên cáo, ra tay đi.</speak>
+	    <show chara="PortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="ShylockDissatisfied" position="right"/>
+	    <speak chara="_ShakespeareVeniceFather">……Hãy trả lại tiền vốn cho tôi, rồi ta cứ coi như chuyện này chưa từng xảy ra.</speak>
+	    <show chara="ShylockDissatisfied" position="right" opacity="0.8"/>
+	    <show chara="BassanioConfident" position="left"/>
+	    <speak chara="_BiankaVenice">Không thành vấn đề, tiền ở ngay đây.</speak>
+	    <show chara="BassanioConfident" position="left" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceM">Vị bằng hữu của bị cáo?</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Tôi vừa nói rồi, nguyên cáo không còn được nhận bất cứ phương án thay thế nào nữa.</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="ShylockFury" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Lẽ nào tôi chỉ lấy lại tiền vốn của mình cũng không được ư?</speak>
+	    <show chara="ShylockFury" position="left" opacity="0.8"/>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Không được. Ông chỉ có thể liều tính mạng mình mà cắt lấy một cân thịt kia: luật pháp không thể cho ông bất cứ thứ gì khác.</speak>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Luật pháp đã phán rằng bị cáo vi phạm giao kèo trước, ông không thể lảng tránh sự thật ấy.</speak>
+	    <show chara="PortiaNormal" position="right" opacity="0.8"/>
+	    <show chara="ShylockFury" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Phì, cầu cho quỷ dữ phù hộ hắn hưởng đống vàng ấy đi! Tôi không kiện nữa là được chứ gì?!</speak>
+	    <show chara="ShylockFury" position="left" opacity="0.8"/>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">Khoan đã, nguyên cáo —— luật pháp còn một điểm liên can tới ông.</speak>
+	    <show chara="PortiaNormal" position="right"/>
+	    <speak chara="_RitaVeniceM">Luật pháp Venice quy định: bất cứ kẻ ngoại bang nào mưu hại công dân bản quốc bằng thủ đoạn trực tiếp hay gián tiếp, nếu tra ra chứng cứ xác thực ——</speak>
+	    <show chara="PortiaSerious" position="right"/>
+	    <speak chara="_RitaVeniceM">thì một nửa tài sản của kẻ ấy thuộc về bên bị hại, nửa còn lại bị nhà nước tịch thu;</speak>
+	    <speak chara="_RitaVeniceM">tính mạng của kẻ phạm tội giao cho Công tước định đoạt, người khác không được can dự.</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy nên, nguyên cáo, nếu giờ ông lập tức quỳ xuống cầu xin Công tước điện hạ khai ân, thì may ra còn kịp.</speak>
+	    <show chara="DogeSmile" position="right"/>
+	    <speak chara="_CervantesVenice">Shylock, giờ thì để ngươi thấy tinh thần của “người văn minh” chúng ta: tuy ngươi còn chưa mở lời xin ta, nhưng ta đã tự nguyện tha cho ngươi tội chết.</speak>
+	    <show chara="DogeSerious" position="right"/>
+	    <speak chara="_CervantesVenice">Một nửa tài sản của ngươi thuộc về Antonio, nửa còn lại do nhà nước tịch thu —— nếu ngươi thành tâm hối cải, phần của nhà nước may ra còn được giảm bớt đôi chút.</speak>
+	    <show chara="DogeSerious" position="right" opacity="0.8"/>
+	    <show chara="ShylockFury" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Không!</speak>
+	    <show chara="ShylockHysteria" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Các người cứ cướp luôn cả mạng tôi cùng với tài sản đi, tôi không cần sự “khoan thứ” của các người!</speak>
+	    <show chara="ShylockHysteria" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Chỉ trong chớp mắt, các người đã cướp của tôi đến trơ bốn bức vách —— tôi còn biết dựa vào đâu mà sống tiếp?!</speak>
+	    <show chara="ShylockHysteria" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Antonio, giờ ông có thể ban cho ông ta chút từ bi chăng?</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="AntonioSmile" position="left"/>
+	    <speak chara="_ThalesVenice">Nếu điện hạ và các hạ bằng lòng xử nhẹ, không tịch thu nửa tài sản kia của ông ta, thì tôi cũng xin hứa:</speak>
+	    <speak chara="_ThalesVenice">Nửa còn lại do tôi tiếp quản, tôi sẽ chuyển giao cho con gái ông ta, và cho vị công tử mới đây đã cùng nàng bỏ trốn.</speak>
+	    <show chara="AntonioNormal" position="left"/>
+	    <speak chara="_ThalesVenice">Tôi chỉ xin kèm một điều kiện: ông ta phải lập văn thư ngay tại tòa, tuyên bố rằng sau khi ông ta qua đời, toàn bộ tài sản đều sẽ truyền lại cho con gái, cùng con rể của ông ta là ngài Lorenzo.</speak>
+	    <show chara="AntonioNormal" position="left" opacity="0.8"/>
+	    <show chara="DogeSmile" position="right"/>
+	    <speak chara="_CervantesVenice">Được. Chỉ cần ông ta chịu làm vậy, ta sẽ xá tội cho ông ta như thế.</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Ông Shylock, ông có bằng lòng chăng? Ông có điều gì muốn nói không?</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="ShylockShock" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi……</speak>
+	    <show chara="ShylockDissatisfied" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">……Tùy các người vậy.</speak>
+	    <show chara="ShylockDissatisfied" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Vậy thì, thư ký —— xin hãy thảo một tờ văn thư hiến tặng gia sản.</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="ShylockDisheartened" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Tôi…… Tôi xin các vị cho phép tôi lui ra…… Tôi thấy trong người không được khỏe.</speak>
+	    <show chara="ShylockDisheartened" position="left"/>
+	    <speak chara="_ShakespeareVeniceFather">Văn thư viết xong cứ gửi đến nhà tôi, tôi sẽ ký tên vào đó là được.</speak>
+	    <show chara="ShylockDisheartened" position="left" opacity="0.8"/>
+	    <show chara="DogeNormal" position="right"/>
+	    <speak chara="_CervantesVenice">Đi đi, ta tin ngươi chẳng có gan giở quẻ nữa đâu.</speak>
+	    <show chara="DogeSmile" position="right"/>
+	    <speak chara="_CervantesVenice">Antonio —— tuy giờ chúng ta sắp bãi tòa, nhưng ngươi hãy thay ta cảm tạ riêng ngài tiến sĩ đây cho chu đáo. Lần này quả là nhờ có ngài ấy cả.</speak>
+	    <show chara="DogeSmile" position="right" opacity="0.8"/>
+	    <show chara="AntonioSmile" position="left"/>
+	    <speak chara="_ThalesVenice">Xin tuân mệnh, thưa điện hạ.</speak>
+	    <goto goto="120" change="#ffffff"/>
+    </scene>
+    <scene id="120" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Phù…… Cuối cùng cũng được thở một chút.</speak>
+	    <show chara="BassanioSmile" position="left" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Tôi nói thế này có thể hơi phũ —— nhưng cái hồi vừa rồi vẫn chưa kết thúc đâu nhé?</speak>
+	    <show chara="ShylockConfident" position="right" opacity="0.8"/>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">……A. Phía sau còn đoạn Bassanio đem nhẫn cưới của mình tặng cho tiến sĩ nữa nhỉ.</speak>
+	    <show chara="BassanioShock" position="left" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Đúng vậy, Durandal ——</speak>
+	    <show chara="PortiaShock" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">—— à không, Bianka đại nhân.</speak>
+	    <show chara="PortiaShock" position="right" opacity="0.8"/>
+	    <show chara="BassanioConfident" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Không sao đâu mà, tôi có để bụng mấy chuyện đó đâu.</speak>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Trong một kịch bản khác của thuyền —— không, của trưởng đoàn, chẳng phải có một đoạn thoại rất nổi tiếng đó sao?</speak>
+	    <show chara="BassanioInspireOthers" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">“Tên họ chẳng phải bàn tay, chẳng phải bàn chân, chẳng phải cánh tay, chẳng phải khuôn mặt, cũng chẳng phải bất cứ phần nào khác trên thân thể.”</speak>
+	    <show chara="BassanioInspireOthers" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">“Tên họ vốn chẳng có nghĩa gì; loài hoa mà ta gọi là hoa hồng, dẫu có mang tên khác, thì hương thơm của nó vẫn cứ ngọt ngào như thế.”</speak>
+	    <show chara="BassanioInspireOthers" position="left" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="right"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha. Mà này, chẳng phải các cô nói đã đúc lại “thánh kiếm” rồi sao —— nó có phản đối chuyện cô cướp mất tên của nó không?</speak>
+	    <show chara="ShylockConfident" position="right" opacity="0.8"/>
+	    <show chara="BassanioHelpless" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">……Cũng tạm ổn.</speak>
+	    <show chara="BassanioHelpless" position="left" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Dù sao thì nguyên văn lời của chính “thánh kiếm” là ——</speak>
+	    <show chara="PortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Này ——</speak>
+	    <show chara="BassanioShock" position="left" opacity="0.8"/>
+	    <show chara="PortiaPersuade" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">“Không, cô phải dùng tiếp cái tên này chứ! Chưa nói đến chuyện người khác có quen nổi khi cô đổi lại tên cũ hay không, chứ tôi là tôi khoái cái cảm giác được tự xưng là tổ tiên của cô lắm đấy nhé?”</speak>
+	    <show chara="PortiaPersuade" position="right" opacity="0.8"/>
+	    <show chara="ShylockLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha ha ha! Nếu nó về thăm được thì chắc còn náo nhiệt hơn nữa nhỉ.</speak>
+	    <show chara="ShylockLaugh" position="left" opacity="0.8"/>
+	    <show chara="BassanioSmile" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">……Cái đó thì đúng.</speak>
+	    <show chara="BassanioInspireOthers" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Thuyền trưởng, nhất định chúng tôi sẽ tìm ra cách nối “đường cơ sở nghịch đảo” của bong bóng thế giới này vào “Cây Số Ảo”, giải quyết triệt để vấn đề ổn định của nó.</speak>
+	    <show chara="BassanioConfident" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Đến ngày đó, khi “thánh kiếm” cũng có thể trút bỏ gánh nặng này —— nhất định chúng tôi sẽ đặc biệt đưa nó về đây thăm mọi người.</speak>
+	    <show chara="BassanioConfident" position="right" opacity="0.8"/>
+	    <show chara="ShylockConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Ha ha, vậy chúng ta hứa chắc rồi đấy nhé?</speak>
+	    <show chara="ShylockConfident" position="left" opacity="0.8"/>
+	    <show chara="BassanioConfident" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Hứa chắc rồi!</speak>
+	    <show chara="PortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Hứa chắc rồi.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="ShylockLaugh" position="center"/>
+	    <speak chara="_ShakespeareVeniceFatherSelf">Được rồi, các vị! Ta còn một phần năm cuối cùng nữa thôi —— để lúc phát sóng trực tiếp có thể dành tặng cả thế giới một bất ngờ, mọi người cố lên nào!</speak>
+	    <goto goto="130" change="#ffffff"/>
+    </scene>
+    <scene id="130" background="alexandriaCityLandscape.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="BassanioInspireOthers" position="right"/>
+	    <speak chara="_BiankaVenice">Ôi, ngài tiến sĩ đáng kính nhất! Hôm nay tôi và bạn tôi hoàn toàn nhờ vào trí tuệ của ngài mới thoát được đại nạn, tránh khỏi một tai họa trời giáng.</speak>
+	    <show chara="BassanioConfident" position="right"/>
+	    <speak chara="_BiankaVenice">Bởi vậy, thưa ngài, để bày tỏ lòng kính trọng của chúng tôi, xin ngài nhất định nhận cho ba nghìn đồng vàng này.</speak>
+	    <show chara="BassanioSmile" position="right"/>
+	    <speak chara="_BiankaVenice">Số tiền này vốn định đem trả cho gã Shylock kia, nay vừa khéo có thể dùng làm lễ tạ ơn ngài.</speak>
+	    <show chara="BassanioSmile" position="right" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Hai vị, muôn vàn không nên. Tôi giúp các vị, là vì không muốn để chính luật pháp phải tiếp tay cho kẻ ác; lòng mãn nguyện của tôi lúc này đã là phần thưởng lớn nhất, chẳng cần thêm bất cứ thù lao nào nữa.</speak>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Chỉ mong lần sau gặp lại, hai vị vẫn còn nhận ra tôi. Hai vị bảo trọng, tôi xin cáo từ tại đây.</speak>
+	    <show chara="PortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">—— Xin đợi đã, thưa ngài!</speak>
+	    <show chara="BassanioSmile" position="right"/>
+	    <speak chara="_BiankaVenice">Thưa ngài đáng mến, đại ân đại đức của ngài chúng tôi thật không biết lấy gì báo đáp: xin ngài cứ tùy ý lấy một món gì đó trên người chúng tôi, dẫu chỉ để làm kỷ niệm cũng được.</speak>
+	    <show chara="BassanioInspireOthers" position="right"/>
+	    <speak chara="_BiankaVenice">Thưa ngài đáng mến, tôi chỉ mong ngài thứ cho lời thỉnh cầu ép uổng này, để chúng tôi được yên lòng ra về —— xin ngài đừng chối từ cả điều ấy.</speak>
+	    <show chara="BassanioInspireOthers" position="right" opacity="0.8"/>
+	    <show chara="PortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">……Ôi chao. Các vị ân cần như vậy, thật khiến tôi khó lòng từ chối.</speak>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Ngài Antonio, xin ngài hãy tặng tôi đôi găng tay, để tôi đeo về làm kỷ niệm;</speak>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">còn ngài Bassanio, để ghi nhớ thịnh tình của ngài, xin cho tôi lấy chiếc nhẫn này vậy.</speak>
+	    <show chara="PortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">Ơ? Nhưng mà ——</speak>
+	    <show chara="BassanioShock" position="right" opacity="0.8"/>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Thưa ngài, xin đừng rụt tay lại, chẳng phải ngài vừa bảo tôi cứ tùy ý “lấy một món gì đó” trên người ngài sao?</speak>
+	    <show chara="PortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="BassanioShy" position="right"/>
+	    <speak chara="_BiankaVenice">Nhưng mà, chiếc nhẫn này là của tôi…… tôi……</speak>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Ý tôi là! Nó chỉ là một món trang sức chẳng đáng tiền, tôi thật ngại đem thứ này tặng ngài.</speak>
+	    <show chara="BassanioTangled" position="right" opacity="0.8"/>
+	    <show chara="PortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">……Có gì mà phải ngại? Ngài nói vậy, giờ tôi lại càng muốn có nó cho bằng được.</speak>
+	    <show chara="PortiaPersuade" position="left"/>
+	    <speak chara="_RitaVeniceM">Tôi chẳng cần gì khác, chỉ cần chiếc nhẫn này.</speak>
+	    <show chara="PortiaPersuade" position="left" opacity="0.8"/>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">……Haizz. Bản thân chiếc nhẫn này chẳng có giá trị gì, nhưng vì một vài mối liên hệ khác, tôi không thể đem nó tặng cho ai.</speak>
+	    <show chara="BassanioInspireOthers" position="right"/>
+	    <speak chara="_BiankaVenice">Thưa tiến sĩ, nếu ngài bằng lòng bỏ qua chiếc nhẫn rẻ tiền này của tôi, tôi có thể mua chiếc nhẫn quý giá nhất cả thành Venice, đích thân đem đến tặng ngài.</speak>
+	    <show chara="BassanioInspireOthers" position="right" opacity="0.8"/>
+	    <show chara="PortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">……Thưa ngài, hóa ra ngài chỉ là người hào phóng ngoài miệng thôi sao?</speak>
+	    <speak chara="_RitaVeniceM">Tay trái ngài dạy tôi cách chìa tay ăn xin, tay phải ngài liền dạy tôi kẻ ăn xin thường nhận được thứ gì nhất. Hừ hừ.</speak>
+	    <show chara="PortiaAngry" position="left" opacity="0.8"/>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Tôi…… Tôi ——</speak>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Thưa ngài đáng mến, tôi xin ngài: thật ra chiếc nhẫn này là do vợ tôi tặng, tôi từng thề với nàng rằng sẽ vĩnh viễn không trao nó cho người khác.</speak>
+	    <show chara="BassanioTangled" position="right" opacity="0.8"/>
+	    <show chara="PortiaNormal" position="left"/>
+	    <speak chara="_RitaVeniceM">……Khi người ta tiếc rẻ món quà của mình, đó là một cái cớ rất thường gặp.</speak>
+	    <show chara="PortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Cho phép tôi nói thẳng một chút: nếu phu nhân của ngài không phải một kẻ điên mất hết lý trí, nàng ắt sẽ hiểu tôi là người xứng đáng để ngài trao tặng chiếc nhẫn này;</speak>
+	    <speak chara="_RitaVeniceM">dẫu giờ tôi có lấy nó đi, cũng chẳng đến nỗi khiến hôn nhân của ngài tan vỡ, gia đình bất hạnh đâu.</speak>
+	    <show chara="PortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">Thôi, xin tạm biệt, chúc các vị bình an!</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">A, xin đợi đã ——</speak>
+	    <show chara="BassanioShock" position="right" opacity="0.8"/>
+	    <show chara="AntonioHelpless" position="left"/>
+	    <speak chara="_ThalesVenice">Haizz, cậu Bassanio của tôi ơi, cậu cứ để ngài ấy lấy chiếc nhẫn đó đi ——</speak>
+	    <show chara="AntonioSmileCloseEye" position="left"/>
+	    <speak chara="_ThalesVenice">Đúng như ngài ấy nói, nể công lao của ngài ấy, thì cái giao ước nho nhỏ giữa cậu với phu nhân hẳn cũng chẳng hệ trọng đến thế.</speak>
+	    <show chara="AntonioSmileCloseEye" position="left" opacity="0.8"/>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">……</speak>
+	    <show chara="BassanioPrudish" position="right"/>
+	    <speak chara="_BiankaVenice">Gratiano, cậu hãy đuổi theo họ, đem chiếc nhẫn này tặng cho tiến sĩ; nếu họ bằng lòng, cậu cũng có thể mời họ tới nhà Antonio làm khách.</speak>
+	    <show chara="BassanioPrudish" position="right" opacity="0.8"/>
+	    <show chara="GratianoNormal" position="left"/>
+	    <speak chara="_WattVenice">Được, tôi đuổi theo họ ngay đây.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="BassanioInspireOthers" position="center"/>
+	    <speak chara="_BiankaVenice">Đi nào, Antonio, giờ chúng ta về nhà anh ăn mừng một bữa cho ra trò; ngày mai chúng ta lại cùng lên đường về dinh thự ở Belmont.</speak>
+	    <goto goto="140" clockwise="1"/>
+    </scene>
+    <scene id="140" background="alexandriaFair.jpg">
+	    <bgm src="11_29_lab.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="PortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Nerissa, mau đi hỏi xem nhà Shylock rốt cuộc ở nơi nào, rồi đem bản khế ước mới này giao cho ông ta, bảo ông ta ký tên vào.</speak>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Ngay tối nay chúng ta sẽ lên đường, như vậy sẽ về đến nhà trước các đức lang quân một ngày. Vợ chồng Lorenzo mà nhận được bản khế ước này, ắt sẽ mừng vui khôn xiết.</speak>
+	    <show chara="PortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">T-Tiến sĩ, thưa ngài tiến sĩ!</speak>
+	    <show chara="GratianoExcited" position="right" opacity="0.8"/>
+	    <show chara="PortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Hửm?</speak>
+	    <show chara="PortiaShock" position="left" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">Th-Thưa ngài, t-tôi rốt cuộc cũng đuổi kịp ngài rồi.</speak>
+	    <show chara="GratianoNervous" position="right"/>
+	    <speak chara="_WattVenice">Ng-Ngài Bassanio sau khi c-cân nhắc kỹ lưỡng, đã q-quyết định sai tôi đem chiếc nhẫn này tặng ngài, c-còn muốn mời ngài cùng ngài ấy tới phủ của ngài Antonio dùng một bữa thịnh soạn.</speak>
+	    <show chara="GratianoNervous" position="right" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Dùng bữa thì không cần đâu; nhưng chiếc nhẫn thì tôi xin nhận, nhờ ông thay tôi cảm ơn thịnh ý của ngài ấy.</speak>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Ngoài ra, còn phải phiền ông dẫn đường giúp viên thư ký này của tôi, để cậu ấy tìm được chỗ ở của ông Shylock kia.</speak>
+	    <show chara="PortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="right"/>
+	    <speak chara="_WattVenice">Kh-Không thành vấn đề!</speak>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Thưa tiến sĩ, xin phiền ngài ra đây nói riêng vài lời.</speak>
+	    <show chara="NerissaSneer" position="right"/>
+	    <speak chara="_AliceVeniceM">(Em muốn thử xem mình có lấy được cả nhẫn của phu quân em không. Chàng cũng từng thề sẽ đeo nó mãi mãi, không bao giờ rời tay.)</speak>
+	    <show chara="NerissaSneer" position="right" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">(Phụt, chắc chắn em làm được. Đợi khi về nhà, chúng ta nhất định phải ngắm cho kỹ bộ dạng lúng túng của họ lúc ra sức phân trần rằng nhẫn chỉ đem tặng đàn ông thôi;</speak>
+	    <speak chara="_RitaVeniceM">nhưng chúng ta không chỉ phải thắng cuộc đối chất này, mà còn phải khiến họ coi trọng lời thề ấy hơn trước kia mới được.)</speak>
+	    <show chara="PortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Không sao, cậu mau đi đi; cậu biết tôi sẽ đợi cậu ở đâu rồi đấy.</speak>
+	    <show chara="PortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="NerissaSmile" position="right"/>
+	    <speak chara="_AliceVeniceM">Vậy thưa ông, phiền ông dẫn đường cho tôi.</speak>
+	    <show chara="NerissaSmile" position="right" opacity="0.8"/>
+	    <show chara="GratianoExcited" position="left"/>
+	    <speak chara="_WattVenice">X-Xin đi lối này, thưa ngài thư ký.</speak>
+	    <goto goto="150" change="#ffffff"/>
+    </scene>
+    <scene id="150" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="JessicaLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ha ha ha ha, để một cặp tình nhân thật sự diễn vở kịch này, quả nhiên là thú vị!</speak>
+	    <show chara="JessicaLaugh" position="left" opacity="0.8"/>
+	    <show chara="BassanioHelpless" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Ưm…… Tôi thì lại rất thông cảm cho Jimmy, nhìn kiểu gì cậu ấy cũng căng thẳng quá mức rồi.</speak>
+	    <show chara="BassanioHelpless" position="right" opacity="0.8"/>
+	    <show chara="JessicaFalseShock" position="left"/>
+	    <speak chara="_ShakespeareVeniceNoName">Hửm? Thế còn bản thân cô thì sao?</speak>
+	    <show chara="JessicaFalseShock" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">Tôi? Tôi thì có gì ——</speak>
+	    <show chara="BassanioTeeth" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">……Này! Rốt cuộc cô đang ám chỉ cái gì thế hả, đồ trưởng đoàn nhiều chuyện!</speak>
+	    <show chara="BassanioTeeth" position="right" opacity="0.8"/>
+	    <show chara="PortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceMSelf">Có chuyện gì vậy ạ, Bianka đại nhân?</speak>
+	    <show chara="PortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="BassanioShy" position="right"/>
+	    <speak chara="_BiankaVeniceSelf">……Chẳng có chuyện gì hết á!</speak>
+	    <show chara="BassanioShy" position="right" opacity="0.8"/>
+	    <show chara="JessicaLaugh" position="left"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ha ha ha ha. Được rồi được rồi, không đùa nữa.</speak>
+	    <show chara="JessicaConfident" position="left"/>
+	    <speak chara="_ShakespeareVeniceNoName">Ai cần thay trang phục thì tranh thủ lên nhé, ta diễn một mạch cho xong hồi cuối cùng nào!</speak>
+	    <show chara="JessicaConfident" position="left" opacity="0.8"/>
+	    <show chara="LorenzoHappy" position="right"/>
+	    <speak chara="_YukimuraVeniceNoName">Tuân lệnh, trưởng đoàn!</speak>
+	    <goto goto="160" clockwise="1"/>
+    </scene>
+    <scene id="160" background="starNight.jpg">
+	    <bgm src="09_13_dannyBoy.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="LorenzoTender" position="left"/>
+	    <speak chara="_YukimuraVenice">Bầu trời sao mới đẹp làm sao! Gió nhẹ khẽ hôn lên cành lá, chẳng gợn một tiếng động; có lẽ cũng chính trong một đêm như đêm nay ——</speak>
+	    <show chara="LorenzoTender" position="left" opacity="0.8"/>
+	    <show chara="JessicaSurprised" position="right"/>
+	    <speak chara="_ShakespeareVeniceDaughter">—— Suỵt. Chàng nghe kìa, có tiếng bước chân.</speak>
+	    <show chara="JessicaSurprised" position="right" opacity="0.8"/>
+	    <show chara="LorenzoVigilant" position="left"/>
+	    <speak chara="_YukimuraVenice">Ai đang chạy vội vàng giữa đêm khuya tĩnh mịch này?</speak>
+	    <show chara="LorenzoVigilant" position="left" opacity="0.8"/>
+	    <show chara="StephanoSincere" position="right"/>
+	    <speak chara="_RolandVenice">Một người bạn!</speak>
+	    <show chara="StephanoSincere" position="right" opacity="0.8"/>
+	    <show chara="JessicaVigilant" position="left"/>
+	    <speak chara="_ShakespeareVeniceDaughter">Bạn ư? Hình như cả Lorenzo và ta đều chẳng quen biết ngươi.</speak>
+	    <show chara="JessicaVigilant" position="left" opacity="0.8"/>
+	    <show chara="StephanoTender" position="right"/>
+	    <speak chara="_RolandVenice">Tên tôi là Stephano, tôi tới đây để báo tin cho hai vị: nữ chủ nhân của tôi sẽ về trước khi trời sáng, và bà ấy sẽ mang tới cho hai vị một tin vô cùng tốt lành.</speak>
+	    <show chara="StephanoTender" position="right" opacity="0.8"/>
+	    <show chara="LorenzoSurprised" position="left"/>
+	    <speak chara="_YukimuraVenice">Tin tốt lành gì vậy?</speak>
+	    <show chara="LorenzoSurprised" position="left" opacity="0.8"/>
+	    <show chara="StephanoSincere" position="right"/>
+	    <speak chara="_RolandVenice">Điều đó thì tôi không biết, nữ chủ nhân chỉ muốn tôi báo trước cho hai vị rằng “có tin tốt lành” ——</speak>
+	    <show chara="GobboTalk" position="right"/>
+	    <speak chara="_CaravaggioVenice">Tránh ra, tránh ra nào! Người đưa tin tới đây!</speak>
+	    <show chara="GobboTalk" position="right" opacity="0.8"/>
+	    <show chara="JessicaSurprised" position="left"/>
+	    <speak chara="_ShakespeareVeniceDaughter">……Ơ? Lão bá, ông không ở nhà chăm sóc cha tôi, lại chạy tới đây đưa tin làm gì?</speak>
+	    <show chara="JessicaSurprised" position="left" opacity="0.8"/>
+	    <show chara="GobboSmile" position="right"/>
+	    <speak chara="_CaravaggioVenice">A, Jessica, cô bé ngoan của ta —— lần này ta đưa tin giúp người vốn là kẻ thù của lão gia, ngày mai ngài ấy sẽ tới đây, lại còn mang cho hai người một tin tốt lành nữa.</speak>
+	    <show chara="GobboSmile" position="right" opacity="0.8"/>
+	    <show chara="LorenzoSurprised" position="left"/>
+	    <speak chara="_YukimuraVenice">Tin tốt lành gì vậy?</speak>
+	    <show chara="LorenzoSurprised" position="left" opacity="0.8"/>
+	    <show chara="GobboTalk" position="right"/>
+	    <speak chara="_CaravaggioVenice">Điều đó thì ta không biết.</speak>
+	    <show chara="GobboTalk" position="right" opacity="0.8"/>
+	    <show chara="LorenzoHelpless" position="left"/>
+	    <speak chara="_YukimuraVenice">……Chuyện gì thế này, ai nấy đều thần thần bí bí cả.</speak>
+	    <show chara="LorenzoSmile" position="left"/>
+	    <speak chara="_YukimuraVenice">Thôi, chúng ta cứ vào nhà cả đi: nữ chủ nhân của ngôi nhà này sắp về rồi, chúng ta không chuẩn bị cho chu đáo thì đâu có được.</speak>
+	    <goto goto="170" clockwise="1"/>
+    </scene>
+    <scene id="170" background="starNightNorth.jpg">
+	    <bgm src="09_13_dannyBoy.mp3" status="continue"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Ơ? Sao nhà chúng ta lại sáng đèn, lại còn có tiếng nhạc du dương trôi trong gió thế kia?</speak>
+	    <show chara="DressPortiaShock" position="left" opacity="0.8"/>
+	    <show chara="AliceSurprisedClose" position="right"/>
+	    <speak chara="_AliceVeniceM">Lẽ nào…… phu quân của chúng ta lại về trước chúng ta rồi sao?</speak>
+	    <show chara="AliceSurprisedClose" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaThink" position="left"/>
+	    <speak chara="_RitaVeniceM">Đừng hoảng, Nerissa: em biết họ thân thiết với ngài Antonio kia nhường nào mà, đêm qua chắc chắn họ vẫn còn chè chén linh đình trong thành.</speak>
+	    <show chara="DressPortiaThink" position="left" opacity="0.8"/>
+	    <show chara="LorenzoSmile" position="right"/>
+	    <speak chara="_YukimuraVenice">—— Nếu tôi không nghe lầm, thì giọng nói ngoài cửa kia rõ ràng là của nữ chủ nhân chúng ta.</speak>
+	    <show chara="LorenzoSmile" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Phụt. Hẳn là giọng ta khó nghe quá, nên mới bị chàng ta nhận ra ngay lập tức.</speak>
+	    <show chara="DressPortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="LorenzoSmile" position="right"/>
+	    <speak chara="_YukimuraVenice">Phu nhân nhân hậu, bà nói đùa rồi. Mừng bà đã về nhà!</speak>
+	    <show chara="LorenzoSmile" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Hôm qua chúng ta ra ngoài cầu nguyện bình an cho phu quân, mong các chàng nhờ đó mà xoay chuyển thời vận. Các chàng đã về chưa?</speak>
+	    <show chara="DressPortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="LorenzoSmile" position="right"/>
+	    <speak chara="_YukimuraVenice">Thưa phu nhân, họ vẫn chưa về; ban nãy người đưa tin của họ vừa theo sau người đưa tin của bà tới đây, cũng nói rằng chủ nhân mình có tin tốt lành muốn mang tới ——</speak>
+	    <show chara="LorenzoHelpless" position="right"/>
+	    <speak chara="_YukimuraVenice">—— mà cũng y như nhau, chẳng ai chịu nói cho chúng tôi biết rốt cuộc là tin tốt lành gì.</speak>
+	    <show chara="LorenzoHelpless" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">……Ưm, vậy chắc các chàng cũng chẳng còn cách nhà bao xa nữa.</speak>
+	    <show chara="DressPortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Nerissa, em hãy dặn tất cả gia nhân, bảo họ cứ làm như hôm qua chúng ta chưa từng ra khỏi nhà; Lorenzo, cũng phiền anh và Jessica giữ kín bí mật giúp chúng ta:</speak>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">còn tin tốt lành kia, lát nữa đến lúc thích hợp chúng ta sẽ nói cho hai người.</speak>
+	    <show chara="DressPortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="LorenzoSmile" position="right"/>
+	    <speak chara="_YukimuraVenice">Phu nhân, xin bà cứ yên lòng, ở đây chẳng có ai thích đưa chuyện thị phi đâu.</speak>
+	    <show chara="LorenzoSurprised" position="right"/>
+	    <speak chara="_YukimuraVenice">A, mọi người nghe kìa —— hình như đằng xa vừa vang lên tiếng kèn của ngài Bassanio.</speak>
+	    <goto goto="180" clockwise="1"/>
+    </scene>
+    <scene id="180" background="0_studyNight.jpg">
+	    <bgm src="01_18_tango.mp3" status="start"></bgm>
+<show chara="0curtain" position="back"/>
+	    <show chara="DressPortiaHappy" position="left"/>
+	    <speak chara="_RitaVeniceM">Phu quân, mừng chàng về nhà!</speak>
+	    <show chara="DressPortiaHappy" position="left" opacity="0.8"/>
+	    <show chara="BassanioSmile" position="right"/>
+	    <speak chara="_BiankaVenice">Cảm ơn nàng, phu nhân của ta. Nhờ phúc của nàng, mọi chuyện đã chuyển nguy thành an.</speak>
+	    <show chara="BassanioConfident" position="right"/>
+	    <speak chara="_BiankaVenice">Cho phép ta trịnh trọng giới thiệu: vị này chính là Antonio, anh ấy đã từng giúp đỡ ta rất nhiều.</speak>
+	    <show chara="AntonioSmile" position="right"/>
+	    <speak chara="_ThalesVenice">Kính chào phu nhân.</speak>
+	    <show chara="AntonioSmile" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Bassanio, quả thật ngài ấy đã giúp chàng rất nhiều —— bởi thiếp nghe nói vì chàng, ngài ấy suýt nữa đã bỏ cả tính mạng.</speak>
+	    <show chara="DressPortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="AntonioLaugh" position="right"/>
+	    <speak chara="_ThalesVenice">Chuyện ấy có đáng gì đâu, giờ mọi việc đều đã được giải quyết trọn vẹn rồi.</speak>
+	    <hide position="left"></hide>
+	    <hide position="right"></hide>
+	    <show chara="GratianoNervous" position="center"/>
+	    <speak chara="_WattVenice">—— Kh-Khoan đã, xin hãy nghe ta giải thích, Nerissa!</speak>
+	    <show chara="GratianoSorry" position="center"/>
+	    <speak chara="_WattVenice">T-Ta không nói dối, ta thật sự đã đem nó tặng cho viên thư ký của vị quan tòa kia mà.</speak>
+	    <show chara="GratianoFindOthersUnreasonable" position="center"/>
+	    <speak chara="_WattVenice">Ch-Chuyện đó thật sự chẳng có gì đâu! D-Dù sao cậu ta cũng chỉ là thư đồng của một vị tiến sĩ thôi mà!</speak>
+	    <hide position="center"></hide>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Ơ? Hai người đang cãi nhau chuyện gì thế?</speak>
+	    <show chara="DressPortiaShock" position="left" opacity="0.8"/>
+	    <show chara="GratianoNervous" position="right"/>
+	    <speak chara="_WattVenice">T-Ta……</speak>
+	    <show chara="GratianoNervous" position="right" opacity="0.8"/>
+	    <show chara="AliceHmClose" position="left"/>
+	    <speak chara="_AliceVeniceM">Hừ. Ngày trước khi thiếp trao chàng chiếc nhẫn ấy, chàng đã thề với thiếp thế nào?</speak>
+	    <show chara="AliceShockClose" position="left"/>
+	    <speak chara="_AliceVeniceM">Chàng nói chàng sẽ “đeo nó cho tới lúc chết, chết rồi cũng sẽ cùng nó chôn xuống mồ” ——</speak>
+	    <show chara="AliceThinkClose" position="left"/>
+	    <speak chara="_AliceVeniceM">—— Dẫu chẳng vì thiếp, thì vì lời thề của chính chàng, chàng cũng phải coi trọng nó hơn, dù gặp chuyện gì cũng phải giữ gìn cho cẩn thận mới phải.</speak>
+	    <show chara="AliceShockClose" position="left"/>
+	    <speak chara="_AliceVeniceM">Còn bây giờ? Một thằng nhóc đã lừa lấy mất chiếc nhẫn ấy, một thằng nhóc!</speak>
+	    <show chara="AliceShockClose" position="left" opacity="0.8"/>
+	    <show chara="GratianoFindOthersUnreasonable" position="right"/>
+	    <speak chara="_WattVenice">N-Nếu là một cô nhóc, thì chuyện mới càng to chứ?</speak>
+	    <show chara="GratianoFindOthersUnreasonable" position="right" opacity="0.8"/>
+	    <show chara="AliceShockClose" position="left"/>
+	    <speak chara="_AliceVeniceM">Cái gì? Chàng còn dám giả sử cả tình huống ấy nữa ư?</speak>
+	    <show chara="AliceShockClose" position="left" opacity="0.8"/>
+	    <show chara="GratianoNervous" position="right"/>
+	    <speak chara="_WattVenice">T-Ta……</speak>
+	    <show chara="GratianoTeeth" position="right"/>
+	    <speak chara="_WattVenice">Ta thề có trời cao, vị tiến sĩ và viên thư ký ấy đều là ân nhân của chúng ta; cậu ta thật lòng muốn có chiếc nhẫn này, ta ngượng quá, chẳng thể nào từ chối nổi.</speak>
+	    <show chara="GratianoTeeth" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">……Thứ cho ta xen vào một câu không được khách khí.</speak>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Nerissa là vợ anh, sao anh có thể tùy tiện đem món quà đầu tiên vợ trao cho mình mà tặng người khác?</speak>
+	    <show chara="DressPortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">Trước mặt người vợ, cái gọi là “thể diện” của đàn ông các anh chẳng đáng nhắc tới!</speak>
+	    <show chara="DressPortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Anh đã thề sẽ mãi mãi đeo chiếc nhẫn ấy trên tay, thì nó đã là một phần không thể tách rời của thân thể anh, chẳng khác nào ngón tay ngón chân của anh vậy.</speak>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Ta cũng từng tặng Bassanio một chiếc nhẫn, chàng cũng thề rằng sẽ vĩnh viễn không rời bỏ nó ——</speak>
+	    <show chara="DressPortiaHappy" position="left"/>
+	    <speak chara="_RitaVeniceM">Ta dám nói, dẫu là vị quốc vương nơi nào muốn đem hết vàng bạc châu báu của mình ra đổi chiếc nhẫn này, thì Bassanio của ta cũng quyết chẳng bao giờ ưng thuận.</speak>
+	    <show chara="DressPortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">Gratiano, anh thật có lỗi với vợ mình quá, anh phải mau tìm cách tạ lỗi với nàng đi mới phải.</speak>
+	    <show chara="DressPortiaAngry" position="left" opacity="0.8"/>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">(……Đáng lẽ mình nên chặt phăng bàn tay trái trước khi về nhà; như thế, mình có thể thề rằng vì tên cướp muốn đoạt chiếc nhẫn này mà mình không chịu đưa, nên hắn đã chặt luôn bàn tay đeo nhẫn của mình.)</speak>
+	    <show chara="GratianoSorry" position="right"/>
+	    <speak chara="_WattVenice">Nh-Nhưng mà…… ng-ngài Bassanio…… cũng đem nhẫn của mình tặng cho vị tiến sĩ kia rồi mà?</speak>
+	    <show chara="GratianoNervous" position="right"/>
+	    <speak chara="_WattVenice">Họ giúp chúng ta thắng kiện, lại chẳng lấy một xu, chỉ cần chiếc nhẫn trên tay chúng ta ——</speak>
+	    <show chara="GratianoNervous" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">—— Khoan đã?</speak>
+	    <show chara="DressPortiaFalseShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Phu quân của thiếp, chàng đã đem chiếc nhẫn nào tặng cho người ta? Chẳng lẽ lại là “chiếc đó”, chiếc thiếp tặng chàng?</speak>
+	    <show chara="DressPortiaFalseShock" position="left" opacity="0.8"/>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">……Nếu giờ ta nói dối mà có thể khiến nàng vui hơn đôi chút, thì ta sẽ chối. Nhưng tay ta giờ trống trơn, ta có nói gì cũng chẳng thể khiến nàng vui lên được nữa.</speak>
+	    <show chara="BassanioRegret" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaFalseShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Trời ơi, đến nước này chàng mới thành thật thì còn ích gì? Trong trái tim giả dối của chàng chẳng có lấy một mảy may chân tình.</speak>
+	    <show chara="DressPortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">Thiếp thề có trời cao, trừ phi được thấy lại chiếc nhẫn ấy trên tay chàng, bằng không thiếp sẽ chẳng bao giờ chung chăn gối với chàng nữa.</speak>
+	    <show chara="DressPortiaAngry" position="left" opacity="0.8"/>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">……</speak>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Portia yêu dấu, nếu nàng biết ta đã tặng chiếc nhẫn này cho người thế nào ——</speak>
+	    <show chara="BassanioTangled" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">Đây vốn chẳng phải chuyện tặng cho ai.</speak>
+	    <show chara="DressPortiaAngry" position="left"/>
+	    <speak chara="_RitaVeniceM">Bassanio, nếu chàng thật sự hiểu chiếc nhẫn này tượng trưng cho điều gì, có giá trị ra sao, thì chàng đã chẳng thể đem nó tặng cho bất cứ ai.</speak>
+	    <show chara="DressPortiaFalseShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Vả lại, trên đời làm gì có người như thế? Một mặt chẳng lấy một xu, một mặt lại chỉ đòi chiếc nhẫn trên tay người khác?</speak>
+	    <show chara="DressPortiaFalseShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Lẽ nào người ấy là một gã ngốc chẳng hiểu sự đời, không biết thứ này mang ý nghĩa kỷ niệm lớn lao nhường nào?</speak>
+	    <speak chara="_RitaVeniceM">Giờ thiếp không khỏi ngờ rằng, có người đàn bà nào đó đã lấy chiếc nhẫn này đi rồi!</speak>
+	    <show chara="DressPortiaFalseShock" position="left" opacity="0.8"/>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">Không!</speak>
+	    <show chara="BassanioHelpless" position="right"/>
+	    <speak chara="_BiankaVenice">Phu nhân của ta, ta xin lấy danh dự, lấy linh hồn ta mà thề, ta thật sự đã tặng chiếc nhẫn cho vị tiến sĩ đã giúp chúng ta trước tòa.</speak>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">Ngài ấy không nhận ba nghìn đồng vàng ta tặng, cứ nhất quyết đòi chiếc nhẫn này; ta không ưng thuận, ngài ấy liền hầm hầm phất tay áo bỏ đi.</speak>
+	    <show chara="BassanioTangled" position="right"/>
+	    <speak chara="_BiankaVenice">Nhưng mà —— người ấy đã cứu mạng người bạn thân nhất của ta cơ mà? T-Ta lẽ nào nỡ để ngài ấy cứ thế rời đi trong bực bội sao?</speak>
+	    <show chara="BassanioHelpless" position="right"/>
+	    <speak chara="_BiankaVenice">Phu nhân nhân hậu của ta, ta thật sự hết cách, mới sai người đuổi theo đem chiếc nhẫn tặng ngài ấy; bằng không, ta chỉ còn nước làm kẻ vong ân phụ nghĩa suốt đời.</speak>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">Xin hãy tha thứ cho ta, phu nhân nhân hậu; ta thề có trời cao, nếu lúc ấy nàng cũng có mặt, nàng cũng sẽ khuyên ta đem chiếc nhẫn tặng cho vị tiến sĩ ấy thôi.</speak>
+	    <show chara="BassanioRegret" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSerious" position="left"/>
+	    <speak chara="_RitaVeniceM">……Vậy thiếp khuyên chàng chớ để vị tiến sĩ ấy có dịp gặp mặt thiếp.</speak>
+	    <show chara="DressPortiaThink" position="left"/>
+	    <speak chara="_RitaVeniceM">Người ấy đã lấy đi báu vật mà thiếp nâng niu, báu vật mà chàng từng thề sẽ vì thiếp mà giữ gìn mãi mãi ——</speak>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">—— thì thiếp cũng sẽ hào phóng như chàng, đem hết thảy những gì thiếp có mà dâng cho người ấy.</speak>
+	    <show chara="DressPortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Dẫu người ấy có đòi tấm thân này, hay bất cứ chiếc giường nào trong nhà, thiếp cũng sẽ chẳng chối từ.</speak>
+	    <show chara="DressPortiaSneer" position="left" opacity="0.8"/>
+	    <show chara="AntonioHelpless" position="right"/>
+	    <speak chara="_ThalesVenice">Phu nhân ơi, xin bà ngàn vạn lần chớ nổi giận —— đều là lỗi của tôi, mới gây ra trận cãi vã này của hai người.</speak>
+	    <show chara="AntonioHelpless" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Thưa ngài đáng mến, chuyện này chẳng liên quan gì đến ngài; chúng tôi đều rất quý ngài, hoan nghênh ngài đến nhà chúng tôi làm khách.</speak>
+	    <show chara="DressPortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="BassanioRegret" position="right"/>
+	    <speak chara="_BiankaVenice">Portia, ta thật sự sai rồi. Giờ đây, trước mặt bao nhiêu bằng hữu, ta xin thề với nàng: thề trên đôi mắt đẹp này của nàng, nơi ta có thể thấy chính mình ——</speak>
+	    <show chara="BassanioRegret" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaFalseShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Chàng nói gì vậy? Trong mắt trái thiếp có một chàng, trong mắt phải thiếp cũng có một chàng: chàng định lấy “nhân cách kép” của mình ra mà thề đấy ư?</speak>
+	    <show chara="DressPortiaFalseShock" position="left" opacity="0.8"/>
+	    <show chara="BassanioPrudish" position="right"/>
+	    <speak chara="_BiankaVenice">Không, Portia, nàng hãy nghe ta nói. Xin nàng tha thứ cho lỗi lầm lớn này của ta; ta lấy linh hồn mình mà thề, từ nay về sau ta sẽ chẳng bao giờ trái bất cứ lời thề nào với nàng nữa.</speak>
+	    <show chara="AntonioNormal" position="right"/>
+	    <speak chara="_ThalesVenice">Phu nhân nhân hậu, vì hạnh phúc của người đàn ông này, tôi từng đem chính thân mình ra thế chấp, vay về cho anh ấy ba nghìn đồng vàng —— còn giờ đây, tôi dám lập thêm một tờ khế ước nữa.</speak>
+	    <show chara="AntonioSwear" position="right"/>
+	    <speak chara="_ThalesVenice">Tôi xin lấy linh hồn, lấy tính mạng tôi ra bảo đảm, rằng phu quân của bà sẽ tuyệt đối không bao giờ làm điều gì bội tín với bà nữa!</speak>
+	    <show chara="AntonioSwear" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaShock" position="left"/>
+	    <speak chara="_RitaVeniceM">Thưa ngài đáng mến, bảo đảm hay khế ước thì không cần đâu ——</speak>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Nhưng tôi muốn phiền ngài làm người chứng giám, trao vật này cho phu quân tôi, bảo chàng giữ nó cho cẩn thận hơn chiếc lần trước.</speak>
+	    <show chara="DressPortiaSmile" position="left" opacity="0.8"/>
+	    <show chara="AntonioSmile" position="right"/>
+	    <speak chara="_ThalesVenice">Bassanio, mau cầm lấy! Mau thề sẽ giữ gìn mãi mãi chiếc nhẫn mới này đi!</speak>
+	    <show chara="BassanioShock" position="right"/>
+	    <speak chara="_BiankaVenice">……Trời ơi! Đây chẳng phải chính là chiếc nhẫn ngày trước của ta sao?!</speak>
+	    <show chara="BassanioShock" position="right" opacity="0.8"/>
+	    <show chara="DressPortiaSneer" position="left"/>
+	    <speak chara="_RitaVeniceM">Thiếp đã đòi lại nó từ tay “tiến sĩ” rồi mà.</speak>
+	    <show chara="DressPortiaSmile" position="left"/>
+	    <speak chara="_RitaVeniceM">Bassanio, xin tha thứ cho thiếp: vì chiếc nhẫn này, thiếp đã ngủ cùng giường với vị “tiến sĩ” ấy rồi.</speak>
+	    <show chara="AliceSmileClose" position="right"/>
+	    <speak chara="_AliceVeniceM">Cũng xin tha thứ cho thiếp, Gratiano: để đòi lại chiếc nhẫn của mình từ cậu thư ký nhỏ tuổi kia, thiếp cũng đã ngủ cùng giường với cậu ta rồi.</speak>
+	    <show chara="AliceSmileClose" position="right" opacity="0.8"/>
+	    <show chara="GratianoFindOthersUnreasonable" position="left"/>
+	    <speak chara="_WattVenice">C…… Cái gì?</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left"/>
+	    <speak chara="_BiankaVenice">Ch-Chuyện này……</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceM">Phụt. Xem ra hai chàng kinh hãi hơi quá rồi; thiếp nghĩ chúng ta chớ nên trêu các chàng nữa thì hơn.</speak>
+	    <show chara="DressPortiaHappy" position="right"/>
+	    <speak chara="_RitaVeniceM">Đây có một bức thư, các chàng cứ cầm lấy mà thong thả đọc —— thư gửi từ Padua tới, đọc rồi các chàng sẽ biết vị tiến sĩ kia chính là Portia, còn thư ký của ngài ấy chính là Nerissa.</speak>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Lorenzo cũng có thể làm chứng rằng, sau khi các chàng lên đường, chúng thiếp cũng lập tức đi Padua ngay; chúng thiếp về đến nhà cũng chưa bao lâu, đến phòng mình còn chưa kịp bước vào nữa.</speak>
+	    <show chara="DressPortiaHappy" position="right"/>
+	    <speak chara="_RitaVeniceM">Phải rồi, ngài Antonio, ở đây chúng tôi thậm chí còn có một tin tốt lành liên quan đến ngài:</speak>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Có một bức thư nói rằng ba con tàu buôn quá hạn chưa về của ngài sắp chở đầy hàng trở lại, chẳng mấy chốc sẽ cập bến. Hẳn ngài không ngờ một bức thư như vậy lại do tôi chuyển tới tay ngài.</speak>
+	    <show chara="DressPortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="AntonioShock" position="left"/>
+	    <speak chara="_ThalesVenice">……Tôi kinh ngạc đến chẳng thốt nên lời nữa rồi.</speak>
+	    <show chara="BassanioShock" position="left"/>
+	    <speak chara="_BiankaVenice">V-Vậy là…… nàng chính là vị tiến sĩ ấy, mà chúng ta lại chẳng hề nhận ra nàng?</speak>
+	    <show chara="BassanioShock" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceM">Phụt. Đàn ông phần nhiều chẳng có kinh nghiệm cải trang, chịu thiệt trong những chuyện thế này thật là lẽ thường tình.</speak>
+	    <show chara="DressPortiaSneer" position="right" opacity="0.8"/>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVenice">……</speak>
+	    <show chara="BassanioConfident" position="left"/>
+	    <speak chara="_BiankaVenice">Ôi, chúng ta hãy ném hết mọi chuyện ra sau đầu đi thôi!</speak>
+	    <speak chara="_BiankaVenice">Vị tiến sĩ đáng mến của ta, đêm nay hãy ngủ cùng ta nhé!</speak>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVenice">Khi ta vắng nhà, ngài cũng có thể ngủ luôn trên giường của vợ ta.</speak>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVenice">……Ừm, chính là như vậy.</speak>
+	    <show chara="BassanioShy" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceM">Ôi chao ôi chao, chàng Bassanio bỗng dưng học được lời đường mật —— thiếp thấy nếu có ngày chàng làm quan tòa, ắt chàng còn khéo ăn khéo nói hơn cả vị tiến sĩ kia.</speak>
+	    <show chara="DressPortiaHappy" position="right"/>
+	    <speak chara="_RitaVeniceM">Phải rồi, Lorenzo ——</speak>
+	    <show chara="DressPortiaHappy" position="right" opacity="0.8"/>
+	    <show chara="LorenzoSmile" position="left"/>
+	    <speak chara="_YukimuraVenice">Có chuyện gì vậy, thưa phu nhân?</speak>
+	    <show chara="LorenzoSmile" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Đây là tin tốt lành của anh: ở đây có một tờ văn thư do chính tay ông nhạc cho vay nặng lãi của anh ký, chẳng những ông ấy sẽ giao ngay một nửa gia tài cho anh và Jessica;</speak>
+	    <speak chara="_RitaVeniceM">mà đến khi ông ấy trăm tuổi, toàn bộ di sản cũng sẽ thuộc về hai người.</speak>
+	    <show chara="DressPortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="LorenzoHappy" position="left"/>
+	    <speak chara="_YukimuraVenice">Trời đất ơi! Phu nhân, các vị quả thực là những thiên sứ gieo rắc hạnh phúc!</speak>
+	    <show chara="LorenzoHappy" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Trời cũng sắp sáng rồi, nhưng ta biết mọi người vẫn còn muốn hiểu tường tận hơn đầu đuôi của cả câu chuyện.</speak>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceM">Không sao đâu, tất cả chúng ta hãy vào nhà trước đã; nếu ai còn điều gì thắc mắc, cứ thong thả mà hỏi chúng ta.</speak>
+	    <show chara="DressPortiaSmile" position="right" opacity="0.8"/>
+	    <show chara="BassanioSmile" position="left"/>
+	    <speak chara="_BiankaVenice">Giờ có lẽ chỉ còn hai tiếng nữa là trời sáng; chi bằng chúng ta ai về phòng nấy ngủ trước, đợi đến chiều hãy cùng ăn mừng trọn cả cuộc phiêu lưu này ——</speak>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVenice">—— T-Tiến sĩ tiểu thư, như vậy được chứ?</speak>
+	    <goto goto="190" clockwise="1"/>
+    </scene>
+    <scene id="190" background="stageHuacaCloseUp.jpg">
+	    <bgm src="10_10_kalinka.mp3" status="start"></bgm>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">Phù…… Không ngờ cảnh cuối cùng này, diễn lên lại là phần mệt người nhất.</speak>
+	    <show chara="BassanioShy" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaFalseShock" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Ơ? Vậy sao ạ?</speak>
+	    <show chara="DressPortiaSneer" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">Tôi cứ tưởng…… Bianka đại nhân hẳn phải thích thú lắm chứ.</speak>
+	    <show chara="DressPortiaSneer" position="right" opacity="0.8"/>
+	    <show chara="BassanioShy" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">L-Làm gì có ——</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left"/>
+	    <speak chara="_BiankaVeniceSelf">T-Tôi thì có gì mà vui trong vở kịch này chứ?</speak>
+	    <show chara="BassanioFindOthersUnreasonable" position="left" opacity="0.8"/>
+	    <show chara="DressPortiaSmile" position="right"/>
+	    <speak chara="_RitaVeniceMSelf">……Ơ? Thật sự là vậy sao ạ?</speak>
+	    <goto goto="200" change="0"/>
+    </scene>
+    <scene id="200" background="CG31-1.jpg">
+	    <bgm src="12_29_street.mp3" status="start"></bgm>
+	    <speak chara="_Rita">“Ôi, vị tiến sĩ đáng mến của ta, đêm nay hãy ngủ cùng ta nhé.”</speak>
+	    <speak chara="_Rita">“Khi ta vắng nhà, ngài cũng có thể ngủ luôn trên giường của vợ ta.”</speak>
+	    <goto goto="210" change="0"/>
+    </scene>
+    <scene id="210" background="CG31-2.jpg">
+	    <bgm src="01_21_1-second-of-silence.mp3" status="start"></bgm>
+	    <speak chara="_Bianka">……</speak>
+	    <speak chara="_Bianka">Này!</speak>
+	    <end last="1" post="U2FsdGVkX19p0u0anU64b1thN0ia"/>
+    </scene>
+  </story>
+</data>
